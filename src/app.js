@@ -183,10 +183,12 @@ function renderIssue(date) {
       <span class="shot" aria-hidden="true"><span class="shot-fill"></span></span>
       <span>${esc(d.name)}</span><span class="count"></span><kbd>${i + 1}</kbd>
     </button>`).join('');
-  $('#seg').style.setProperty('--n', issue.desks.length + 1);
-  $('#seg').innerHTML = '<button type="button" class="seg-btn" data-desk-tab="home">홈</button>' + issue.desks.map((d) => `
-    <button type="button" class="seg-btn" data-desk-tab="${d.id}" style="${deskStyle(d.id)}">${esc(d.name)}<span class="count"></span></button>`).join('')
-    + '<span class="seg-thumb" aria-hidden="true"></span>';
+  $('#seg').innerHTML = `<button type="button" class="seg-btn" data-desk-tab="home">${svg(ICON.home)}<span>홈</span></button>`
+    + issue.desks.map((d) => `
+    <button type="button" class="seg-btn" data-desk-tab="${d.id}" style="${deskStyle(d.id)}">
+      <span class="seg-icon"><span class="shot" aria-hidden="true"><span class="shot-fill"></span></span><span class="count"></span></span>
+      <span>${esc(d.name)}</span>
+    </button>`).join('');
   $('#desks').innerHTML = `<section class="desk home" data-desk="home" aria-label="홈">${homeHTML()}</section>`
     + issue.desks.map(deskHTML).join('');
 
@@ -271,7 +273,6 @@ function selectDesk(id, { instant = false } = {}) {
     if (Math.abs(box.scrollLeft - left) > 1) {
       box.scrollTo({ left, behavior: instant || reduceMotion.matches ? 'instant' : 'smooth' });
     }
-    moveThumb(page);
   }
   updateProgress();
 }
@@ -335,14 +336,11 @@ function toggleImpact(btn) {
 
 // ---------- 모바일: 데스크 스와이프 + 세그먼트 ----------
 
-const moveThumb = (p) => { const t = $('.seg-thumb'); if (t) t.style.transform = `translateX(${p * 100}%)`; };
-
 let settleTimer;
 $('#desks').addEventListener('scroll', (e) => {
   if (desktop.matches) return;
   const box = e.currentTarget;
   const p = box.scrollLeft / box.clientWidth;
-  moveThumb(p); // 손가락을 따라 1:1로 움직인다
   clearTimeout(settleTimer);
   settleTimer = setTimeout(() => {
     const id = $$('.desk', box)[Math.round(p)]?.dataset.desk;
@@ -408,6 +406,93 @@ const endDrag = () => {
 handle.addEventListener('pointerup', endDrag);
 handle.addEventListener('pointercancel', endDrag);
 
+// 시트 본문: 좌우로 밀면 이전·다음 기사, 맨 위에서 아래로 끌면 시트가 내려간다.
+// 세로 스크롤은 브라우저에 맡기고, 방향이 정해진 뒤에만 가로채기 위해 touch 이벤트를 쓴다.
+const sheetBody = $('#sheet-body');
+const rubber = (x, dim) => (x * dim * 0.55) / (dim + 0.55 * Math.abs(x)); // 끝에서는 고무줄처럼 버틴다
+const canStep = (step) => {
+  const d = deskOf(deskId);
+  const i = selected[deskId] + step;
+  return !!d?.stories && i >= 0 && i < d.stories.length;
+};
+
+let sliding = false; // 넘어가는 중에 또 밀면 두 칸 넘어가지 않게
+function slideStory(step, fromX = 0) {
+  if (sliding || !canStep(step)) return;
+  const w = sheetBody.clientWidth;
+  const ease = 'cubic-bezier(0.32, 0.72, 0, 1)';
+  const current = $('.reader-inner', sheetBody);
+  current.style.transform = '';
+  if (reduceMotion.matches) { openStory(selected[deskId] + step); return; }
+  sliding = true;
+  current.animate([{ transform: `translateX(${fromX}px)`, opacity: 1 }, { transform: `translateX(${-step * w}px)`, opacity: 0 }], { duration: 200, easing: ease })
+    .onfinish = () => {
+      sliding = false;
+      if (!sheet.classList.contains('is-open')) return; // 넘어가는 사이에 시트를 닫았으면 다시 열지 않는다
+      openStory(selected[deskId] + step);
+      $('.reader-inner', sheetBody).animate([{ transform: `translateX(${step * w * 0.3}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, easing: ease });
+    };
+}
+
+let touch = null;
+sheetBody.addEventListener('touchstart', (e) => {
+  if (e.touches.length > 1) { touch = null; return; }
+  const p = e.touches[0];
+  touch = { x0: p.clientX, y0: p.clientY, x: p.clientX, y: p.clientY, t: e.timeStamp, vx: 0, vy: 0, dx: 0, dy: 0, mode: null, atTop: sheetBody.scrollTop <= 0 };
+}, { passive: true });
+
+sheetBody.addEventListener('touchmove', (e) => {
+  if (!touch) return;
+  const p = e.touches[0];
+  const dt = Math.max(1, e.timeStamp - touch.t);
+  touch.vx = (p.clientX - touch.x) / dt;
+  touch.vy = (p.clientY - touch.y) / dt;
+  touch.x = p.clientX;
+  touch.y = p.clientY;
+  touch.t = e.timeStamp;
+  touch.dx = p.clientX - touch.x0;
+  touch.dy = p.clientY - touch.y0;
+  if (!touch.mode) {
+    if (Math.hypot(touch.dx, touch.dy) < 10) return; // 10px 움직이기 전엔 방향을 정하지 않는다
+    const horizontal = Math.abs(touch.dx) > Math.abs(touch.dy);
+    touch.mode = horizontal ? (sheet.dataset.kind === 'story' ? 'swipe' : 'none')
+      : touch.dy > 0 && touch.atTop && sheetBody.scrollTop <= 0 ? 'dismiss' : 'none';
+    if (touch.mode === 'dismiss') sheet.classList.add('is-dragging');
+  }
+  if (touch.mode === 'none') return;
+  e.preventDefault();
+  if (touch.mode === 'dismiss') {
+    sheet.style.transform = `translateY(${Math.max(0, touch.dy)}px)`;
+  } else {
+    const x = canStep(touch.dx < 0 ? 1 : -1) ? touch.dx : rubber(touch.dx, sheetBody.clientWidth);
+    $('.reader-inner', sheetBody).style.transform = `translateX(${x}px)`;
+  }
+}, { passive: false });
+
+function endTouch() {
+  if (!touch) return;
+  const { mode, dx, dy, vx, vy } = touch;
+  touch = null;
+  if (mode === 'dismiss') {
+    sheet.classList.remove('is-dragging');
+    if (dy > 40 && dy + vy * 499 > sheet.offsetHeight * 0.3) closeSheet(); // 놓을 때의 속도로 멈출 위치를 내다본다
+    else sheet.style.transform = '';
+  } else if (mode === 'swipe') {
+    const inner = $('.reader-inner', sheetBody);
+    const w = sheetBody.clientWidth;
+    const projected = dx + vx * 499;
+    const step = Math.abs(dx) < 40 ? 0 : projected < -w * 0.3 ? 1 : projected > w * 0.3 ? -1 : 0; // 살짝 스친 건 무시
+    if (step && canStep(step)) slideStory(step, dx);
+    else {
+      const from = inner.style.transform;
+      inner.style.transform = '';
+      inner.animate([{ transform: from || 'none' }, { transform: 'none' }], { duration: 320, easing: 'cubic-bezier(0.32, 0.72, 0, 1)' });
+    }
+  }
+}
+sheetBody.addEventListener('touchend', endTouch);
+sheetBody.addEventListener('touchcancel', endTouch);
+
 // ---------- 테마 ----------
 
 const THEMES = ['system', 'light', 'dark'];
@@ -436,7 +521,10 @@ document.addEventListener('click', (e) => {
   else if (t.dataset.story !== undefined) {
     if (deskId !== t.closest('.desk').dataset.desk) selectDesk(t.closest('.desk').dataset.desk);
     openStory(+t.dataset.story);
-  } else if (t.dataset.step) openStory(selected[deskId] + +t.dataset.step);
+  } else if (t.dataset.step) {
+    const step = +t.dataset.step;
+    sheet.classList.contains('is-open') ? slideStory(step) : openStory(selected[deskId] + step);
+  }
   else if (t.dataset.chip !== undefined) toggleChip(t);
   else if (t.dataset.impact !== undefined) toggleImpact(t);
   else if (t.dataset.openDesk) selectDesk(t.dataset.openDesk);
