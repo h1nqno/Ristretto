@@ -206,19 +206,13 @@ kbd {
 .seg-icon { position: relative; display: grid; place-items: center; height: 22px; }
 .seg .cup { width: 26px; height: 26px; margin: -2px 0; }
 .seg-btn:not([aria-current="true"]) .cup { filter: saturate(0.2); opacity: 0.6; }
+/* 안 읽은 수는 동그라미 없이 숫자만, 잔 오른쪽 위에 */
 .seg .count {
   position: absolute;
-  top: -5px;
-  left: calc(50% + 5px);
-  display: grid;
-  place-items: center;
-  min-width: 16px;
-  height: 16px;
-  padding: 0 4px;
-  border-radius: 8px;
-  background: var(--desk);
-  color: #fff;
-  font-size: 10px;
+  top: -3px;
+  left: calc(50% + 11px);
+  font-size: 11px;
+  line-height: 1;
 }
 .seg .count:empty { display: none; }
 @media (prefers-reduced-transparency: reduce) {
