@@ -282,6 +282,7 @@ function toggleChip(btn) {
   const desc = $('.chip-desc', sec);
   const wasOpen = btn.getAttribute('aria-expanded') === 'true';
   const switching = !wasOpen && panel.classList.contains('is-open');
+  const from = panel.getBoundingClientRect().height; // 지금 화면에 보이는 높이(애니메이션 중이면 그 중간값)에서 출발
   $$('.chip', sec).forEach((c) => c.setAttribute('aria-expanded', 'false'));
   // 펼치고 접는 건 CSS가 높이를 애니메이션한다. 닫을 땐 글을 지우지 않아야 접히는 동안 내용이 보인다.
   panel.classList.toggle('is-open', !wasOpen);
@@ -289,7 +290,11 @@ function toggleChip(btn) {
   if (wasOpen) return;
   btn.setAttribute('aria-expanded', 'true');
   desc.innerHTML = `<strong>${esc(k.term)}</strong>${esc(k.desc)}`;
-  if (switching && !reduceMotion.matches) desc.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: 'ease-out' });
+  if (!switching || reduceMotion.matches) return;
+  panel.morph?.cancel();
+  const to = panel.getBoundingClientRect().height;
+  panel.morph = panel.animate([{ height: `${from}px` }, { height: `${to}px` }], { duration: 380, easing: 'cubic-bezier(0.32, 0.72, 0, 1)' });
+  desc.animate([{ opacity: 0, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }], { duration: 280, easing: 'ease-out' });
 }
 
 // ---------- 모바일: 데스크 스와이프 + 세그먼트 ----------
@@ -413,13 +418,27 @@ document.addEventListener('click', (e) => {
 });
 scrim.addEventListener('click', closeSheet);
 
+const KEY_BY_CODE = { KeyJ: 'j', KeyK: 'k', KeyT: 't', BracketLeft: '[', BracketRight: ']' };
+
+// 홈에서 J: 데스크 순서대로 안 읽은 첫 기사부터 읽기 시작
+function openFirstUnread() {
+  const withStories = issue.desks.filter((d) => d.stories?.length);
+  for (const d of withStories) {
+    const i = d.stories.findIndex((_, n) => !isRead(d.id, n));
+    if (i >= 0) { selectDesk(d.id); openStory(i); return; }
+  }
+  if (withStories[0]) { selectDesk(withStories[0].id); openStory(0); }
+}
+
 document.addEventListener('keydown', (e) => {
   if (!issue || e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.('input, textarea, select')) return;
   if (e.key === 'Escape') { closeSheet(); return; }
   if ($('#help').open) return;
   const d = deskOf(deskId);
-  const key = e.key.toLowerCase();
-  if (key === 'j' || key === 'k') {
+  // 한글 입력 상태에서는 e.key가 'ㅓ'·'ㅏ'로 온다. 자판 위치(e.code)로 판단해야 입력기와 무관하게 동작한다.
+  const key = KEY_BY_CODE[e.code] ?? e.key.toLowerCase();
+  if (key === 'j' && deskId === 'home') openFirstUnread();
+  else if (key === 'j' || key === 'k') {
     if (!d?.stories?.length) return;
     const cur = selected[deskId];
     const next = cur === undefined ? 0 : cur + (key === 'j' ? 1 : -1);
