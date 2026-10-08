@@ -458,8 +458,7 @@ button.impact[aria-expanded="true"] svg { transform: rotate(180deg); }
 .reader-empty-title { margin-bottom: 8px !important; font-size: 17px; font-weight: 650; color: var(--ink); }
 
 /* ---------- 홈 (데스크톱) ---------- */
-.home { display: none; }
-.home-inner { max-width: 1120px; padding: 40px 28px 56px; animation: fade 0.25s ease; }
+.home-inner { max-width: 1120px; animation: fade 0.25s ease; }
 .home-title { margin: 0; font-size: 26px; line-height: 1.2; font-weight: 750; letter-spacing: -0.03em; }
 .markets { margin-top: 22px; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 10px; }
@@ -627,6 +626,35 @@ button.impact[aria-expanded="true"] svg { transform: rotate(180deg); }
 .help dd { margin: 0; color: var(--muted); }
 .help form { margin-top: 20px; text-align: right; }
 
+/* ---------- 모바일 홈: 지수는 한 줄씩 ---------- */
+@media (max-width: 1023px) {
+  .home-title { font-size: 24px; }
+  .tiles {
+    display: block;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+  }
+  .tile {
+    display: grid;
+    grid-template-columns: 1fr auto 9.5em;
+    align-items: baseline;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 0;
+    border-radius: 0;
+    background: none;
+  }
+  .tile + .tile { border-top: 1px solid var(--line); }
+  .tile-name { font-size: 14px; color: var(--ink-2); }
+  .tile-price { margin-top: 0 !important; font-size: 16px; }
+  .tile-change { margin-top: 0 !important; text-align: right; }
+  .tile-price.is-missing { grid-column: 2 / -1; text-align: right; }
+  .briefs { margin-top: 24px; gap: 12px; }
+  .brief { padding: 18px 18px 12px; }
+}
+
 /* ---------- 데스크톱: 사이드바 | 목록 | 리더 ---------- */
 @media (min-width: 1024px) {
   .app {
@@ -720,8 +748,8 @@ button.impact[aria-expanded="true"] svg { transform: rotate(180deg); }
     scroll-snap-type: none;
   }
   .desk { display: none; overflow: visible; padding: 40px 28px 56px; }
-  .app.is-home .desks, .app.is-home .reader { display: none; }
-  .app.is-home .home { display: block; grid-column: 2 / -1; min-height: 0; overflow-y: auto; }
+  .app.is-home .desks { grid-column: 2 / -1; }
+  .app.is-home .reader { display: none; }
   .desk.is-active { display: block; animation: fade 0.25s ease; }
 
   .reader {
