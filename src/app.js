@@ -1,99 +1,357 @@
 // 빌드 때 박힌 window.ISSUES(최신순)를 그린다. 서버에 묻는 것은 없다.
+// 읽음 표시·테마·마지막 데스크는 이 기기의 localStorage에만 남는다.
 const issues = window.ISSUES || [];
-const $ = (id) => document.getElementById(id);
-const esc = (s = '') => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
-const SHOWN_SOURCES = 3;
+const desktop = matchMedia('(min-width: 1024px)');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 const store = {
   get: (k) => { try { return localStorage.getItem(k); } catch { return null; } },
   set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
 };
 
-function formatDate(iso) {
+const svg = (d) => `<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const ICON = {
+  left: '<path d="M10 3 5 8l5 5"/>',
+  right: '<path d="m6 3 5 5-5 5"/>',
+  external: '<path d="M6 3h7v7M13 3 4 12"/>',
+  sun: '<circle cx="8" cy="8" r="3"/><path d="M8 1.5V3M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/>',
+  moon: '<path d="M13 9.5A5.5 5.5 0 0 1 6.5 3a5.5 5.5 0 1 0 6.5 6.5Z"/>',
+  auto: '<circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11a5.5 5.5 0 0 0 0-11Z" fill="currentColor"/>',
+};
+
+let issue = null;
+let deskId = null;
+const selected = {}; // 데스크별로 지금 열어 둔 기사 번호
+
+const deskOf = (id) => issue.desks.find((d) => d.id === id);
+const deskStyle = (id) => `--desk: var(--${id}, var(--ink))`; // 새 데스크를 추가해도 색만 없을 뿐 깨지지 않게
+const readKey = (d, i) => `read:${issue.date}:${d}:${i}`;
+const isRead = (d, i) => store.get(readKey(d, i)) === '1';
+
+function fmt(iso) {
   const [y, m, d] = iso.split('-').map(Number);
-  const wd = WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
-  return { long: `${m}월 ${d}일 ${wd}요일`, short: `${m}월 ${d}일 (${wd})`, year: y };
+  const w = WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+  return { m, d, w, short: `${m}월 ${d}일 (${w})` };
 }
 
-function renderSources(sources) {
-  const link = (s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener"><span class="src-name">${esc(s.source)}</span><span class="src-title">${esc(s.title)}</span></a></li>`;
-  const head = sources.slice(0, SHOWN_SOURCES).map(link).join('');
-  const rest = sources.slice(SHOWN_SOURCES);
-  return `<ul class="sources">${head}</ul>` + (rest.length
-    ? `<details class="more-sources"><summary>출처 ${rest.length}건 더 보기</summary><ul class="sources">${rest.map(link).join('')}</ul></details>`
-    : '');
+function sourceLine(sources) {
+  const names = [...new Set(sources.map((s) => s.source))];
+  return names.length > 1 ? `${names[0]} 외 ${names.length - 1}곳` : names[0];
 }
 
-function renderDesk(desk) {
-  const note = desk.failedFeeds?.length ? `<p class="desk-note">이번 호에 못 가져온 출처: ${esc(desk.failedFeeds.join(', '))}</p>` : '';
-  if (desk.error) {
-    return `<p class="desk-error">${esc(desk.error)}</p>${note}`;
+// ---------- 그리기 ----------
+
+function deskHTML(d) {
+  const failed = d.failedFeeds?.length ? `<p class="desk-foot">이번 호에 못 가져온 출처: ${esc(d.failedFeeds.join(', '))}</p>` : '';
+  const head = `<header class="desk-head"><h2>${esc(d.name)}</h2>${d.error ? '' : `<p class="desk-meta">수집한 ${d.itemCount}건에서 ${d.stories.length}건을 골랐습니다</p>`}</header>`;
+  if (d.error) {
+    return `<section class="desk" data-desk="${d.id}" style="${deskStyle(d.id)}">${head}<p class="notice">${esc(d.error)}</p>${failed}</section>`;
   }
-  const keywords = desk.keywords.length
-    ? `<dl class="keywords">${desk.keywords.map((k) => `<div><dt>${esc(k.term)}</dt><dd>${esc(k.desc)}</dd></div>`).join('')}</dl>`
+  const chips = d.keywords.length
+    ? `<div class="chips">${d.keywords.map((k, i) => `<button type="button" class="chip" data-chip="${i}" aria-expanded="false">${esc(k.term)}</button>`).join('')}</div><p class="chip-desc" hidden></p>`
     : '';
-  const stories = desk.stories.map((s) => `
-    <article class="story">
-      <h3>${esc(s.title)}</h3>
-      <p>${esc(s.summary)}</p>
-      ${renderSources(s.sources)}
-    </article>`).join('');
-  return `<p class="overview">${esc(desk.overview)}</p>${keywords}<div class="stories">${stories}</div>${note}`;
+  const rows = d.stories.map((s, i) => `
+    <li><button type="button" class="story" data-story="${i}">
+      <span class="story-dot" aria-hidden="true"></span>
+      <span class="story-title">${esc(s.title)}</span>
+      <span class="story-meta">${esc(sourceLine(s.sources))}</span>
+    </button></li>`).join('');
+  return `<section class="desk" data-desk="${d.id}" style="${deskStyle(d.id)}" aria-label="${esc(d.name)}">
+    ${head}<p class="overview">${esc(d.overview)}</p>${chips}<ol class="stories">${rows}</ol>${failed}</section>`;
 }
 
-function render(date) {
-  const issue = issues.find((i) => i.date === date) || issues[0];
+function readerHTML(d, i) {
+  const s = d.stories[i];
+  const links = s.sources.map((x) => `
+    <li><a href="${esc(x.url)}" target="_blank" rel="noopener">
+      <span class="src-name">${esc(x.source)}</span><span class="src-title">${esc(x.title)}</span>${svg(ICON.external)}
+    </a></li>`).join('');
+  return `<div class="reader-inner" style="${deskStyle(d.id)}">
+    <p class="reader-meta"><span class="reader-desk">${esc(d.name)}</span><span>${i + 1} / ${d.stories.length}</span></p>
+    <h2 class="reader-title">${esc(s.title)}</h2>
+    <p class="reader-summary">${esc(s.summary)}</p>
+    <h3 class="reader-sources-head">출처 ${s.sources.length}건</h3>
+    <ul class="sources">${links}</ul>
+    <nav class="reader-nav" aria-label="기사 이동">
+      <button type="button" class="btn" data-step="-1" ${i === 0 ? 'disabled' : ''}>${svg(ICON.left)}이전 기사</button>
+      <button type="button" class="btn" data-step="1" ${i === d.stories.length - 1 ? 'disabled' : ''}>다음 기사${svg(ICON.right)}</button>
+    </nav>
+  </div>`;
+}
+
+const emptyReaderHTML = () => `<div class="reader-empty">
+  <p class="reader-empty-title">읽을 기사를 고르세요</p>
+  <p>목록에서 기사를 누르거나 <kbd>J</kbd> <kbd>K</kbd>로 넘기세요. 단축키 전체는 <kbd>?</kbd></p>
+</div>`;
+
+const archiveHTML = () => `<ul class="archive-list">${issues.map((i, n) => `
+  <li><button type="button" class="archive-item" data-date="${i.date}" aria-current="${i.date === issue.date}">
+    ${fmt(i.date).short}${n === 0 ? '<span class="badge">최신</span>' : ''}
+  </button></li>`).join('')}</ul>`;
+
+function renderIssue(date) {
+  issue = issues.find((i) => i.date === date) || issues[0];
   const idx = issues.indexOf(issue);
-  const f = formatDate(issue.date);
-  $('date').textContent = f.long;
-  const t = new Date(issue.generatedAt);
-  $('edition').textContent = `${f.year}년 ${f.long.split(' ').slice(0, 2).join(' ')} ${t.toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Seoul' })} 편집`;
-  $('picker').value = issue.date;
-  $('prev').disabled = idx >= issues.length - 1;
-  $('next').disabled = idx <= 0;
+  const f = fmt(issue.date);
+  const time = new Date(issue.generatedAt).toLocaleTimeString('ko-KR', { hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Seoul' });
+  $('#date-main').textContent = `${f.m}월 ${f.d}일`;
+  $('#date-sub').textContent = `${f.w}요일, ${time} 편집`;
+  $('#date-button-label').textContent = f.short;
+  $('#prev-issue').disabled = idx >= issues.length - 1;
+  $('#next-issue').disabled = idx <= 0;
+  $('#archive').innerHTML = archiveHTML();
 
-  $('tabs').innerHTML = issue.desks.map((d) =>
-    `<button type="button" role="tab" data-desk="${d.id}" id="tab-${d.id}" aria-controls="desk-${d.id}">${esc(d.name)}</button>`).join('');
-  $('desks').innerHTML = issue.desks.map((d) => `
-    <section class="desk" id="desk-${d.id}" data-desk="${d.id}" role="tabpanel" aria-labelledby="tab-${d.id}">
-      <h2>${esc(d.name)}</h2>
-      ${renderDesk(d)}
-    </section>`).join('');
-  selectDesk(store.get('desk') || issue.desks[0].id);
+  $('#desk-nav').innerHTML = issue.desks.map((d, i) => `
+    <button type="button" class="desk-link" data-desk-tab="${d.id}" style="${deskStyle(d.id)}">
+      <span class="shot" aria-hidden="true"><span class="shot-fill"></span></span>
+      <span>${esc(d.name)}</span><span class="count"></span><kbd>${i + 1}</kbd>
+    </button>`).join('');
+  $('#seg').style.setProperty('--n', issue.desks.length);
+  $('#seg').innerHTML = issue.desks.map((d) => `
+    <button type="button" class="seg-btn" data-desk-tab="${d.id}" style="${deskStyle(d.id)}">${esc(d.name)}<span class="count"></span></button>`).join('')
+    + '<span class="seg-thumb" aria-hidden="true"></span>';
+  $('#desks').innerHTML = issue.desks.map(deskHTML).join('');
+
+  for (const k of Object.keys(selected)) delete selected[k];
+  deskId = null;
+  const saved = store.get('desk');
+  selectDesk(issue.desks.some((d) => d.id === saved) ? saved : issue.desks[0].id, { instant: true });
 }
 
-// 모바일에서는 한 데스크만 보인다(CSS). PC에서는 셋 다 보이고 탭이 숨는다.
-function selectDesk(id) {
-  if (!document.querySelector(`.desk[data-desk="${id}"]`)) id = document.querySelector('.desk').dataset.desk;
-  document.querySelectorAll('[data-desk]').forEach((el) => {
-    const on = el.dataset.desk === id;
-    el.classList.toggle('is-active', on);
-    if (el.getAttribute('role') === 'tab') el.setAttribute('aria-selected', on);
-  });
+// 읽은 기사는 흐려지고, 데스크마다 남은 개수와 잔(shot)이 차오른다
+function updateProgress() {
+  for (const d of issue.desks) {
+    const total = d.stories?.length ?? 0;
+    let read = 0;
+    $$(`.desk[data-desk="${d.id}"] .story`).forEach((el) => {
+      const i = +el.dataset.story;
+      const r = isRead(d.id, i);
+      read += r;
+      el.classList.toggle('is-read', r);
+      el.classList.toggle('is-selected', d.id === deskId && selected[d.id] === i);
+    });
+    $$(`[data-desk-tab="${d.id}"]`).forEach((b) => {
+      $('.count', b).textContent = d.error || read === total ? '' : total - read;
+      const fill = $('.shot-fill', b);
+      if (fill) fill.style.transform = `scaleY(${total ? read / total : 0})`;
+    });
+  }
+}
+
+// ---------- 동작 ----------
+
+function selectDesk(id, { instant = false } = {}) {
+  if (!deskOf(id)) return;
+  const changed = id !== deskId;
+  deskId = id;
   store.set('desk', id);
+  $$('[data-desk-tab]').forEach((b) => b.setAttribute('aria-current', String(b.dataset.deskTab === id)));
+  $$('.desk').forEach((s) => s.classList.toggle('is-active', s.dataset.desk === id));
+
+  if (desktop.matches) {
+    if (changed) $('#desks').scrollTop = 0;
+    selected[id] === undefined ? ($('#reader').innerHTML = emptyReaderHTML()) : openStory(selected[id]);
+  } else {
+    const box = $('#desks');
+    const left = issue.desks.findIndex((d) => d.id === id) * box.clientWidth;
+    if (Math.abs(box.scrollLeft - left) > 1) {
+      box.scrollTo({ left, behavior: instant || reduceMotion.matches ? 'instant' : 'smooth' });
+    }
+    moveThumb(left / box.clientWidth || 0);
+  }
+  updateProgress();
+}
+
+function openStory(i) {
+  const d = deskOf(deskId);
+  if (!d?.stories?.[i]) return;
+  selected[deskId] = i;
+  store.set(readKey(deskId, i), '1');
+  updateProgress();
+  if (desktop.matches) {
+    const reader = $('#reader');
+    reader.innerHTML = readerHTML(d, i);
+    reader.scrollTop = 0;
+    $(`.desk.is-active .story[data-story="${i}"]`)?.scrollIntoView({ block: 'nearest' });
+  } else {
+    openSheet(readerHTML(d, i), 'story');
+  }
 }
 
 function go(date) {
+  if (!date) return;
   history.replaceState(null, '', `#${date}`);
-  render(date);
-  window.scrollTo(0, 0);
+  closeSheet();
+  renderIssue(date);
 }
 
-if (!issues.length) {
-  $('date').textContent = '아직 발행된 호가 없습니다';
-  $('edition').textContent = 'GitHub Actions에서 "Daily Issue" 워크플로를 실행하면 첫 호가 나옵니다.';
-  document.querySelector('.issue-nav').hidden = true;
-} else {
-  $('picker').innerHTML = issues.map((i) => `<option value="${i.date}">${formatDate(i.date).short}</option>`).join('');
-  $('picker').addEventListener('change', (e) => go(e.target.value));
-  $('prev').addEventListener('click', () => go(issues[issues.findIndex((i) => i.date === $('picker').value) + 1].date));
-  $('next').addEventListener('click', () => go(issues[issues.findIndex((i) => i.date === $('picker').value) - 1].date));
-  $('tabs').addEventListener('click', (e) => {
-    const b = e.target.closest('[role="tab"]');
-    if (b) { selectDesk(b.dataset.desk); window.scrollTo(0, 0); }
+function toggleChip(btn) {
+  const sec = btn.closest('.desk');
+  const k = deskOf(sec.dataset.desk).keywords[+btn.dataset.chip];
+  const desc = $('.chip-desc', sec);
+  const wasOpen = btn.getAttribute('aria-expanded') === 'true';
+  $$('.chip', sec).forEach((c) => c.setAttribute('aria-expanded', 'false'));
+  desc.hidden = wasOpen;
+  if (wasOpen) return;
+  btn.setAttribute('aria-expanded', 'true');
+  desc.innerHTML = `<strong>${esc(k.term)}</strong>${esc(k.desc)}`;
+}
+
+// ---------- 모바일: 데스크 스와이프 + 세그먼트 ----------
+
+const moveThumb = (p) => { const t = $('.seg-thumb'); if (t) t.style.transform = `translateX(${p * 100}%)`; };
+
+let settleTimer;
+$('#desks').addEventListener('scroll', (e) => {
+  if (desktop.matches) return;
+  const box = e.currentTarget;
+  const p = box.scrollLeft / box.clientWidth;
+  moveThumb(p); // 손가락을 따라 1:1로 움직인다
+  clearTimeout(settleTimer);
+  settleTimer = setTimeout(() => {
+    const d = issue.desks[Math.round(p)];
+    if (d && d.id !== deskId) selectDesk(d.id);
+  }, 90);
+}, { passive: true });
+
+// ---------- 모바일: 바텀 시트 ----------
+
+const sheet = $('#sheet');
+const scrim = $('#scrim');
+let lastFocus = null;
+
+function openSheet(html, kind) {
+  $('#sheet-body').innerHTML = html;
+  $('#sheet-body').scrollTop = 0;
+  sheet.dataset.kind = kind;
+  sheet.setAttribute('aria-label', kind === 'dates' ? '날짜 선택' : '기사');
+  if (sheet.classList.contains('is-open')) return;
+  lastFocus = document.activeElement;
+  sheet.inert = false;
+  sheet.style.transform = '';
+  sheet.classList.add('is-open');
+  scrim.classList.add('is-open');
+  sheet.focus({ preventScroll: true });
+}
+
+function closeSheet() {
+  if (!sheet.classList.contains('is-open')) return;
+  sheet.style.transform = ''; // 끌던 위치에서 그대로 내려가게 transition에 맡긴다
+  sheet.classList.remove('is-open');
+  scrim.classList.remove('is-open');
+  sheet.inert = true;
+  lastFocus?.focus?.({ preventScroll: true });
+}
+
+// 손잡이를 끌면 1:1로 따라오고, 놓을 때의 속도로 닫힐지 돌아갈지 정한다
+let drag = null;
+const handle = $('#sheet-handle');
+handle.addEventListener('pointerdown', (e) => {
+  if (e.target.closest('button')) return;
+  handle.setPointerCapture(e.pointerId);
+  drag = { y0: e.clientY, y: e.clientY, t: e.timeStamp, v: 0, dy: 0 };
+  sheet.classList.add('is-dragging');
+});
+handle.addEventListener('pointermove', (e) => {
+  if (!drag) return;
+  const raw = e.clientY - drag.y0;
+  drag.dy = raw < 0 ? -Math.sqrt(-raw) * 2 : raw; // 위로는 고무줄처럼 버틴다
+  drag.v = (e.clientY - drag.y) / Math.max(1, e.timeStamp - drag.t); // px/ms
+  drag.y = e.clientY;
+  drag.t = e.timeStamp;
+  sheet.style.transform = `translateY(${drag.dy}px)`;
+});
+const endDrag = () => {
+  if (!drag) return;
+  sheet.classList.remove('is-dragging');
+  const projected = drag.dy + drag.v * 499; // 감속률 0.998로 멈출 위치를 내다본다
+  drag = null;
+  if (projected > sheet.offsetHeight * 0.4) closeSheet();
+  else sheet.style.transform = '';
+};
+handle.addEventListener('pointerup', endDrag);
+handle.addEventListener('pointercancel', endDrag);
+
+// ---------- 테마 ----------
+
+const THEMES = ['system', 'light', 'dark'];
+const THEME_LABEL = { system: '시스템 설정', light: '라이트', dark: '다크' };
+let theme = THEMES.includes(store.get('theme')) ? store.get('theme') : 'system';
+
+function applyTheme() {
+  const root = document.documentElement;
+  if (theme === 'system') delete root.dataset.theme;
+  else root.dataset.theme = theme;
+  store.set('theme', theme);
+  $$('[data-theme-toggle]').forEach((b) => {
+    b.innerHTML = svg(ICON[theme === 'system' ? 'auto' : theme === 'light' ? 'sun' : 'moon']);
+    b.setAttribute('aria-label', `테마: ${THEME_LABEL[theme]}`);
+    b.title = `테마: ${THEME_LABEL[theme]}`;
   });
-  render(location.hash.slice(1));
+}
+const cycleTheme = () => { theme = THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length]; applyTheme(); };
+
+// ---------- 입력 ----------
+
+document.addEventListener('click', (e) => {
+  const t = e.target.closest('button');
+  if (!t) return;
+  if (t.dataset.deskTab) selectDesk(t.dataset.deskTab);
+  else if (t.dataset.story !== undefined) {
+    if (deskId !== t.closest('.desk').dataset.desk) selectDesk(t.closest('.desk').dataset.desk);
+    openStory(+t.dataset.story);
+  } else if (t.dataset.step) openStory(selected[deskId] + +t.dataset.step);
+  else if (t.dataset.chip !== undefined) toggleChip(t);
+  else if (t.dataset.date) go(t.dataset.date);
+  else if (t.hasAttribute('data-theme-toggle')) cycleTheme();
+  else if (t.hasAttribute('data-close')) closeSheet();
+  else if (t.id === 'prev-issue') go(issues[issues.indexOf(issue) + 1]?.date);
+  else if (t.id === 'next-issue') go(issues[issues.indexOf(issue) - 1]?.date);
+  else if (t.id === 'date-button') openSheet(archiveHTML(), 'dates');
+  else if (t.id === 'help-button') $('#help').showModal();
+});
+scrim.addEventListener('click', closeSheet);
+
+document.addEventListener('keydown', (e) => {
+  if (!issue || e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input, textarea, select')) return;
+  if (e.key === 'Escape') { closeSheet(); return; }
+  if ($('#help').open) return;
+  const d = deskOf(deskId);
+  const key = e.key.toLowerCase();
+  if (key === 'j' || key === 'k') {
+    if (!d.stories?.length) return;
+    const cur = selected[deskId];
+    const next = cur === undefined ? 0 : cur + (key === 'j' ? 1 : -1);
+    openStory(Math.min(d.stories.length - 1, Math.max(0, next)));
+  } else if (/^[1-9]$/.test(key) && issue.desks[key - 1]) selectDesk(issue.desks[key - 1].id);
+  else if (key === '[') $('#prev-issue').click();
+  else if (key === ']') $('#next-issue').click();
+  else if (key === 't') cycleTheme();
+  else if (key === '?') $('#help').showModal();
+  else return;
+  e.preventDefault();
+});
+
+desktop.addEventListener('change', () => {
+  closeSheet();
+  selectDesk(deskId, { instant: true });
+});
+addEventListener('resize', () => { if (!desktop.matches && issue) selectDesk(deskId, { instant: true }); });
+
+// ---------- 시작 ----------
+
+applyTheme();
+if (issues.length) {
+  renderIssue(location.hash.slice(1));
+} else {
+  $('#date-main').textContent = '아직 발행된 호가 없습니다';
+  $('#date-sub').textContent = 'GitHub Actions에서 "Daily Issue" 워크플로를 실행하면 첫 호가 나옵니다.';
+  $('#date-button-label').textContent = '발행 전';
+  $$('.issue-steps, .archive, #seg').forEach((el) => (el.hidden = true));
 }
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
