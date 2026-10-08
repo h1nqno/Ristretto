@@ -68,7 +68,7 @@ async function collect(desk) {
   results.forEach((r, i) => {
     if (r.status === 'rejected') {
       failedFeeds.push(desk.feeds[i].name);
-      console.warn(`  ⚠ ${desk.name} / ${desk.feeds[i].name}: ${r.reason.message}`);
+      console.warn(`  ⚠ ${desk.id} / ${new URL(desk.feeds[i].url).hostname}: ${r.reason.message}`);
       return;
     }
     for (const it of r.value) {
@@ -143,7 +143,7 @@ function runClaude(prompt, input) {
         if (r.is_error || !r.structured_output) throw new Error(r.result || r.subtype);
         resolve(r.structured_output);
       } catch (e) {
-        reject(new Error(`claude 종료 코드 ${code}: ${(e.message || err).slice(0, 300)}`));
+        reject(new Error(`claude exited with code ${code}: ${(e.message || err).slice(0, 300)}`));
       }
     });
     p.stdin.end(input);
@@ -169,27 +169,27 @@ async function edit(desk) {
       }))
       .filter((s) => s.sources.length);
     const dropped = out.stories.length - stories.length;
-    if (dropped) console.warn(`  ⚠ ${desk.name}: 근거 없는 기사 ${dropped}건 제외`);
+    if (dropped) console.warn(`  ⚠ ${desk.id}: dropped ${dropped} stories with no valid source`);
     return { ...base, overview: out.overview, keywords: out.keywords, stories };
   } catch (e) {
-    console.warn(`  ⚠ ${desk.name}: ${e.message}`);
+    console.warn(`  ⚠ ${desk.id}: ${e.message}`);
     return { ...base, error: `편집 실패: ${e.message}` };
   }
 }
 
 // ---------- 발행 ----------
 
-console.log(`${today} 자 편집 시작 (모델: ${MODEL})`);
+console.log(`Editing issue ${today} (model: ${MODEL})`);
 const result = await Promise.all(desks.map(edit));
-for (const d of result) console.log(`  ${d.name}: 수집 ${d.itemCount}건 → ${d.error ? '실패' : `기사 ${d.stories.length}건`}`);
+for (const d of result) console.log(`  ${d.id}: ${d.itemCount} collected → ${d.error ? 'failed' : `${d.stories.length} stories`}`);
 
 // 전부 실패면 발행하지 않고 실패로 끝낸다 — 빈 신문이 "오늘은 소식 없음"으로 보이지 않게
 if (result.every((d) => d.error)) {
-  console.error('모든 데스크가 실패해 발행하지 않습니다.');
+  console.error('All desks failed. Not publishing.');
   process.exit(1);
 }
 
 await mkdir(new URL('data/issues/', root), { recursive: true });
 const file = new URL(`data/issues/${today}.json`, root);
 await writeFile(file, JSON.stringify({ date: today, generatedAt: new Date().toISOString(), desks: result }, null, 2) + '\n');
-console.log(`발행 완료 → data/issues/${today}.json`);
+console.log(`Published → data/issues/${today}.json`);

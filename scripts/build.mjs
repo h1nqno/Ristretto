@@ -34,4 +34,4 @@ await writeFile(new URL('manifest.webmanifest', out), inlineIcons(manifest));
 const sw = await readFile(new URL('sw.js', out), 'utf8');
 await writeFile(new URL('sw.js', out), sw.replace('__VERSION__', Date.now().toString(36)));
 
-console.log(`빌드 완료 → public/ (호 ${issues.length}개)`);
+console.log(`Built → public/ (${issues.length} issues)`);

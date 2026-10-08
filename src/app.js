@@ -49,7 +49,6 @@ function render(date) {
   $('date').textContent = f.long;
   const t = new Date(issue.generatedAt);
   $('edition').textContent = `${f.year}년 ${f.long.split(' ').slice(0, 2).join(' ')} ${t.toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Seoul' })} 편집`;
-  document.title = `리스트레토 ${f.short}`;
   $('picker').value = issue.date;
   $('prev').disabled = idx >= issues.length - 1;
   $('next').disabled = idx <= 0;
@@ -83,7 +82,7 @@ function go(date) {
 
 if (!issues.length) {
   $('date').textContent = '아직 발행된 호가 없습니다';
-  $('edition').textContent = 'GitHub Actions에서 "조간 발행" 워크플로를 실행하면 첫 호가 나옵니다.';
+  $('edition').textContent = 'GitHub Actions에서 "Daily Issue" 워크플로를 실행하면 첫 호가 나옵니다.';
   document.querySelector('.issue-nav').hidden = true;
 } else {
   $('picker').innerHTML = issues.map((i) => `<option value="${i.date}">${formatDate(i.date).short}</option>`).join('');
