@@ -21,7 +21,6 @@ const ICON = {
   external: '<path d="M6 3h7v7M13 3 4 12"/>',
   sun: '<circle cx="8" cy="8" r="3"/><path d="M8 1.5V3M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/>',
   moon: '<path d="M13 9.5A5.5 5.5 0 0 1 6.5 3a5.5 5.5 0 1 0 6.5 6.5Z"/>',
-  auto: '<circle cx="8" cy="8" r="5.5"/><path d="M8 2.5v11a5.5 5.5 0 0 0 0-11Z" fill="currentColor"/>',
 };
 
 let issue = null;
@@ -529,17 +528,19 @@ sheetBody.addEventListener('touchcancel', endTouch);
 
 // ---------- 테마 ----------
 
-const THEMES = ['system', 'light', 'dark'];
-const THEME_LABEL = { system: '시스템 설정', light: '라이트', dark: '다크' };
-let theme = THEMES.includes(store.get('theme')) ? store.get('theme') : 'system';
+// 라이트·다크 두 가지만. 기본은 라이트 (기기 설정은 따르지 않는다)
+const THEMES = ['light', 'dark'];
+const THEME_LABEL = { light: '라이트', dark: '다크' };
+let theme = store.get('theme') === 'dark' ? 'dark' : 'light';
 
 function applyTheme() {
   const root = document.documentElement;
-  if (theme === 'system') delete root.dataset.theme;
-  else root.dataset.theme = theme;
+  if (theme === 'dark') root.dataset.theme = 'dark';
+  else delete root.dataset.theme;
   store.set('theme', theme);
+  $('meta[name="theme-color"]').content = theme === 'dark' ? '#0e0f12' : '#f4f2ef';
   $$('[data-theme-toggle]').forEach((b) => {
-    b.innerHTML = svg(ICON[theme === 'system' ? 'auto' : theme === 'light' ? 'sun' : 'moon']);
+    b.innerHTML = svg(ICON[theme === 'dark' ? 'moon' : 'sun']);
     b.setAttribute('aria-label', `테마: ${THEME_LABEL[theme]}`);
     b.title = `테마: ${THEME_LABEL[theme]}`;
   });
