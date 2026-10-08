@@ -10,11 +10,13 @@ const INDICES = [
 
 const round = (x) => Math.round(x * 100) / 100;
 
-async function quote({ symbol, ...ix }) {
+// 연결이 한 번 끊겨도 바로 포기하지 않고 한 번 더 시도한다 (기사 수집과 같은 방식)
+async function quote({ symbol, ...ix }, retry = 1) {
   const res = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=5d&interval=1d`, {
     headers: { 'user-agent': 'Mozilla/5.0' },
     signal: AbortSignal.timeout(15_000),
-  });
+  }).catch((e) => (retry ? null : Promise.reject(e)));
+  if (!res) return quote({ symbol, ...ix }, retry - 1);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const r = (await res.json()).chart?.result?.[0];
   const closes = (r?.indicators?.quote?.[0]?.close ?? []).filter((x) => x != null);
@@ -30,7 +32,7 @@ async function quote({ symbol, ...ix }) {
 }
 
 export async function fetchMarkets() {
-  const results = await Promise.allSettled(INDICES.map(quote));
+  const results = await Promise.allSettled(INDICES.map((ix) => quote(ix)));
   return results.map((r, i) => {
     if (r.status === 'fulfilled') return r.value;
     console.warn(`  ⚠ market ${INDICES[i].id}: ${r.reason.message}`);
