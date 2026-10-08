@@ -1,0 +1,195 @@
+// 오늘 자 신문 한 부를 만든다: RSS 수집 → 데스크별 Claude 편집 → data/issues/YYYY-MM-DD.json
+// Claude는 `claude -p`(Claude Code CLI)로 부른다 — 로컬은 로그인한 구독, CI는 CLAUDE_CODE_OAUTH_TOKEN.
+import { spawn } from 'node:child_process';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+
+const WINDOW_HOURS = 24;
+const PER_FEED = 30;      // 피드 하나에서 가져올 최대 건수 (최신순)
+const PER_DESK = 80;      // Claude에 넘길 최대 건수
+const MODEL = process.env.RISTRETTO_MODEL || 'sonnet';
+
+const root = new URL('..', import.meta.url);
+const desks = JSON.parse(await readFile(new URL('data/desks.json', root), 'utf8'));
+const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // KST
+
+// ---------- RSS / Atom ----------
+
+const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+const decode = (s) =>
+  s.replace(/&(#x[0-9a-f]+|#\d+|\w+);/gi, (m, e) =>
+    e[0] === '#'
+      ? String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : +e.slice(1))
+      : ENTITIES[e.toLowerCase()] ?? m);
+const clean = (s = '') =>
+  decode(decode(s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')).replace(/<[^>]+>/g, ' '))
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+const tag = (xml, ...names) => {
+  for (const n of names) {
+    const m = xml.match(new RegExp(`<${n}(?:\\s[^>]*)?>([\\s\\S]*?)</${n}>`, 'i'));
+    if (m) return m[1];
+  }
+  return '';
+};
+const linkOf = (xml) => {
+  const atom = xml.match(/<link\b[^>]*?href=['"]([^'"]+)['"][^>]*>/i);
+  return clean(tag(xml, 'link')) || (atom ? decode(atom[1]) : '');
+};
+
+async function fetchFeed(feed, retry = 1) {
+  const res = await fetch(feed.url, {
+    headers: { 'user-agent': 'Mozilla/5.0 (compatible; Ristretto/1.0)' },
+    signal: AbortSignal.timeout(20_000),
+  }).catch((e) => (retry ? null : Promise.reject(e)));
+  if (!res) return fetchFeed(feed, retry - 1);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const xml = await res.text();
+  const since = Date.now() - WINDOW_HOURS * 3600e3;
+  return [...xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/gi)]
+    .map(([x]) => ({
+      source: clean(tag(x, 'source')) || feed.name, // Google News는 <source>에 실제 언론사가 있다
+      title: clean(tag(x, 'title')),
+      url: linkOf(x),
+      time: Date.parse(clean(tag(x, 'pubDate', 'published', 'updated', 'dc:date'))),
+      excerpt: clean(tag(x, 'description', 'summary', 'content')).slice(0, 300),
+    }))
+    .filter((it) => it.title && it.url && it.time >= since) // 날짜 없는 글은 옛 글일 수 있어 뺀다
+    .sort((a, b) => b.time - a.time)
+    .slice(0, PER_FEED);
+}
+
+async function collect(desk) {
+  const results = await Promise.allSettled(desk.feeds.map(fetchFeed));
+  const failedFeeds = [];
+  const seen = new Set();
+  const items = [];
+  results.forEach((r, i) => {
+    if (r.status === 'rejected') {
+      failedFeeds.push(desk.feeds[i].name);
+      console.warn(`  ⚠ ${desk.name} / ${desk.feeds[i].name}: ${r.reason.message}`);
+      return;
+    }
+    for (const it of r.value) {
+      const key = it.title.replace(/\s+-\s+[^-]+$/, '').replace(/\W/g, '').toLowerCase();
+      if (seen.has(it.url) || seen.has(key)) continue;
+      seen.add(it.url).add(key);
+      items.push(it);
+    }
+  });
+  items.sort((a, b) => b.time - a.time);
+  return { items: items.slice(0, PER_DESK), failedFeeds };
+}
+
+// ---------- Claude 편집 ----------
+
+const SCHEMA = {
+  type: 'object',
+  required: ['overview', 'keywords', 'stories'],
+  properties: {
+    overview: { type: 'string' },
+    keywords: {
+      type: 'array',
+      items: { type: 'object', required: ['term', 'desc'], properties: { term: { type: 'string' }, desc: { type: 'string' } } },
+    },
+    stories: {
+      type: 'array',
+      items: {
+        type: 'object',
+        required: ['title', 'summary', 'sourceIds'],
+        properties: {
+          title: { type: 'string' },
+          summary: { type: 'string' },
+          sourceIds: { type: 'array', items: { type: 'integer' } },
+        },
+      },
+    },
+  },
+};
+
+const promptFor = (desk) => `너는 한 사람만 읽는 개인 조간신문의 '${desk.name}' 데스크 편집자다.
+입력은 지난 ${WINDOW_HOURS}시간 동안 수집한 기사 목록이다. 각 줄은 [번호] (출처) 제목 — 발췌 형식이다.
+
+담당 범위: ${desk.scope}
+
+할 일
+1. 담당 범위에 맞는 기사만 고르고, 같은 사건을 다룬 기사는 하나로 묶어 stories를 만든다. 중요한 순서로 3~8개.
+2. 각 story: title은 사실 위주의 한국어 한 줄, summary는 한국어 2~3문장. 근거로 쓴 기사 번호를 sourceIds에 모두 넣는다.
+3. overview: 오늘 이 분야의 흐름을 한국어 2문장으로.
+4. keywords: ${desk.keywordGuide}
+
+규칙
+- 목록에 없는 사실·숫자·날짜를 만들지 않는다. 발췌에 없는 수치는 쓰지 않는다.
+- 담당 범위에 맞는 기사가 없으면 stories와 keywords를 빈 배열로, overview에 그 사실을 쓴다.
+- 매수·매도 권유나 전망 단정은 하지 않는다.`;
+
+function runClaude(prompt, input) {
+  return new Promise((resolve, reject) => {
+    // cwd를 임시 폴더로: 이 저장소의 CLAUDE.md 같은 개발용 지침이 편집에 섞이지 않게
+    const p = spawn('claude', ['-p', prompt, '--model', MODEL, '--tools', '', '--output-format', 'json', '--json-schema', JSON.stringify(SCHEMA)], {
+      cwd: tmpdir(),
+      stdio: ['pipe', 'pipe', 'pipe'],
+    });
+    let out = '', err = '';
+    p.stdout.on('data', (d) => (out += d));
+    p.stderr.on('data', (d) => (err += d));
+    const timer = setTimeout(() => p.kill(), 5 * 60e3);
+    p.on('error', reject);
+    p.on('close', (code) => {
+      clearTimeout(timer);
+      try {
+        const r = JSON.parse(out);
+        if (r.is_error || !r.structured_output) throw new Error(r.result || r.subtype);
+        resolve(r.structured_output);
+      } catch (e) {
+        reject(new Error(`claude 종료 코드 ${code}: ${(e.message || err).slice(0, 300)}`));
+      }
+    });
+    p.stdin.end(input);
+  });
+}
+
+async function edit(desk) {
+  const { items, failedFeeds } = await collect(desk);
+  const base = { id: desk.id, name: desk.name, itemCount: items.length, failedFeeds };
+  if (!items.length) return { ...base, error: '지난 24시간 동안 수집된 기사가 없습니다.' };
+
+  const input = items.map((it, i) => `[${i + 1}] (${it.source}) ${it.title} — ${it.excerpt}`).join('\n');
+  try {
+    const out = await runClaude(promptFor(desk), input);
+    // 근거 번호가 실제 목록에 있는 것만 남긴다. 근거가 하나도 없는 story는 버린다.
+    const stories = out.stories
+      .map((s) => ({
+        title: s.title,
+        summary: s.summary,
+        sources: [...new Set(s.sourceIds)]
+          .filter((n) => items[n - 1])
+          .map((n) => ({ title: items[n - 1].title, url: items[n - 1].url, source: items[n - 1].source })),
+      }))
+      .filter((s) => s.sources.length);
+    const dropped = out.stories.length - stories.length;
+    if (dropped) console.warn(`  ⚠ ${desk.name}: 근거 없는 기사 ${dropped}건 제외`);
+    return { ...base, overview: out.overview, keywords: out.keywords, stories };
+  } catch (e) {
+    console.warn(`  ⚠ ${desk.name}: ${e.message}`);
+    return { ...base, error: `편집 실패: ${e.message}` };
+  }
+}
+
+// ---------- 발행 ----------
+
+console.log(`${today} 자 편집 시작 (모델: ${MODEL})`);
+const result = await Promise.all(desks.map(edit));
+for (const d of result) console.log(`  ${d.name}: 수집 ${d.itemCount}건 → ${d.error ? '실패' : `기사 ${d.stories.length}건`}`);
+
+// 전부 실패면 발행하지 않고 실패로 끝낸다 — 빈 신문이 "오늘은 소식 없음"으로 보이지 않게
+if (result.every((d) => d.error)) {
+  console.error('모든 데스크가 실패해 발행하지 않습니다.');
+  process.exit(1);
+}
+
+await mkdir(new URL('data/issues/', root), { recursive: true });
+const file = new URL(`data/issues/${today}.json`, root);
+await writeFile(file, JSON.stringify({ date: today, generatedAt: new Date().toISOString(), desks: result }, null, 2) + '\n');
+console.log(`발행 완료 → data/issues/${today}.json`);

@@ -1,0 +1,608 @@
+{
+  "date": "2026-10-08",
+  "generatedAt": "2026-10-08T02:04:27.168Z",
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 70,
+      "failedFeeds": [],
+      "overview": "오늘 AI 뉴스는 OpenAI의 대규모 수학 연구 성과 공개와 Anthropic·Mistral의 신규 모델 출시가 중심이었다. 동시에 기업들이 AI 비용 관리를 위해 자체 도구로 전환하거나 AI 시스템 보안을 둘러싼 우려를 제기하는 움직임도 함께 나타났다.",
+      "keywords": [
+        {
+          "term": "Intelligent UI",
+          "desc": "AI가 텍스트 답변 대신 버튼, 지도, 차트처럼 눌러보고 조작할 수 있는 화면 요소를 대화 중에 직접 만들어 보여주는 방식."
+        },
+        {
+          "term": "자동 형식화(Autoformalization)",
+          "desc": "수학 논증을 Lean 같은 증명 검증 언어로 자동 변환하는 기법. 검증을 통과했더라도 원래 의미가 그대로 옮겨졌는지는 별도로 확인해야 한다는 지적이 있다."
+        },
+        {
+          "term": "오픈웨이트 모델(open-weight model)",
+          "desc": "모델의 가중치 파일을 공개해 누구나 내려받아 직접 실행하거나 수정할 수 있게 한 AI 모델."
+        },
+        {
+          "term": "멀티에이전트 오케스트레이션",
+          "desc": "여러 개의 전문 AI 에이전트를 하나의 팀처럼 묶어 작업을 자동으로 나눠 맡기고 조율하는 방식."
+        },
+        {
+          "term": "소형 모델(SLM) 비용 절감",
+          "desc": "크고 비싼 모델 대신 작고 빠른 AI 모델을 사용해 요약·분류 같은 반복 작업의 처리 비용을 크게 낮추는 흐름."
+        }
+      ],
+      "stories": [
+        {
+          "title": "OpenAI, 수백 개 미해결 수학 문제 풀이 결과 공개",
+          "summary": "OpenAI가 비공개 AI 모델을 통해 한 번의 프롬프트로 다수의 미해결 수학 연구 문제에 대한 풀이 진전을 내놓았다고 밝혔다. 보도마다 언급된 문제 수(300여 개, 370여 개, 722개)가 달라 정확한 규모는 아직 불확실하며, 일부 수학자들은 결과에 대한 추가 근거 제시를 요구하고 있다.",
+          "sources": [
+            {
+              "title": "OpenAI releases progress on more than 300 math research problems, stunning humans - The Washington Post",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUU1YaVNmSXhlYVF0XzBLM0JBY1pJZFA0MGQ5YVJzZ19Cd3V0ZWx1Q0dlZmY0MFVNNk9BSG44ZGFPb1B6UUR6OFZrZGM2NHhmU285aG1zdnVVSnNnR3BsNnBLMTR2NnFFZ2RnYmdiX2I5NGZUanJYVUlxOHVpYlZrakR4VkE3WTR1ekVleHBwOWpFR29rT250TUlZalpYaW5HV2ZaSmRxb2tUbHV2bkVlYzFjenk3dw?oc=5",
+              "source": "The Washington Post"
+            },
+            {
+              "title": "OpenAI Says a Secret AI Model Cracked Hundreds of Open Math Problems in One Prompt—Mathematicians Want Receipts - Yahoo Tech",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNldCRGl4OU9YbDY4NVM4NFlZOUYzdDJRSGU5QWI3RzNxd21ZUDgwSFU1VEpjTFA3MjQ5Zi1Rd1N5R194Skk5V0Y5aUp3b0tDQ0d0eTBVMlU3YnNnQVRoSVFxT0RiVjBqOEc1cFRaNkhaVjRYd3ZEeUp6Wko2aTduS3lhR3BQekpaQmo1cjdR?oc=5",
+              "source": "Yahoo Tech"
+            },
+            {
+              "title": "A Whole Bunch Of Math: Jaw-Dropping AI Model Gains This Week - Forbes",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDAxaU9qMWVvTUdHdWoydlRJNDAwbUdiaTVZY2pIbXlseUhwTkx4enN5MEVIUTA2VE1UV0RvVVBFN0U0NzFsX044TkRBTzkyQTJsRXNHSTh2Mm1WSVBtV2ZNaWJlUUdqdlFzTVNmb2Z6OXR0Z1R6OVRQWE9vQnU1eWhyc1liVFNwdk1sUi1hbmJaWm5XdFd0ZjY2M1NuemtBMGtlWk5EMkpyYTJjODlvSw?oc=5",
+              "source": "Forbes"
+            },
+            {
+              "title": "OpenAI publishes 722 AI-generated math discoveries in major scientific milestone - SiliconANGLE",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUkREeTQ2V3MzTjYycHAtNXIzRko2aFk5aWNaVGVhaHNXSzVsamMwWVdhRE54dWNFX2NsTlc2VV9FTVRSbndyWDRwWVdfc1d5aGJvbnp3d2tVckhmbWVwTDBhNjVod3o0N1pIZGtNWVpqanh5d0F4T1VvZlNHU190RURPR29yaEZqUkhYbzhfRVhjdzh1RjNSdjJGVUNvUjdQbWFvMGFpR3hKRnJOSHlrYnRWSm41ai1U?oc=5",
+              "source": "SiliconANGLE"
+            },
+            {
+              "title": "OpenAI releases 722 AI-generated math papers after Millennium Prize claim - Quartz",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWd1eXlmaXRjMGd5d3RIVFdWbzZFd0tnZjhTUHlKbVByZzJtZVlwYTRmejFmMzU0eGRzb2xYQ1ZubkdfWW1OZlJvQkRleFJza1ZSbTd2cDRGeDZBbXVKSWFJbGVCOWFkcGluVm9tRFh4TGFNQjBWRnR4MU1VX1VPdjhKSUtiZw?oc=5",
+              "source": "Quartz"
+            },
+            {
+              "title": "OpenAI publishes solutions to more than 370 outstanding math challenges. Math may never be the same - Fortune",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3p0UjhGOUFLQmhOcERaTmxoVng4STV0dGc3UjhZcUdJLVp4alpQR1UwWkZJWlEtNS0wd19hRzVZbGF6T0VWcldZdFppN1JGbW42b0xtZ1N5Z0tIaXFnYzY0Vmt4dXItZ2JKR3BiNWwwOE1oeTk1S3ZVZlctMVo5MDNZQXpjN1Y0TFJCRUI1QlVrT29JaVFzWVZEa3hsT3BHTmp4OWZERFU1LUdjTkVYUFpKOF9jYlUtdWU5TjZOcHV4MW8?oc=5",
+              "source": "Fortune"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic, 저가·고속 소형 모델 Claude Haiku 5.5 출시",
+          "summary": "Anthropic이 요약, 분류, 데이터베이스 질의, 코딩 보조처럼 대량으로 반복하는 작업에 최적화된 소형 모델 Claude Haiku 5.5를 출시했다. 100만 토큰 컨텍스트를 지원하고 입력 토큰당 가격을 0.10달러로 책정해, 평균 실행 비용을 Haiku 4.5 대비 최대 75~90% 낮췄다고 발표했다.",
+          "sources": [
+            {
+              "title": "Anthropic Launches Haiku 5.5: Its Cheapest and Fastest Claude Model Yet - Decrypt News",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWlJHUkF4dVBrTzZnb1BBRlUxcE4zc042MzF6NFlMZ29faTdGSmZTZTZYSHBkVUpxQXBtUklodUgxeF80U1ZUY2dwTWFOWW9mRTRYbTY5QjlweEs3VTlqMkpaMk5yb1R2T3hqeTRoSzJSOWFNWGZ2WFRXSmtlajZxOUNRTkkwOFlieUVJOQ?oc=5",
+              "source": "Decrypt News"
+            },
+            {
+              "title": "Anthropic Releases Claude Haiku 5.5: A Small Model With 1M Context Priced at $0.10 per Million Input Tokens - MarkTechPost",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ004TDgwUFlDTU9VcE12Rl9IZDRVR0VNREdxdWQ0dTNnRlpQbmNVa25uZGhDN2FNTklfVENRZFN6cmpFWU1jdEwtV2VMcDV2Y2lCMDFLbXQwSThrRHRQaTdjZDEzQm03Rnhhc1BybEt2VEVUT0t2UUZmZ1MyMEVEX09ZV01UMXhxNFVldnBacWlGd3ZwUXlRaklsb0ttNlFnRm9zbExWM0Z5Qld4TnV2OHduaDZ4NWVsR3VONDZ0eDhXT25MejRuQk1oTF84RVItT0JvOTlHazhBdFlUeGRz0gHfAUFVX3lxTE1DTThMODBQWUNNT1VwTXZGX0hkNFVHRU1ER3F1ZDR1M2dGWlBuY1Vrbm5kaEM3YU1OSV9UQ1FkU3pyakVZTWN0TC1XZUxwNXZjaUIwMUttdDBJOGtEdFBpN2NkMTNCbTdGeGFzUHJsS3ZURVRPS3ZRRmZnUzIwRURfT1lXTVQxeHE0VWV2cFpxaUZ3dnBReVFqSWxvS202UWdGb3NsTFYzRnlCV3hOdXY4d25oNng1ZWxHdU40NnR4OFdPbkx6NG5CTWhMXzhFUi1PQm85OUdrOEF0WVR4ZHM?oc=5",
+              "source": "MarkTechPost"
+            },
+            {
+              "title": "Anthropic expands AI model suite with low-cost, high-speed Haiku 5.5 launch - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcTV3Qm50UGtaVEJRM19nR1hsdzZRMUUzWEstUFVGMHE1aTZOY0R6aDVoQVYyeV9kZ0t2UG9RbVhOY04yLV9LN2lrSmZDaTdWNzFHV2pMS3Q2aFJQZ0g3ZjQyMXpWUVgyVVo4RnBvbVU2amNfUm1tODVsdUEtcmh1Sl9GQkNDUUdSd2xCdzVhc1g3Z3hHcWZpNTEtYktaaDU1SVJuS1hwV3BhZjVvNlpjOEFhTUhKZWdSUC1YWm0tV1BubnRkYjdB?oc=5",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Claude Haiku 5.5 출시 - 평균 실행 비용 75% 절감, Max·Team에 API 크레딧 제공",
+              "url": "https://news.hada.io/topic?id=34958",
+              "source": "GeekNews"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI, ChatGPT에 GPT-6와 대화형 'Intelligent UI' 확대 적용",
+          "summary": "OpenAI가 ChatGPT에 새 모델 GPT-6와 함께 텍스트 답변 대신 버튼, 폼, 지도, 조작 가능한 차트를 대화 안에서 제공하는 'Intelligent UI'를 도입했다. 여행 경로를 지도로 보여주거나 인원수에 따라 장보기 수량이 바뀌는 요리 계획을 만드는 등 질문 맥락에 맞춰 화면 자체를 생성한다.",
+          "sources": [
+            {
+              "title": "OpenAI, GPT‑6 확대 적용과 더 똑똑한 대화형 UI 도입",
+              "url": "https://news.hada.io/topic?id=34960",
+              "source": "GeekNews"
+            },
+            {
+              "title": "GPT‑6 and Intelligent UI for everyone",
+              "url": "https://openai.com/index/gpt-6-for-everyone/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "title": "Meta·Microsoft, 사내 Claude 사용 줄이고 자체 AI 도구로 전환",
+          "summary": "Meta와 Microsoft가 늘어난 내부 AI 비용을 통제하고 자사 제품을 활용하기 위해 직원들의 Claude 사용을 줄이고 자체 AI 도구 사용을 확대하고 있다. Microsoft는 연간 10억 달러 이상으로 예상됐던 사내 Anthropic 지출을 3분의 1 이상 축소한 것으로 전해졌다.",
+          "sources": [
+            {
+              "title": "Meta·Microsoft, 사내 Claude 사용 줄이고 자체 AI 도구로 전환",
+              "url": "https://news.hada.io/topic?id=34964",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Meta and Microsoft take steps to reduce employee usage of Claude AI",
+              "url": "https://www.rswebsols.com/news/meta-and-microsoft-take-steps-to-reduce-employee-usage-of-claude-ai/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft, AI 탑재 Windows 11·Surface로 PC 시장서 Apple에 도전",
+          "summary": "Microsoft가 상시 AI 작업공간을 지향하는 AI 기반 Windows 11과 새 Surface Laptop을 공개했다. PC에 AI 기능을 확대하는 이번 행보는 Apple과의 디바이스 경쟁을 의식한 움직임으로 보도됐다.",
+          "sources": [
+            {
+              "title": "Microsoft Unveils AI-Powered Windows 11, Surface Laptop Ultra for 24/7 AI Workspaces - 조선일보",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeEh5NTJyWHNDRWFtX0NteDVHWDNsOUpIODJmSzFHT3VibVFIZzhjN1BubEo1ZThUSTdjdzZsX2xKaVBVT05DaEExcnpsRXRVU0k3WDNZdFFQY0d6NkdlNTF0MzlwQTB6NkNyYS1mZm9sZkIwbDBDWUwydENkdTVTMEpBWTA3blpf?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "Microsoft brings more AI to PCs as it challenges Apple - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkNrUEtoYUtLa3FYRlVtVnBCblY5Tmx2aHp5MFJwTldqSndfVUdmWDNTemFjb3l2YW5OaExPOXRyWTlTaUc1MUN2cW1tNVA4VUNJczRwMDVQZTJMTmhjT1hScHVYTklXNjJrOVpNamE3bVBGalo3RVFLbURIUkpFTGxEMEtjU01SaDVMOWM4OThPSWtmMEI0b0RtVDlvc1YwUWx5R2V3MHVIdm8?oc=5",
+              "source": "Reuters"
+            }
+          ]
+        },
+        {
+          "title": "Mistral, 대형 모델 'Mistral Large 4' 공개",
+          "summary": "유럽 AI 기업 Mistral이 신형 대형 언어모델 Mistral Large 4를 선보이며 경쟁 모델들에 도전장을 던졌다.",
+          "sources": [
+            {
+              "title": "Mistral Large 4 Arrives: Europe’s AI Challenger Brings “Le Chonk” to the Fight - Kingy AI",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ObmdQYzVBT0FENzVZUS1BYzY2bjllaHd6LXhlX2ZlYUQ4elE0X3ZfZmY1TlNEVmtaWGRDVnY4ZXFFSHVHb1RQV2ZwQ2tiWFR2N1JQVmVCaUdBUG50ZURZMlZDcVR2bktCSVg4RWVYNlJQN19r?oc=5",
+              "source": "Kingy AI"
+            }
+          ]
+        },
+        {
+          "title": "AI 생성 수학 증명, 번역 과정서 의미 왜곡 가능성 제기",
+          "summary": "Navier-Stokes 방정식 관련 연구를 두고, AI가 만든 형식 증명이 Lean 검증을 통과해도 원래 자연어 논증을 충실히 반영했다는 보장은 아니라는 문제가 제기됐다. 자동 형식화 과정에서 정의와 증명의 수학적 의미가 달라질 수 있다는 지적으로, OpenAI의 대규모 수학 성과 발표와 함께 검증 신뢰성 논의로 이어지고 있다.",
+          "sources": [
+            {
+              "title": "번역 과정에서 의미를 잃은 Navier-Stokes",
+              "url": "https://news.hada.io/topic?id=34959",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Navier–Stokes Lost in Translation",
+              "url": "https://arxiv.org/abs/2610.08144",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "title": "AI 서버 노리는 'PoeLLM' 공격 확인, AI 보안 우려 재점화",
+          "summary": "시(poem) 형태로 명령제어(C2) 코드를 숨긴 'PoeLLM' 공격이 약 3,400대의 AI 서버를 노린 것으로 전해졌다. 동시에 AI 보안 문제는 모델 자체보다 시스템 아키텍처 전반에서 비롯된다는 지적도 제기됐다.",
+          "sources": [
+            {
+              "title": "PoeLLM Hits 3,400 AI Servers, Hides C2 Inside a Poem [2026] - shattered.io",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLSTFyVEJQVUVBeFh2d21SU1l0ZmxXSlpoR3lIVDRCa213N1NkZ1V2ek9YMzB0OTlRTkZkZ05sbHByU1RRZjNRRXY3UUxYSmNXUU9sTk0wT3VLUEtwZEp3NVBuOXVQZGZpVjdTU2lyNDNIMG5sODliQg?oc=5",
+              "source": "shattered.io"
+            },
+            {
+              "title": "AI security is an architecture problem, not just a model problem - SC Media",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQXkzQmhIOFJWTGNkM2E3M2xCVDFCSUYyVGxkRGFHbHBBVGhKNnJuS2J2WUFzMm0wN05kMVExTGJxUk9NcndKQi1id09zSTZ1aUJJbUFpYWswUkJoRG9BTXp4QjB5XzFVcF9iTEYxNEhYUXpLbE5fcXo2SG8zN25FYWVRWE1icFpRcGY2cWxhZUdrMGlKUllXLV94QnRxWE5i?oc=5",
+              "source": "SC Media"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 주식",
+      "itemCount": 78,
+      "failedFeeds": [],
+      "overview": "오늘 코스피는 삼성전자의 사상 최대 분기 실적(영업이익 100조원 돌파)에도 외국인·기관 매도와 미국 장기금리 급등 영향으로 6700~6800선에서 약세를 보였다. LG전자·LG에너지솔루션 등 3분기 실적 발표가 이어지는 가운데 레버리지 ETF 손실 논란, 알테오젠 급락, 금양 상장폐지 등 개별 종목·시장 구조 이슈도 부각됐다.",
+      "keywords": [
+        {
+          "term": "삼성전자 실적",
+          "desc": "분기 영업이익 100조원을 국내 기업 최초로 돌파하는 어닝서프라이즈를 냈지만, 정작 주가와 코스피 지수는 하락·보합에 그쳐 '재료 소진' 논란이 나왔다."
+        },
+        {
+          "term": "외국인·기관 수급",
+          "desc": "외국인이 코스피에서 9거래일 연속 매도를 이어가며 지수 하락을 주도했고, 미국 10년물 국채금리 급등이 투자심리에 영향을 줬다."
+        },
+        {
+          "term": "3분기 실적 시즌",
+          "desc": "LG에너지솔루션은 분기 최대 매출로 주가가 강세를 보인 반면 LG전자는 실적 쇼크로 급락했으나, 증권가는 AI 냉각·로봇 사업 등을 근거로 목표주가를 올리는 등 종목별 희비가 엇갈렸다."
+        },
+        {
+          "term": "레버리지 ETF 논란",
+          "desc": "삼성전자·SK하이닉스를 2배로 추종하는 단일종목 레버리지 ETF에서 개인투자자가 석 달도 안 돼 2조3000억원 넘는 손실을 봐, ETF 난립과 괴리율 문제가 도마에 올랐다."
+        },
+        {
+          "term": "SK하이닉스·반도체",
+          "desc": "낸드 자회사 솔리다임의 미국 IPO 주관사 선정과 함께 SK하이닉스에 대한 목표주가 상향 기대감이 이어지고 있다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피, 삼성전자 분기 영업익 100조 돌파에도 외국인·기관 매도에 6700선대로 하락",
+          "summary": "삼성전자가 분기 영업이익 100조원을 처음 넘어서는 호실적을 발표했지만 코스피는 외국인·기관의 매도세와 미국 장기금리 급등 영향으로 장중 6700~6800선을 오가며 하락세를 보였다. 외국인은 9거래일 연속 매도를 이어간 반면, 이달 들어 개인투자자는 순매수로 전환해 반도체주를 중심으로 매수에 나선 것으로 전해졌다.",
+          "sources": [
+            {
+              "title": "삼성전자 역대급 실적에도…코스피 6,700선 후퇴 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aR0g5S0hBM3NfY1BhNHRURDByZmh4T2pZdDdwN1k3YUNZYlJ1dzlBMmVRa1d6R3BJVFRFbWFxbmZBOXg0X0hUcmRlcTVZZ1BKTDFFMm5oVjFMT2ZWdE5Kc3o4NE9zcFU?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "코스피 삼성전자 호실적에도 외국인·기관 매도에 장중 하락세 6750선, 코스닥은 강보합 - 비즈니스포스트",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WTXNxbW5fZ242a056bVo3dURYWmFLY0p5bHlwT3AtMzBxWjFKbzlab01lUDFHaWhDMElMVmt1cUtxMVhTei1KRHhpR0VwSWt0VDJZUDVBMWYxcUtNSTZXZmNYOFFSQllEQXhYZEY5QjlSOTA?oc=5",
+              "source": "비즈니스포스트"
+            },
+            {
+              "title": "코스피, 상위종목 동반 하락에 6800 하회...삼성전자, 호실적에도 보합권 - 오피니언뉴스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBobVhiaVcxd05aeHlMOGZadEpZeDl6RHJtQTdYa2txSmF2Yk92bU5lc0FHRFpxVGZMQXRPR1c4SU5IVkU1bmZmajlKUk01UjhDZEYyUVVQUEVydDJmdTdtOV9rQUxIUkY2dk0yZkFfUDU?oc=5",
+              "source": "오피니언뉴스"
+            },
+            {
+              "title": "코스피 6770선 출발…삼성전자 잠정실적에도 보합권 By EBN - Investing.com 한국어",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3cGQ2dnNPOGFjRGdTNzh6SkhydU5qRkhyWmxhcWZFVjh2N3VvanhrZTlwallZT2dzN0lTa1JxR01aV0R5OVc3b3lPTUNsUVk5cWRkTjNVZl9ZazdtSW85eXdMZTAzcERkS0lJLXdZUE4?oc=5",
+              "source": "Investing.com 한국어"
+            },
+            {
+              "title": "코스피, 삼성전자 '영업익 100조'에도 6,740선 내줘…외인·기관 '팔자' - 뉴스투데이",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1eklJZ0xqdjVLZnQ1N19LMXlqLXo3MDJZNmNmdklNRU5SRnUxVjZodjZ1WFVJYkVmRHozbTdaTURaN19GQjNrOEZfS2dJVmFqWDNMN1czQWtqOU04WFE?oc=5",
+              "source": "뉴스투데이"
+            },
+            {
+              "title": "[개장시황] 삼성전자 107조 실적에도…코스피 6780선 하락 전환 - 자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FdHdSd3BPQkdYUTdsclM3SXpZOWV6eTMwWGhjaWQ0NEhFUFFtZVBTNGJQVldjcjY2SWhlbVV4dDRmTW04ZnFRV1BpT2JzY3cyYXhjbVZpM1FOOFlMM2ptLTN0My1WOWc?oc=5",
+              "source": "자본시장뉴스"
+            },
+            {
+              "title": "[위클리오늘] 코스피 6800선 출발···환율 1330원대 - 위클리오늘",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tVUpnZUVzdzFUa0lYNGgwSS10bTBjejRxZmxQNEd6djJubVhhQXVVZnhMd2pqTWF5RFRiWnBHR1ZPSEdHMU1uSmFqcDd2S0IwZHFHWjkyWXEwaXVwbFdHc3hXVU9LMFFJaE5FYnBCdw?oc=5",
+              "source": "위클리오늘"
+            },
+            {
+              "title": "코스피 7천선 안착 못한 이유…\"AI사이클 주도권, 메모리서 이동\" - 연합인포맥스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNFFlSHlHRzJjZHY4QlpSNzZNZ0Q0cDlrSTY0Qm9HbGpmWkE1cndaZkd2YmhDczkta19RWVJLbHFuUnY3OUwzV25rZEdFZEpHMDZDaFJUWG5jUkxVR1JSRHJ3YzBWbWxwN1gtYmNOZjA?oc=5",
+              "source": "연합인포맥스"
+            },
+            {
+              "title": "코스피 6,760.62 코스닥 896.61 - KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84MWVITUtVNzFWVU9KcmlOcFJBR1NtWXJrTVVRYlFUN3Z0QUwwd0JLVG9nVE9pdk1PekJseW85MERTTnRtTmVORXFTeGF1LVlfeGdoTm9HZ0JhMUE?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "코스피 6770선 약세 속 삼성전자 '보합'…코스닥 1%대 하락 - 뉴시안",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03T21BbUhNMS1rMDdseXdaRUFCbGUwRHluaDRaVGY5emdDSTlkQWhNYXQ4U3hmMnFMMGlJR2RJNFRzLXJEU3NGSkdzTk5nN0pxSmdBZjdTWGV5NWZEVTBWUXVScGhaUkxyZ0HSAW5BVV95cUxPVHEtSTdPMm5Ga0tlM3lFT2VfWElaQlBnUHQzRl95bGljODVTZ0ppSFk1Q21kQ0NEWWNlT1owRVQ0OXdUTklnaFdIaGRXclZGVnk5dENMMUEzWDVRYzJJNTJWcnZFaGRYZzVyYU1Bdw?oc=5",
+              "source": "뉴시안"
+            },
+            {
+              "title": "삼전 '분기 최대 실적'에도 코스피 하락…외인 9일째 매도 - MTN 머니투데이방송",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nV3VDaUw5X0NFeFl5Nm9tVzliamYxTkRlblpINUs3Slo3OG1BSXA1STlmckF5VXNXV3BjQnliVkt4WDhiSi0wYnRXeDRRNXhjb0pBOTc3WjJPVFNhMEdvRzVFWlI?oc=5",
+              "source": "MTN 머니투데이방송"
+            },
+            {
+              "title": "코스피, 美 장기금리 급등에 6770선 하락···외인·기관 매도 - 스마트비즈",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lZWlUbTNXQkJYTHc3cWZCNGYzY1ZaR1hhZnQ4czhMMXloSnQzaHNZaWJ1Q3VqX2FwTmFKd0xTTXVEWWQ3TU5kSHFsM2pmNHpyc3NFT0hZcWVWNjV2ZXlCNUp4eXhDWDdrMGtyVA?oc=5",
+              "source": "스마트비즈"
+            },
+            {
+              "title": "코스피, 삼성전자 '영업익 100조'에도 하락...6800선 붕괴 - 녹색경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OY2p1YWlnUkVpQ2J3a2RYVWlpSWd6a3kwS0RzTFB1SXkzN2ZndFY2My1aOHlidTFKalJURDVWSmxYYUE3enUzUW5Kd1BxaGRLbEFsSjBuaVNTOG41eGswWC1rdVB1dDhZ?oc=5",
+              "source": "녹색경제신문"
+            },
+            {
+              "title": "[특징주] 삼성전자, 실적호조에도 장초반 약세…하닉은 0.7%↑",
+              "url": "https://www.yna.co.kr/view/AKR20261008048600008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 삼전 영업익 100조 시대에도 혼조 6,700대(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261008039751008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "재료 소진?…삼성전자 '107조 신기록'에도 주가는 보합권",
+              "url": "https://www.hankyung.com/article/2026100800876",
+              "source": "한국경제"
+            },
+            {
+              "title": "[코스닥] 0.24p(0.03%) 내린 898.19(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261008038800008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스피] 4.78p(0.07%) 오른 6,808.68(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261008038900008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"사상 첫 100조 시대 열었다\"…삼성전자 어닝서프라이즈 비결 심층분석",
+              "url": "https://www.hankyung.com/article/202610089896i",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"美·대만 날아가는데 왜 한국만?\"…7천피서 또 밀린 이유 [분석+]",
+              "url": "https://www.hankyung.com/article/2026100789456",
+              "source": "한국경제"
+            },
+            {
+              "title": "“떨어질 만큼 떨어졌죠? 주워보겠습니다”…14조 팔고 돌아온 개미들",
+              "url": "https://www.mk.co.kr/news/stock/12171046",
+              "source": "매일경제"
+            }
+          ]
+        },
+        {
+          "title": "LG에너지솔루션, 분기 사상 최대 매출에 주가 3%대 강세",
+          "summary": "LG에너지솔루션이 분기 기준 사상 최대 매출을 기록하며 8일 장 초반 주가가 3% 넘게 올랐다.",
+          "sources": [
+            {
+              "title": "[특징주] '분기 최대 매출' LG엔솔, 장초반 3%대 강세",
+              "url": "https://www.yna.co.kr/view/AKR20261008046200008",
+              "source": "연합뉴스"
+            }
+          ]
+        },
+        {
+          "title": "LG전자, 실적 쇼크로 주가 급락에도 증권가는 AI 냉각·로봇 사업 주목해 목표주가 상향",
+          "summary": "LG전자가 3분기 시장 기대에 못 미치는 영업이익을 내며 주가가 10%가량 급락했지만, 삼성증권·다올투자증권·하나증권·DB금융투자 등은 AI 데이터센터 냉각사업과 로봇 등 신성장 동력을 근거로 목표주가를 상향 조정했다.",
+          "sources": [
+            {
+              "title": "LG전자 주가 급락에 하나증권 “단기 실적보다 AI 냉각사업 주목”",
+              "url": "https://www.mk.co.kr/news/stock/12171108",
+              "source": "매일경제"
+            },
+            {
+              "title": "영업익 25% 모자라도 목표가 올렸다…LG전자에 생긴 반전 [오늘 나온 보고서]",
+              "url": "https://www.mk.co.kr/news/stock/12171101",
+              "source": "매일경제"
+            },
+            {
+              "title": "'어닝쇼크'에 10% 떨어졌지만...증권가는 \"LG전자, AI발 성장 스토리 유효\"",
+              "url": "https://www.hankyung.com/article/202610079527i",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"LG전자, 실적 쇼크에 10% 급락은 과도…목표가↑\"-DB",
+              "url": "https://www.hankyung.com/article/2026100897426",
+              "source": "한국경제"
+            }
+          ]
+        },
+        {
+          "title": "SK하이닉스, 솔리다임 미국 IPO 주관사 선정에 목표주가 상향 기대감",
+          "summary": "SK하이닉스의 낸드 자회사 솔리다임이 몸값 134조원으로 미국 IPO 주관사를 선정했다. 증권가와 투자자들 사이에서는 SK하이닉스 주가에 대한 추가 상승 기대가 나오고 있는 것으로 전해졌다.",
+          "sources": [
+            {
+              "title": "몸값 134조원…SK하이닉스 솔리다임, 美 IPO 주관사 선정",
+              "url": "https://www.hankyung.com/article/202610080307i",
+              "source": "한국경제"
+            },
+            {
+              "title": "삼성전자 실적 앞두고…초고수는 SK하이닉스 담았다",
+              "url": "https://www.hankyung.com/article/202610089746i",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"최태원 회장님 믿습니다\"…SK하닉 '400만원 간다'는 이유 [종목+]",
+              "url": "https://www.hankyung.com/article/2026100790326",
+              "source": "한국경제"
+            }
+          ]
+        },
+        {
+          "title": "알테오젠, '키트루다 SC' 유럽 판매 제동에 주가 6% 급락",
+          "summary": "알테오젠이 8일 장 초반 6% 급락했다. 키트루다 피하주사(SC) 제형의 유럽 판매에 제동이 걸린 영향으로 전해졌다.",
+          "sources": [
+            {
+              "title": "알테오젠, 장 초반 6% 급락…'키트루다 SC' 유럽 판매 제동",
+              "url": "https://www.hankyung.com/article/2026100802756",
+              "source": "한국경제"
+            }
+          ]
+        },
+        {
+          "title": "국내 ETF 시장 과열 경고…레버리지 상품 손실 2.3조원, 좀비상품 급증",
+          "summary": "삼성전자·SK하이닉스 주가를 하루 등락률 2배로 추종하는 단일종목 레버리지 ETF에 투자한 개인투자자들이 출시 석 달도 안 돼 2조3000억원 넘는 확정 손실을 본 것으로 집계됐다. 국내 ETF는 1200개에 육박하며 올해 괴리율 초과일이 역대 최다를 기록했고, 코스피200에도 못 미치는 수익률을 낸 상품이 약 74%에 달하는 등 '좀비상품' 우려가 커지고 있다.",
+          "sources": [
+            {
+              "title": "“투자자만 울컥하겠네”…역대 최다 기록한 ETF 괴리율, 무슨 일",
+              "url": "https://www.mk.co.kr/news/economy/12171138",
+              "source": "매일경제"
+            },
+            {
+              "title": "삼전닉스 레버리지 ETF, 개인 확정손실 2.3조원",
+              "url": "https://www.mk.co.kr/news/stock/12170895",
+              "source": "매일경제"
+            },
+            {
+              "title": "470조 ETF의 그늘 … 20%가 '좀비상품'",
+              "url": "https://www.mk.co.kr/news/stock/12170774",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"주식 모르면 ETF부터 하랬는데…\" 10개중 7개는 코스피200에 밀려",
+              "url": "https://www.mk.co.kr/news/stock/12170759",
+              "source": "매일경제"
+            },
+            {
+              "title": "'삼전닉스 레버리지' 개미들 2.3조 털렸다",
+              "url": "https://www.mk.co.kr/news/stock/12170760",
+              "source": "매일경제"
+            },
+            {
+              "title": "테마 떴다하면 찍어내는 ETF … 하위 50개 순자산 고작 1700억",
+              "url": "https://www.mk.co.kr/news/stock/12170758",
+              "source": "매일경제"
+            }
+          ]
+        },
+        {
+          "title": "금양, 상장폐지 결정 속 회계위반으로 과징금 91억원",
+          "summary": "금융위원회가 7일 상장폐지가 결정된 금양과 대표 등 6명에게 허위매출·감사방해, 몽골 광산 회계문제 등을 이유로 과징금 91억원을 최종 의결했다.",
+          "sources": [
+            {
+              "title": "상폐결정 금양, 회계위반으로 과징금 91억 ‘철퇴’",
+              "url": "https://www.mk.co.kr/news/stock/12170782",
+              "source": "매일경제"
+            }
+          ]
+        },
+        {
+          "title": "금융지주, 코스피 상승장 타고 상반기 17.6조원 역대 최대 순익",
+          "summary": "코스피 강세장에 힘입어 국내 금융지주들이 올 상반기 17조6000억원의 순이익을 기록하며 역대 최대치를 경신했다.",
+          "sources": [
+            {
+              "title": "‘코스피 불장'에…올 상반기, 금융지주 17.6조 벌었다 “역대 최대” - 한겨레",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCT1pTb1AxT0lPWTZWQm45QXhHLUZndjZ2T0dhdENoaHYweVhST0JlZTYweGlCeDI1NVh5c0VKSm9DTzlHTE9nX2VNMzNKM1RfLXpweGRRZ2JkSDI2R2JNb1pkaUw3NjQ?oc=5",
+              "source": "한겨레"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 주식",
+      "itemCount": 43,
+      "failedFeeds": [],
+      "overview": "국채 수익률이 24년래 최고치로 치솟으며 월가 주요 지수가 기록적 고점에서 후퇴했고, S&P500 11개 섹터 중 기술주만 선방하는 등 금리 민감도에 따른 종목·업종 간 차별화가 두드러졌다. 연준 9월 의사록에서는 추가 금리 인상 여부를 둘러싼 뚜렷한 합의가 확인되지 않았으며, AI 데이터센터·반도체 투자 확대와 나이키 등 개별 기업 실적 가이던스 변화도 시장의 관심사로 떠올랐다.",
+      "keywords": [
+        {
+          "term": "국채 수익률 급등",
+          "desc": "국채 수익률이 24년 만에 최고 수준으로 오르면서 월가 지수가 기록 고점에서 밀려났고, 9월 1일 이후 금리 상승 여파가 기술주를 제외한 대부분 섹터를 압박한 것으로 지목됐다."
+        },
+        {
+          "term": "매그니피센트 세븐 세력",
+          "desc": "소수 빅테크 그룹의 시가총액이 전 세계 대부분 국가의 경제 규모를 넘어설 정도로 커지면서, 이들의 등락이 경제 전반에 미치는 영향력에 대한 우려가 제기됐다."
+        },
+        {
+          "term": "연준 금리 정책",
+          "desc": "9월 FOMC 의사록에서 추가 금리 인상에 대한 뚜렷한 의지가 확인되지 않은 가운데, 일부 당국자는 인플레이션이 끈질길 경우를 대비한 추가 인상 가능성을 시사해 시장의 금리 경로 해석이 엇갈렸다."
+        },
+        {
+          "term": "AI 데이터센터·반도체 투자",
+          "desc": "스페이스X의 대규모 부채를 통한 엔비디아 칩 구매 검토, 엔비디아·마이크로소프트의 AI 노트북 협업 등 AI 인프라 투자 확대 소식이 이어지며 관련 종목에 관심이 쏠렸다."
+        },
+        {
+          "term": "실적 가이던스 변화",
+          "desc": "나이키의 가이던스 약화가 투자 스토리를 바꾼 사례로 거론되는 등, 개별 기업 실적 발표 시즌을 앞두고 가이던스 변화에 대한 주목도가 높아졌다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "국채 수익률 24년래 최고치에 월가 기록 고점서 후퇴, 선물은 보합세로 출발",
+          "summary": "월가 주요 지수가 국채 수익률이 24년 만에 최고 수준으로 오르면서 기록적인 고점에서 밀려났다. 이후 미국 증시 선물은 전날의 하락세에서 벗어나 보합권에서 움직였고, 수익률은 계속 상승세를 보였다.",
+          "sources": [
+            {
+              "title": "Wall Street Falls on 24-Year High Yields - 조선일보",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM2JwZ1VMUldoR1YxSWM4NUEtQTQtd3NSSXF6NV9MR3QxamFaVWhWZXFkU3I3WHg1NmZIMW81SU9BWkQ3OGI5M18wYWQtR09vclZWVDIwQXV1dW0wMGlkc2l2TGhSc2J4UDEwazVISDJZTTQyRFdVZmx5WFdrcFhlc2hJMkk3T2NocUdrVkpn?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "Wall Street ends lower, off record highs, as Treasury yields climb - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYlBxMHUzb2ZDaHpMY3JBZUl2Rk9XSE94bjQ2aFVndHhYeU4zS1Rwb2I1SlFJWjVpaE9sS0V4c2ZiQ2JsMzd0R0lydzlFejhJVkNYbU5ZTGVjeW9tWUJtTmUzX2VwY0N1SnpLVmdvQWRvM20xS25hRmhXRDdHVUppRk9hS2JhVExxdVUtX0hfQlNqWnd0OUhHWEpaa2w1Z3hXNVRkaw?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "U.S. stock futures steady after Wall St retreats from records; yields climb - Yahoo Finance Singapore",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcV9OME9BVjRfem52NlZfRXlqVE96WUxWbFFnREdVaTFlamJsdmdYUmoyTkZ1akVELUVBYUFWeGkyZ1RIWDd4MDN3a0VJUmYyUnZERTBPV2pJakpleDVXX0FBNk1EQXRmRDdSWmJTMVBHUm9fX0xYZjUzWTFLR2FHc05R?oc=5",
+              "source": "Yahoo Finance Singapore"
+            }
+          ]
+        },
+        {
+          "title": "금리 상승 속 S&P500 11개 섹터 중 기술주만 유일하게 선방",
+          "summary": "9월 1일 이후 국채 수익률이 수십 년 만의 최고 수준으로 오르면서 S&P500의 11개 섹터 중 기술주만 상승세를 유지한 것으로 나타났다. 그 외 섹터, 특히 올해 초반 주도주로 꼽혔던 종목들은 수익률 상승의 타격을 받고 있는 것으로 지목됐다.",
+          "sources": [
+            {
+              "title": "Rising yields are quietly crashing the stock market’s earlier winners of 2026",
+              "url": "https://www.marketwatch.com/story/rising-yields-are-quietly-crashing-the-stock-markets-earlier-winners-of-2026-a29f2863?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Higher yields are taking their toll on all areas of the stock market, except the one that matters",
+              "url": "https://www.marketwatch.com/story/higher-yields-are-taking-their-toll-on-all-areas-of-the-stock-market-except-the-one-that-matters-69a90322?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ]
+        },
+        {
+          "title": "연준 9월 의사록, 추가 금리 인상 합의 안 보여",
+          "summary": "연준이 공개한 9월 15~16일 정책회의 의사록에 따르면 연속적인 금리 인상에 대한 의지는 확인되지 않았다. 다만 일부 당국자들은 인플레이션이 끈질길 경우를 대비해 9월 인상이 필요했다고 보는 등, 추가 인상 시점에 대한 신호는 명확하지 않았다.",
+          "sources": [
+            {
+              "title": "Fed’s minutes show no appetite for a series of interest-rate hikes",
+              "url": "https://www.marketwatch.com/story/fed-minutes-show-no-appetite-for-a-series-of-interest-rate-hikes-8b1c6436?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Fed officials see another hike coming, but no sign as to when, minutes show",
+              "url": "https://www.cnbc.com/2026/10/07/fed-officials-see-another-hike-coming-but-no-sign-as-to-when-minutes-show.html",
+              "source": "CNBC"
+            }
+          ]
+        },
+        {
+          "title": "옵션시장서 장기 금리 하락 베팅 늘어",
+          "summary": "최근 옵션 거래 동향을 보면 장기 국채와 유틸리티 업종에 대한 매수(낙관) 포지션이 늘어난 것으로 나타났다. 이는 향후 금리가 크게 떨어질 것으로 보는 투자자들의 베팅으로 해석된다.",
+          "sources": [
+            {
+              "title": "Options traders are betting on a dramatic drop in interest rates",
+              "url": "https://www.marketwatch.com/story/options-traders-are-betting-on-a-dramatic-drop-in-interest-rates-141066fb?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ]
+        },
+        {
+          "title": "매그니피센트 세븐, 시가총액이 세계 경제 규모 맞먹을 정도로 커져",
+          "summary": "'매그니피센트 세븐'으로 불리는 소수 대형 기술주 그룹의 시가총액이 세계 거의 모든 국가의 경제 규모를 넘어설 정도로 커졌다. 이 정도로 소수 기업의 영향력이 커진 것이 경제 전반에 문제가 될 수 있다는 우려가 제기됐다.",
+          "sources": [
+            {
+              "title": "The ‘Magnificent Seven’ are now big enough to move the economy. Why that could be a problem.",
+              "url": "https://www.marketwatch.com/story/the-magnificent-seven-are-now-big-enough-to-move-the-economy-why-that-could-be-a-problem-56d174db?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ]
+        },
+        {
+          "title": "AI 인프라 투자 확대, 스페이스X 엔비디아 칩 구매 위해 대규모 부채 검토",
+          "summary": "스페이스X가 엔비디아의 첨단 GPU 및 관련 시스템 구매 자금을 마련하기 위해 400억 달러 규모의 자금 조달을 검토하고 있다는 보도가 나왔다. 같은 날 마이크로소프트와 엔비디아는 RTX 스파크 칩을 탑재해 AI 모델을 기기에서 직접 구동하는 노트북을 공동 발표하는 등 AI 인프라 투자 관련 소식이 이어졌다.",
+          "sources": [
+            {
+              "title": "SpaceX may chase ‘stunning’ AI returns by taking on a lot of debt to buy Nvidia chips",
+              "url": "https://www.marketwatch.com/story/spacex-reportedly-is-looking-to-raise-as-much-money-as-the-company-generates-in-revenue-to-buy-nvidia-chips-01ca6d82?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Microsoft and Nvidia are teaming up on a supercharged AI laptop",
+              "url": "https://www.marketwatch.com/story/microsoft-and-nvidia-are-teaming-up-on-a-supercharged-ai-laptop-f58b28d8?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ]
+        },
+        {
+          "title": "나이키 가이던스 약화, 투자 스토리 변화 사례로 거론",
+          "summary": "나이키의 실적 가이던스가 약화되면서 해당 종목의 투자 스토리가 바뀐 사례로 거론됐다. 실적 발표를 앞둔 기업들의 가이던스 변화에 대한 시장의 주목도가 높아지고 있다.",
+          "sources": [
+            {
+              "title": "How Weak Guidance At Nike Stock Has Changed Its Investment Story - Simply Wall Street",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbHNnOWJTRUotR09uZlV5TWQwaEtLSHI0RW50WkRXdjQzaVVnVmx6Z19Hbi1yOHdVS3l3RUE5cEJEZzZ3V2o5WGVjN1N0YVJ4R0JPVHhRRnZpSGFFUXRTZXRYMjZNUHc4ZWlxRDM4c0xPb0MyWnp3MkZna3lOT0Q5YnhEUThocWNlMnAxbkw5LUtFZDlkRkhoN2ZyT2I1LTRETFR1NjJqMlUzUm9BbUlFalZjMDRDZzktZEdiWEV5X1JYaGx6Nzh5MdIBzgFBVV95cUxPUVM2dS1XM3RvakNMa1Y1bXo5Y2I1eXBJdGpiNHloNVRTMFFnNDAzUms1RnpHZ2pqSFJqUmlLU0kwXzlMOGFpX3huWi1VOVpLS1hKS095MU95UUxXQzU5QlFEVWRucXZ1ZUdCR2JidGRHa2puM2wzeUpNd3h5TkUyMUo3UEVEdjh3R0hINS1LOHRHVkxtUTdFNmJ3ZnhoVWZ2NDlnNlNieklkcHNBNmdqdkVLNlNZOXUzWnVpWnZ6NnAxV2pGQkVLN1QzUmZGUQ?oc=5",
+              "source": "Simply Wall Street"
+            }
+          ]
+        },
+        {
+          "title": "골드만삭스·마이크론 등 장중·장전 변동폭 큰 종목으로 지목",
+          "summary": "CNBC는 골드만삭스, 웹불, 워딩턴스틸, 마이크론 등이 장중 큰 변동을 보인 종목으로, 콘스텔레이션 브랜즈, 플러터 엔터테인먼트, 니오젠 등이 장전 큰 변동을 보인 종목으로 꼽혔다고 전했다.",
+          "sources": [
+            {
+              "title": "Stocks making the biggest moves midday: Goldman Sachs, Webull, Worthington Steel, Micron & more",
+              "url": "https://www.cnbc.com/2026/10/07/stocks-making-the-biggest-moves-midday-gs-bull-ws-mu.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Stocks making the biggest moves premarket: Constellation Brands, Flutter Entertainment, Neogen & more",
+              "url": "https://www.cnbc.com/2026/10/07/stocks-making-the-biggest-moves-premarket-stz-flut-neog.html",
+              "source": "CNBC"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

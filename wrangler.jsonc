@@ -1,0 +1,6 @@
+// 정적 자산만 내보내는 Worker. 스크립트도 DB도 없다.
+{
+  "name": "ristretto",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "./public" }
+}

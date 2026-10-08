@@ -1,0 +1,39 @@
+[
+  {
+    "id": "ai",
+    "name": "AI",
+    "scope": "AI 분야의 새 소식. 새 모델·제품 출시, 요즘 뜨는 개념이나 기법, 주목할 연구, AI 업계의 큰 움직임. 일반 IT·스타트업 소식이나 AI와 무관한 글은 제외한다.",
+    "keywordGuide": "최근 기사들에서 반복해서 등장하거나 새로 떠오르는 AI 개념·기법·용어 3~5개. desc는 처음 듣는 사람도 이해할 수 있게 1~2문장으로 쉽게 풀어 쓴다.",
+    "feeds": [
+      { "name": "GeekNews", "url": "https://news.hada.io/rss/news" },
+      { "name": "Hacker News", "url": "https://hnrss.org/frontpage?points=150" },
+      { "name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml" },
+      { "name": "OpenAI", "url": "https://openai.com/news/rss.xml" },
+      { "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml" },
+      { "name": "Google News", "url": "https://news.google.com/rss/search?q=AI+model+OR+LLM+when:1d&hl=en-US&gl=US&ceid=US:en" }
+    ]
+  },
+  {
+    "id": "kr",
+    "name": "한국 주식",
+    "scope": "한국 증시. 코스피·코스닥 흐름, 주요 종목과 업종, 외국인·기관 수급, 실적 발표, 증시에 영향을 주는 정책·금리·환율. 증시와 무관한 경제·사회 기사는 제외한다.",
+    "keywordGuide": "오늘 기사들에서 주목받는 업종·테마·이슈 3~5개. desc는 왜 주목받는지 1~2문장.",
+    "feeds": [
+      { "name": "한국경제", "url": "https://www.hankyung.com/feed/finance" },
+      { "name": "매일경제", "url": "https://www.mk.co.kr/rss/50200011/" },
+      { "name": "연합뉴스", "url": "https://www.yna.co.kr/rss/market.xml" },
+      { "name": "Google 뉴스", "url": "https://news.google.com/rss/search?q=%EC%BD%94%EC%8A%A4%ED%94%BC+OR+%EC%BD%94%EC%8A%A4%EB%8B%A5+when:1d&hl=ko&gl=KR&ceid=KR:ko" }
+    ]
+  },
+  {
+    "id": "us",
+    "name": "미국 주식",
+    "scope": "미국 증시. S&P 500·나스닥·다우 흐름, 주요 종목과 업종, 실적 발표, 연준·금리·물가 등 증시에 영향을 주는 거시 이슈. 개인 재테크 상담이나 증시와 무관한 기사는 제외한다.",
+    "keywordGuide": "오늘 기사들에서 주목받는 업종·테마·이슈 3~5개. desc는 왜 주목받는지 1~2문장.",
+    "feeds": [
+      { "name": "CNBC", "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664" },
+      { "name": "MarketWatch", "url": "https://feeds.marketwatch.com/marketwatch/topstories/" },
+      { "name": "Google News", "url": "https://news.google.com/rss/search?q=stock+market+OR+wall+street+when:1d&hl=en-US&gl=US&ceid=US:en" }
+    ]
+  }
+]

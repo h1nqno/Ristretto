@@ -1,0 +1,10 @@
+{
+  "name": "ristretto",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "issue": "node scripts/make-issue.mjs",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && python3 -m http.server 4173 -d public"
+  }
+}

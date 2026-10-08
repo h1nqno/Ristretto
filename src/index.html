@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>리스트레토</title>
+  <meta name="theme-color" content="#eef1f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#11151b" media="(prefers-color-scheme: dark)">
+  <!-- Cloudflare Access 뒤에서는 manifest 요청에도 쿠키가 실려야 한다 -->
+  <link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials">
+  <link rel="icon" href="/icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="리스트레토">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;600;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1 class="date" id="date"></h1>
+      <p class="edition" id="edition"></p>
+      <nav class="issue-nav" aria-label="지난 호">
+        <button type="button" id="prev">이전 호</button>
+        <select id="picker" aria-label="날짜 선택"></select>
+        <button type="button" id="next">다음 호</button>
+      </nav>
+    </div>
+    <div class="desk-tabs" role="tablist" id="tabs"></div>
+  </header>
+  <main id="desks"></main>
+  <!--DATA-->
+  <script src="/app.js"></script>
+</body>
+</html>
