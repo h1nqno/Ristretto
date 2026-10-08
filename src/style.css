@@ -1,13 +1,13 @@
 :root {
-  --bg: #f3f4f6;
-  --surface: #ffffff;
-  --hover: #e8eaee;
-  --ink: #15171c;
-  --ink-2: #3a3e47;
-  --muted: #6b717d;
-  --line: #e1e3e8;
-  --scrim: rgb(15 17 22 / 0.32);
-  --shadow: 0 1px 2px rgb(16 18 24 / 0.05), 0 6px 20px rgb(16 18 24 / 0.06);
+  --bg: #f4f2ef;
+  --surface: #fffefc;
+  --hover: #ebe7e2;
+  --ink: #201a16;
+  --ink-2: #433b35;
+  --muted: #736b64;
+  --line: #e5e0da;
+  --scrim: rgb(32 24 18 / 0.32);
+  --shadow: 0 1px 2px rgb(32 24 18 / 0.05), 0 6px 20px rgb(32 24 18 / 0.07);
   --ai: #6e56cf;
   --kr: #e5484d;
   --us: #12a594;
@@ -21,13 +21,13 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0e0f12;
-    --surface: #17191e;
-    --hover: #202329;
-    --ink: #eceef1;
-    --ink-2: #c3c7ce;
-    --muted: #8b919c;
-    --line: #272a31;
+    --bg: #12100e;
+    --surface: #1c1916;
+    --hover: #26221e;
+    --ink: #efe9e3;
+    --ink-2: #cbc3bb;
+    --muted: #958c84;
+    --line: #2e2925;
     --scrim: rgb(0 0 0 / 0.55);
     --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
     --ai: #a493ff;
@@ -40,50 +40,6 @@
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0e0f12;
-  --surface: #17191e;
-  --hover: #202329;
-  --ink: #eceef1;
-  --ink-2: #c3c7ce;
-  --muted: #8b919c;
-  --line: #272a31;
-  --scrim: rgb(0 0 0 / 0.55);
-  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
-  --ai: #a493ff;
-  --kr: #ff6b70;
-  --us: #3fd4b4;
-  --brand-ink: #efe9e3;
-  --up: #ff6b70;
-  --down: #6e9bff;
-  color-scheme: dark;
-}
-
-/* ---------- 비교용: 따뜻한(갈색 기운) 톤. 주소에 ?tone=warm 을 붙이면 켜진다 ---------- */
-:root[data-tone="warm"] {
-  --bg: #f4f2ef;
-  --surface: #fffefc;
-  --hover: #ebe7e2;
-  --ink: #201a16;
-  --ink-2: #433b35;
-  --muted: #736b64;
-  --line: #e5e0da;
-  --scrim: rgb(32 24 18 / 0.32);
-  --shadow: 0 1px 2px rgb(32 24 18 / 0.05), 0 6px 20px rgb(32 24 18 / 0.07);
-}
-@media (prefers-color-scheme: dark) {
-  :root[data-tone="warm"]:not([data-theme="light"]) {
-    --bg: #12100e;
-    --surface: #1c1916;
-    --hover: #26221e;
-    --ink: #efe9e3;
-    --ink-2: #cbc3bb;
-    --muted: #958c84;
-    --line: #2e2925;
-    --scrim: rgb(0 0 0 / 0.55);
-    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
-  }
-}
-:root[data-tone="warm"][data-theme="dark"] {
   --bg: #12100e;
   --surface: #1c1916;
   --hover: #26221e;
@@ -93,6 +49,13 @@
   --line: #2e2925;
   --scrim: rgb(0 0 0 / 0.55);
   --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
+  --ai: #a493ff;
+  --kr: #ff6b70;
+  --us: #3fd4b4;
+  --brand-ink: #efe9e3;
+  --up: #ff6b70;
+  --down: #6e9bff;
+  color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
