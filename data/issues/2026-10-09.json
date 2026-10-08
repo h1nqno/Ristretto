@@ -5,17 +5,17 @@
     {
       "id": "kospi",
       "name": "KOSPI",
-      "price": 6803.9,
-      "change": -137.49,
-      "changePct": -1.98,
+      "price": 6625.93,
+      "change": -177.97,
+      "changePct": -2.62,
       "time": "2026-10-08T11:05:40.000Z"
     },
     {
       "id": "kosdaq",
       "name": "KOSDAQ",
-      "price": 898.43,
-      "change": -21.49,
-      "changePct": -2.34,
+      "price": 892.27,
+      "change": -6.16,
+      "changePct": -0.69,
       "time": "2026-10-08T11:05:40.000Z"
     },
     {
