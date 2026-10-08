@@ -110,15 +110,25 @@ const num = (x) => x.toLocaleString('ko-KR', { minimumFractionDigits: 2, maximum
 
 function marketsHTML(markets) {
   if (!markets) return '<p class="markets-note">지수는 다음 호부터 표시됩니다.</p>';
+  const dirOf = (m) => (m.change > 0 ? 'up' : m.change < 0 ? 'down' : 'flat');
+  const arrow = { up: '▲', down: '▼', flat: '' };
+  const pct = (m) => `${m.changePct > 0 ? '+' : ''}${m.changePct.toFixed(2)}%`;
   const tiles = markets.map((m) => {
     if (m.error) return `<div class="tile"><p class="tile-name">${esc(m.name)}</p><p class="tile-price is-missing">불러오지 못함</p></div>`;
-    const dir = m.change > 0 ? 'up' : m.change < 0 ? 'down' : 'flat';
+    const dir = dirOf(m);
     return `<div class="tile ${dir}">
       <p class="tile-name">${esc(m.name)}</p>
       <p class="tile-price">${num(m.price)}</p>
-      <p class="tile-change">${{ up: '▲', down: '▼', flat: '' }[dir]} ${num(Math.abs(m.change))}<span>${m.changePct > 0 ? '+' : ''}${m.changePct.toFixed(2)}%</span></p>
+      <p class="tile-change">${arrow[dir]} ${num(Math.abs(m.change))}<span>${pct(m)}</span></p>
     </div>`;
   }).join('');
+  // 모바일: 한 줄로 흘러가는 전광판. 같은 묶음을 두 번 이어 붙여 끊김 없이 돈다.
+  const tickerItems = markets.map((m) => (m.error
+    ? `<span class="ticker-item"><span class="ticker-name">${esc(m.name)}</span><span class="ticker-change">불러오지 못함</span></span>`
+    : `<span class="ticker-item ${dirOf(m)}"><span class="ticker-name">${esc(m.name)}</span><span class="ticker-price">${num(m.price)}</span><span class="ticker-change">${arrow[dirOf(m)]} ${pct(m)}</span></span>`)).join('');
+  const ticker = `<div class="ticker"><div class="ticker-track">
+    <div class="ticker-group">${tickerItems}</div><div class="ticker-group" aria-hidden="true">${tickerItems}</div>
+  </div></div>`;
   const day = (id, timeZone) => {
     const m = markets.find((x) => x.id === id && !x.error);
     return m && new Date(m.time).toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', timeZone });
@@ -126,7 +136,7 @@ function marketsHTML(markets) {
   const kr = day('kospi', 'Asia/Seoul');
   const us = day('sp500', 'America/New_York');
   const note = [kr && `한국 ${kr}`, us && `미국 ${us}`].filter(Boolean).join(', ');
-  return `<div class="tiles">${tiles}</div>${note ? `<p class="markets-note">${note} 거래 기준</p>` : ''}`;
+  return `<div class="tiles">${tiles}</div>${ticker}${note ? `<p class="markets-note">${note} 거래 기준</p>` : ''}`;
 }
 
 function homeHTML() {
