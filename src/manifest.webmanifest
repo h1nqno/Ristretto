@@ -1,6 +1,6 @@
 {
-  "name": "Ristretto",
-  "short_name": "Ristretto",
+  "name": "ristretto",
+  "short_name": "ristretto",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

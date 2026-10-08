@@ -170,7 +170,7 @@ function renderIssue(date) {
   $('#date-main').textContent = `${f.m}월 ${f.d}일`;
   $('#date-sub').textContent = `${f.w}요일, ${time} 편집`;
   $('#date-button-label').textContent = f.short;
-  document.title = `Ristretto ${f.short}`;
+  document.title = `ristretto ${f.short}`;
   $('#prev-issue').disabled = idx >= issues.length - 1;
   $('#next-issue').disabled = idx <= 0;
   $('#archive').innerHTML = archiveHTML();
