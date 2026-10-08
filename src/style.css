@@ -173,13 +173,15 @@ kbd {
 }
 .date-btn:active { transform: scale(0.97); }
 
+/* 모바일: 홈·데스크 전환 바는 엄지가 닿는 화면 아래에 */
 .seg {
   flex: none;
+  order: 1;
   position: relative;
   display: grid;
   grid-auto-flow: column;
   grid-auto-columns: 1fr;
-  margin: 6px 16px 0;
+  margin: 8px 16px calc(env(safe-area-inset-bottom) + 8px);
   padding: 3px;
   border-radius: 12px;
   background: var(--hover);
@@ -212,6 +214,7 @@ kbd {
 }
 
 .desks {
+  border-bottom: 1px solid var(--line);
   flex: 1;
   min-height: 0;
   display: flex;
@@ -229,7 +232,7 @@ kbd {
   overscroll-behavior-y: contain;
   scroll-snap-align: start;
   scroll-snap-stop: always;
-  padding: 28px max(16px, calc((100% - 680px) / 2)) calc(env(safe-area-inset-bottom) + 48px);
+  padding: 20px max(16px, calc((100% - 680px) / 2)) 32px;
 }
 
 /* ---------- 데스크 ---------- */
@@ -751,6 +754,7 @@ button.impact[aria-expanded="true"] svg { transform: rotate(180deg); }
 
   .desks {
     display: block;
+    border-bottom: 0;
     overflow-x: hidden;
     overflow-y: auto;
     scroll-snap-type: none;
