@@ -1,48 +1,167 @@
 # Ristretto
 
-매일 새벽 AI가 데스크별(AI · 한국 주식 · 미국 주식)로 소식을 골라 편집해 주는 개인 신문.
-PC에서는 세 데스크를 나란히, 폰에서는 홈 화면에 추가한 PWA로 탭을 넘겨 읽는다.
+매일 새벽 AI가 데스크별(AI · 한국 증시 · 미국 증시)로 소식을 골라 편집해 주는 개인 신문.
+PC에서는 사이드바 · 기사 목록 · 리더 3단으로, 폰에서는 홈 화면에 추가한 PWA로 읽는다.
 
-```
-GitHub Actions (매일 06:20 KST)
-  RSS 수집 → claude -p 로 데스크별 편집 (내 Claude 구독) → data/issues/YYYY-MM-DD.json 커밋
-        ↓ push
-Cloudflare Workers Builds: node scripts/build.mjs → public/ (최근 30호를 HTML에 박음)
-        ↓
-Cloudflare Access 로 나만 접속
-```
+**매일 새벽 GitHub가 뉴스와 지수를 모아 Claude에게 편집시키고, 그 결과를 파일로 저장하면 Cloudflare가 그 파일로 웹페이지를 만들어 보여준다.**
+켜져 있는 서버도 DB도 없다. 데이터는 git에 있고 페이지는 정적 파일이다.
 
-서버도 DB도 없다. 데이터는 git에 있고 페이지는 정적 파일이다.
+> **검증 상태 (2026-10-08 기준)**
+> 확인됨: 맥에서 수집→편집→빌드→미리보기 · Cloudflare 배포 · Access 잠금 · PC 웹과 폰 PWA · 홈 화면 아이콘 ·
+> GitHub Actions에서 구독 토큰으로 편집, 지수 5개 수집, 호재·악재 표시, `ristretto-bot` 커밋(수동 실행).
+> 아직: 예약(06:20) 실행 — 첫 예약 실행 후 확인.
+>
+> **GitHub가 매일 커밋하므로, 맥에서 작업하기 전에 항상 `git pull` 부터.**
 
 ## 명령
 
 ```bash
 ./start.sh          # 로컬 미리보기 (빌드 → 서버 → 브라우저 열기). 재부팅 후에도 이것만.
-./start.sh issue    # 오늘 자를 새로 만든 뒤 미리보기
-npm run issue   # 오늘 자 한 부 만들기 (로컬에서는 로그인된 Claude 구독 사용)
-npm run build   # public/ 생성
-npm run dev     # 빌드 후 http://localhost:4173
+./start.sh issue    # 오늘 자를 새로 만든 뒤 미리보기 (구독 사용량 차감, 약 2분)
+npm run issue       # 오늘 자 한 부 만들기 (로컬에서는 로그인된 Claude 구독 사용)
+npm run build       # public/ 생성
+npm run dev         # 빌드 후 http://localhost:4173
 ```
 
-데스크와 RSS 소스는 `data/desks.json` 한 곳에서 고친다. `scope`가 Claude에게 주는 담당 범위다.
+## 하루의 흐름
 
-## 편집 규칙 (scripts/make-issue.mjs)
+```
+06:20  ① GitHub가 깨움
+         │
+         ▼
+       ② 수집 ── RSS에서 지난 24시간 기사 + 주요 지수 5개 (AI 안 씀)
+         │
+         ▼
+       ③ 편집 ── 데스크마다 Claude 1번씩, 총 3번 (여기서만 구독 차감)
+         │
+         ▼
+       ④ 저장 ── data/issues/YYYY-MM-DD.json 을 git에 커밋
+         │ push
+         ▼
+       ⑤ Cloudflare가 push를 보고 웹페이지를 새로 만듦 (1~2분)
+         │
+         ▼
+07:00  ⑥ PC / 폰으로 열어서 읽음
+```
 
-- 지난 24시간, 날짜가 있는 글만 모은다. 날짜 없는 글은 옛 글일 수 있어 뺀다.
-- Claude는 도구 없이(`--tools ""`) 목록만 보고 편집한다. 웹 검색으로 아무거나 끌어오지 않는다.
-- 기사마다 근거 번호를 달게 하고, **목록에 없는 번호를 단 기사는 버린다.** 출처 링크는 Claude가 아니라 수집 데이터에서 붙는다.
-- 한 데스크가 실패하면 그 데스크에 실패 사유를 싣는다. 전부 실패하면 발행하지 않고 워크플로가 실패한다 — 빈 신문이 "오늘은 소식 없음"처럼 보이지 않게.
+### ① 깨우기 — [daily.yml](.github/workflows/daily.yml)
+
+GitHub에는 정해진 시각에 명령을 돌려주는 기능(Actions)이 있다. 이 파일은 "매일 06:20에 빈 리눅스 컴퓨터를 하나 빌려 ②~④를 실행하라"는 지시서다. 끝나면 그 컴퓨터는 사라진다. 그래서 켜둘 서버가 없다.
+
+06:20인 이유: 미국 장 마감이 겨울 기준 06:00 KST라, 지수가 종가로 찍히는 가장 이른 시각이다.
+
+### ② 수집 — [make-issue.mjs](scripts/make-issue.mjs) 앞부분 · [markets.mjs](scripts/markets.mjs)
+
+- **기사**: [desks.json](data/desks.json)에 적힌 RSS 주소(언론사들이 "새 기사 목록"을 공개하는 주소)를 하나씩 연다.
+  지난 24시간 안의, 날짜가 있는 글만 남기고(날짜 없는 글은 옛 글일 수 있어 뺀다) 중복을 지워 데스크당 최대 80건으로 추린다.
+- **지수**: KOSPI · KOSDAQ · NASDAQ · S&P 500 · DOW를 Yahoo Finance 차트 API(비공식)에서 받는다.
+  숫자는 Claude를 거치지 않는다. 한 지수를 못 받으면 그 카드만 "불러오지 못함"이 되고 발행은 계속된다.
+
+단순한 코드다. AI는 쓰지 않는다.
+
+### ③ 편집 — make-issue.mjs 뒷부분 · 돈(구독 사용량)이 드는 유일한 단계
+
+데스크마다 Claude에게 이렇게 시킨다:
+
+> "너는 '한국 증시' 데스크 편집자다. 아래 [1]~[78]번 기사 중 담당 범위에 맞는 것만 골라, 같은 사건끼리 묶어 3~8개 기사로 정리해라. 각 기사에 근거로 쓴 번호를 달아라."
+
+증시 데스크(`desks.json`에서 `impacts: true`)는 기사마다 **호재·악재**도 붙인다:
+종목 또는 섹터 + 호재/악재 + 기사에 나온 원인 한 문장. 같은 종목에 둘이 섞이면 더 큰 쪽 하나만,
+주가가 올랐다·내렸다 같은 결과는 이유가 될 수 없고, 근거가 없으면 붙이지 않는다.
+
+안전장치:
+
+- **Claude는 인터넷을 못 본다.** 도구를 꺼 둬서(`--tools ""`) 준 목록 안에서만 편집한다.
+- **답은 정해진 양식으로만 받는다.** (overview / keywords / stories + 근거 번호 / impacts)
+- **출처 링크는 Claude가 쓰지 않는다.** 코드가 근거 번호로 원래 기사를 찾아 붙이고, 없는 번호를 단 기사는 버린다. 링크가 지어낸 것일 수는 없다.
+  단, 요약 문장 안의 내용이 원문과 어긋날 가능성은 남아 있다.
+- 호재·악재는 코드가 한 번 더 거른다: 형식이 틀린 것·중복을 버리고 종목당 하나, 기사당 최대 3개.
+
+### ④ 저장 — git이 DB다
+
+결과는 **`data/issues/` 폴더에 날짜별 파일 하나**:
+
+```json
+{ "date": "2026-10-08",
+  "markets": [{ "name": "KOSPI", "price": 6625.93, "change": -178.2, "changePct": -2.62, "time": "…" }],
+  "desks": [
+    { "name": "한국 증시",
+      "overview": "8일 코스피는 삼성전자가 …",
+      "keywords": [{ "term": "외국인·기관 매도", "desc": "…" }],
+      "stories": [{ "title": "…", "summary": "…",
+                    "sources": [{ "source": "한국경제", "url": "https://…" }],
+                    "impacts": [{ "name": "LG전자", "kind": "stock", "effect": "bad", "reason": "…" }] }] } ] }
+```
+
+이걸 `ristretto-bot` 이름으로 main에 커밋·push한다. 하루 30~40KB, 1년이면 10MB 남짓. 지우지 않으니 계속 쌓인다.
+맥의 `data/issues/`는 `git pull`을 해야 최신 호가 들어온다.
+
+### ⑤ 페이지 만들기 — [build.mjs](scripts/build.mjs)
+
+Cloudflare가 저장소에 새 커밋이 생긴 걸 보고 이 스크립트를 실행한다.
+[src/](src/)의 화면 파일들을 복사하고, **최근 30호**(`KEEP = 30`) 데이터를 `index.html` 안에 통째로 넣어 `public/`을 만든다.
+아이콘도 HTML 안에 직접 넣는다(폰이 Access 로그인 없이 아이콘을 받으러 오면 막히기 때문). 그 파일들을 그대로 인터넷에 올린다.
+30호보다 오래된 호는 git에는 남지만 화면의 "지난 호" 목록에는 나오지 않는다.
+
+### ⑥ 읽기 — [app.js](src/app.js) · [style.css](src/style.css) · [sw.js](src/sw.js)
+
+- 브라우저는 `index.html` 하나를 받는다. 데이터가 이미 안에 있어서 서버에 따로 묻지 않는다.
+- **홈**: 지수(PC는 카드 5개, 모바일은 왼쪽으로 흘러가는 한 줄) + 데스크별 2~3줄 요약과 주요 기사 3건.
+- **PC**: 사이드바(날짜·데스크·지난 호) | 헤드라인 목록 | 리더. 선택 상자가 고른 항목으로 미끄러진다.
+- **모바일**: 아래 탭 바로 홈·데스크 이동, 좌우로 밀어 데스크 넘기기. 기사는 아래에서 올라오는 시트로 열리고,
+  시트 안에서 좌우로 밀면 이전·다음 기사, 맨 위에서 끌어내리면 닫힌다.
+- **읽음 표시**: 읽은 기사는 흐려지고, 데스크마다 리스트레토 잔이 읽은 만큼 비워진다(안 읽은 수와 같은 방향). 기기마다 따로 기억한다.
+- **테마**: 라이트(기본, 살짝 갈색 톤) / 다크(거의 검정). 기기 설정은 따르지 않는다.
+- **단축키(PC)**: `J`/`K` 다음·이전 기사(홈에서 `J`는 안 읽은 첫 기사) · `0` 홈 · `1`~`3` 데스크 · `[` `]` 이전·다음 호 · `T` 테마 · `?` 도움말.
+  자판 위치로 판단해서 한글 입력 상태에서도 된다.
+- `sw.js`는 받은 페이지 사본을 폰에 저장해 둔다. 지하철에서 인터넷이 끊겨도 마지막 호가 열린다.
+- 이 모든 것 앞에 Cloudflare Access가 있어서, 허락된 계정으로 로그인해야 들어올 수 있다.
+
+## 무엇을 바꾸려면 어디를
+
+| 하고 싶은 것 | 고칠 곳 |
+|------|------|
+| 데스크 추가·삭제, 이름, 담당 범위, 뉴스 출처 | [desks.json](data/desks.json) (`scope`가 Claude에게 주는 담당 범위, `impacts`가 호재·악재 켜기) |
+| 편집 방식(기사 수, 요약 길이, 말투, 호재·악재 규칙) | [make-issue.mjs](scripts/make-issue.mjs)의 `promptFor` |
+| 지수 목록 | [markets.mjs](scripts/markets.mjs)의 `INDICES` |
+| 발행 시각 | [daily.yml](.github/workflows/daily.yml)의 `cron` (UTC 기준 — KST에서 9시간 뺀다) |
+| 화면에 싣는 호 수 | [build.mjs](scripts/build.mjs)의 `KEEP` |
+| 화면 디자인 · 색 | [style.css](src/style.css) (`:root` 맨 위 색 토큰) · [app.js](src/app.js) |
+| 로고 · 앱 아이콘 | [brand/](brand/) (`app-icon.svg` 둥근 모서리, `app-icon-square.svg` 정사각형) → PNG로 뽑아 `src/icons/` |
+| 내 맥에서 미리보기 | `./start.sh` (새 호까지 만들려면 `./start.sh issue`) |
+
+이전 로고와 아이콘은 [brand/legacy/](brand/legacy/)에 보관했다(`wordmark.html`을 열면 보인다). `brand/`는 배포되지 않는다.
+
+## 고장 나면
+
+| 상황 | 결과 |
+|------|------|
+| RSS 한 곳 실패 | 나머지로 발행. 해당 데스크 아래에 "못 가져온 출처: …" 표시 |
+| 지수 하나 실패 | 그 카드만 "불러오지 못함". 발행은 계속 |
+| 한 데스크 편집 실패 | 그 데스크 자리에 실패 사유 표시 |
+| 전부 실패 (토큰 만료, 사용 한도 등) | 발행 안 함. GitHub가 **실패 메일**을 보내고, 사이트에는 어제 호가 그대로 남음 |
+
+빈 신문이 "오늘은 소식 없음"처럼 보이는 일은 없게 만들었다.
+
+## 왜 이렇게 만들었나
+
+- **AI 웹 검색 대신 RSS** — AI에게 "뉴스 찾아와"를 맡기면 옛 기사가 섞이거나 출처가 틀린다. 모으는 건 코드가, 편집만 AI가.
+- **지수는 시세 데이터에서 직접** — 숫자를 AI가 쓰게 두면 틀릴 수 있다. 실시간이 아니라 발행 시각의 스냅샷이다(켜둘 서버가 필요 없도록).
+- **DB 대신 git 파일** — 하루 한 번 쓰고 혼자 읽는 데이터라 DB가 할 일이 없다. 지난 호 보기·되돌리기는 git이 공짜로 해준다.
+- **API 대신 `claude -p` + 구독 토큰** — "내 Claude 사용량에서 차감"이 처음 조건이었으니까. API 키 없이 `CLAUDE_CODE_OAUTH_TOKEN` 하나로 GitHub 서버에서도 구독으로 돈다.
 
 ## 배포 (처음 한 번)
 
 1. **GitHub 비공개 저장소**를 만들고 이 폴더를 push.
 2. **구독 토큰** — 터미널에서 `claude setup-token` → 출력된 토큰을
    repo Settings → Secrets and variables → Actions → `CLAUDE_CODE_OAUTH_TOKEN` 로 저장. 유효기간 1년.
+   (줄바꿈 주의: 아래 "Claude 계정 바꾸기" 2단계 참고)
 3. **Cloudflare** — Workers & Pages → Create → Import a repository → 이 저장소.
-   Build command `node scripts/build.mjs`, Deploy command `npx wrangler deploy`.
+   Worker 이름 `ristretto`(wrangler.jsonc와 같아야 함), Build command `node scripts/build.mjs`, Deploy command `npx wrangler deploy`.
 4. **Cloudflare Access (빼면 안 됨)** — repo가 비공개여도 배포 URL은 누구나 열린다.
-   Zero Trust → Access → Applications → Self-hosted → 배포 도메인(Production·Preview 둘 다) →
-   정책: 내 이메일만 Include, One-time PIN. **Session Duration은 길게(예: 1개월)** — 짧으면 폰 PWA에서 자꾸 로그인을 다시 묻는다.
+   Workers & Pages → `ristretto` → Access 탭 → Protect this Worker behind Access → **All traffic** → 정책 **Cloudflare account** →
+   **Session Duration은 길게(예: 1개월)** — 짧으면 폰 PWA에서 자꾸 로그인을 다시 묻는다.
+   정책에 `Email domain`(예: naver.com)을 고르면 그 도메인 전체가 들어올 수 있으니 고르지 않는다.
 5. Actions 탭 → "Daily Issue" → Run workflow 로 첫 호를 발행해 본다.
 
 ## Claude 계정 바꾸기
@@ -90,7 +209,7 @@ npm run dev     # 빌드 후 http://localhost:4173
 6. **저장소 삭제** — 지난 신문을 남기고 싶으면 **먼저** `data/issues/` 폴더를 복사해 둔다.
    repo → Settings → General → 맨 아래 Danger Zone → Delete this repository. **되돌릴 수 없다.**
 7. **내 기기**
-   - 폰: 홈 화면의 Ristretto 아이콘 삭제.
+   - 폰: 홈 화면의 ristretto 아이콘 삭제.
    - 맥: 프로젝트 폴더 삭제.
    - 맥(선택): 이 프로젝트의 Claude Code 대화 기록 — `~/.claude/projects/` 안에서 이름에 `Ristretto`가 든 폴더.
 
@@ -99,7 +218,9 @@ npm run dev     # 빌드 후 http://localhost:4173
 
 ## 알아둘 것
 
-- GitHub 예약 실행은 늦어지거나 건너뛸 수 있다. 06:20은 미국 장 마감(겨울 기준 06:00 KST) 직후라 지수가 종가로 찍히는 가장 이른 시각이다.
+- GitHub 예약 실행은 늦어지거나 건너뛸 수 있다.
 - 비공개 저장소는 Actions 무료 시간(월 2,000분) 안에서 돈다. 한 번에 3분 남짓이라 월 100분 정도.
 - 구독 토큰은 1년짜리다. 만료되면 발행이 실패하고 GitHub이 메일로 알려 준다 — 위 "Claude 계정 바꾸기"의 2~4단계로 갱신.
 - 토큰은 구독 사용량에서 차감된다. 하루 3회 편집 호출이라 평소 사용에 비해 작다.
+- 폰 홈 화면의 아이콘과 이름은 **추가할 때 저장**된다. 바꾼 뒤에는 홈 화면에서 지우고 다시 추가해야 보인다.
+- Yahoo Finance 지수 API는 비공식이라 언젠가 막힐 수 있다. 막히면 지수 카드만 "불러오지 못함"이 된다.
