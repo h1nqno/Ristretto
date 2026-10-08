@@ -61,7 +61,41 @@ npm run dev     # 빌드 후 http://localhost:4173
 3. repo Settings → Secrets and variables → Actions → `CLAUDE_CODE_OAUTH_TOKEN` → Update.
 4. Actions → "Daily Issue" → Run workflow 로 한 번 돌려 새 계정 사용량이 늘었는지 확인.
 
-코드는 고칠 게 없다. **옛 토큰은 Secret에서 지워도 만료일(발급 후 1년)까지 유효하다** — 옛 계정을 넘기거나 해지할 거면 claude.ai 계정 설정에서 폐기한다.
+코드는 고칠 게 없다. **옛 토큰은 Secret에서 지워도 만료일(발급 후 1년)까지 유효하다** — 옛 계정을 넘기거나 해지할 거면 아래 "토큰 폐기"로 없앤다.
+
+### 토큰 폐기
+
+- **옛 계정으로** claude.ai 로그인 → `https://claude.ai/settings/claude-code` → 해당 토큰 폐기.
+  토큰이 전부 "Claude Code"라는 같은 이름으로 보이므로 **연결 시각**으로 고른다.
+- claude.ai의 "모든 세션에서 로그아웃"은 브라우저 세션만 끊고 이 토큰은 못 끊는다.
+- 폐기가 바로 안 먹었다는 사용자 보고가 있다. 확인하려면 터미널에서
+  `CLAUDE_CODE_OAUTH_TOKEN='옛 토큰' claude -p hi` — 인증 오류가 나야 정상.
+  계속 동작하면 support@anthropic.com 에 폐기를 요청한다.
+
+(2026-10 기준. 공식 문서에 폐기 절차가 없어 사용자 보고로 정리한 것이라 메뉴 위치가 바뀌었을 수 있다.)
+
+## 서비스 완전히 지우기
+
+**순서가 중요하다.** 만드는 쪽(GitHub)부터 멈추고, 보여주는 쪽(Cloudflare), 저장소, 내 기기 순으로 지운다.
+
+1. **자동 발행 멈추기** — GitHub repo → Actions → "Daily Issue" → 오른쪽 `⋯` → Disable workflow.
+   지우는 도중에 05:30 실행이 끼어들지 않게 맨 먼저 한다.
+2. **구독 토큰 폐기** — 위 "토큰 폐기" 그대로. **Secret이나 저장소를 지워도 토큰은 1년간 살아 있다.** 이 단계를 빼먹으면 안 된다.
+3. **Cloudflare Worker 삭제** — Workers & Pages → `ristretto` → 설정 → 맨 아래 삭제.
+   이 순간부터 `ristretto.smfwn531.workers.dev` 가 열리지 않는다.
+4. **Access 정리** — Zero Trust → Access → Applications 에 `ristretto` 관련 앱이 남아 있으면 삭제.
+   Zero Trust를 이것 때문에만 만들었고 결제 수단을 등록했다면, Zero Trust → 설정 → 결제에서 결제 수단도 지운다(선택).
+5. **GitHub ↔ Cloudflare 연결 끊기** — GitHub → 프로필 Settings → Applications → Installed GitHub Apps →
+   Cloudflare Workers and Pages → Configure → 이 저장소만 빼거나, 다른 데서 안 쓰면 Uninstall.
+6. **저장소 삭제** — 지난 신문을 남기고 싶으면 **먼저** `data/issues/` 폴더를 복사해 둔다.
+   repo → Settings → General → 맨 아래 Danger Zone → Delete this repository. **되돌릴 수 없다.**
+7. **내 기기**
+   - 폰: 홈 화면의 Ristretto 아이콘 삭제.
+   - 맥: 프로젝트 폴더 삭제.
+   - 맥(선택): 이 프로젝트의 Claude Code 대화 기록 — `~/.claude/projects/` 안에서 이름에 `Ristretto`가 든 폴더.
+
+**다 지워졌는지 확인**: 배포 주소가 열리지 않고, GitHub에서 저장소가 404이고, claude.ai Claude Code 설정에 해당 토큰이 없으면 끝.
+맥의 Claude Code 로그인(`claude`)은 이 서비스와 무관하니 그대로 둬도 된다.
 
 ## 알아둘 것
 
