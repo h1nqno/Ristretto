@@ -174,11 +174,20 @@ function runClaude(prompt, input) {
   });
 }
 
-// 호재·악재 표시는 형식이 맞는 것만, 종목·섹터당 하나씩, 최대 3개
+// 이유가 원인이 아니라 주가 움직임 자체인 표현. 지시문으로 막아도 새어 나와서 코드로 한 번 더 거른다.
+// "유가 급등", "달러 강세"처럼 원인으로 쓰이는 말은 걸리지 않게 주가·수급·추세 표현만 좁게 잡는다.
+const PRICE_MOVE = /(?<!목표)주가|상한가|하한가|순매수|순매도|매수세|매도세|(상승|하락)세를\s*(유지|이어|기록|보)|(강세|약세)를\s*(유지|이어|기록)/;
+
+// 호재·악재 표시는 형식이 맞는 것만, 이유가 주가 움직임인 것은 빼고, 종목·섹터당 하나씩, 최대 3개
 function cleanImpacts(list = []) {
   const seen = new Set();
   return list
     .filter((x) => x.name?.trim() && ['stock', 'sector'].includes(x.kind) && ['good', 'bad'].includes(x.effect))
+    .filter((x) => {
+      if (!PRICE_MOVE.test(x.reason ?? '')) return true;
+      console.warn(`  ⚠ dropped impact "${x.name}": reason is a price move (${x.reason})`);
+      return false;
+    })
     .filter((x) => !seen.has(x.name.trim()) && seen.add(x.name.trim()))
     .slice(0, 3)
     .map(({ name, kind, effect, reason }) => ({ name: name.trim(), kind, effect, reason: reason?.trim().slice(0, 120) || '' }));
