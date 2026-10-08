@@ -2,7 +2,7 @@ name: Daily Issue
 
 on:
   schedule:
-    - cron: "30 20 * * *" # 매일 05:30 KST. GitHub 예약은 늦어질 수 있어 일찍 건다.
+    - cron: "20 21 * * *" # 매일 06:20 KST. 미국 장 마감(겨울 06:00 KST) 뒤에 지수를 찍는다.
   workflow_dispatch:
 
 concurrency: daily-issue

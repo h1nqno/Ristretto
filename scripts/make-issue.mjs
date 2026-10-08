@@ -3,6 +3,7 @@
 import { spawn } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
+import { fetchMarkets } from './markets.mjs';
 
 const WINDOW_HOURS = 24;
 const PER_FEED = 30;      // 피드 하나에서 가져올 최대 건수 (최신순)
@@ -102,6 +103,19 @@ const SCHEMA = {
           title: { type: 'string' },
           summary: { type: 'string' },
           sourceIds: { type: 'array', items: { type: 'integer' } },
+          impacts: {
+            type: 'array',
+            items: {
+              type: 'object',
+              required: ['name', 'kind', 'effect', 'reason'],
+              properties: {
+                name: { type: 'string' },
+                kind: { enum: ['stock', 'sector'] },
+                effect: { enum: ['good', 'bad'] },
+                reason: { type: 'string' },
+              },
+            },
+          },
         },
       },
     },
@@ -118,7 +132,15 @@ const promptFor = (desk) => `너는 한 사람만 읽는 개인 조간신문의 
 2. 각 story: title은 사실 위주의 한국어 한 줄, summary는 한국어 2~3문장. 근거로 쓴 기사 번호를 sourceIds에 모두 넣는다.
 3. overview: 오늘 이 분야의 흐름을 한국어 2문장으로.
 4. keywords: ${desk.keywordGuide}
-
+${desk.impacts ? `5. impacts: 각 story가 특정 종목이나 섹터에 호재 또는 악재라고 기사에 근거가 있을 때만 적는다.
+   name은 종목명(예: 삼성전자, 엔비디아) 또는 섹터명(예: 반도체, 방산), kind는 stock 또는 sector, effect는 good(호재) 또는 bad(악재).
+   한 story에 최대 3개. 기사에 근거가 없으면 빈 배열로 두고, 추측으로 채우지 않는다.
+   코스피·코스닥·나스닥 같은 시장 전체는 섹터가 아니므로 적지 않는다.
+   같은 종목·섹터에 호재와 악재가 섞여 있으면 둘 중 더 크게 작용하는 쪽 하나로 판단해 한 번만 적는다.
+   reason: 왜 호재·악재인지 기사에 나온 원인(실적·수요·가격·정책·계약 등)으로 한 문장(40자 안팎). 예: "AI 서버 투자로 메모리 값이 올라 매출이 늘어남"
+   주가가 올랐다·내렸다, 매수·매도가 몰렸다는 결과는 reason이 될 수 없다. 원인이 기사에 없으면 그 표시는 적지 않는다.
+   종목명은 한국에서 흔히 쓰는 한글 표기로 쓴다(예: 메타, 엔비디아, 루시드).
+` : ''}
 규칙
 - 목록에 없는 사실·숫자·날짜를 만들지 않는다. 발췌에 없는 수치는 쓰지 않는다.
 - 담당 범위에 맞는 기사가 없으면 stories와 keywords를 빈 배열로, overview에 그 사실을 쓴다.
@@ -150,6 +172,16 @@ function runClaude(prompt, input) {
   });
 }
 
+// 호재·악재 표시는 형식이 맞는 것만, 종목·섹터당 하나씩, 최대 3개
+function cleanImpacts(list = []) {
+  const seen = new Set();
+  return list
+    .filter((x) => x.name?.trim() && ['stock', 'sector'].includes(x.kind) && ['good', 'bad'].includes(x.effect))
+    .filter((x) => !seen.has(x.name.trim()) && seen.add(x.name.trim()))
+    .slice(0, 3)
+    .map(({ name, kind, effect, reason }) => ({ name: name.trim(), kind, effect, reason: reason?.trim().slice(0, 120) || '' }));
+}
+
 async function edit(desk) {
   const { items, failedFeeds } = await collect(desk);
   const base = { id: desk.id, name: desk.name, itemCount: items.length, failedFeeds };
@@ -166,6 +198,7 @@ async function edit(desk) {
         sources: [...new Set(s.sourceIds)]
           .filter((n) => items[n - 1])
           .map((n) => ({ title: items[n - 1].title, url: items[n - 1].url, source: items[n - 1].source })),
+        ...(desk.impacts && { impacts: cleanImpacts(s.impacts) }),
       }))
       .filter((s) => s.sources.length);
     const dropped = out.stories.length - stories.length;
@@ -180,8 +213,9 @@ async function edit(desk) {
 // ---------- 발행 ----------
 
 console.log(`Editing issue ${today} (model: ${MODEL})`);
-const result = await Promise.all(desks.map(edit));
+const [result, markets] = await Promise.all([Promise.all(desks.map(edit)), fetchMarkets()]);
 for (const d of result) console.log(`  ${d.id}: ${d.itemCount} collected → ${d.error ? 'failed' : `${d.stories.length} stories`}`);
+console.log(`  markets: ${markets.filter((m) => !m.error).length}/${markets.length} indices`);
 
 // 전부 실패면 발행하지 않고 실패로 끝낸다 — 빈 신문이 "오늘은 소식 없음"으로 보이지 않게
 if (result.every((d) => d.error)) {
@@ -191,5 +225,5 @@ if (result.every((d) => d.error)) {
 
 await mkdir(new URL('data/issues/', root), { recursive: true });
 const file = new URL(`data/issues/${today}.json`, root);
-await writeFile(file, JSON.stringify({ date: today, generatedAt: new Date().toISOString(), desks: result }, null, 2) + '\n');
+await writeFile(file, JSON.stringify({ date: today, generatedAt: new Date().toISOString(), markets, desks: result }, null, 2) + '\n');
 console.log(`Published → data/issues/${today}.json`);
