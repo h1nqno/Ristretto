@@ -180,13 +180,13 @@ function renderIssue(date) {
       ${svg(ICON.home)}<span>홈</span><span></span><kbd>0</kbd>
     </button>` + issue.desks.map((d, i) => `
     <button type="button" class="desk-link" data-desk-tab="${d.id}" style="${deskStyle(d.id)}">
-      <span class="shot" aria-hidden="true"><span class="shot-fill"></span></span>
+      ${CUP}
       <span>${esc(d.name)}</span><span class="count"></span><kbd>${i + 1}</kbd>
     </button>`).join('');
   $('#seg').innerHTML = `<button type="button" class="seg-btn" data-desk-tab="home">${svg(ICON.home)}<span>홈</span></button>`
     + issue.desks.map((d) => `
     <button type="button" class="seg-btn" data-desk-tab="${d.id}" style="${deskStyle(d.id)}">
-      <span class="seg-icon"><span class="shot" aria-hidden="true"><span class="shot-fill"></span></span><span class="count"></span></span>
+      <span class="seg-icon">${CUP}<span class="count"></span></span>
       <span>${esc(d.name)}</span>
     </button>`).join('');
   $('#desks').innerHTML = `<section class="desk home" data-desk="home" aria-label="홈">${homeHTML()}</section>`
@@ -199,7 +199,40 @@ function renderIssue(date) {
   selectDesk(saved === 'home' || issue.desks.some((d) => d.id === saved) ? saved : 'home', { instant: true });
 }
 
-// 읽은 기사는 흐려지고, 데스크마다 남은 개수와 잔(shot)이 차오른다
+// 리스트레토 한 잔: 막 내린 잔에서 시작해 읽은 만큼 마셔서 줄어든다. 남아 있는 동안만 김이 오른다.
+const CUP = `<svg class="cup" viewBox="0 0 24 24" aria-hidden="true">
+  <path class="cup-steam" d="M9 2.8c-1 1.2 1 2 0 3.4M12 2.8c-1 1.2 1 2 0 3.4"/>
+  <path class="cup-coffee" d=""/>
+  <path class="cup-line" d="M6 9.5H15V13A4.5 4.5 0 0 1 10.5 17.5A4.5 4.5 0 0 1 6 13ZM15 10.6h1.1a2 2 0 0 1 0 4H15M4.5 20.2H16.5"/>
+</svg>`;
+
+// 잔 안쪽(곧은 벽 + 둥근 바닥)에 맞춘 커피 모양. level 0 = 빈 잔, 1 = 가득
+function coffeePath(level) {
+  if (level <= 0) return '';
+  const y = 17.5 - 8 * level;
+  if (y <= 13) return `M6 ${y}H15V13A4.5 4.5 0 0 1 6 13Z`;
+  const w = Math.sqrt(Math.max(0, 20.25 - (y - 13) ** 2));
+  return `M${10.5 - w} ${y}H${10.5 + w}A4.5 4.5 0 0 1 ${10.5 - w} ${y}Z`;
+}
+
+// 수위가 바뀌면 이전 높이에서 부드럽게 내려간다(path는 CSS로 전환되지 않아 직접 그린다)
+function setCup(cup, level) {
+  const from = cup.dataset.level === undefined ? level : +cup.dataset.level;
+  cup.dataset.level = level;
+  $('.cup-steam', cup).style.opacity = level > 0 ? 0.35 + 0.5 * level : 0;
+  const coffee = $('.cup-coffee', cup);
+  cancelAnimationFrame(cup.raf);
+  if (from === level || reduceMotion.matches) { coffee.setAttribute('d', coffeePath(level)); return; }
+  const t0 = performance.now();
+  const tick = (now) => {
+    const p = Math.min(1, (now - t0) / 600);
+    coffee.setAttribute('d', coffeePath(from + (level - from) * (1 - (1 - p) ** 3)));
+    if (p < 1) cup.raf = requestAnimationFrame(tick);
+  };
+  cup.raf = requestAnimationFrame(tick);
+}
+
+// 읽은 기사는 흐려지고, 데스크마다 남은 개수가 줄고 잔이 비워진다
 function updateProgress() {
   for (const d of issue.desks) {
     const total = d.stories?.length ?? 0;
@@ -217,8 +250,8 @@ function updateProgress() {
     });
     $$(`[data-desk-tab="${d.id}"]`).forEach((b) => {
       $('.count', b).textContent = d.error || read === total ? '' : total - read;
-      const fill = $('.shot-fill', b);
-      if (fill) fill.style.transform = `scaleY(${total ? read / total : 0})`;
+      const cup = $('.cup', b);
+      if (cup) setCup(cup, total ? (total - read) / total : 0);
     });
   }
 }
