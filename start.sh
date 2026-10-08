@@ -14,10 +14,10 @@ fi
 node scripts/build.mjs
 
 if lsof -ti tcp:$PORT >/dev/null 2>&1; then
-  echo "포트 $PORT 를 이미 쓰는 프로세스가 있습니다. 끄고 다시 실행하세요: kill \$(lsof -ti tcp:$PORT)"
+  echo "Port $PORT is already in use. Stop it and retry: kill \$(lsof -ti tcp:$PORT)"
   exit 1
 fi
 
 (sleep 1 && open "http://localhost:$PORT") &
-echo "http://localhost:$PORT  (끄려면 Ctrl+C)"
+echo "http://localhost:$PORT  (Ctrl+C to stop)"
 exec python3 -m http.server $PORT -d public

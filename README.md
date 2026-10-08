@@ -43,7 +43,7 @@ npm run dev     # 빌드 후 http://localhost:4173
 4. **Cloudflare Access (빼면 안 됨)** — repo가 비공개여도 배포 URL은 누구나 열린다.
    Zero Trust → Access → Applications → Self-hosted → 배포 도메인(Production·Preview 둘 다) →
    정책: 내 이메일만 Include, One-time PIN. **Session Duration은 길게(예: 1개월)** — 짧으면 폰 PWA에서 자꾸 로그인을 다시 묻는다.
-5. Actions 탭 → "조간 발행" → Run workflow 로 첫 호를 발행해 본다.
+5. Actions 탭 → "Daily Issue" → Run workflow 로 첫 호를 발행해 본다.
 
 ## Claude 계정 바꾸기
 
@@ -59,7 +59,7 @@ npm run dev     # 빌드 후 http://localhost:4173
    터미널이 80자에서 줄을 꺾어 보여 줘서 **줄바꿈이 같이 복사된다**(첫 실행이 이걸로 실패했다).
    복사한 뒤 `pbpaste | tr -d '\n\r ' | pbcopy` 로 줄바꿈을 지우고, `pbpaste | wc -c` 가 110인지 확인.
 3. repo Settings → Secrets and variables → Actions → `CLAUDE_CODE_OAUTH_TOKEN` → Update.
-4. Actions → "조간 발행" → Run workflow 로 한 번 돌려 새 계정 사용량이 늘었는지 확인.
+4. Actions → "Daily Issue" → Run workflow 로 한 번 돌려 새 계정 사용량이 늘었는지 확인.
 
 코드는 고칠 게 없다. **옛 토큰은 Secret에서 지워도 만료일(발급 후 1년)까지 유효하다** — 옛 계정을 넘기거나 해지할 거면 claude.ai 계정 설정에서 폐기한다.
 
