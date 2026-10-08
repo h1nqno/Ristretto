@@ -13,8 +13,6 @@
   --us: #12a594;
   --up: #e5484d;
   --down: #3e7bfa;
-  --good: #1a8f4e;
-  --bad: #e5484d;
   --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   --ease-out: cubic-bezier(0.32, 0.72, 0, 1);
   color-scheme: light;
@@ -35,8 +33,6 @@
     --us: #3fd4b4;
     --up: #ff6b70;
     --down: #6e9bff;
-    --good: #3dd68c;
-    --bad: #ff6b70;
     color-scheme: dark;
   }
 }
@@ -55,8 +51,6 @@
   --us: #3fd4b4;
   --up: #ff6b70;
   --down: #6e9bff;
-  --good: #3dd68c;
-  --bad: #ff6b70;
   color-scheme: dark;
 }
 
@@ -367,8 +361,9 @@ kbd {
   white-space: nowrap;
   transition: opacity 0.2s;
 }
-.impact.good { color: var(--good); background: color-mix(in srgb, var(--good) 13%, transparent); }
-.impact.bad { color: var(--bad); background: color-mix(in srgb, var(--bad) 13%, transparent); }
+/* 지수와 같은 한국식: 호재는 상승 빨강, 악재는 하락 파랑 */
+.impact.good { color: var(--up); background: color-mix(in srgb, var(--up) 13%, transparent); }
+.impact.bad { color: var(--down); background: color-mix(in srgb, var(--down) 13%, transparent); }
 .story.is-read:not(.is-selected) .impact { opacity: 0.6; }
 .reader-impacts { margin-top: 14px; }
 .reader-impacts .impact { height: 26px; padding: 0 10px; font-size: 13px; }

@@ -46,7 +46,7 @@ function sourceLine(sources) {
 
 // ---------- 그리기 ----------
 
-// 호재는 초록, 악재는 빨강. 종목은 이름만, 섹터는 '○○ 섹터'
+// 호재는 빨강, 악재는 파랑(지수 상승·하락과 같은 색). 종목은 이름만, 섹터는 '○○ 섹터'
 const impactsHTML = (list = []) => list.length
   ? `<span class="impacts">${list.map((x) => `<span class="impact ${x.effect}">${esc(x.name)}${x.kind === 'sector' ? ' 섹터' : ''} ${x.effect === 'good' ? '호재' : '악재'}</span>`).join('')}</span>`
   : '';

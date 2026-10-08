@@ -1,11 +1,11 @@
 // 주요 지수. 숫자는 Claude가 아니라 시세 데이터에서 직접 가져온다.
 // Yahoo Finance 차트 API(비공식) — 막히면 그 지수만 error로 남기고 발행은 계속한다.
 const INDICES = [
-  { id: 'kospi', name: '코스피', symbol: '^KS11' },
-  { id: 'kosdaq', name: '코스닥', symbol: '^KQ11' },
-  { id: 'nasdaq', name: '나스닥', symbol: '^IXIC' },
+  { id: 'kospi', name: 'KOSPI', symbol: '^KS11' },
+  { id: 'kosdaq', name: 'KOSDAQ', symbol: '^KQ11' },
+  { id: 'nasdaq', name: 'NASDAQ', symbol: '^IXIC' },
   { id: 'sp500', name: 'S&P 500', symbol: '^GSPC' },
-  { id: 'dow', name: '다우존스', symbol: '^DJI' },
+  { id: 'dow', name: 'DOW', symbol: '^DJI' },
 ];
 
 const round = (x) => Math.round(x * 100) / 100;
