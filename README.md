@@ -4,7 +4,7 @@
 PC에서는 세 데스크를 나란히, 폰에서는 홈 화면에 추가한 PWA로 탭을 넘겨 읽는다.
 
 ```
-GitHub Actions (매일 05:30 KST)
+GitHub Actions (매일 06:20 KST)
   RSS 수집 → claude -p 로 데스크별 편집 (내 Claude 구독) → data/issues/YYYY-MM-DD.json 커밋
         ↓ push
 Cloudflare Workers Builds: node scripts/build.mjs → public/ (최근 30호를 HTML에 박음)
@@ -52,7 +52,7 @@ npm run dev     # 빌드 후 http://localhost:4173
 | 어디 | 무엇에 쓰이나 | 바꾸는 법 |
 |------|--------------|----------|
 | 맥의 Claude Code 로그인 | `./start.sh issue` (로컬) | `claude` 실행 → `/logout` → `/login` → `/status`로 확인 |
-| GitHub Secret `CLAUDE_CODE_OAUTH_TOKEN` | 매일 05:30 자동 발행 | 아래 순서 |
+| GitHub Secret `CLAUDE_CODE_OAUTH_TOKEN` | 매일 06:20 자동 발행 | 아래 순서 |
 
 1. 브라우저의 claude.ai를 **새 계정으로 먼저 로그인** — `setup-token`은 브라우저에 로그인된 계정으로 토큰을 만든다.
 2. 터미널에서 `claude setup-token` → 출력된 토큰 복사.
@@ -79,7 +79,7 @@ npm run dev     # 빌드 후 http://localhost:4173
 **순서가 중요하다.** 만드는 쪽(GitHub)부터 멈추고, 보여주는 쪽(Cloudflare), 저장소, 내 기기 순으로 지운다.
 
 1. **자동 발행 멈추기** — GitHub repo → Actions → "Daily Issue" → 오른쪽 `⋯` → Disable workflow.
-   지우는 도중에 05:30 실행이 끼어들지 않게 맨 먼저 한다.
+   지우는 도중에 06:20 실행이 끼어들지 않게 맨 먼저 한다.
 2. **구독 토큰 폐기** — 위 "토큰 폐기" 그대로. **Secret이나 저장소를 지워도 토큰은 1년간 살아 있다.** 이 단계를 빼먹으면 안 된다.
 3. **Cloudflare Worker 삭제** — Workers & Pages → `ristretto` → 설정 → 맨 아래 삭제.
    이 순간부터 `ristretto.smfwn531.workers.dev` 가 열리지 않는다.
@@ -99,7 +99,7 @@ npm run dev     # 빌드 후 http://localhost:4173
 
 ## 알아둘 것
 
-- GitHub 예약 실행은 늦어지거나 건너뛸 수 있다. 그래서 05:30에 건다.
+- GitHub 예약 실행은 늦어지거나 건너뛸 수 있다. 06:20은 미국 장 마감(겨울 기준 06:00 KST) 직후라 지수가 종가로 찍히는 가장 이른 시각이다.
 - 비공개 저장소는 Actions 무료 시간(월 2,000분) 안에서 돈다. 한 번에 3분 남짓이라 월 100분 정도.
 - 구독 토큰은 1년짜리다. 만료되면 발행이 실패하고 GitHub이 메일로 알려 준다 — 위 "Claude 계정 바꾸기"의 2~4단계로 갱신.
 - 토큰은 구독 사용량에서 차감된다. 하루 3회 편집 호출이라 평소 사용에 비해 작다.

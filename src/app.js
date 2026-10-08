@@ -62,7 +62,8 @@ function deskHTML(d) {
       <span class="story-meta">${esc(sourceLine(s.sources))}</span>
     </button></li>`).join('');
   return `<section class="desk" data-desk="${d.id}" style="${deskStyle(d.id)}" aria-label="${esc(d.name)}">
-    ${head}<p class="overview">${esc(d.overview)}</p>${chips}<ol class="stories">${rows}</ol>${failed}</section>`;
+    ${head}<p class="overview">${esc(d.overview)}</p>${chips}
+    <div class="stories-wrap"><span class="pill" aria-hidden="true"></span><ol class="stories">${rows}</ol></div>${failed}</section>`;
 }
 
 function readerHTML(d, i) {
@@ -150,7 +151,7 @@ function renderIssue(date) {
   $('#archive').innerHTML = archiveHTML();
 
   $('#home').innerHTML = homeHTML();
-  $('#desk-nav').innerHTML = `
+  $('#desk-nav').innerHTML = `<span class="pill" aria-hidden="true"></span>
     <button type="button" class="desk-link" data-desk-tab="home">
       ${svg(ICON.home)}<span>홈</span><span></span><kbd>0</kbd>
     </button>` + issue.desks.map((d, i) => `
@@ -166,6 +167,7 @@ function renderIssue(date) {
 
   for (const k of Object.keys(selected)) delete selected[k];
   deskId = null;
+  $$('.pill').forEach((p) => (p.style.opacity = '0'));
   const saved = store.get('desk');
   selectDesk(saved === 'home' || issue.desks.some((d) => d.id === saved) ? saved : 'home', { instant: true });
 }
@@ -194,6 +196,32 @@ function updateProgress() {
   }
 }
 
+// ---------- 선택 상자: 고른 항목 뒤로 미끄러져 간다 ----------
+
+function placePill(pill, target, instant) {
+  if (!pill) return;
+  if (!target || !target.offsetHeight) { pill.style.opacity = '0'; return; }
+  const jump = instant || pill.style.opacity !== '1' || reduceMotion.matches; // 처음 나타날 땐 미끄러지지 않고 그 자리에
+  if (jump) pill.style.transition = 'none';
+  pill.style.transform = `translateY(${target.offsetTop}px)`;
+  pill.style.height = `${target.offsetHeight}px`;
+  pill.style.opacity = '1';
+  if (jump) { pill.offsetHeight; pill.style.transition = ''; }
+}
+
+const placeNavPill = (instant) => placePill($('#desk-nav .pill'), $(`.desk-link[data-desk-tab="${deskId}"]`), instant);
+function placeStoryPill(id, instant) {
+  const sec = $(`.desk[data-desk="${id}"]`);
+  if (!sec) return;
+  const i = selected[id];
+  placePill($('.pill', sec), i === undefined ? null : $(`.story[data-story="${i}"]`, sec), instant);
+}
+const placeAllPills = () => {
+  if (!issue) return;
+  placeNavPill(true);
+  issue.desks.forEach((d) => placeStoryPill(d.id, true));
+};
+
 // ---------- 동작 ----------
 
 function selectDesk(id, { instant = false } = {}) {
@@ -205,12 +233,13 @@ function selectDesk(id, { instant = false } = {}) {
   $$('[data-desk-tab]').forEach((b) => b.setAttribute('aria-current', String(b.dataset.deskTab === id)));
   $$('.desk').forEach((s) => s.classList.toggle('is-active', s.dataset.desk === id));
   $('.app').classList.toggle('is-home', id === 'home');
+  placeNavPill(instant);
 
   if (id === 'home') {
     if (changed) $('#home').scrollTop = 0;
   } else if (desktop.matches) {
     if (changed) $('#desks').scrollTop = 0;
-    selected[id] === undefined ? ($('#reader').innerHTML = emptyReaderHTML()) : openStory(selected[id]);
+    selected[id] === undefined ? ($('#reader').innerHTML = emptyReaderHTML()) : openStory(selected[id], { instant: changed });
   } else {
     const box = $('#desks');
     const left = issue.desks.findIndex((d) => d.id === id) * box.clientWidth;
@@ -222,12 +251,13 @@ function selectDesk(id, { instant = false } = {}) {
   updateProgress();
 }
 
-function openStory(i) {
+function openStory(i, { instant = false } = {}) {
   const d = deskOf(deskId);
   if (!d?.stories?.[i]) return;
   selected[deskId] = i;
   store.set(readKey(deskId, i), '1');
   updateProgress();
+  placeStoryPill(deskId, instant);
   if (desktop.matches) {
     const reader = $('#reader');
     reader.innerHTML = readerHTML(d, i);
@@ -387,7 +417,7 @@ document.addEventListener('keydown', (e) => {
   if (key === 'j' || key === 'k') {
     if (!d?.stories?.length) return;
     const cur = selected[deskId];
-    const next = cur === undefined ? 0 : cur + (key === 'k' ? 1 : -1);
+    const next = cur === undefined ? 0 : cur + (key === 'j' ? 1 : -1);
     openStory(Math.min(d.stories.length - 1, Math.max(0, next)));
   } else if (key === '0') selectDesk('home');
   else if (/^[1-9]$/.test(key) && issue.desks[key - 1]) selectDesk(issue.desks[key - 1].id);
@@ -402,8 +432,13 @@ document.addEventListener('keydown', (e) => {
 desktop.addEventListener('change', () => {
   closeSheet();
   selectDesk(deskId, { instant: true });
+  placeAllPills();
 });
-addEventListener('resize', () => { if (!desktop.matches && issue) selectDesk(deskId, { instant: true }); });
+addEventListener('resize', () => {
+  if (!desktop.matches && issue) selectDesk(deskId, { instant: true });
+  placeAllPills();
+});
+document.fonts?.ready.then(placeAllPills); // 웹폰트가 늦게 오면 줄 높이가 바뀐다
 
 // ---------- 시작 ----------
 
