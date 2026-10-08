@@ -53,7 +53,7 @@ function deskHTML(d) {
     return `<section class="desk" data-desk="${d.id}" style="${deskStyle(d.id)}">${head}<p class="notice">${esc(d.error)}</p>${failed}</section>`;
   }
   const chips = d.keywords.length
-    ? `<div class="chips">${d.keywords.map((k, i) => `<button type="button" class="chip" data-chip="${i}" aria-expanded="false">${esc(k.term)}</button>`).join('')}</div><p class="chip-desc" hidden></p>`
+    ? `<div class="chips">${d.keywords.map((k, i) => `<button type="button" class="chip" data-chip="${i}" aria-expanded="false">${esc(k.term)}</button>`).join('')}</div><div class="chip-panel" aria-hidden="true"><div class="chip-panel-inner"><p class="chip-desc"></p></div></div>`
     : '';
   const rows = d.stories.map((s, i) => `
     <li><button type="button" class="story" data-story="${i}">
@@ -278,13 +278,18 @@ function go(date) {
 function toggleChip(btn) {
   const sec = btn.closest('.desk');
   const k = deskOf(sec.dataset.desk).keywords[+btn.dataset.chip];
+  const panel = $('.chip-panel', sec);
   const desc = $('.chip-desc', sec);
   const wasOpen = btn.getAttribute('aria-expanded') === 'true';
+  const switching = !wasOpen && panel.classList.contains('is-open');
   $$('.chip', sec).forEach((c) => c.setAttribute('aria-expanded', 'false'));
-  desc.hidden = wasOpen;
+  // 펼치고 접는 건 CSS가 높이를 애니메이션한다. 닫을 땐 글을 지우지 않아야 접히는 동안 내용이 보인다.
+  panel.classList.toggle('is-open', !wasOpen);
+  panel.setAttribute('aria-hidden', String(wasOpen));
   if (wasOpen) return;
   btn.setAttribute('aria-expanded', 'true');
   desc.innerHTML = `<strong>${esc(k.term)}</strong>${esc(k.desc)}`;
+  if (switching && !reduceMotion.matches) desc.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, easing: 'ease-out' });
 }
 
 // ---------- 모바일: 데스크 스와이프 + 세그먼트 ----------

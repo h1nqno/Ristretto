@@ -277,6 +277,15 @@ kbd {
   border-color: color-mix(in srgb, var(--desk) 50%, transparent);
   color: var(--desk);
 }
+/* 키워드 설명: 높이가 0에서 내용만큼 펼쳐지고, 다시 누르면 접힌다 */
+.chip-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition: grid-template-rows 0.38s var(--ease-out), opacity 0.25s ease;
+}
+.chip-panel.is-open { grid-template-rows: 1fr; opacity: 1; }
+.chip-panel-inner { min-height: 0; overflow: hidden; }
 .chip-desc {
   margin: 10px 0 0;
   padding: 12px 14px;
@@ -286,7 +295,6 @@ kbd {
   font-size: 14px;
   line-height: 1.65;
   color: var(--ink-2);
-  animation: rise 0.22s var(--ease-out);
 }
 .chip-desc strong { margin-right: 6px; font-weight: 650; color: var(--desk); }
 
@@ -701,7 +709,8 @@ kbd {
 @keyframes fade { from { opacity: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .reader-inner, .chip-desc { animation-name: fade; }
+  .reader-inner { animation-name: fade; }
+  .chip-panel { transition: opacity 0.15s ease; }
   .sheet, .sheet.is-open, .scrim, .scrim.is-open { transition-duration: 0s; }
   .shot-fill, .story-dot, .pill { transition: none; }
 }
