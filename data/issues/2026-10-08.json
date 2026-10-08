@@ -1,6 +1,6 @@
 {
   "date": "2026-10-08",
-  "generatedAt": "2026-10-08T08:35:22.176Z",
+  "generatedAt": "2026-10-08T08:39:50.892Z",
   "markets": [
     {
       "id": "kospi",
@@ -47,87 +47,41 @@
     {
       "id": "ai",
       "name": "AI",
-      "itemCount": 68,
+      "itemCount": 67,
       "failedFeeds": [],
-      "overview": "OpenAI의 수학 난제 대량 성과 공개와 이를 둘러싼 학계 논쟁, Anthropic의 Claude Haiku 5.5 출시가 오늘 AI 분야의 중심이다. 한편 Microsoft의 PC 로컬 AI 코딩, 에이전트 도구 확산 등 AI를 기기와 업무 현장으로 가져오려는 움직임도 이어졌다.",
+      "overview": "Anthropic이 IPO를 앞두고 한 달 새 세 번째 모델인 Claude Haiku 5.5를 내놓았고, OpenAI는 수백 건의 수학 연구 문제 성과를 공개해 AI의 수학 활용과 그 의미를 둘러싼 논쟁이 이어졌습니다. 한편 엣지·로컬 모델, 에이전트 도구, 월드 모델 등 실제 활용 영역에서도 새 발표가 이어졌습니다.",
       "keywords": [
         {
-          "term": "에이전트(AI Agent)",
-          "desc": "사람이 일일이 지시하지 않아도 도구와 앱을 직접 써서 여러 단계의 일을 알아서 처리하는 AI입니다. Grok Bot, Docker Agent, Lemma 같은 도구가 이런 방식으로 업무 자동화를 내세웁니다."
+          "term": "엣지 모델",
+          "desc": "클라우드 서버가 아니라 개인 기기나 현장 장비에서 직접 돌아가도록 작게 만든 AI 모델입니다. Perplexity의 0.6B 모델과 Hugging Face의 엣지용 모델 소식이 그 예입니다."
         },
         {
-          "term": "로컬 AI",
-          "desc": "클라우드 서버가 아니라 내 PC나 기기 안에서 AI 모델을 직접 돌리는 방식입니다. Microsoft의 PC용 코딩 모델 발표처럼 기기 단에서 AI를 쓰려는 흐름이 보입니다."
+          "term": "AI 에이전트",
+          "desc": "사용자가 시킨 일을 AI가 도구와 앱을 직접 다뤄 가며 알아서 처리하는 방식입니다. Grok Bot, Docker Agent, Lemma 같은 도구가 여기에 속합니다."
         },
         {
-          "term": "월드 모델(World Model)",
-          "desc": "주변 세계가 어떻게 생겼고 움직이는지를 AI가 내부적으로 이해하고 만들어 내는 모델입니다. WorldCrafter는 이미지 한 장에서 시작해 카메라를 움직이며 탐색할 수 있는 장면을 생성합니다."
+          "term": "월드 모델",
+          "desc": "이미지나 글에서 출발해 공간과 사물이 일관되게 이어지는 가상 세계를 만들어 내는 AI입니다. 시선을 돌렸다 돌아와도 앞서 본 장면을 기억해 복원하는 것을 목표로 합니다."
         },
         {
-          "term": "모델 가중치와 라이선스",
-          "desc": "모델 가중치는 학습이 끝난 AI가 지식을 담고 있는 숫자 값의 묶음입니다. 가중치가 공개되어도 라이선스에 따라 그것으로 무엇을 만들 수 있는지가 달라집니다."
-        },
-        {
-          "term": "선택형 의사결정 모델",
-          "desc": "문장을 통째로 생성하지 않고 주어진 선택지 중 하나를 고르는 방식으로 동작하는 모델입니다. Jev 같은 모델이 SQL 안에서 행을 판단하는 데 쓰이는 사례가 나왔습니다."
+          "term": "모델 가중치 라이선스",
+          "desc": "AI 모델의 학습 결과물인 가중치를 어떤 조건으로 쓸 수 있는지 정한 규약입니다. 이 조건에 따라 그 모델로 만들 수 있는 제품의 범위가 달라집니다."
         }
       ],
       "stories": [
         {
-          "title": "OpenAI, 수학 연구 문제 풀이 성과 대량 공개",
-          "summary": "OpenAI가 AI가 생성한 722편의 수학 풀이 논문을 공개했고, 언론들은 수백 개 미해결 수학 문제에서 진전이 있었다고 보도했다. 보도마다 문제 수 표기(300여 개, 372개)에는 차이가 있다.",
+          "title": "Anthropic, IPO 앞두고 한 달 새 세 번째 모델 Claude Haiku 5.5 출시",
+          "summary": "Anthropic이 Claude Haiku 5.5를 공개했습니다. 보도에서는 자사 모델 중 가장 빠르고 저렴하며, 코딩과 컴퓨터 사용 기능이 강화됐다고 소개합니다. 계획된 IPO를 앞두고 나온 한 달 새 세 번째 모델이며, Hacker News에서도 큰 관심을 모았습니다.",
           "sources": [
             {
-              "title": "OpenAI Unveils 722 AI Math Solutions as Community Questions Human Understanding - 조선일보",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdERLZ0g5R0hMRTZWd1BjLTdKTG1PMUJreTZPcGh6SksyTGxQdzQ0cEpvMXVXeTlFSjIwMFczMnJUa2pON0RkUXJYT21Wc1pXY2ZOQjFNbU51Vy10TEo5NEh1ci1YNFBWRTFGeHdEb29RR01KeFJYWnVXN0xXQWR0RzdySDBVRTl4?oc=5",
-              "source": "조선일보"
+              "title": "Anthropic unveils Haiku 5.5, its third AI model in a month ahead of planned IPO - The Indian Express",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY1dPaGJXQ1k0R015Uk5IQW5HNXFtNFhndE5laW1kUjNZY1pWXzlxT1FJYmF5M1kybnZQd01nY2R1Z015THlKcGZFbHMzT1hnMXg4RXpBWFZyU0tKbm9wdndocExmVkFjTUczeHJ6ZmdTaXc5VXFVbHU2dmVmUXFPNEVHRE5rQUhqZEdSSFJCWWhiODlIZ3VZLU02QUNnbWRjVlNEVWFhOXpwcTVha25mVjRBamNiQmM5UENET2VWMm1DOE1ZVXc5NXU4LVdLVFRrM1J0WjhIZjJzZ9IB4AFBVV95cUxOSk9pcFUzYVNIQmFITkFJNGlENi1fMndoZVZLRWJpeE4xOVFQY2VPa0VCcm0zanFmSXlqSW1lRGxIbjZnXzNMN1pObTEtTE9nWVFLVm53aVhwU1hSQ3dEYzVEX3dVOFpSb1Z1VDRjcW1JWVp4T045WGFuZmpEd0VuMHEzQ3BucEdlNmRkUExYbjYwTlJSSlktMk9EZUo1M1plQ3o0V0FrMmluQ3RXUk4xRHlNRnRJa1R1WVoyVllWNnZUTjVydnRTWV84WjJYREZHeS11MW1MQ0ZxcExRLUZsZg?oc=5",
+              "source": "The Indian Express"
             },
             {
-              "title": "OpenAI Publishes 722 AI-Generated Papers Tackling Hundreds of Math Problems - Konsulteer",
-              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOU1mMkc5UlllVnBCeXJCNnBfLUw2SVM0T1FUOGl6UlNQZmFNdVYtSGlDdkIxeldiTEdDTG53T29LX0Zsd2dTRnY5UjJ3cW5sOVZtTWJ5N203VTdwb2NnUTZCQU42MFI2aHBuZ1ZLT0ptcHNwUU9WWFBGYUQyX0d3SnlmcE9FTmRxbzFUb1pTR1YyWll1cENSTTBwSUg0WVVsRTFUV1FZVkkycDdTbWpj?oc=5",
-              "source": "Konsulteer"
-            },
-            {
-              "title": "OpenAI releases progress on more than 300 math research problems, stunning humans - The Washington Post",
-              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUU1YaVNmSXhlYVF0XzBLM0JBY1pJZFA0MGQ5YVJzZ19Cd3V0ZWx1Q0dlZmY0MFVNNk9BSG44ZGFPb1B6UUR6OFZrZGM2NHhmU285aG1zdnVVSnNnR3BsNnBLMTR2NnFFZ2RnYmdiX2I5NGZUanJYVUlxOHVpYlZrakR4VkE3WTR1ekVleHBwOWpFR29rT250TUlZalpYaW5HV2ZaSmRxb2tUbHV2bkVlYzFjenk3dw?oc=5",
-              "source": "The Washington Post"
-            },
-            {
-              "title": "OpenAI Says Its AI Made Progress on 372 Unsolved Math Problems - The SOFX Report",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaGtKdGlnSWRjNFRIY2tRQ1FCWlAyR1VYeHE5d2hyamI1RXpFR0ZIZ2N1bVJRNGFmWW1OVVE1SUVXb2hyajN2dzVYNkZubDhqV0poeEh4N0tCS2ZhdVFOQlZpR2xhajhvMldjQ2lwaUsyY21BSHp1bU1HUXBtS3ZqSVVZa1EzSnpZNE1vcg?oc=5",
-              "source": "The SOFX Report"
-            }
-          ]
-        },
-        {
-          "title": "Terence Tao 등 학계, OpenAI 수학 성과에 이해와 공동체 성장 문제 제기",
-          "summary": "Terence Tao는 답만 대량으로 얻는 방식이 증명의 이해와 후속 연구, 연구 공동체 성장으로 이어지지 못한다고 지적하며 'Math 2.0'에서는 수학적 진전을 더 포괄적으로 평가해야 한다고 했다. Scott Aaronson의 글 'The Mathocalypse'도 Hacker News에서 화제가 됐다.",
-          "sources": [
-            {
-              "title": "Terence Tao, OpenAI의 수학 성과 공개에 응답하다",
-              "url": "https://news.hada.io/topic?id=34999",
-              "source": "GeekNews"
-            },
-            {
-              "title": "“Math 2.0” will need to value mathematical progress more holistically",
-              "url": "https://mathstodon.xyz/@tao/117395269325940185",
-              "source": "Hacker News"
-            },
-            {
-              "title": "The Mathocalypse",
-              "url": "https://scottaaronson.blog/?p=10169",
-              "source": "Hacker News"
-            }
-          ]
-        },
-        {
-          "title": "Anthropic, 가장 빠르고 저렴한 Claude Haiku 5.5 출시",
-          "summary": "Anthropic이 Claude 5.5 계열의 세 번째 모델 Haiku 5.5를 내놓았다. 가장 빠르고 저렴한 모델이며 코딩과 컴퓨터 사용 기능이 강화됐다고 소개됐고, 보도는 IPO 계획 전 라인업 확대로 해석했다.",
-          "sources": [
-            {
-              "title": "Anthropic Launches Third Claude 5.5 Model, Expanding AI Lineup Before Planned IPO - NDTV",
-              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnBRYTlpdks3Tl9tV1dzZUNJNUI4QmZ0cXNrSHQ4Qy1fXzhnNzBQZl9tNzgzaVBzdnRxa2hwMXB5OFpJV3dOTXhuUGsxSUxpZTdEWXJIbEVKbDhRQmlyT0E0ZWxrOTdwcHJlYWZObXlDRnZmbXFnbmNZdmtzNDhwVkV5OTM0SDY0RWsxR2hNZl9HUC16dG94QXgyQmdwdDJNY0hZcmhtQllIMnVvY05DblNIMThfZHhCVEZIRWVZd3VyX3F6Vi1sNGRYd2RMOXZWME00dU9TY9IB1wFBVV95cUxPMnBRYTlpdks3Tl9tV1dzZUNJNUI4QmZ0cXNrSHQ4Qy1fXzhnNzBQZl9tNzgzaVBzdnRxa2hwMXB5OFpJV3dOTXhuUGsxSUxpZTdEWXJIbEVKbDhRQmlyT0E0ZWxrOTdwcHJlYWZObXlDRnZmbXFnbmNZdmtzNDhwVkV5OTM0SDY0RWsxR2hNZl9HUC16dG94QXgyQmdwdDJNY0hZcmhtQllIMnVvY05DblNIMThfZHhCVEZIRWVZd3VyX3F6Vi1sNGRYd2RMOXZWME00dU9TYw?oc=5",
-              "source": "NDTV"
+              "title": "Anthropic Launches Third Claude 5.5 Model, Expanding AI Lineup Before Planned IPO - Deccan Chronicle",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWk0zUG1kV3FDbHhNRFdGVXlHZ0ZHSlRianBDVFJ4VDV5bXRNU3VNSXZ6NjZGNzVKaGxla0JmLU9TeUxyX29OaHJNSGxFNmlfcXFlNEhpZlV5bWlwa0hhbnVKMHhzUVlyN2JXdV9ZNXM1V2pPRnF2aFNWRy1nUF9zRVZFY1NIQzQ2LWZTS3ViMjRaOG45NVYtR0hSOXktOU1YMkZBSVpxMzVpTWUwSDJ2YUlibDRJZGx2UzRhQ3FoaDVDRG80NXVSWVYzeTdHRzDSAc8BQVVfeXFMTVpNM1BtZFdxQ2x4TURXRlV5R2dGR0pUYmpwQ1RSeFQ1eW10TVN1TUl2ejY2Rjc1SmhsZWtCZi1PU3lMcl9vTmhyTUhsRTZpX3FxZTRIaWZVeW1pcGtIYW51SjB4c1FZcjdiV3VfWTVzNVdqT0ZxdmhTVkctZ1Bfc0VWRWNTSEM0Ni1mU0t1YjI0WjhuOTVWLUdIUjl5LTlNWDJGQUlacTM1aU1lMEgydmFJYmw0SWRsdlM0YUNxaGg1Q0RvNDV1UllWM3k3R0cw?oc=5",
+              "source": "Deccan Chronicle"
             },
             {
               "title": "Anthropic launches Claude Haiku 5.5, its fastest and cheapest AI model yet - The Times of India",
@@ -147,8 +101,49 @@
           ]
         },
         {
-          "title": "OpenAI, 'GPT-6 and Intelligent UI for everyone' 공개",
-          "summary": "OpenAI가 GPT-6와 인텔리전트 UI를 모든 사용자에게 제공한다는 글을 게시했고 Hacker News에서 관심을 모았다. 별도로 ChatGPT for Teens에 대학 입시 플래너, 플래시카드, 퀴즈 기능이 추가된다고 밝혔다.",
+          "title": "OpenAI, 수백 건의 수학 연구 문제 성과와 AI 생성 논문 722편 공개",
+          "summary": "OpenAI가 미해결 수학 문제들에 대한 진전을 담은 AI 생성 논문 722편을 공개했습니다. 보도마다 진전을 보인 문제 수가 300여 건, 372건 등으로 다르게 전해졌습니다. Terence Tao는 답만 대량으로 얻는 방식은 증명의 이해와 연구 공동체의 성장으로 이어지지 못한다고 지적하며 '수학 2.0'은 수학적 진전을 더 총체적으로 평가해야 한다고 했습니다.",
+          "sources": [
+            {
+              "title": "OpenAI Unveils 722 AI Math Solutions as Community Questions Human Understanding - 조선일보",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdERLZ0g5R0hMRTZWd1BjLTdKTG1PMUJreTZPcGh6SksyTGxQdzQ0cEpvMXVXeTlFSjIwMFczMnJUa2pON0RkUXJYT21Wc1pXY2ZOQjFNbU51Vy10TEo5NEh1ci1YNFBWRTFGeHdEb29RR01KeFJYWnVXN0xXQWR0RzdySDBVRTl4?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "Terence Tao, OpenAI의 수학 성과 공개에 응답하다",
+              "url": "https://news.hada.io/topic?id=34999",
+              "source": "GeekNews"
+            },
+            {
+              "title": "OpenAI Publishes 722 AI-Generated Papers Tackling Hundreds of Math Problems - Konsulteer",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOU1mMkc5UlllVnBCeXJCNnBfLUw2SVM0T1FUOGl6UlNQZmFNdVYtSGlDdkIxeldiTEdDTG53T29LX0Zsd2dTRnY5UjJ3cW5sOVZtTWJ5N203VTdwb2NnUTZCQU42MFI2aHBuZ1ZLT0ptcHNwUU9WWFBGYUQyX0d3SnlmcE9FTmRxbzFUb1pTR1YyWll1cENSTTBwSUg0WVVsRTFUV1FZVkkycDdTbWpj?oc=5",
+              "source": "Konsulteer"
+            },
+            {
+              "title": "“Math 2.0” will need to value mathematical progress more holistically",
+              "url": "https://mathstodon.xyz/@tao/117395269325940185",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI releases progress on more than 300 math research problems, stunning humans - The Washington Post",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUU1YaVNmSXhlYVF0XzBLM0JBY1pJZFA0MGQ5YVJzZ19Cd3V0ZWx1Q0dlZmY0MFVNNk9BSG44ZGFPb1B6UUR6OFZrZGM2NHhmU285aG1zdnVVSnNnR3BsNnBLMTR2NnFFZ2RnYmdiX2I5NGZUanJYVUlxOHVpYlZrakR4VkE3WTR1ekVleHBwOWpFR29rT250TUlZalpYaW5HV2ZaSmRxb2tUbHV2bkVlYzFjenk3dw?oc=5",
+              "source": "The Washington Post"
+            },
+            {
+              "title": "OpenAI Says Its AI Made Progress on 372 Unsolved Math Problems - The SOFX Report",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaGtKdGlnSWRjNFRIY2tRQ1FCWlAyR1VYeHE5d2hyamI1RXpFR0ZIZ2N1bVJRNGFmWW1OVVE1SUVXb2hyajN2dzVYNkZubDhqV0poeEh4N0tCS2ZhdVFOQlZpR2xhajhvMldjQ2lwaUsyY21BSHp1bU1HUXBtS3ZqSVVZa1EzSnpZNE1vcg?oc=5",
+              "source": "The SOFX Report"
+            },
+            {
+              "title": "The Mathocalypse",
+              "url": "https://scottaaronson.blog/?p=10169",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI, GPT-6 발표와 10대용 ChatGPT 대입 플래너 공개",
+          "summary": "OpenAI가 'GPT-6와 모두를 위한 지능형 UI'를 소개하는 글을 게시했고, Hacker News에서 논의가 활발했습니다. 별도로 ChatGPT for Teens에 대입 준비를 돕는 College Planner와 플래시카드, 퀴즈를 추가한다고 밝혔습니다. 차기 모델이 생성 속도에서 앞설 수 있다는 소문도 보도됐지만 확인된 내용은 아닙니다.",
           "sources": [
             {
               "title": "GPT‑6 and Intelligent UI for everyone",
@@ -159,22 +154,38 @@
               "title": "Helping teens learn, plan, and shape the future of AI",
               "url": "https://openai.com/index/teens-learn-and-plan",
               "source": "OpenAI"
+            },
+            {
+              "title": "Rumored ChatGPT Next AI Model Could Beat GPT-6.1 Sol on Generation Times - Geeky Gadgets",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNjlLOEhXN2txYW9laVFVSEhldE1lSHNkZldIVFREMWtDN19sV1N3QU41WTkzaENXcnZGZFFMU2xPWHQzNXZsZElRU2syOW1rTER0YlZtNWkzZ256Q1JKcEN4Sk1PZXc?oc=5",
+              "source": "Geeky Gadgets"
             }
           ]
         },
         {
-          "title": "Microsoft, PC에서 돌리는 로컬 AI 코딩 모델과 보안 도구 발표",
-          "summary": "Microsoft가 Surface Ultra 등 PC에서 로컬로 AI 코딩을 지원하는 새 코딩 모델과 보안 도구를 선보였다. Apple에 맞서 PC의 AI 기능을 넓히려는 행보로 보도됐다.",
+          "title": "Perplexity, 임베딩 모델 pplx-embed-v2-late 공개",
+          "summary": "Perplexity AI가 0.6B 규모의 엣지용 모델과 9B 모델로 구성된 pplx-embed-v2-late를 공개했습니다. 9B 모델은 MADQA에서 92.4%를 기록했다고 합니다. Hugging Face에도 엣지용 멀티모달 오픈 결정 모델이 올라왔습니다.",
+          "sources": [
+            {
+              "title": "Perplexity AI Releases pplx-embed-v2-late: A 0.6B Edge Model and a 9B Model Scoring 92.4% on MADQA - MarkTechPost",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSTFpMWtONHNxV3FDS0ladDN2X1RxY1lHTktDQlp1YmRuWDVjOGx0cFh1WWlSQ1pGSXgxYlJ3VHBsdEZ6RDhnZklLUTY5LU5JWmgzbkJQN3ctTS1teUllV1RiRUVSaUtzWk1HbHlRTGVxUW1rcVVfMS1Ka3BzaHVyTHNuODRseTJtdGtYTG1IazRKRWhqSzBXekcxbzlUTHd6ZWROb2pWc3JQU25pRWVQbHY2c0xyUl9pR01fOFJSMlRNRTJRUGZ2WTZkTGRZSWZCbEN30gHTAUFVX3lxTE1JMWkxa040c3FXcUNLSVp0M3ZfVHFjWUdOS0NCWnViZG5YNWM4bHRwWHVZaVJDWkZJeDFiUndUcGx0RnpEOGdmSUtRNjktTklaaDNuQlA3dy1NLW15SWVXVGJFRVJpS3NaTUdseVFMZXFRbWtxVV8xLUprcHNodXJMc244NGx5Mm10a1hMbUhrNEpFaGpLMFd6RzFvOVRMd3plZE5valZzclBTbmlFZVBsdjZzTHJSX2lHTV84UlIyVE1FMlFQZnZZNmRMZFlJZkJsQ3c?oc=5",
+              "source": "MarkTechPost"
+            },
+            {
+              "title": "Multimodal open d1 decision models for the edge",
+              "url": "https://huggingface.co/blog/LiquidAI/open-d1",
+              "source": "Hugging Face"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft, 로컬 AI 코딩 모델과 보안 도구를 PC로 확대",
+          "summary": "Microsoft가 Surface Ultra에서 로컬로 AI 코딩을 쓸 수 있게 했고, 새 코딩 모델과 보안 도구도 함께 내놓았다고 보도됐습니다. AI를 클라우드가 아닌 PC에서 직접 돌리는 흐름을 보여 줍니다.",
           "sources": [
             {
               "title": "Microsoft Brings Local AI Coding to Surface Ultra - Technology Org",
               "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFdjaG5lVW1icUoxRGQxaEtxdjlnenQ0TGtTdERwanlDS3pweUJyanBZbDNhYm5iRVNaMkZiZG9vOW8tVDdGVmZjRzZKTDR6dlRjQ1hhNEdWUG44VHJWLWlNQ0hmT0ZaSnBfQUVxcHctZTJpaURnOGx1Yk80b2gzclNzbmlvZWFfQWRMaGtSamlkME8tNkE?oc=5",
               "source": "Technology Org"
-            },
-            {
-              "title": "Microsoft brings more AI to PCs as it challenges Apple - electronics.economictimes.indiatimes.com",
-              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUkxBdW5raEtzRzE2MnJKNmJFX1htTnhDUW1WZ2RMbmx6aGZ6dmh5aWk1bjFaczZ4R3RqTTFYbTZhaC1FNkxuTTlRUlg3bVBnY0RFSE90b3BEc1pvZ2xDSnZRVkxnRG1IZzRPbzFvaGh0eHlSNUwybTE4STFJLWNjREVFVGJwWmF2WG1yYkNYNEN2SExUWk9fZ3gzcXJIQ256ZlRqbW9LRmxQSTZOS3NlTmtkcGctUElhUXJmUjJsOG1DYzdtQjVjR0xpZUlTTjVSYksxM0hR?oc=5",
-              "source": "electronics.economictimes.indiatimes.com"
             },
             {
               "title": "Microsoft Takes AI Directly To PCs With New Coding Model And Security Tools - NDTV Profit",
@@ -184,30 +195,8 @@
           ]
         },
         {
-          "title": "Perplexity, 임베딩 모델 pplx-embed-v2-late 공개",
-          "summary": "Perplexity AI가 0.6B 규모의 엣지용 모델과 9B 모델로 구성된 pplx-embed-v2-late를 공개했다. 9B 모델은 MADQA에서 92.4%를 기록했다고 전해졌다.",
-          "sources": [
-            {
-              "title": "Perplexity AI Releases pplx-embed-v2-late: A 0.6B Edge Model and a 9B Model Scoring 92.4% on MADQA - MarkTechPost",
-              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQTJEM2RHbkhZYjFxSmNmSVF6eTlfaHhZR29nMmFKTkkxTUxjUHgxSHdzVHdJMW0yZmh5ZWhPRDJWSDJ0cjdaT3h4R0NKMUs0TEpaaU9jTUlrUmxNR01kMFpOMVNqd2N6SkJ3OU5YeUV1YndFaUM2TG8yWE13QUJ4Ymd5T3lpLVR5NFl5U2pQNUFhZGNKdUJvLXROTGItUkJFZzFwZDhYbmR1X1EwR01VQkNDMjdtd2pIZ2dEamJmc0w0OHZUbHdteHVXU2Vtb2Z6bkhPS19abElXNEHSAdsBQVVfeXFMTUEyRDNkR25IWWIxcUpjZklRenk5X2h4WUdvZzJhSk5JMU1MY1B4MUh3c1R3STFtMmZoeWVoT0QyVkgydHI3Wk94eEdDSjFLNExKWmlPY01Ja1JsTUdNZDBaTjFTandjekpCdzlOWHlFdWJ3RWlDNkxvMlhNd0FCeGJneU95aS1UeTRZeVNqUDVBYWRjSnVCby10TkxiLVJCRWcxcGQ4WG5kdV9RMEdNVUJDQzI3bXdqSGdnRGpiZnNMNDh2VGx3bXh1V1NlbW9mem5IT0tfWmxJVzRB?oc=5",
-              "source": "MarkTechPost"
-            }
-          ]
-        },
-        {
-          "title": "Google Playground, 프롬프트로 게임 만드는 실험 플랫폼 출시",
-          "summary": "Google이 코딩 경험 없이 텍스트 프롬프트로 게임을 만들고 플레이·공유할 수 있는 실험적 플랫폼 Playground를 내놓았다. 대화형 인터페이스로 물리 동작, 규칙, 캐릭터, 환경도 수정할 수 있다.",
-          "sources": [
-            {
-              "title": "Google Playground - 나만의 게임을 만들고 플레이하는 플랫폼",
-              "url": "https://news.hada.io/topic?id=35000",
-              "source": "GeekNews"
-            }
-          ]
-        },
-        {
-          "title": "에이전트 도구 확산: Grok Bot 가이드, Docker Agent, Lemma 공개",
-          "summary": "xAI는 직무별 Grok Bot 활용 가이드를 공개했고, Docker는 YAML로 멀티 에이전트 팀을 구성하는 오픈소스 Docker Agent를 선보였다. 사람과 AI 에이전트가 함께 일하는 오픈소스 작업 공간 Lemma도 나왔다.",
+          "title": "AI 에이전트 도구 잇따라: Grok Bot 가이드, Docker Agent, Lemma",
+          "summary": "xAI가 마케팅·영업·법무·개발 등 직무별 Grok Bot 활용 가이드를 공개했습니다. Docker는 YAML로 멀티 에이전트 팀을 구성하는 오픈소스 CLI 플러그인 Docker Agent를 내놓았습니다. 사람과 AI 에이전트가 함께 일하는 오픈소스 작업 공간 Lemma도 소개됐습니다.",
           "sources": [
             {
               "title": "xAI, Grok Bot 직무별 활용 가이드 공개 - 전문 Bot으로 나만의 AI 팀 구성하기",
@@ -225,41 +214,68 @@
               "source": "GeekNews"
             }
           ]
+        },
+        {
+          "title": "Google, 텍스트로 게임을 만드는 Playground 출시 및 Tencent 월드 모델 WorldCrafter 공개",
+          "summary": "Google이 코딩 없이 텍스트 프롬프트로 게임을 만들고 공유하는 실험적 플랫폼 Playground를 내놓았습니다. Tencent ARC Lab과 베이징대는 이미지 한 장이나 텍스트에서 탐색 가능한 장면을 만드는 영상 월드 모델 WorldCrafter를 개발했습니다. 이 모델은 시선을 돌렸다 돌아와도 앞서 본 사물과 공간을 복원합니다.",
+          "sources": [
+            {
+              "title": "Google Playground - 나만의 게임을 만들고 플레이하는 플랫폼",
+              "url": "https://news.hada.io/topic?id=35000",
+              "source": "GeekNews"
+            },
+            {
+              "title": "WorldCrafter - 이미지 한 장으로 탐색하고 돌아올 수 있는 AI 세계 만들기",
+              "url": "https://news.hada.io/topic?id=34977",
+              "source": "GeekNews"
+            }
+          ]
+        },
+        {
+          "title": "a16z 2026 소비자 AI 앱 Top 100: ChatGPT 선두, Claude 웹 3위",
+          "summary": "a16z 순위에서 ChatGPT가 웹·모바일 이용량과 미국 소비자 지출 1위를 유지했습니다. Claude는 웹 3위로 올라 DeepSeek와 Perplexity를 앞섰습니다. 처음 추가된 소비자 지출 분석에서는 상위 1%의 월평균 AI 지출이 903달러로, 유료 이용자 중앙값 25달러와 큰 차이를 보였습니다.",
+          "sources": [
+            {
+              "title": "a16z의 2026년 소비자 AI 앱 Top 100",
+              "url": "https://news.hada.io/topic?id=34980",
+              "source": "GeekNews"
+            }
+          ]
         }
       ]
     },
     {
       "id": "kr",
       "name": "한국 증시",
-      "itemCount": 78,
+      "itemCount": 77,
       "failedFeeds": [],
-      "overview": "코스피는 8일 삼성전자가 분기 영업이익 107조원으로 사상 최대 실적을 냈음에도 외국인·기관 순매도에 2.62% 급락해 6,625.93에 마감했다. 연휴를 앞둔 경계심리와 차익실현 성격의 매도가 겹친 가운데, LG전자 실적 부진과 알테오젠·펩트론 등 바이오 약세, LG에너지솔루션 강세가 엇갈렸다.",
+      "overview": "8일 코스피는 삼성전자가 분기 영업이익 100조원을 넘기는 사상 최대 실적을 냈는데도 외국인·기관 매도로 2.6% 급락한 6,625.93에 마감했다. 연휴를 앞둔 경계심리와 차익실현이 겹쳤고, 솔리다임 미국 상장 추진과 LG전자 실적 부진 같은 종목 이슈도 부각됐다.",
       "keywords": [
         {
-          "term": "삼성전자 실적",
-          "desc": "국내 기업 최초로 분기 영업이익 100조원을 넘었지만 시장은 셀온·리밸런싱 해석 속에 하락했다."
+          "term": "삼성전자 사상 최대 실적",
+          "desc": "분기 영업이익 107조원으로 국내 기업 최초로 100조원을 넘어섰지만, 호실적 발표 뒤 매물이 나오며 지수가 하락했다."
         },
         {
           "term": "외국인·기관 매도",
-          "desc": "외국인과 기관이 대규모 순매도에 나서며 지수 낙폭을 키웠고, 개인은 반도체주를 중심으로 매수에 나섰다."
+          "desc": "외국인과 기관이 대규모로 순매도하며 코스피 낙폭을 키웠고, 개인은 반도체주를 중심으로 저가 매수에 나섰다."
         },
         {
-          "term": "AI 데이터센터 냉각",
-          "desc": "LG전자는 3분기 실적이 기대에 못 미쳤지만 증권가는 AI 냉각사업을 새 성장동력으로 보고 목표가를 올렸다."
+          "term": "솔리다임 IPO",
+          "desc": "SK하이닉스 손자회사 솔리다임이 미국 상장을 위해 주관사단을 꾸렸다는 보도가 나왔다. 중복상장에 따른 주주가치 훼손 우려가 제기됐다."
         },
         {
-          "term": "바이오 약세",
-          "desc": "알테오젠의 유럽 판매 제동, 펩트론 하한가 등 바이오 종목에서 악재가 이어졌다."
+          "term": "LG전자 AI 데이터센터 냉각",
+          "desc": "3분기 실적은 기대에 못 미쳤지만, 증권가는 AI 데이터센터 냉각 사업을 근거로 목표주가를 올렸다."
         },
         {
-          "term": "ETF·레버리지 리스크",
-          "desc": "ETF 괴리율 초과와 삼전닉스 레버리지 ETF의 개인 손실 등 상품 리스크가 부각됐다."
+          "term": "반도체 장비",
+          "desc": "주성엔지니어링은 중국 고객사의 대규모 설비투자 기대로 신고가를 이어가며 거래대금이 1조원에 육박했다."
         }
       ],
       "stories": [
         {
-          "title": "코스피, 삼성전자 사상 최대 실적에도 2.62% 급락해 6,625.93 마감",
-          "summary": "삼성전자가 분기 영업이익 107조원으로 국내 기업 최초로 100조원 선을 넘었지만 코스피는 외국인·기관 매도에 6600선으로 밀렸다. 외국인은 약 2조원 순매도했고 외국인·기관 합산 매도는 3.6조~4.5조원으로 집계됐다. 연휴를 앞둔 경계심리와 셀온·리밸런싱 해석이 거론됐고 코스닥도 0.69% 하락했다.",
+          "title": "코스피, 삼성전자 최대 실적에도 외국인·기관 매도에 2.62% 급락한 6,625.93 마감",
+          "summary": "코스피가 8일 2.62% 하락한 6,625.93에 마감했고 코스닥도 0.69% 내린 892.27로 장을 마쳤다. 삼성전자는 국내 기업 최초로 분기 영업이익 100조원을 넘겼지만(107조원), 외국인과 기관의 순매도가 이어졌다. 연휴를 앞둔 경계심리, 차익실현(셀온), 리밸런싱 영향이 거론됐고 SK하이닉스도 내렸다.",
           "sources": [
             {
               "title": "코스피, 삼성전자 호실적에도 외국인·기관 줄매도에 6620선 후퇴 - 더나은미래",
@@ -370,28 +386,11 @@
               "title": "코스피, 2.6% 급락해 6,600대로 털썩…코스닥은 0.7% 하락",
               "url": "https://www.yna.co.kr/view/AKR20261008143100008",
               "source": "연합뉴스"
-            }
-          ],
-          "impacts": []
-        },
-        {
-          "title": "삼성전자 사상 최대 실적, 메모리가 견인…SK하이닉스는 하락",
-          "summary": "삼성전자는 세계 테크기업 최초로 107조원 규모 분기 이익을 올렸고 메모리 부문이 실적을 이끌었다는 평가가 나왔다. 급락장에서 초고수들은 삼성전자를 가장 많이 순매수하고 SK하이닉스를 가장 많이 순매도했다.",
-          "sources": [
+            },
             {
-              "title": "삼성전자, 역대 최대 실적에도 2%대 급락…SK하이닉스도 내려(종합)",
-              "url": "https://www.yna.co.kr/view/AKR20261008048651008",
+              "title": "[코스닥] 6.16p(0.69%) 내린 892.27(장종료)",
+              "url": "https://www.yna.co.kr/view/AKR20261008142500008",
               "source": "연합뉴스"
-            },
-            {
-              "title": "삼성전자 반나절 만에 매수 1위로…급락한 두산·SK스퀘어도 담았다[주식 초고수는 지금]",
-              "url": "https://www.mk.co.kr/news/stock/12171547",
-              "source": "매일경제"
-            },
-            {
-              "title": "삼전 첫 '분기 이익 100조원' …과거 신기록때는 주가 어땠나",
-              "url": "https://www.hankyung.com/article/202610080821i",
-              "source": "한국경제"
             },
             {
               "title": "세계 테크기업 최초 '107조' 벌어들인 삼성전자…\"메모리가 다 했다\"",
@@ -399,18 +398,33 @@
               "source": "한국경제"
             }
           ],
-          "impacts": [
-            {
-              "name": "삼성전자",
-              "kind": "stock",
-              "effect": "good",
-              "reason": "메모리 부문이 이끌며 분기 영업이익이 100조원을 넘음"
-            }
-          ]
+          "impacts": []
         },
         {
-          "title": "LG전자 3분기 영업익 기대 미달에도 증권가 목표가 상향",
-          "summary": "LG전자는 3분기 영업이익이 시장 기대에 못 미쳐 주가가 약 10% 급락했다. 그러나 삼성증권(21만→25만원), 다올투자증권(24만→27만원)은 목표가를 올렸고 하나증권은 26만원과 매수 의견을 유지했다. AI 데이터센터 냉각과 로봇이 새 성장동력으로 제시됐다.",
+          "title": "SK하이닉스 손자회사 솔리다임, 골드만삭스·모건스탠리 주관사로 내년 미국 IPO 추진",
+          "summary": "솔리다임이 내년 미국 증시 상장을 목표로 대표 주관사단을 구성했다는 외신 보도가 나왔고, 프리IPO도 막바지 단계로 전해졌다. 몸값은 134조원으로 거론된다. 중복상장으로 SK하이닉스 주주가치가 훼손될 수 있다는 우려가 제기됐다.",
+          "sources": [
+            {
+              "title": "골드만삭스·모건스탠리 … 솔리다임 이미 IPO 주관사 선정",
+              "url": "https://www.mk.co.kr/news/stock/12171829",
+              "source": "매일경제"
+            },
+            {
+              "title": "솔리다임 IPO 주관에 골드만·MS…프리IPO도 막바지",
+              "url": "https://www.mk.co.kr/news/stock/12171593",
+              "source": "매일경제"
+            },
+            {
+              "title": "몸값 134조원…SK하이닉스 솔리다임, 美 IPO 주관사 선정",
+              "url": "https://www.hankyung.com/article/202610080307i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "LG전자 3분기 실적 기대 하회에도 증권가 목표가 상향…AI 냉각·로봇 주목",
+          "summary": "LG전자의 3분기 영업이익이 시장 기대에 못 미쳐 주가가 10% 떨어졌다. 하지만 삼성증권은 목표가를 21만원에서 25만원으로, 다올투자증권은 24만원에서 27만원으로 올렸고, 하나증권도 목표가 26만원과 매수 의견을 유지했다. AI 데이터센터 냉각과 로봇이 새 성장 동력으로 꼽혔다.",
           "sources": [
             {
               "title": "LG전자 주가 급락에 하나증권 “단기 실적보다 AI 냉각사업 주목”",
@@ -433,67 +447,32 @@
               "name": "LG전자",
               "kind": "stock",
               "effect": "good",
-              "reason": "AI 데이터센터 냉각·로봇이 새 성장동력으로 목표가가 상향됨"
+              "reason": "AI 데이터센터 냉각·로봇 사업이 새 성장 동력으로 평가받아 목표가가 올라감"
             }
           ]
         },
         {
-          "title": "LG에너지솔루션 분기 최대 매출에 2%대 강세, 이차전지주 동반 상승",
-          "summary": "LG에너지솔루션이 분기 기준 사상 최대 매출을 기록하며 8일 2%대 올랐고 이차전지주가 함께 강세를 보였다.",
+          "title": "주성엔지니어링 신고가 행진…중국 고객사 설비투자 기대에 거래대금 1조원 육박",
+          "summary": "반도체 증착장비 업체 주성엔지니어링이 신고가를 이어가며 하루 거래대금이 1조원에 육박했다. 중국 고객사가 대규모 설비투자를 추진한다는 점이 배경으로 전해졌다.",
           "sources": [
             {
-              "title": "'분기 최대 매출' LG엔솔, 2%대↑…이차전지주 동반 강세(종합)",
-              "url": "https://www.yna.co.kr/view/AKR20261008046251008",
-              "source": "연합뉴스"
+              "title": "거침없이 달리는 주성엔지…하루 거래대금 1조나 몰려",
+              "url": "https://www.mk.co.kr/news/stock/12171827",
+              "source": "매일경제"
             }
           ],
           "impacts": [
             {
-              "name": "LG에너지솔루션",
+              "name": "주성엔지니어링",
               "kind": "stock",
               "effect": "good",
-              "reason": "분기 기준 사상 최대 매출을 기록함"
+              "reason": "중국 고객사의 대규모 설비투자 추진으로 장비 수요가 늘 전망"
             }
           ]
         },
         {
-          "title": "바이오주 약세: 알테오젠 유럽 판매 제동, 펩트론 하한가",
-          "summary": "알테오젠은 '키트루다 SC'의 유럽 판매에 제동이 걸리며 장 초반 6% 급락했다. 펩트론은 비만약 허가 호재에도 하한가를 기록했다. 한미약품은 AI로 설계한 비만 신약 후보의 가치가 입증됐다며 iM증권이 목표가를 올렸다.",
-          "sources": [
-            {
-              "title": "펩트론 하한가…비만약 허가 호재도 못 살린 바이오",
-              "url": "https://www.hankyung.com/article/202610081500i",
-              "source": "한국경제"
-            },
-            {
-              "title": "알테오젠, 장 초반 6% 급락…'키트루다 SC' 유럽 판매 제동",
-              "url": "https://www.hankyung.com/article/2026100802756",
-              "source": "한국경제"
-            },
-            {
-              "title": "\"한미약품, AI로 설계한 비만 신약 후보의 가치 입증…목표가↑\"-iM",
-              "url": "https://www.hankyung.com/article/2026100899266",
-              "source": "한국경제"
-            }
-          ],
-          "impacts": [
-            {
-              "name": "알테오젠",
-              "kind": "stock",
-              "effect": "bad",
-              "reason": "키트루다 SC의 유럽 판매에 제동이 걸림"
-            },
-            {
-              "name": "한미약품",
-              "kind": "stock",
-              "effect": "good",
-              "reason": "AI로 설계한 비만 신약 후보의 가치가 입증돼 목표가가 오름"
-            }
-          ]
-        },
-        {
-          "title": "HD현대마린솔루션, 엔진 MRO 기업 골텐스 3,300억원에 인수",
-          "summary": "HD현대마린솔루션이 글로벌 엔진 유지·보수·운영(MRO) 기업 골텐스를 3,300억원에 인수한다.",
+          "title": "HD현대마린솔루션, 엔진 MRO 기업 골텐스를 3,300억원에 인수",
+          "summary": "HD현대마린솔루션이 글로벌 엔진 유지·보수·운영(MRO) 기업 골텐스를 3천300억원에 인수한다. HD현대의 조선·해양 종합 솔루션 사업을 넓히는 행보다.",
           "sources": [
             {
               "title": "HD현대마린솔루션, 글로벌 엔진 MRO기업 골텐스 3천300억에 인수",
@@ -511,40 +490,42 @@
           ]
         },
         {
-          "title": "SK하이닉스 솔리다임, 미국 IPO 주관사 선정…몸값 134조원 거론",
-          "summary": "SK하이닉스의 자회사 솔리다임이 골드만삭스와 마이크로소프트를 IPO 주관사로 선정했다. 이르면 내년 미국 상장이 전망되며 프리IPO도 막바지 단계다. 기업가치는 134조원으로 거론된다.",
+          "title": "LG에너지솔루션 분기 최대 매출에 이차전지주 동반 강세",
+          "summary": "LG에너지솔루션이 분기 기준 사상 최대 매출을 기록하며 2%대 올랐고, 이차전지주도 함께 강세를 보였다. 같은 날 알테오젠은 키트루다 SC의 유럽 판매에 제동이 걸렸다는 소식에 장 초반 6% 급락했다.",
           "sources": [
             {
-              "title": "솔리다임 IPO 주관에 골드만·MS…프리IPO도 막바지",
-              "url": "https://www.mk.co.kr/news/stock/12171593",
-              "source": "매일경제"
+              "title": "'분기 최대 매출' LG엔솔, 2%대↑…이차전지주 동반 강세(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261008046251008",
+              "source": "연합뉴스"
             },
             {
-              "title": "몸값 134조원…SK하이닉스 솔리다임, 美 IPO 주관사 선정",
-              "url": "https://www.hankyung.com/article/202610080307i",
+              "title": "알테오젠, 장 초반 6% 급락…'키트루다 SC' 유럽 판매 제동",
+              "url": "https://www.hankyung.com/article/2026100802756",
               "source": "한국경제"
             }
           ],
-          "impacts": []
+          "impacts": [
+            {
+              "name": "알테오젠",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "키트루다 SC의 유럽 판매에 제동이 걸림"
+            }
+          ]
         },
         {
-          "title": "ETF·레버리지 상품 리스크 부각…괴리율 초과 역대 최다, 개인 손실 2.3조원",
-          "summary": "올해 ETF 괴리율 초과가 219건으로 역대 최다를 기록했다. 삼성전자·SK하이닉스 단일종목 레버리지 상품의 개인 확정손실은 2.3조원으로 집계됐다. 국내 ETF는 1200개에 육박하며 20%가 '좀비상품'이라는 지적도 나왔다.",
+          "title": "금융당국 주담대 RWA 인상 검토 시사…국고채 금리는 혼조",
+          "summary": "이억원 금융위원장은 시장 상황을 보며 은행 주택담보대출의 위험가중자산(RWA) 인상을 검토하겠다고 밝혔다. 8일 국고채 금리는 혼조세였고 3년물은 연 3.983%였다.",
           "sources": [
             {
-              "title": "“투자자만 울컥하겠네”…역대 최다 기록한 ETF 괴리율, 무슨 일",
-              "url": "https://www.mk.co.kr/news/economy/12171138",
-              "source": "매일경제"
+              "title": "이억원 \"은행 주담대 RWA 인상, 시장상황 보며 검토\"",
+              "url": "https://www.yna.co.kr/view/AKR20261008172200002",
+              "source": "연합뉴스"
             },
             {
-              "title": "삼전닉스 레버리지 ETF, 개인 확정손실 2.3조원",
-              "url": "https://www.mk.co.kr/news/stock/12170895",
-              "source": "매일경제"
-            },
-            {
-              "title": "470조 ETF의 그늘 … 20%가 '좀비상품'",
-              "url": "https://www.mk.co.kr/news/stock/12170774",
-              "source": "매일경제"
+              "title": "국고채 금리 혼조세…3년물 연 3.983%",
+              "url": "https://www.yna.co.kr/view/AKR20261008167500008",
+              "source": "연합뉴스"
             }
           ],
           "impacts": []
@@ -556,29 +537,33 @@
       "name": "미국 증시",
       "itemCount": 44,
       "failedFeeds": [],
-      "overview": "국채 금리가 수십 년 만의 고점 수준으로 오르고 유가도 뛰면서 선물이 하락했고, 기술주를 제외한 대부분 업종이 부담을 받고 있다. 연준 9월 의사록은 추가 인상 가능성을 시사했지만 연속 인상에는 선을 그었다.",
+      "overview": "국채 금리가 수십 년 만의 최고 수준으로 오르고 유가도 뛰면서 선물이 하락했고, 기술주를 제외한 대부분의 업종이 금리 부담을 받고 있다. 연준 의사록은 추가 인상 가능성은 열어두되 연속 인상에는 선을 그었다.",
       "keywords": [
         {
-          "term": "국채 금리 상승",
-          "desc": "국채 금리가 수십 년 만의 고점 수준으로 오르며 기술주를 제외한 업종 전반과 지난 승자 종목에 부담을 주고 있다."
+          "term": "국채 금리 급등",
+          "desc": "국채 금리가 수십 년 만의 고점까지 오르며 올해 강세였던 종목을 포함한 증시 전반에 부담을 주고 있다."
         },
         {
           "term": "연준 의사록",
-          "desc": "9월 FOMC 의사록에서 추가 인상 가능성은 거론됐지만 시점은 불명확하고 연속 인상에는 소극적이었다."
+          "desc": "9월 회의 의사록에서 추가 인상 가능성은 거론됐지만 시점은 제시되지 않았고 연속 인상에는 소극적이었다."
         },
         {
-          "term": "AI 투자와 SpaceX",
-          "desc": "SpaceX가 엔비디아 칩 구매를 위해 대규모 자금 조달을 검토한다는 보도와 밸류에이션 논쟁이 이어졌다."
+          "term": "기술주 쏠림",
+          "desc": "9월 이후 S&P 500 11개 업종 중 기술주만 상승해 소수 대형 기술주에 시장이 의존하고 있다."
         },
         {
-          "term": "메모리 반도체",
-          "desc": "월가는 메모리 종목을 팔고 있지만 반도체 업체들은 자사주를 사들이는 엇갈린 흐름이 나타났다."
+          "term": "AI 인프라 투자",
+          "desc": "마이크로소프트·엔비디아 AI 노트북, SpaceX의 엔비디아 칩 구매 자금 조달 검토 등 AI 수요 관련 소식이 이어졌다."
+        },
+        {
+          "term": "토큰화 주식 거래",
+          "desc": "ICE가 24시간 토큰화 주식 거래에 대한 SEC 승인을 추진해 거래 인프라 변화가 주목받는다."
         }
       ],
       "stories": [
         {
-          "title": "국채 금리·유가 급등에 미 증시 선물 하락",
-          "summary": "월가 하락 이후 채권 금리와 유가가 급등하면서 미국 증시 선물이 내렸다. 금리가 수십 년 만의 고점 수준으로 오르며 S&P 500 11개 업종 중 9월 1일 이후 상승한 곳은 기술 업종뿐이다. 금리 상승이 올해 초 강세였던 종목들에도 타격을 주고 있다.",
+          "title": "국채 금리·유가 급등에 미국 증시 선물 하락",
+          "summary": "월가 하락 이후 국채 금리와 유가가 급등하면서 미국 증시 선물이 내렸다. 금리가 수십 년 만의 고점으로 오르며 올해 강세였던 종목들까지 타격을 받고 있다. 9월 이후 S&P 500 11개 업종 중 기술주만 올랐다.",
           "sources": [
             {
               "title": "U.S. stock futures fall after Wall St pullback as bond yields, oil surge - Investing.com",
@@ -601,18 +586,11 @@
               "source": "Benzinga"
             }
           ],
-          "impacts": [
-            {
-              "name": "기술",
-              "kind": "sector",
-              "effect": "good",
-              "reason": "금리 급등 속에서도 S&P 500 업종 중 유일하게 9월 이후 상승세를 유지함"
-            }
-          ]
+          "impacts": []
         },
         {
-          "title": "연준 9월 의사록, 추가 인상 시사하나 시점은 불명확",
-          "summary": "9월 15~16일 FOMC 의사록에서 연준 위원들은 또 한 차례 인상 가능성을 보면서도 시기는 제시하지 않았다. 9월 인상은 물가가 끈적하게 유지될 경우에 대비한 조치로 평가됐고, 연속 인상에 대한 의지는 크지 않았다. 한편 옵션 시장에서는 금리 급락에 베팅하는 움직임이 포착됐다.",
+          "title": "연준 9월 의사록, 추가 인상 가능성 열어두되 시점은 불투명",
+          "summary": "연준이 공개한 9월 15~16일 회의 의사록에서 위원들은 또 한 차례 인상 가능성을 봤지만 시기는 언급되지 않았다. 연속 인상에는 소극적이었고, 9월 인상은 물가 끈적임에 대비한 조치로 평가됐다. 옵션 시장에서는 장기채와 유틸리티에 금리 하락을 노린 포지션이 나타났다.",
           "sources": [
             {
               "title": "Fed’s minutes show no appetite for a series of interest-rate hikes",
@@ -633,18 +611,35 @@
           "impacts": []
         },
         {
-          "title": "SpaceX, 엔비디아 칩 구매 위해 400억 달러 조달 검토",
-          "summary": "한 보도에 따르면 SpaceX는 첨단 GPU와 관련 시스템 구매 자금으로 400억 달러 조달을 검토 중이다. AI 매출 기대를 둘러싸고 SpaceX 기업가치 평가가 크게 엇갈린다는 분석도 나왔다.",
+          "title": "ICE, 24시간 토큰화 주식 거래 SEC 승인 추진",
+          "summary": "인터컨티넨탈익스체인지(ICE)가 24시간 7일 토큰화 주식 거래를 위해 SEC 승인을 요청했다. 별도 기사에서는 3분기 거래 지표와 신제품이 ICE 가치 평가의 근거로 거론됐다.",
           "sources": [
+            {
+              "title": "Intercontinental Exchange (ICE) Seeks SEC Approval For 24 7 Tokenized Stock Trading - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaVBCWmtyTlJ5dld0QU43dWFpbUtJTjNIdk5CZnRkSEVUblpQT29FcFlxRGFJT3dtc0FDWkNCcUdRZEZQZzl5Sm5wRGowNU4wZzZMd1hJc0tkbVFGVC1fTC1iRXRkajdvSmRUeEU4b3Vjd1NhOUxqd0RjWXF3eDZ1aEZzdHB6YzdkZE9rVGFIOFFKa0RDSWpyaFUtdm9lUjRzLXBSYjhuZw?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Is Intercontinental Exchange (ICE) Undervalued On Strong Q3 Trading Metrics And New Products? - Simply Wall Street",
+              "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaURhVWNOWUF1dC1IYlZyb28zUERrNWJnc1hxZE1yZjJPOHBaV2N1dm1aSTEzQzlJYUJmbk9HZHNYeS1NaFlyR3pkZHpxQnVMWTR2dHJabUJNeFhUTkpSSC10UEJMRlN0U2FUSHI3ajNIWHF2NGdTQ2NyS29ucEI4QjFVQmpjZmlGc0UxMG1BekIyZEJQRWVBN19UMThVZVJyRHFuc01lRDg1MnBzWE43alRPMWdWQTAwWkdhYWRhSGxuT25QOHpoWFdKLUNIbUM5cGgxb1ZZQlE5ZUd5T08zdW1ObmdLU0hBZTBN0gHwAUFVX3lxTFBGRHpvdlotcjRqR0w3Tm9mOU54M3o1Z1E1ZzZMTjRZa2Qzb2ZKY09YbHBIcHRidWVLRHNURl9kdVZoeEJLbjdUZXo4bHpyWnh0TmNBakY1b0dnVHlIVThqNG55d2tOOUhYRmt1d3llU2NFTEUzNkVjTDl4ZWc0Qm5UWVd5T0hRLURRb2J3UjQxbHpkUVQ3SzZDU3dQUXE5RGhGNkNiQWFOZlNwcU1FNzNMOUFNSHZKeXY1MTNTMmE0R3Vzekl5UUJIWnpBSm8xQTNKc0ZRX0wwNUVBZ2xMNkNjOElMVk11dmpRQ3VHRkhZcQ?oc=5",
+              "source": "Simply Wall Street"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "마이크로소프트·엔비디아 AI 노트북 공개, SpaceX는 엔비디아 칩 구매용 대규모 조달 검토",
+          "summary": "마이크로소프트와 엔비디아가 엔비디아 RTX Spark 칩 기반으로 기기 내에서 AI 모델을 구동하는 윈도 노트북을 선보인다. SpaceX는 첨단 GPU 구매 자금으로 400억 달러 조달을 검토 중이라는 보도가 나왔다.",
+          "sources": [
+            {
+              "title": "Microsoft and Nvidia are teaming up on a supercharged AI laptop",
+              "url": "https://www.marketwatch.com/story/microsoft-and-nvidia-are-teaming-up-on-a-supercharged-ai-laptop-f58b28d8?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
             {
               "title": "SpaceX may chase ‘stunning’ AI returns by taking on a lot of debt to buy Nvidia chips",
               "url": "https://www.marketwatch.com/story/spacex-reportedly-is-looking-to-raise-as-much-money-as-the-company-generates-in-revenue-to-buy-nvidia-chips-01ca6d82?mod=mw_rss_topstories",
               "source": "MarketWatch"
-            },
-            {
-              "title": "SpaceX Stock Faces Massive Valuation Divide on AI Revenue Bets - Forbes",
-              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0NVTFo1emlDYVNIV0w0SjNpWHo0b29HUGRBR2g1SWVvWTY0bjZmbFFDYjJmTDF4SmotbFI5cklSSHlyVk9jRE0tR0dpM0lqa3AtVEVuNmZ6NmZGV2JKTTh4YWFXTkIwOFV3YUFNamtXVGlDMkptQ2ZEYXJzVGdHOF9OWFU1MDRrR0NseF9CdVlKZ0VRWVVNLUxFT1Q3R0x4Q1ViWkJ4YlhIUGtUQUo5VjJhSmdhajAxb2hUM2pR?oc=5",
-              "source": "Forbes"
             }
           ],
           "impacts": [
@@ -652,50 +647,52 @@
               "name": "엔비디아",
               "kind": "stock",
               "effect": "good",
-              "reason": "SpaceX가 대규모 자금을 조달해 엔비디아 GPU를 구매할 계획이라는 보도가 나옴"
+              "reason": "신형 AI 노트북 칩 탑재와 SpaceX의 GPU 구매 검토로 수요처가 늘어남"
             }
           ]
         },
         {
-          "title": "마이크로소프트·엔비디아, 온디바이스 AI 노트북 공동 개발",
-          "summary": "마이크로소프트와 엔비디아가 RTX Spark 칩을 탑재한 윈도 노트북을 선보인다. 이 기기는 AI 모델과 작업을 기기에서 직접 실행하도록 설계됐다.",
+          "title": "루시드, 인도량 예상 하회·감산으로 재고 조정",
+          "summary": "루시드가 시장 예상에 못 미치는 인도량을 기록했고, 재고 조정을 위해 생산을 줄이는 방침을 내놨다.",
           "sources": [
             {
-              "title": "Microsoft and Nvidia are teaming up on a supercharged AI laptop",
-              "url": "https://www.marketwatch.com/story/microsoft-and-nvidia-are-teaming-up-on-a-supercharged-ai-laptop-f58b28d8?mod=mw_rss_topstories",
-              "source": "MarketWatch"
+              "title": "Lucid Stock Misses Delivery Estimates As Production Cut Targets Inventory Reset - Simply Wall Street",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcnJGZ1g2TkxXX0hudWVKSmRpeE5NbFdnS2dSUlY0UE5PX3NxOVpHNklRVVFBYndna1ZYN0wwcnZnT0xMMlNzYWRNbGxMT1dQLXpVdHZldVdueU53NDJqT0Z3bkhQY1hvSGh1bWctYzB6OTdQdkNPYTBJZjFJUjBNSkxWeVNfMUp1MlhpN3NsVGxpWUg0dmFRWXIyN2FJZHFYYml1cGMxR1hHUXh3Q1MydGFwdGRrY0pRMHFBbnpFUkdqbEdLNXloRFV0NWtHd9IB0wFBVV95cUxPcWd4am1jUVVqUG9rZDJnTVQ1VGdhT3RkSXJjUFl4SFRnX3pMQTRqd2NWa0hjdEVEMkRPSnktcmIzMXFCV3F1S082M1ZaS3dWbG5YeXY3RG9nb2xiRjU5SWxZUVJES3N0dmM0M0VsZmNmTUtLeWVuS0F1MnI2dzZ5MGZYNzg5MDh2aDBHRm4zMXZ6MEJqd2lTTWE5XzktM1JVT09QU1ZVMV80bG9IdEpJbHZ6d1dLV2Eyb2hWQ3JnX2Y1UUpQeHMxSmRLWEtBQmJON2NV?oc=5",
+              "source": "Simply Wall Street"
             }
           ],
-          "impacts": []
+          "impacts": [
+            {
+              "name": "루시드",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "생산 감축으로 재고를 조정해야 하는 상황이 드러남"
+            }
+          ]
         },
         {
-          "title": "메모리 반도체 주식, 월가는 팔고 업체는 자사주 매입",
-          "summary": "월가가 메모리 반도체 주식을 매도하는 가운데 반도체 업체들은 자사주를 사들이고 있다는 분석이 나왔다. 마이크론은 장중 큰 변동을 보인 종목에 포함됐다.",
+          "title": "일부 종목 개별 이슈: ZIM 실적 전망 상향, TJX 매장 방문 둔화",
+          "summary": "ZIM은 실적 전망을 상향해 투자 스토리에 변화가 생겼다는 평가가 나왔다. TJX는 매장 방문객 감소가 투자 판단에 영향을 주는지 거론됐다.",
           "sources": [
             {
-              "title": "Wall Street Is Selling Memory Stocks – Chipmakers Are Buying Them Back - Stocktwits",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNjNkVkhRUEdHTTRfMnllRVhnRWNoallGWWwtVi1PbEJKTTN4UUt4SGlPbjREU1F2bjZyQzdMOUxEcFFJNnBnTy10bXNWTVhqSWltbXhTWTE2R1d3YlBESkNZOS1Va0NZMnNYeHVLRHlQQmhXSE40SGVvdjZ4UkpzZUtySVVMTFBFblVhOFhNNC1nSVF3SUNqSDlzQ3EwRnNmOHEwc2FvM2RrTkFYMTNBdFZGSnhZVkhWSlh2dmp1R21ZS0hCU1BqSzROQU0?oc=5",
-              "source": "Stocktwits"
+              "title": "How Raised Earnings Outlook At ZIM Integrated Shipping Services Stock Has Changed Its Investment Story - Simply Wall Street",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOHZWOWNxZk1zVWs2QlE5SkJCaXZvR0FmYldMUFVnZ0x3ZkNEM3M2b2pxaXZINzJta3h6bUpOMlc1OWVIQ2QwQVBGdVppRTNHZXBNa1B5X0JCa3o3VWpTSzA0cXEyQTdFTjVfNHA1TXNsX1ktdExhWklhcUN0eG5tdndYeGpWT3ktYjJGZmhKTm0xcGNUa2dvOG5zeXN4c1IyN0xzci1KQWt2ekgtSk5tdHREQlVKZ05IaFZJTUh1MWVvRkppdzhJTURaUktpSlBZb2FKSlpRZ0gwMkJKU2wzSHVZRFlDUjdqQ1HSAe8BQVVfeXFMTjRmTlFTdzNJdjdSRmVHQW1uR0VoZTZwLUgteHJ3T3JHZkszZ25lb3ZhUEhpcm9IYXhlcGI5VlRFaVY0VDlJWUx5b1Jyc3c2TUlDSnY4SC1mWUVKeDRJaG5Fcm9wa25MZUJqRlB1VFRlb3dUbUl4ZElRRzBabmlERWRQWlprOTZmbGk5Z2VObWZtcW9EUGlPWWVEZDNUdGFlNGpSRTVmYnJtR1ZTb2gzNUpMQTAzLUw5TF9KUkt5T0hUdllDOUo5V042MXM2c3g0M29wNUg4VnlyMVlIOEQ2Q3BYQkJJWm1sU2kxV1V6LTA?oc=5",
+              "source": "Simply Wall Street"
             },
             {
-              "title": "Stocks making the biggest moves midday: Goldman Sachs, Webull, Worthington Steel, Micron & more",
-              "url": "https://www.cnbc.com/2026/10/07/stocks-making-the-biggest-moves-midday-gs-bull-ws-mu.html",
-              "source": "CNBC"
+              "title": "Are Softer Store Visits Altering The Investment Case For TJX Stock? - Simply Wall Street",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcFVLSFZYXzFGc1ZBOUozNDcyOHdiQ0ZLdEdQQW5wZ2NZdnRTQ29uZExOcHB0Sk9QcFJhQjNCdEp2TUxCQ0RfVGxhY0RIbDF4QlI2bjl6TWt2dE9ieWR5V2NucGVxMlotalhPOVBJSUdWcTY3YjlHZExNb2huSXBSTUh3clExYWNrSkpOWG5OZ0JBYjVTR2w0MkNreGJ4U1NoU29qdUVyTDdaWWJsMkpwVWpUMkMyVEwxRFJhakg1b29IWkQzM2fSAcsBQVVfeXFMTkFCbTFJZlBvZFJaWmZQR0JaeDF4V0F5UkhLYjNWWE9UNjJkRmduODdZXzZNQi1YeHBPc2g2QV93ZWRILW9Fd2hRdjFCcUNhWFBZSUR0czVoYVVRTl8zbWwzWnFoZVp6RF90dW4xYW9DUmpibmplc0EwMFo0dnlLSld6ZU9jODJicGI1OENRZVpoLTh0WXNoZkQ5VjR2Si1jMUE1S0ZUcWdhdVR3Zi1YM0E4bVBQWkFnZ3B1TDB4VnpCRldBYTI5bDltcWs?oc=5",
+              "source": "Simply Wall Street"
             }
           ],
-          "impacts": []
-        },
-        {
-          "title": "ICE, 24시간 토큰화 주식 거래 SEC 승인 신청",
-          "summary": "인터컨티넨탈익스체인지(ICE)가 24시간 7일 토큰화 주식 거래를 위해 SEC 승인을 요청했다.",
-          "sources": [
+          "impacts": [
             {
-              "title": "Intercontinental Exchange (ICE) Seeks SEC Approval For 24 7 Tokenized Stock Trading - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaVBCWmtyTlJ5dld0QU43dWFpbUtJTjNIdk5CZnRkSEVUblpQT29FcFlxRGFJT3dtc0FDWkNCcUdRZEZQZzl5Sm5wRGowNU4wZzZMd1hJc0tkbVFGVC1fTC1iRXRkajdvSmRUeEU4b3Vjd1NhOUxqd0RjWXF3eDZ1aEZzdHB6YzdkZE9rVGFIOFFKa0RDSWpyaFUtdm9lUjRzLXBSYjhuZw?oc=5",
-              "source": "Yahoo Finance"
+              "name": "ZIM",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "실적 전망을 상향해 향후 이익 기대가 커짐"
             }
-          ],
-          "impacts": []
+          ]
         }
       ]
     }
