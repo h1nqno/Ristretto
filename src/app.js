@@ -60,7 +60,7 @@ const PANEL = '<div class="chip-panel" aria-hidden="true"><div class="chip-panel
 
 function deskHTML(d) {
   const failed = d.failedFeeds?.length ? `<p class="desk-foot">이번 호에 못 가져온 출처: ${esc(d.failedFeeds.join(', '))}</p>` : '';
-  const head = `<header class="desk-head"><h2>${esc(d.name)}</h2>${d.error ? '' : `<p class="desk-meta">수집한 ${d.itemCount}건에서 ${d.stories.length}건을 골랐습니다</p>`}</header>`;
+  const head = `<header class="desk-head"><h2><span class="head-cup" data-cup="${d.id}">${CUP}</span>${esc(d.name)}</h2>${d.error ? '' : `<p class="desk-meta">수집한 ${d.itemCount}건에서 ${d.stories.length}건을 골랐습니다</p>`}</header>`;
   if (d.error) {
     return `<section class="desk" data-desk="${d.id}" style="${deskStyle(d.id)}">${head}<p class="notice">${esc(d.error)}</p>${failed}</section>`;
   }
@@ -142,7 +142,7 @@ function marketsHTML(markets) {
 function homeHTML() {
   const briefs = issue.desks.map((d) => `
     <article class="brief" style="${deskStyle(d.id)}">
-      <header class="brief-head"><h3>${esc(d.name)}</h3><span class="brief-unread" data-unread="${d.id}"></span></header>
+      <header class="brief-head"><h3><span class="head-cup" data-cup="${d.id}">${CUP}</span>${esc(d.name)}</h3><span class="brief-unread" data-unread="${d.id}"></span></header>
       ${d.error ? `<p class="notice">${esc(d.error)}</p>` : `
         <p class="brief-overview">${esc(d.overview)}</p>
         <ul class="brief-top">${d.stories.slice(0, 3).map((s, i) => `
@@ -253,6 +253,7 @@ function updateProgress() {
       const cup = $('.cup', b);
       if (cup) setCup(cup, total ? (total - read) / total : 0);
     });
+    $$(`[data-cup="${d.id}"] .cup`).forEach((cup) => setCup(cup, total ? (total - read) / total : 0));
   }
 }
 
