@@ -1,6 +1,6 @@
 {
   "date": "2026-10-08",
-  "generatedAt": "2026-10-08T07:47:43.569Z",
+  "generatedAt": "2026-10-08T08:35:22.176Z",
   "markets": [
     {
       "id": "kospi",
@@ -40,42 +40,42 @@
       "price": 51179.87,
       "change": -341.41,
       "changePct": -0.66,
-      "time": "2026-10-07T20:00:00.000Z"
+      "time": "2026-10-07T20:55:25.000Z"
     }
   ],
   "desks": [
     {
       "id": "ai",
       "name": "AI",
-      "itemCount": 69,
+      "itemCount": 68,
       "failedFeeds": [],
-      "overview": "OpenAI가 수백 건의 수학 미해결 문제 관련 성과를 공개하며 이를 둘러싼 학계의 논쟁이 이어졌고, Anthropic·OpenAI·Microsoft 등은 새 모델과 제품을 잇달아 내놓았다. 에이전트 도구와 엣지용 소형 모델, 월드 모델 등 실용·경량화 흐름도 두드러진다.",
+      "overview": "OpenAI의 수학 난제 대량 성과 공개와 이를 둘러싼 학계 논쟁, Anthropic의 Claude Haiku 5.5 출시가 오늘 AI 분야의 중심이다. 한편 Microsoft의 PC 로컬 AI 코딩, 에이전트 도구 확산 등 AI를 기기와 업무 현장으로 가져오려는 움직임도 이어졌다.",
       "keywords": [
         {
+          "term": "에이전트(AI Agent)",
+          "desc": "사람이 일일이 지시하지 않아도 도구와 앱을 직접 써서 여러 단계의 일을 알아서 처리하는 AI입니다. Grok Bot, Docker Agent, Lemma 같은 도구가 이런 방식으로 업무 자동화를 내세웁니다."
+        },
+        {
+          "term": "로컬 AI",
+          "desc": "클라우드 서버가 아니라 내 PC나 기기 안에서 AI 모델을 직접 돌리는 방식입니다. Microsoft의 PC용 코딩 모델 발표처럼 기기 단에서 AI를 쓰려는 흐름이 보입니다."
+        },
+        {
           "term": "월드 모델(World Model)",
-          "desc": "이미지나 글에서 가상 세계의 장면을 만들어 내고, 카메라를 움직여도 앞서 본 공간을 기억해 일관되게 이어 가는 AI 모델이다. WorldCrafter가 한 예다."
+          "desc": "주변 세계가 어떻게 생겼고 움직이는지를 AI가 내부적으로 이해하고 만들어 내는 모델입니다. WorldCrafter는 이미지 한 장에서 시작해 카메라를 움직이며 탐색할 수 있는 장면을 생성합니다."
         },
         {
-          "term": "AI 에이전트 팀",
-          "desc": "여러 AI가 각자 역할을 맡아 작업을 나눠 처리하는 방식이다. Docker Agent, Lemma, Grok Bot 같은 도구가 이를 지원한다."
+          "term": "모델 가중치와 라이선스",
+          "desc": "모델 가중치는 학습이 끝난 AI가 지식을 담고 있는 숫자 값의 묶음입니다. 가중치가 공개되어도 라이선스에 따라 그것으로 무엇을 만들 수 있는지가 달라집니다."
         },
         {
-          "term": "엣지 모델",
-          "desc": "클라우드가 아니라 PC나 기기 안에서 직접 돌아가도록 작게 만든 AI 모델이다. 0.6B 규모의 임베딩 모델 등이 해당한다."
-        },
-        {
-          "term": "선택형 결정 모델",
-          "desc": "문장을 통째로 생성하지 않고 정해진 선택지 중 하나를 고르는 방식으로 동작하는 모델이다. Jev 같은 모델이 SQL 조건 판단 등에 쓰인다."
-        },
-        {
-          "term": "모델 가중치 라이선스",
-          "desc": "AI 모델의 학습된 값(가중치)을 공개하더라도 붙은 라이선스에 따라 상업적 사용 등 허용 범위가 달라진다는 개념이다."
+          "term": "선택형 의사결정 모델",
+          "desc": "문장을 통째로 생성하지 않고 주어진 선택지 중 하나를 고르는 방식으로 동작하는 모델입니다. Jev 같은 모델이 SQL 안에서 행을 판단하는 데 쓰이는 사례가 나왔습니다."
         }
       ],
       "stories": [
         {
-          "title": "OpenAI, 수학 미해결 문제 수백 건 관련 AI 성과 공개… 테런스 타오 등 이해·후속 연구 문제 제기",
-          "summary": "OpenAI가 수백 건의 수학 연구 문제에서 진전을 이뤘다며 AI가 생성한 논문 722편을 공개했다. 보도마다 문제 수 표기는 300여 건, 372건 등으로 차이가 있다. 테런스 타오는 답만 대량 확보하는 방식이 증명의 이해와 연구 공동체 성장으로 이어지지 못한다며 '수학 2.0'은 진전을 더 총체적으로 평가해야 한다고 응답했고, 스콧 애런슨도 관련 글을 냈다.",
+          "title": "OpenAI, 수학 연구 문제 풀이 성과 대량 공개",
+          "summary": "OpenAI가 AI가 생성한 722편의 수학 풀이 논문을 공개했고, 언론들은 수백 개 미해결 수학 문제에서 진전이 있었다고 보도했다. 보도마다 문제 수 표기(300여 개, 372개)에는 차이가 있다.",
           "sources": [
             {
               "title": "OpenAI Unveils 722 AI Math Solutions as Community Questions Human Understanding - 조선일보",
@@ -96,7 +96,13 @@
               "title": "OpenAI Says Its AI Made Progress on 372 Unsolved Math Problems - The SOFX Report",
               "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaGtKdGlnSWRjNFRIY2tRQ1FCWlAyR1VYeHE5d2hyamI1RXpFR0ZIZ2N1bVJRNGFmWW1OVVE1SUVXb2hyajN2dzVYNkZubDhqV0poeEh4N0tCS2ZhdVFOQlZpR2xhajhvMldjQ2lwaUsyY21BSHp1bU1HUXBtS3ZqSVVZa1EzSnpZNE1vcg?oc=5",
               "source": "The SOFX Report"
-            },
+            }
+          ]
+        },
+        {
+          "title": "Terence Tao 등 학계, OpenAI 수학 성과에 이해와 공동체 성장 문제 제기",
+          "summary": "Terence Tao는 답만 대량으로 얻는 방식이 증명의 이해와 후속 연구, 연구 공동체 성장으로 이어지지 못한다고 지적하며 'Math 2.0'에서는 수학적 진전을 더 포괄적으로 평가해야 한다고 했다. Scott Aaronson의 글 'The Mathocalypse'도 Hacker News에서 화제가 됐다.",
+          "sources": [
             {
               "title": "Terence Tao, OpenAI의 수학 성과 공개에 응답하다",
               "url": "https://news.hada.io/topic?id=34999",
@@ -116,8 +122,13 @@
         },
         {
           "title": "Anthropic, 가장 빠르고 저렴한 Claude Haiku 5.5 출시",
-          "summary": "Anthropic이 Claude Haiku 5.5를 내놓았다. 지금까지 가장 빠르고 저렴한 모델로, 코딩과 컴퓨터 사용 기능이 강화됐다고 보도됐다. Hacker News에서도 큰 관심을 끌었다.",
+          "summary": "Anthropic이 Claude 5.5 계열의 세 번째 모델 Haiku 5.5를 내놓았다. 가장 빠르고 저렴한 모델이며 코딩과 컴퓨터 사용 기능이 강화됐다고 소개됐고, 보도는 IPO 계획 전 라인업 확대로 해석했다.",
           "sources": [
+            {
+              "title": "Anthropic Launches Third Claude 5.5 Model, Expanding AI Lineup Before Planned IPO - NDTV",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnBRYTlpdks3Tl9tV1dzZUNJNUI4QmZ0cXNrSHQ4Qy1fXzhnNzBQZl9tNzgzaVBzdnRxa2hwMXB5OFpJV3dOTXhuUGsxSUxpZTdEWXJIbEVKbDhRQmlyT0E0ZWxrOTdwcHJlYWZObXlDRnZmbXFnbmNZdmtzNDhwVkV5OTM0SDY0RWsxR2hNZl9HUC16dG94QXgyQmdwdDJNY0hZcmhtQllIMnVvY05DblNIMThfZHhCVEZIRWVZd3VyX3F6Vi1sNGRYd2RMOXZWME00dU9TY9IB1wFBVV95cUxPMnBRYTlpdks3Tl9tV1dzZUNJNUI4QmZ0cXNrSHQ4Qy1fXzhnNzBQZl9tNzgzaVBzdnRxa2hwMXB5OFpJV3dOTXhuUGsxSUxpZTdEWXJIbEVKbDhRQmlyT0E0ZWxrOTdwcHJlYWZObXlDRnZmbXFnbmNZdmtzNDhwVkV5OTM0SDY0RWsxR2hNZl9HUC16dG94QXgyQmdwdDJNY0hZcmhtQllIMnVvY05DblNIMThfZHhCVEZIRWVZd3VyX3F6Vi1sNGRYd2RMOXZWME00dU9TYw?oc=5",
+              "source": "NDTV"
+            },
             {
               "title": "Anthropic launches Claude Haiku 5.5, its fastest and cheapest AI model yet - The Times of India",
               "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSk84ZWpzbVB1OTlHZzdYRkF6MEZlMFRNVUdpNndTUkU5TDljNlpFT25lZUZMaTh1SV8yZ3FLQ202elZJQVdoeWFQelJGT1pPeXNZUG9iOWJBSEEzcGc3OUowVDVuQzdiTlZKUEpQOGRnQlFoU19paXFEZUMtYl9GM2phV3Qtay04SEpiYk42Y1pyd0psa0RSMkp5eTNzX2VpYW5zdWlRZF9CcERHZ1lnRF9VcFJLVXNLWlZwaUJaRW5mSTh1SXZWaDU0ZFFzWkFpT25yN2psQmNhQVdMdERhY2h1R3I0c2lLRVU3SNIB8gFBVV95cUxOZWFfVWQtY3BGVmlDektjVkVvVGZNUXo0Y2FtMGFlckdVWk8xbkduaEpCWDVSRW1mY3lnS0FmMFRTZ3U0Mm5PQVEzT1BDM1VWbHM2VW9jbDdJNUs3dE5iU1ZIYVp6TGxuSWlVSkFMOTN0WlA0N1lUNVZSMUlCY1l2MmtEdnVhMnRYTFNaRmVFSHd3U19kZkg0aFVFU3lPQjJ0Nk5DUk9MWGJzZkxYTjZRamRYZU1PMldMbGJGeVh0a2JQZE9UMV9XRkVWYzFVVGdNRGgtMFlCZFdfQUh5S2Z3V0pVWXc5VE1VRFhnamU1MlVnQQ?oc=5",
@@ -125,7 +136,7 @@
             },
             {
               "title": "Claude Haiku 5.5 - Cheapest Model with Enhanced Coding and Computer Use. - CyberSecurityNews",
-              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DOURKdHB5X09qaXZyZTVmdDdlQ1N3cER1enh2cXVHQXBKQkZURFlPWTRpRDJ6NU40YmphV0JVRUNWVG9sZzhOZDU2N1hWVi1td1ZhbndGa19HUnFvNzlILdIBYEFVX3lxTE1DOURKdHB5X09qaXZyZTVmdDdlQ1N3cER1enh2cXVHQXBKQkZURFlPWTRpRDJ6NU40YmphV0JVRUNWVG9sZzhOZDU2N1hWVi1td1ZhbndGa19HUnFvNzlILQ?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80NHd1YlltTGhNaGZjeExiUDRJeFVZN0FCMU5OX1dxTk5ibnVyYkZScHBFem5kdmFXdE50ckoyQmgzVnlaM095TnR5dXJycnota1BEMkk5VHdmUnfSAWBBVV95cUxNQzlESnRweV9Paml2cmU1ZnQ3ZUNTd3BEdXp4dnF1R0FwSkJGVERZT1k0aUQyejVONGJqYVdCVUVDVlRvbGc4TmQ1NjdYVlYtbXdWYW53RmtfR1Jxbzc5SC0?oc=5",
               "source": "CyberSecurityNews"
             },
             {
@@ -136,18 +147,13 @@
           ]
         },
         {
-          "title": "OpenAI, 'GPT-6와 모두를 위한 지능형 UI' 공개… 차기 모델 소문도",
-          "summary": "OpenAI가 GPT-6와 지능형 UI를 소개하는 글을 게시했다. 별도로 ChatGPT 차기 모델이 생성 속도에서 GPT-6.1 Sol을 앞설 수 있다는 소문이 보도됐다. 또 ChatGPT for Teens에 대학 지원 관리용 College Planner가 추가된다.",
+          "title": "OpenAI, 'GPT-6 and Intelligent UI for everyone' 공개",
+          "summary": "OpenAI가 GPT-6와 인텔리전트 UI를 모든 사용자에게 제공한다는 글을 게시했고 Hacker News에서 관심을 모았다. 별도로 ChatGPT for Teens에 대학 입시 플래너, 플래시카드, 퀴즈 기능이 추가된다고 밝혔다.",
           "sources": [
             {
               "title": "GPT‑6 and Intelligent UI for everyone",
               "url": "https://openai.com/index/gpt-6-for-everyone/",
               "source": "Hacker News"
-            },
-            {
-              "title": "Rumored ChatGPT Next AI Model Could Beat GPT-6.1 Sol on Generation Times - Geeky Gadgets",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNjlLOEhXN2txYW9laVFVSEhldE1lSHNkZldIVFREMWtDN19sV1N3QU41WTkzaENXcnZGZFFMU2xPWHQzNXZsZElRU2syOW1rTER0YlZtNWkzZ256Q1JKcEN4Sk1PZXc?oc=5",
-              "source": "Geeky Gadgets"
             },
             {
               "title": "Helping teens learn, plan, and shape the future of AI",
@@ -157,8 +163,8 @@
           ]
         },
         {
-          "title": "Microsoft, PC에서 직접 실행하는 로컬 AI 코딩 모델과 보안 도구 발표",
-          "summary": "Microsoft가 새 코딩 모델과 보안 도구를 통해 AI를 PC에서 직접 구동하는 방향을 강화했다. Surface Ultra에서 로컬 AI 코딩을 지원하며 Apple에 맞서려는 움직임으로 보도됐다.",
+          "title": "Microsoft, PC에서 돌리는 로컬 AI 코딩 모델과 보안 도구 발표",
+          "summary": "Microsoft가 Surface Ultra 등 PC에서 로컬로 AI 코딩을 지원하는 새 코딩 모델과 보안 도구를 선보였다. Apple에 맞서 PC의 AI 기능을 넓히려는 행보로 보도됐다.",
           "sources": [
             {
               "title": "Microsoft Brings Local AI Coding to Surface Ultra - Technology Org",
@@ -179,7 +185,7 @@
         },
         {
           "title": "Perplexity, 임베딩 모델 pplx-embed-v2-late 공개",
-          "summary": "Perplexity가 0.6B 엣지용 모델과 9B 모델로 구성된 pplx-embed-v2-late를 공개했다. 9B 모델은 MADQA에서 92.4%를 기록했다고 한다.",
+          "summary": "Perplexity AI가 0.6B 규모의 엣지용 모델과 9B 모델로 구성된 pplx-embed-v2-late를 공개했다. 9B 모델은 MADQA에서 92.4%를 기록했다고 전해졌다.",
           "sources": [
             {
               "title": "Perplexity AI Releases pplx-embed-v2-late: A 0.6B Edge Model and a 9B Model Scoring 92.4% on MADQA - MarkTechPost",
@@ -189,25 +195,25 @@
           ]
         },
         {
-          "title": "Google, 프롬프트로 게임을 만드는 Playground 출시… Tencent는 월드 모델 WorldCrafter 공개",
-          "summary": "Google이 코딩 없이 텍스트 프롬프트로 게임을 만들고 공유하는 실험적 플랫폼 Playground를 출시했다. Tencent ARC Lab과 베이징대는 이미지 한 장에서 탐색 가능한 장면을 만들고 시선을 돌려도 일관성을 유지하는 영상 월드 모델 WorldCrafter를 선보였다.",
+          "title": "Google Playground, 프롬프트로 게임 만드는 실험 플랫폼 출시",
+          "summary": "Google이 코딩 경험 없이 텍스트 프롬프트로 게임을 만들고 플레이·공유할 수 있는 실험적 플랫폼 Playground를 내놓았다. 대화형 인터페이스로 물리 동작, 규칙, 캐릭터, 환경도 수정할 수 있다.",
           "sources": [
             {
               "title": "Google Playground - 나만의 게임을 만들고 플레이하는 플랫폼",
               "url": "https://news.hada.io/topic?id=35000",
               "source": "GeekNews"
-            },
-            {
-              "title": "WorldCrafter - 이미지 한 장으로 탐색하고 돌아올 수 있는 AI 세계 만들기",
-              "url": "https://news.hada.io/topic?id=34977",
-              "source": "GeekNews"
             }
           ]
         },
         {
-          "title": "AI 에이전트 작업 도구 잇따라 등장: Docker Agent, Lemma, Grok Bot 가이드",
-          "summary": "Docker는 YAML로 에이전트 팀을 정의·실행하는 오픈소스 Docker Agent를 내놓았다. 사람과 AI 에이전트가 함께 일하는 오픈소스 작업 공간 Lemma가 공개됐고, xAI는 직무별 Grok Bot 활용 가이드를 발표했다.",
+          "title": "에이전트 도구 확산: Grok Bot 가이드, Docker Agent, Lemma 공개",
+          "summary": "xAI는 직무별 Grok Bot 활용 가이드를 공개했고, Docker는 YAML로 멀티 에이전트 팀을 구성하는 오픈소스 Docker Agent를 선보였다. 사람과 AI 에이전트가 함께 일하는 오픈소스 작업 공간 Lemma도 나왔다.",
           "sources": [
+            {
+              "title": "xAI, Grok Bot 직무별 활용 가이드 공개 - 전문 Bot으로 나만의 AI 팀 구성하기",
+              "url": "https://news.hada.io/topic?id=34986",
+              "source": "GeekNews"
+            },
             {
               "title": "Docker Agent - YAML로 AI 에이전트 팀을 만들고 실행하는 오픈소스 도구",
               "url": "https://news.hada.io/topic?id=34968",
@@ -217,22 +223,6 @@
               "title": "Lemma - 사람과 AI 에이전트가 한 팀으로 일하는 오픈소스 작업 공간",
               "url": "https://news.hada.io/topic?id=34976",
               "source": "GeekNews"
-            },
-            {
-              "title": "xAI, Grok Bot 직무별 활용 가이드 공개 - 전문 Bot으로 나만의 AI 팀 구성하기",
-              "url": "https://news.hada.io/topic?id=34986",
-              "source": "GeekNews"
-            }
-          ]
-        },
-        {
-          "title": "a16z 소비자 AI 앱 Top 100: ChatGPT 선두, Claude 웹 3위",
-          "summary": "a16z의 2026년 소비자 AI 앱 순위에서 ChatGPT가 웹·모바일 이용량과 미국 소비자 지출 1위를 유지했다. Claude는 웹 3위로 DeepSeek와 Perplexity를 앞섰다. 상위 1% 이용자의 월평균 AI 지출은 903달러로 유료 이용자 중앙값 25달러와 큰 차이를 보였다.",
-          "sources": [
-            {
-              "title": "a16z의 2026년 소비자 AI 앱 Top 100",
-              "url": "https://news.hada.io/topic?id=34980",
-              "source": "GeekNews"
             }
           ]
         }
@@ -241,36 +231,71 @@
     {
       "id": "kr",
       "name": "한국 증시",
-      "itemCount": 80,
+      "itemCount": 78,
       "failedFeeds": [],
-      "overview": "8일 코스피는 삼성전자가 사상 최초로 분기 영업이익 100조원을 넘겼는데도 외국인·기관 매도에 2.62% 급락한 6,625.93에 마감했다. 미국 금리 급등과 유가, 연휴를 앞둔 경계심리가 부담으로 거론됐고, LG전자 실적 부진과 알테오젠 약세 등 종목별 이슈도 이어졌다.",
+      "overview": "코스피는 8일 삼성전자가 분기 영업이익 107조원으로 사상 최대 실적을 냈음에도 외국인·기관 순매도에 2.62% 급락해 6,625.93에 마감했다. 연휴를 앞둔 경계심리와 차익실현 성격의 매도가 겹친 가운데, LG전자 실적 부진과 알테오젠·펩트론 등 바이오 약세, LG에너지솔루션 강세가 엇갈렸다.",
       "keywords": [
         {
           "term": "삼성전자 실적",
-          "desc": "국내 기업 최초로 분기 영업이익 100조원을 넘겼지만 주가는 오히려 하락해 시장의 관심이 쏠렸다."
+          "desc": "국내 기업 최초로 분기 영업이익 100조원을 넘었지만 시장은 셀온·리밸런싱 해석 속에 하락했다."
         },
         {
           "term": "외국인·기관 매도",
-          "desc": "외국인과 기관이 3.6조원가량을 순매도하며 지수 급락을 이끌었다."
+          "desc": "외국인과 기관이 대규모 순매도에 나서며 지수 낙폭을 키웠고, 개인은 반도체주를 중심으로 매수에 나섰다."
         },
         {
-          "term": "미국 금리·유가",
-          "desc": "미국 금리 급등과 유가가 하락 요인으로 지목됐다."
+          "term": "AI 데이터센터 냉각",
+          "desc": "LG전자는 3분기 실적이 기대에 못 미쳤지만 증권가는 AI 냉각사업을 새 성장동력으로 보고 목표가를 올렸다."
         },
         {
-          "term": "LG전자 어닝쇼크",
-          "desc": "3분기 영업이익이 기대에 못 미쳐 급락했으나 증권가는 AI 냉각사업을 근거로 목표가를 올렸다."
+          "term": "바이오 약세",
+          "desc": "알테오젠의 유럽 판매 제동, 펩트론 하한가 등 바이오 종목에서 악재가 이어졌다."
         },
         {
-          "term": "레버리지 ETF·개인 수급",
-          "desc": "삼전닉스 레버리지 ETF의 개인 손실이 부각된 가운데 개인은 이달 들어 반도체주 순매수로 돌아섰다."
+          "term": "ETF·레버리지 리스크",
+          "desc": "ETF 괴리율 초과와 삼전닉스 레버리지 ETF의 개인 손실 등 상품 리스크가 부각됐다."
         }
       ],
       "stories": [
         {
-          "title": "삼성전자 분기 영업익 107조에도 코스피 2.62% 급락한 6,625.93 마감",
-          "summary": "삼성전자가 국내 기업 최초로 분기 영업이익 100조원을 넘겼지만 코스피는 장중 낙폭을 키워 2.62% 내린 6,625.93에 마감했고 코스닥도 0.69% 하락한 892.27을 기록했다. 외국인과 기관이 순매도에 나섰고 삼성전자와 SK하이닉스도 2%대 내렸다. 미국 금리 급등, 유가, 연휴를 앞둔 경계심리가 하락 배경으로 거론됐다.",
+          "title": "코스피, 삼성전자 사상 최대 실적에도 2.62% 급락해 6,625.93 마감",
+          "summary": "삼성전자가 분기 영업이익 107조원으로 국내 기업 최초로 100조원 선을 넘었지만 코스피는 외국인·기관 매도에 6600선으로 밀렸다. 외국인은 약 2조원 순매도했고 외국인·기관 합산 매도는 3.6조~4.5조원으로 집계됐다. 연휴를 앞둔 경계심리와 셀온·리밸런싱 해석이 거론됐고 코스닥도 0.69% 하락했다.",
           "sources": [
+            {
+              "title": "코스피, 삼성전자 호실적에도 외국인·기관 줄매도에 6620선 후퇴 - 더나은미래",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rNUJFSE9UN2xIeTNtR3JZUDJEOFlmbDl4RGlfUUVIQS10LVF6NEg0Ui0xM085bWdzQS0xN2hrQnRzeXRGNTZWRWM1LTRQVl9KNXc?oc=5",
+              "source": "더나은미래"
+            },
+            {
+              "title": "[1008마감체크] 코스피, 삼성전자 최대 실적에도 외인·기관 팔자에 6620선 마감 - 인포스탁데일리",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sSnJfaVpEdmFhdEgzd0VtU05jLVBhZ3FXRXZ4OG10QnRsSkFUY3VmX2N0Zi14bXRQLUFBNEtSYWFwUTJOSHlIX0hLOHhFQlBDRWc4VGw0cUhmbjd5dkRJZU1fVmtkLXpUOHlNZGRTa1lrQ3d1d0E?oc=5",
+              "source": "인포스탁데일리"
+            },
+            {
+              "title": "107조 실적도 지탱 못한 코스피…6600선으로 밀려나 [마감시황] - 에너지경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSUwtMkMwQkNtME8xbFdDamRrSXdWOFBKLS1DajhqcnJNVHNOeFNzSTdwVkE3NnRxOE1VNmw4SEZxazFZY1lzOEFBVGN6bVZaeVJvVW5oekd0WlpseVc2TWVGbw?oc=5",
+              "source": "에너지경제신문"
+            },
+            {
+              "title": "코스피, 삼전 최대 실적에도 2.6% 급락해 6600대로 - 국제신문",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVJMUFM2Q05TZ2dab2gwSkNVY1lLZDBhdkhuMmtEVXBGUHk2ekQwejRVUVp3dURSQ3NhMjNqNDlucGtLdEYySk1jYzVjUWJhRFBuN2dKYnh2Mm4xX051QUFlaEY3Y3F4TnRMQ1kwVWpydEJneEJTSVhYblBLMlVYYmhRYmxBd0FHcGowSnVR?oc=5",
+              "source": "국제신문"
+            },
+            {
+              "title": "[마감시황] 코스피, 외인·기관 매도에 6700선 아래로 - 브릿지경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SVF9taGd5Yy1LT2ZVeE5lZzhFOS1iTE9Vb21sbHBqMVFZMDRsWHl4ay1DdmxMUnN0ZDV6UkFUY3FlRXBfQVZrbmNCczBzQVJWakZzRC01S1pWUQ?oc=5",
+              "source": "브릿지경제"
+            },
+            {
+              "title": "삼성전자 역대급 실적에도 코스피 6600선 후퇴…외국인 2조원 순매도 - 중앙일보",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NckpweXh0T0tXM0NjSXR1c3JabWdUOHNRZkc0QXFlTEFLNEdWODNuNDBDekJhWmpSZmN3MV9RaFE1eXBfVXhSWElFd3ppeERlWWdLSUpR?oc=5",
+              "source": "중앙일보"
+            },
+            {
+              "title": "코스피, 외국인·기관 매도 폭탄에 2.62% 폭락…6600선 턱걸이 - M이코노미뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1YUxZWndOQ09KeDZIeWxzaWtQVUdyalJKbUNrZFJTd1RhVDhLd05QVUtrQ3V4QVJHVjhXSTFtY2QzM1JZZ2RQcHY3WWt3WGFpT2Q1eUVkZjRXdUVNcWZMV09DVVRNdm8?oc=5",
+              "source": "M이코노미뉴스"
+            },
             {
               "title": "삼성전자 ‘영업익 107조’에도 코스피 2.62% 급락…6600대로 밀려 - 경북매일",
               "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fM3pja1o3Nk5JOVExV2NKU0FjNDhYeDBNSUxKbGtQWkVnTFlXVUtxbHdvazdOTU1zSjFsSDR6dlg1MUZvNmhGSGNCNlZqOFFsUGEwZzlzdkVjdw?oc=5",
@@ -312,9 +337,9 @@
               "source": "매일일보"
             },
             {
-              "title": "코스피, 2.62% 급락하며 6600선 후퇴 - 이뉴스투데이",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50c0RhaWEtMFVDeUFsMGxTSGVTd0x2T2xLMXZzb3dCZWxOUk83bnVxWFl5TXBKU3owUTdrZE9TdEpyZFdVSFB2bTNoMnlnUVBEN1pwYWJYRlRrSl90aUNyOEEzNDlmTEVYVzBBMHhVSGvSAXRBVV95cUxOMWZQOUV6UWdsVU1nZGIyVmk3NDdBVC1UenhsSFloQnRQNV9mUlJmRHBGZ0pQQjI2OGE1NzhnbXg0OUw5ODRmaURhTDdhQ0J0ZlhwbjJVcTZfcUh4S2RYM0g2VTkyOVNxZXcwMGdUa3FDNTRIcQ?oc=5",
-              "source": "이뉴스투데이"
+              "title": "코스피, 연휴 앞두고 주중 최저 '6625' 마감…외인·기관 4.5조 매도 - 이투데이",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmX0ZNNmFIYnlzbTNQeU03TWxCRU1KVjNET2dVR2V1dm1tTDg0YXFaYUJ5bW9zcmhabkhtVkd5U1VkYnVMX2NEcElMb2lKQngtQlkzbg?oc=5",
+              "source": "이투데이"
             },
             {
               "title": "코스피 2%대 급락…삼전도 막지 못한 외국인 탈출 By EBN - Investing.com 한국어",
@@ -322,39 +347,9 @@
               "source": "Investing.com 한국어"
             },
             {
-              "title": "코스피, 삼성전자 호실적에도 6600선 '뚝'…삼전·닉스 2%대↓ - 글로벌이코노믹",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX2h6dkVpRl9TUWZINkExRVBDNExEMVV2MWlfejlvcDNBck9VeVpFMmpZbW8yNDJ0VFpFaFNEc3BlRDh1YWlScW5maEprWFZRR1RzZ2thYlpGX1JOWDZDb2p4S3FURWVSNUd0UEpVd3ozcTBIb2Z2MVBWUGVtaHNOTGxlMTlXeXU1?oc=5",
-              "source": "글로벌이코노믹"
-            },
-            {
               "title": "코스피, 삼전 영업익 107조에도 2.6% 급락해 6,600대로 털썩(종합)",
               "url": "https://www.yna.co.kr/view/AKR20261008143151008",
               "source": "연합뉴스"
-            },
-            {
-              "title": "삼성전자 100조 실적에도…코스피 2% 넘게 하락 - 연합뉴스TV",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WYkcyUUhMTENZV3c2MFlHQjZuU3FpZHZmeTUyRGZacU1Yc19MeUpwSHZzbVlWNWh1NUZWLXR1N3N6MXFIY0pYY0JPVnpiNVhVVGlUMHZDdG5PUU9ZcWZnaTY0QUplVms?oc=5",
-              "source": "연합뉴스TV"
-            },
-            {
-              "title": "삼전 ‘분기익 100조’ 돌파에도… 코스피, 美금리 급등에 2%대 하락 6625.93 마감 - 강원도민일보",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3OHEyaTBPQlBaSjA0ZnNwcDBUOEdIdkJLSHJQOFdqNkROSjh5c0wtdG5oNXQtYVUycEJkMV9zTnJmU29reVRmQmFJWFFsWTM4TlhZNEp4QldjUml4UnZsWXV0SURjdkE?oc=5",
-              "source": "강원도민일보"
-            },
-            {
-              "title": "[마감] 외국인 ‘팔자’에 코스피 2.6% 급락… 6700선 붕괴 - IT조선",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZVDRXeHY1cmQ2STZvTmtPc1lvdVRUVG9URUJGSVJWWjY1UkpwOU5fMC1GRml5V0RxUlhpV19fUk5FOWpaTG43VEEwUElwTlcyaTJwM2M3R2hsdkRDRzVDajNTVUVVaFowNmVNa2MtX3PSAXRBVV95cUxQZTRaTnNyZnpaN05OM0x0bnl6RjFsR01aRlA1dHcweUdHMXVCdktIVjgtVkY2c0dPYkI1bFJ0bmpxMEk0VG40MzJPQzlDZDJCMjc4aERPMUE1SmNhei1saEtER1NsSE4wWThsZTVvczdCTDdzRQ?oc=5",
-              "source": "IT조선"
-            },
-            {
-              "title": "삼성전자 역대 최대 실적에도 코스피 2%대 하락 마감‥금리·유가 영향 - MBC 뉴스",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RbGRUWlNUejZLb29Xd2NPamlTNjNuZC1vNkJfOUI4Yzl5a1ZCMmEzSGFyWFlaRHd3YlN1eF80Z2xUd3B4ZTQ2cDdqckhzRGZVMHItRGJtblZjM1Zpb216NzlydTJ0VXItT1lyRTVrdUduelA50gF0QVVfeXFMTXlTaF9BdWV3ZTg0OWpVSUtQT0FaTm15aU1xc1JOcWNabjc0WGd0ZGMzdTRLSmI5ZktoTDdJV2RPNVBDclUzUTRYM00zRzlMb2ZMRnQyZUZWOFA0cEMzT0VTcWxhMDByQkhKWFRINzZMb2x6bjU?oc=5",
-              "source": "MBC 뉴스"
-            },
-            {
-              "title": "삼전 '107조 실적' 역부족…코스피 2.6% 급락 6620선 마감[시황종합] - 뉴스1",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Vc1RLVlBhUGZIUjR2UGVRcGJJeEVSNXhLNGk2aTA5TWY5SVQ4TEl5SUNXS0FGY2xzMGpzYTUxa3h0dW5qMzc4SkdRcTJVWmQ0alZENjFDMzVKQzNfbEpz?oc=5",
-              "source": "뉴스1"
             },
             {
               "title": "삼성전자, 역대 최대 실적에도 2%대 급락…SK하이닉스도 내려(종합)",
@@ -375,28 +370,47 @@
               "title": "코스피, 2.6% 급락해 6,600대로 털썩…코스닥은 0.7% 하락",
               "url": "https://www.yna.co.kr/view/AKR20261008143100008",
               "source": "연합뉴스"
-            },
-            {
-              "title": "[코스닥] 6.16p(0.69%) 내린 892.27(장종료)",
-              "url": "https://www.yna.co.kr/view/AKR20261008142500008",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "[코스피] 177.97p(2.62%) 내린 6,625.93(장종료)",
-              "url": "https://www.yna.co.kr/view/AKR20261008142400008",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "\"도대체 이유를 모르겠다\"…증권가, 삼전 주가에 '멘붕' [분석+]",
-              "url": "https://www.hankyung.com/article/2026100809436",
-              "source": "한국경제"
             }
           ],
           "impacts": []
         },
         {
-          "title": "LG전자 3분기 실적 부진에 급락했지만 증권가는 AI 냉각사업 주목하며 목표가 상향",
-          "summary": "LG전자가 3분기 시장 기대에 못 미치는 영업이익을 내 10% 급락했다. 삼성증권과 다올투자증권은 목표주가를 올렸고 하나증권도 매수 의견을 유지했다. 증권가는 AI 데이터센터 냉각과 로봇을 새 성장 동력으로 꼽았다.",
+          "title": "삼성전자 사상 최대 실적, 메모리가 견인…SK하이닉스는 하락",
+          "summary": "삼성전자는 세계 테크기업 최초로 107조원 규모 분기 이익을 올렸고 메모리 부문이 실적을 이끌었다는 평가가 나왔다. 급락장에서 초고수들은 삼성전자를 가장 많이 순매수하고 SK하이닉스를 가장 많이 순매도했다.",
+          "sources": [
+            {
+              "title": "삼성전자, 역대 최대 실적에도 2%대 급락…SK하이닉스도 내려(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261008048651008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "삼성전자 반나절 만에 매수 1위로…급락한 두산·SK스퀘어도 담았다[주식 초고수는 지금]",
+              "url": "https://www.mk.co.kr/news/stock/12171547",
+              "source": "매일경제"
+            },
+            {
+              "title": "삼전 첫 '분기 이익 100조원' …과거 신기록때는 주가 어땠나",
+              "url": "https://www.hankyung.com/article/202610080821i",
+              "source": "한국경제"
+            },
+            {
+              "title": "세계 테크기업 최초 '107조' 벌어들인 삼성전자…\"메모리가 다 했다\"",
+              "url": "https://www.hankyung.com/article/202610080357i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "메모리 부문이 이끌며 분기 영업이익이 100조원을 넘음"
+            }
+          ]
+        },
+        {
+          "title": "LG전자 3분기 영업익 기대 미달에도 증권가 목표가 상향",
+          "summary": "LG전자는 3분기 영업이익이 시장 기대에 못 미쳐 주가가 약 10% 급락했다. 그러나 삼성증권(21만→25만원), 다올투자증권(24만→27만원)은 목표가를 올렸고 하나증권은 26만원과 매수 의견을 유지했다. AI 데이터센터 냉각과 로봇이 새 성장동력으로 제시됐다.",
           "sources": [
             {
               "title": "LG전자 주가 급락에 하나증권 “단기 실적보다 AI 냉각사업 주목”",
@@ -412,24 +426,19 @@
               "title": "'어닝쇼크'에 10% 떨어졌지만...증권가는 \"LG전자, AI발 성장 스토리 유효\"",
               "url": "https://www.hankyung.com/article/202610079527i",
               "source": "한국경제"
-            },
-            {
-              "title": "\"LG전자, 실적 쇼크에 10% 급락은 과도…목표가↑\"-DB",
-              "url": "https://www.hankyung.com/article/2026100897426",
-              "source": "한국경제"
             }
           ],
           "impacts": [
             {
               "name": "LG전자",
               "kind": "stock",
-              "effect": "bad",
-              "reason": "3분기 영업이익이 시장 기대에 못 미쳐 단기 실적이 부진함"
+              "effect": "good",
+              "reason": "AI 데이터센터 냉각·로봇이 새 성장동력으로 목표가가 상향됨"
             }
           ]
         },
         {
-          "title": "LG에너지솔루션 분기 최대 매출에 이차전지주 동반 강세",
+          "title": "LG에너지솔루션 분기 최대 매출에 2%대 강세, 이차전지주 동반 상승",
           "summary": "LG에너지솔루션이 분기 기준 사상 최대 매출을 기록하며 8일 2%대 올랐고 이차전지주가 함께 강세를 보였다.",
           "sources": [
             {
@@ -448,12 +457,22 @@
           ]
         },
         {
-          "title": "알테오젠, 키트루다 SC 유럽 판매 제동에 장 초반 6% 급락",
-          "summary": "알테오젠이 '키트루다 SC'의 유럽 판매에 제동이 걸렸다는 소식에 장 초반 6% 급락했다.",
+          "title": "바이오주 약세: 알테오젠 유럽 판매 제동, 펩트론 하한가",
+          "summary": "알테오젠은 '키트루다 SC'의 유럽 판매에 제동이 걸리며 장 초반 6% 급락했다. 펩트론은 비만약 허가 호재에도 하한가를 기록했다. 한미약품은 AI로 설계한 비만 신약 후보의 가치가 입증됐다며 iM증권이 목표가를 올렸다.",
           "sources": [
+            {
+              "title": "펩트론 하한가…비만약 허가 호재도 못 살린 바이오",
+              "url": "https://www.hankyung.com/article/202610081500i",
+              "source": "한국경제"
+            },
             {
               "title": "알테오젠, 장 초반 6% 급락…'키트루다 SC' 유럽 판매 제동",
               "url": "https://www.hankyung.com/article/2026100802756",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"한미약품, AI로 설계한 비만 신약 후보의 가치 입증…목표가↑\"-iM",
+              "url": "https://www.hankyung.com/article/2026100899266",
               "source": "한국경제"
             }
           ],
@@ -463,39 +482,18 @@
               "kind": "stock",
               "effect": "bad",
               "reason": "키트루다 SC의 유럽 판매에 제동이 걸림"
+            },
+            {
+              "name": "한미약품",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "AI로 설계한 비만 신약 후보의 가치가 입증돼 목표가가 오름"
             }
           ]
         },
         {
-          "title": "개인 투자자 반도체주 순매수 전환, 삼전닉스 레버리지 ETF 개인 확정손실 2.3조원",
-          "summary": "지난달 14조원을 팔았던 개인투자자가 이달 코스피에서 순매수로 돌아섰고 반도체주 중심으로 매수했다. 한편 삼성전자·SK하이닉스 단일종목 레버리지 상품의 개인 확정손실은 2.3조원으로 집계됐다. 초고수는 8일 오후 삼성전자를 가장 많이 순매수했다.",
-          "sources": [
-            {
-              "title": "“떨어질 만큼 떨어졌죠? 주워보겠습니다”…14조 팔고 돌아온 개미들",
-              "url": "https://www.mk.co.kr/news/stock/12171046",
-              "source": "매일경제"
-            },
-            {
-              "title": "삼전닉스 레버리지 ETF, 개인 확정손실 2.3조원",
-              "url": "https://www.mk.co.kr/news/stock/12170895",
-              "source": "매일경제"
-            },
-            {
-              "title": "삼성전자 반나절 만에 매수 1위로…급락한 두산·SK스퀘어도 담았다[주식 초고수는 지금]",
-              "url": "https://www.mk.co.kr/news/stock/12171547",
-              "source": "매일경제"
-            },
-            {
-              "title": "삼성전자 실적 앞두고…초고수는 SK하이닉스 담았다",
-              "url": "https://www.hankyung.com/article/202610089746i",
-              "source": "한국경제"
-            }
-          ],
-          "impacts": []
-        },
-        {
-          "title": "HD현대마린솔루션, 엔진 MRO 기업 골텐스 3천300억원에 인수",
-          "summary": "HD현대마린솔루션이 글로벌 엔진 유지·보수·운영(MRO) 기업 골텐스를 3천300억원에 인수한다.",
+          "title": "HD현대마린솔루션, 엔진 MRO 기업 골텐스 3,300억원에 인수",
+          "summary": "HD현대마린솔루션이 글로벌 엔진 유지·보수·운영(MRO) 기업 골텐스를 3,300억원에 인수한다.",
           "sources": [
             {
               "title": "HD현대마린솔루션, 글로벌 엔진 MRO기업 골텐스 3천300억에 인수",
@@ -503,11 +501,18 @@
               "source": "연합뉴스"
             }
           ],
-          "impacts": []
+          "impacts": [
+            {
+              "name": "HD현대마린솔루션",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "글로벌 엔진 MRO 기업 인수로 사업 영역을 넓힘"
+            }
+          ]
         },
         {
-          "title": "SK하이닉스 솔리다임, 미국 IPO 주관사로 골드만삭스·모건스탠리 등 선정",
-          "summary": "SK하이닉스 자회사 솔리다임이 미국 IPO 주관사를 선정했으며 몸값은 134조원으로 거론된다. 프리IPO도 막바지 단계로 이르면 내년 상장 전망이 나온다.",
+          "title": "SK하이닉스 솔리다임, 미국 IPO 주관사 선정…몸값 134조원 거론",
+          "summary": "SK하이닉스의 자회사 솔리다임이 골드만삭스와 마이크로소프트를 IPO 주관사로 선정했다. 이르면 내년 미국 상장이 전망되며 프리IPO도 막바지 단계다. 기업가치는 134조원으로 거론된다.",
           "sources": [
             {
               "title": "솔리다임 IPO 주관에 골드만·MS…프리IPO도 막바지",
@@ -521,64 +526,65 @@
             }
           ],
           "impacts": []
+        },
+        {
+          "title": "ETF·레버리지 상품 리스크 부각…괴리율 초과 역대 최다, 개인 손실 2.3조원",
+          "summary": "올해 ETF 괴리율 초과가 219건으로 역대 최다를 기록했다. 삼성전자·SK하이닉스 단일종목 레버리지 상품의 개인 확정손실은 2.3조원으로 집계됐다. 국내 ETF는 1200개에 육박하며 20%가 '좀비상품'이라는 지적도 나왔다.",
+          "sources": [
+            {
+              "title": "“투자자만 울컥하겠네”…역대 최다 기록한 ETF 괴리율, 무슨 일",
+              "url": "https://www.mk.co.kr/news/economy/12171138",
+              "source": "매일경제"
+            },
+            {
+              "title": "삼전닉스 레버리지 ETF, 개인 확정손실 2.3조원",
+              "url": "https://www.mk.co.kr/news/stock/12170895",
+              "source": "매일경제"
+            },
+            {
+              "title": "470조 ETF의 그늘 … 20%가 '좀비상품'",
+              "url": "https://www.mk.co.kr/news/stock/12170774",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
         }
       ]
     },
     {
       "id": "us",
       "name": "미국 증시",
-      "itemCount": 42,
+      "itemCount": 44,
       "failedFeeds": [],
-      "overview": "국채 금리가 수십 년 만의 고점으로 오르고 유가도 급등하면서 선물이 하락했고, 기술주를 제외한 대부분의 업종이 금리 부담을 받고 있다. 연준 의사록은 추가 인상 가능성을 열어뒀지만 연속 인상에는 선을 그었다.",
+      "overview": "국채 금리가 수십 년 만의 고점 수준으로 오르고 유가도 뛰면서 선물이 하락했고, 기술주를 제외한 대부분 업종이 부담을 받고 있다. 연준 9월 의사록은 추가 인상 가능성을 시사했지만 연속 인상에는 선을 그었다.",
       "keywords": [
         {
-          "term": "국채 금리 급등",
-          "desc": "국채 금리가 수십 년 만의 고점으로 올라 기술주 외 대부분의 업종에 부담을 주고 있다."
+          "term": "국채 금리 상승",
+          "desc": "국채 금리가 수십 년 만의 고점 수준으로 오르며 기술주를 제외한 업종 전반과 지난 승자 종목에 부담을 주고 있다."
         },
         {
           "term": "연준 의사록",
-          "desc": "9월 회의 의사록에서 추가 인상 가능성은 거론됐지만 시점은 불분명하고 연속 인상 의지는 약했다."
+          "desc": "9월 FOMC 의사록에서 추가 인상 가능성은 거론됐지만 시점은 불명확하고 연속 인상에는 소극적이었다."
         },
         {
-          "term": "AI 투자",
-          "desc": "스페이스X의 대규모 GPU 구매 자금 조달 검토와 마이크로소프트·엔비디아의 AI 노트북 협업이 알려졌다."
+          "term": "AI 투자와 SpaceX",
+          "desc": "SpaceX가 엔비디아 칩 구매를 위해 대규모 자금 조달을 검토한다는 보도와 밸류에이션 논쟁이 이어졌다."
         },
         {
-          "term": "유가 상승",
-          "desc": "유가 급등이 금리 상승과 함께 아시아와 미국 선물 시장의 하락 요인으로 지목됐다."
-        },
-        {
-          "term": "토큰화 주식 거래",
-          "desc": "ICE가 24시간 토큰화 주식 거래에 대해 SEC 승인을 요청했다."
+          "term": "메모리 반도체",
+          "desc": "월가는 메모리 종목을 팔고 있지만 반도체 업체들은 자사주를 사들이는 엇갈린 흐름이 나타났다."
         }
       ],
       "stories": [
         {
-          "title": "금리·유가 급등에 미국 증시 선물 하락, 아시아 증시도 약세",
-          "summary": "전일 월가 조정 이후 채권 금리와 유가가 급등하면서 미국 증시 선물이 내렸다. 아시아 증시도 금리 상승과 유가 급등의 압박으로 하락했다.",
+          "title": "국채 금리·유가 급등에 미 증시 선물 하락",
+          "summary": "월가 하락 이후 채권 금리와 유가가 급등하면서 미국 증시 선물이 내렸다. 금리가 수십 년 만의 고점 수준으로 오르며 S&P 500 11개 업종 중 9월 1일 이후 상승한 곳은 기술 업종뿐이다. 금리 상승이 올해 초 강세였던 종목들에도 타격을 주고 있다.",
           "sources": [
             {
               "title": "U.S. stock futures fall after Wall St pullback as bond yields, oil surge - Investing.com",
               "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTHRkenZCby1aNGFHemVHVk9UT0hDX3RsdVlFZDkyTVpTOW9zY1ZWcWkxR2pTYnpzcGhNNm9oVkRjRlhDSG43SC1LRzdDZVJiYWR3dVpnT3hPQ1BqaFdLTk1ZQWNDTENNOHlNLWxLa00xVE1paFcxd05XZ2lGRzcwUS1DTnBOWFVKeFROUDZ4Z25RTEhrNkJKY0dUVjRzZzlubnNHUVdPbWJpWUJPUkh0RW9pd09ORnBIN052X1JQVmx1U1RrS3pCZA?oc=5",
               "source": "Investing.com"
             },
-            {
-              "title": "Asian shares decline under pressure from rising bond yields and surging oil prices - WFTV",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbVNVYlFOX1ZNWWIwYmIyLUl3ckZQS1pud2FlN0ZsMkRwaG5fMUUwaXBaNW5lYXIxeDBTZm5FcGR4aVMteG40Q3BxSktZeG0xU0JLUDhSMUJpRlVYNFRsZEF0Qi0xLWNhbHhCZ19MNE9ESUNqdUh4elYtck9JN2xCbHNvYV80eTBEVjUzVGVaTlZ3WndCbll6MTItS2pnVmPSAZ8BQVVfeXFMTW1TVWJRTl9WTVliMGJiMi1Jd3JGUEtabndhZTdGbDJEcGhuXzFFMGlwWjVuZWFyMXgwU2ZuRXBkeGlTLXhuNENwcUpLWXhtMVNCS1A4UjFCaUZVWDRUbGRBdEItMS1jYWx4QmdfTDRPRElDanVIeHpWLXJPSTdsQmxzb2FfNHkwRFY1M1RlWk5Wd1p3Qm5ZejEyLUtqZ1Zj?oc=5",
-              "source": "WFTV"
-            },
-            {
-              "title": "Stock Market: Will S&P 500 Open Up or Down Today? - Benzinga",
-              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUZtV01kRXB5MlcwVUZhMF9FM1VHN2VKeXp6MEhEcXJSaERDY2ZxTkJIcUM2eTAyTVYySTJUQUZnTEdtRzJ5TTVoYjF3QlhZbjNmWnptUTZpakJPZmVvbTVIbjRMSWtCY3dzOGZnejVrOXN1UUNkT3JnaDh1R1c2U1M3ZldUc0Y1SEt4enFEOFFrd3B1MGc4bXhqVmFXN3ZLY0J0Rk1fa3RudlB0bFhEWWZrZlFwRG8?oc=5",
-              "source": "Benzinga"
-            }
-          ],
-          "impacts": []
-        },
-        {
-          "title": "국채 금리 수십 년 만의 고점, 기술주 제외 전 업종 부담",
-          "summary": "S&P 500의 11개 업종 가운데 9월 1일 이후 상승한 곳은 기술 업종뿐이다. 금리 급등은 올해 앞서 강세를 보였던 종목들까지 흔들고 있고, 소수 대형 기술주에 관심이 다시 쏠리고 있다.",
-          "sources": [
             {
               "title": "Rising yields are quietly crashing the stock market’s earlier winners of 2026",
               "url": "https://www.marketwatch.com/story/rising-yields-are-quietly-crashing-the-stock-markets-earlier-winners-of-2026-a29f2863?mod=mw_rss_topstories",
@@ -588,6 +594,11 @@
               "title": "Higher yields are taking their toll on all areas of the stock market, except the one that matters",
               "url": "https://www.marketwatch.com/story/higher-yields-are-taking-their-toll-on-all-areas-of-the-stock-market-except-the-one-that-matters-69a90322?mod=mw_rss_topstories",
               "source": "MarketWatch"
+            },
+            {
+              "title": "Stock Market: Will S&P 500 Open Up or Down Today? - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUZtV01kRXB5MlcwVUZhMF9FM1VHN2VKeXp6MEhEcXJSaERDY2ZxTkJIcUM2eTAyTVYySTJUQUZnTEdtRzJ5TTVoYjF3QlhZbjNmWnptUTZpakJPZmVvbTVIbjRMSWtCY3dzOGZnejVrOXN1UUNkT3JnaDh1R1c2U1M3ZldUc0Y1SEt4enFEOFFrd3B1MGc4bXhqVmFXN3ZLY0J0Rk1fa3RudlB0bFhEWWZrZlFwRG8?oc=5",
+              "source": "Benzinga"
             }
           ],
           "impacts": [
@@ -595,13 +606,13 @@
               "name": "기술",
               "kind": "sector",
               "effect": "good",
-              "reason": "금리가 고점인데도 S&P 500 11개 업종 중 유일하게 9월 이후 상승함"
+              "reason": "금리 급등 속에서도 S&P 500 업종 중 유일하게 9월 이후 상승세를 유지함"
             }
           ]
         },
         {
-          "title": "연준 9월 의사록, 추가 인상 가능성 시사하나 시점은 불분명",
-          "summary": "연준 의사록에 따르면 위원들은 또 한 차례 인상이 필요하다고 봤지만 시기는 정해지지 않았다. 9월 인상은 물가가 끈끈할 경우에 대비한 조치로 평가됐고, 연속 인상에는 의지가 크지 않았다.",
+          "title": "연준 9월 의사록, 추가 인상 시사하나 시점은 불명확",
+          "summary": "9월 15~16일 FOMC 의사록에서 연준 위원들은 또 한 차례 인상 가능성을 보면서도 시기는 제시하지 않았다. 9월 인상은 물가가 끈적하게 유지될 경우에 대비한 조치로 평가됐고, 연속 인상에 대한 의지는 크지 않았다. 한편 옵션 시장에서는 금리 급락에 베팅하는 움직임이 포착됐다.",
           "sources": [
             {
               "title": "Fed’s minutes show no appetite for a series of interest-rate hikes",
@@ -612,13 +623,18 @@
               "title": "Fed officials see another hike coming, but no sign as to when, minutes show",
               "url": "https://www.cnbc.com/2026/10/07/fed-officials-see-another-hike-coming-but-no-sign-as-to-when-minutes-show.html",
               "source": "CNBC"
+            },
+            {
+              "title": "Options traders are betting on a dramatic drop in interest rates",
+              "url": "https://www.marketwatch.com/story/options-traders-are-betting-on-a-dramatic-drop-in-interest-rates-141066fb?mod=mw_rss_topstories",
+              "source": "MarketWatch"
             }
           ],
           "impacts": []
         },
         {
-          "title": "스페이스X, 엔비디아 칩 구매 위해 400억 달러 조달 검토",
-          "summary": "한 보도에 따르면 스페이스X는 첨단 GPU와 관련 시스템 구매를 위해 400억 달러 조달을 검토하고 있다. 스페이스X 주식은 AI 매출 기대를 둘러싸고 평가가 크게 엇갈린다.",
+          "title": "SpaceX, 엔비디아 칩 구매 위해 400억 달러 조달 검토",
+          "summary": "한 보도에 따르면 SpaceX는 첨단 GPU와 관련 시스템 구매 자금으로 400억 달러 조달을 검토 중이다. AI 매출 기대를 둘러싸고 SpaceX 기업가치 평가가 크게 엇갈린다는 분석도 나왔다.",
           "sources": [
             {
               "title": "SpaceX may chase ‘stunning’ AI returns by taking on a lot of debt to buy Nvidia chips",
@@ -636,13 +652,13 @@
               "name": "엔비디아",
               "kind": "stock",
               "effect": "good",
-              "reason": "스페이스X가 400억 달러로 엔비디아 GPU 구매를 검토 중임"
+              "reason": "SpaceX가 대규모 자금을 조달해 엔비디아 GPU를 구매할 계획이라는 보도가 나옴"
             }
           ]
         },
         {
           "title": "마이크로소프트·엔비디아, 온디바이스 AI 노트북 공동 개발",
-          "summary": "엔비디아의 RTX Spark 칩을 탑재한 새 윈도 노트북이 공개됐다. AI 모델과 작업을 기기에서 직접 실행하도록 설계됐다.",
+          "summary": "마이크로소프트와 엔비디아가 RTX Spark 칩을 탑재한 윈도 노트북을 선보인다. 이 기기는 AI 모델과 작업을 기기에서 직접 실행하도록 설계됐다.",
           "sources": [
             {
               "title": "Microsoft and Nvidia are teaming up on a supercharged AI laptop",
@@ -653,8 +669,25 @@
           "impacts": []
         },
         {
-          "title": "ICE, 24시간 토큰화 주식 거래 SEC 승인 요청",
-          "summary": "인터콘티넨탈익스체인지가 24시간 연중무휴 토큰화 주식 거래를 위해 SEC 승인을 구하고 있다.",
+          "title": "메모리 반도체 주식, 월가는 팔고 업체는 자사주 매입",
+          "summary": "월가가 메모리 반도체 주식을 매도하는 가운데 반도체 업체들은 자사주를 사들이고 있다는 분석이 나왔다. 마이크론은 장중 큰 변동을 보인 종목에 포함됐다.",
+          "sources": [
+            {
+              "title": "Wall Street Is Selling Memory Stocks – Chipmakers Are Buying Them Back - Stocktwits",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNjNkVkhRUEdHTTRfMnllRVhnRWNoallGWWwtVi1PbEJKTTN4UUt4SGlPbjREU1F2bjZyQzdMOUxEcFFJNnBnTy10bXNWTVhqSWltbXhTWTE2R1d3YlBESkNZOS1Va0NZMnNYeHVLRHlQQmhXSE40SGVvdjZ4UkpzZUtySVVMTFBFblVhOFhNNC1nSVF3SUNqSDlzQ3EwRnNmOHEwc2FvM2RrTkFYMTNBdFZGSnhZVkhWSlh2dmp1R21ZS0hCU1BqSzROQU0?oc=5",
+              "source": "Stocktwits"
+            },
+            {
+              "title": "Stocks making the biggest moves midday: Goldman Sachs, Webull, Worthington Steel, Micron & more",
+              "url": "https://www.cnbc.com/2026/10/07/stocks-making-the-biggest-moves-midday-gs-bull-ws-mu.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "ICE, 24시간 토큰화 주식 거래 SEC 승인 신청",
+          "summary": "인터컨티넨탈익스체인지(ICE)가 24시간 7일 토큰화 주식 거래를 위해 SEC 승인을 요청했다.",
           "sources": [
             {
               "title": "Intercontinental Exchange (ICE) Seeks SEC Approval For 24 7 Tokenized Stock Trading - Yahoo Finance",
@@ -663,25 +696,6 @@
             }
           ],
           "impacts": []
-        },
-        {
-          "title": "루시드, 인도량 예상 하회하며 재고 조정 위해 감산",
-          "summary": "루시드가 시장 예상에 못 미치는 인도량을 기록했고, 재고 정상화를 위해 생산을 줄이기로 했다.",
-          "sources": [
-            {
-              "title": "Lucid Stock Misses Delivery Estimates As Production Cut Targets Inventory Reset - Simply Wall Street",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcnJGZ1g2TkxXX0hudWVKSmRpeE5NbFdnS2dSUlY0UE5PX3NxOVpHNklRVVFBYndna1ZYN0wwcnZnT0xMMlNzYWRNbGxMT1dQLXpVdHZldVdueU53NDJqT0Z3bkhQY1hvSGh1bWctYzB6OTdQdkNPYTBJZjFJUjBNSkxWeVNfMUp1MlhpN3NsVGxpWUg0dmFRWXIyN2FJZHFYYml1cGMxR1hHUXh3Q1MydGFwdGRrY0pRMHFBbnpFUkdqbEdLNXloRFV0NWtHd9IB0wFBVV95cUxPcWd4am1jUVVqUG9rZDJnTVQ1VGdhT3RkSXJjUFl4SFRnX3pMQTRqd2NWa0hjdEVEMkRPSnktcmIzMXFCV3F1S082M1ZaS3dWbG5YeXY3RG9nb2xiRjU5SWxZUVJES3N0dmM0M0VsZmNmTUtLeWVuS0F1MnI2dzZ5MGZYNzg5MDh2aDBHRm4zMXZ6MEJqd2lTTWE5XzktM1JVT09QU1ZVMV80bG9IdEpJbHZ6d1dLV2Eyb2hWQ3JnX2Y1UUpQeHMxSmRLWEtBQmJON2NV?oc=5",
-              "source": "Simply Wall Street"
-            }
-          ],
-          "impacts": [
-            {
-              "name": "루시드",
-              "kind": "stock",
-              "effect": "bad",
-              "reason": "인도량이 예상에 못 미쳐 재고 조정용 감산에 들어감"
-            }
-          ]
         }
       ]
     }
