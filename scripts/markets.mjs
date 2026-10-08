@@ -1,0 +1,40 @@
+// 주요 지수. 숫자는 Claude가 아니라 시세 데이터에서 직접 가져온다.
+// Yahoo Finance 차트 API(비공식) — 막히면 그 지수만 error로 남기고 발행은 계속한다.
+const INDICES = [
+  { id: 'kospi', name: '코스피', symbol: '^KS11' },
+  { id: 'kosdaq', name: '코스닥', symbol: '^KQ11' },
+  { id: 'nasdaq', name: '나스닥', symbol: '^IXIC' },
+  { id: 'sp500', name: 'S&P 500', symbol: '^GSPC' },
+  { id: 'dow', name: '다우존스', symbol: '^DJI' },
+];
+
+const round = (x) => Math.round(x * 100) / 100;
+
+async function quote({ symbol, ...ix }) {
+  const res = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=5d&interval=1d`, {
+    headers: { 'user-agent': 'Mozilla/5.0' },
+    signal: AbortSignal.timeout(15_000),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const r = (await res.json()).chart?.result?.[0];
+  const closes = (r?.indicators?.quote?.[0]?.close ?? []).filter((x) => x != null);
+  if (closes.length < 2) throw new Error('not enough data');
+  const [prev, price] = closes.slice(-2);
+  return {
+    ...ix,
+    price: round(price),
+    change: round(price - prev),
+    changePct: round((price / prev - 1) * 100),
+    time: new Date(r.meta.regularMarketTime * 1000).toISOString(),
+  };
+}
+
+export async function fetchMarkets() {
+  const results = await Promise.allSettled(INDICES.map(quote));
+  return results.map((r, i) => {
+    if (r.status === 'fulfilled') return r.value;
+    console.warn(`  ⚠ market ${INDICES[i].id}: ${r.reason.message}`);
+    const { symbol, ...ix } = INDICES[i];
+    return { ...ix, error: true };
+  });
+}

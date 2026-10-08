@@ -3,6 +3,7 @@
 import { spawn } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
+import { fetchMarkets } from './markets.mjs';
 
 const WINDOW_HOURS = 24;
 const PER_FEED = 30;      // 피드 하나에서 가져올 최대 건수 (최신순)
@@ -180,8 +181,9 @@ async function edit(desk) {
 // ---------- 발행 ----------
 
 console.log(`Editing issue ${today} (model: ${MODEL})`);
-const result = await Promise.all(desks.map(edit));
+const [result, markets] = await Promise.all([Promise.all(desks.map(edit)), fetchMarkets()]);
 for (const d of result) console.log(`  ${d.id}: ${d.itemCount} collected → ${d.error ? 'failed' : `${d.stories.length} stories`}`);
+console.log(`  markets: ${markets.filter((m) => !m.error).length}/${markets.length} indices`);
 
 // 전부 실패면 발행하지 않고 실패로 끝낸다 — 빈 신문이 "오늘은 소식 없음"으로 보이지 않게
 if (result.every((d) => d.error)) {
@@ -191,5 +193,5 @@ if (result.every((d) => d.error)) {
 
 await mkdir(new URL('data/issues/', root), { recursive: true });
 const file = new URL(`data/issues/${today}.json`, root);
-await writeFile(file, JSON.stringify({ date: today, generatedAt: new Date().toISOString(), desks: result }, null, 2) + '\n');
+await writeFile(file, JSON.stringify({ date: today, generatedAt: new Date().toISOString(), markets, desks: result }, null, 2) + '\n');
 console.log(`Published → data/issues/${today}.json`);

@@ -17,6 +17,7 @@ const svg = (d) => `<svg viewBox="0 0 16 16" width="16" height="16" fill="none" 
 const ICON = {
   left: '<path d="M10 3 5 8l5 5"/>',
   right: '<path d="m6 3 5 5-5 5"/>',
+  home: '<path d="M2.5 7 8 2.5 13.5 7v6.5h-4v-4h-3v4h-4Z"/>',
   external: '<path d="M6 3h7v7M13 3 4 12"/>',
   sun: '<circle cx="8" cy="8" r="3"/><path d="M8 1.5V3M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/>',
   moon: '<path d="M13 9.5A5.5 5.5 0 0 1 6.5 3a5.5 5.5 0 1 0 6.5 6.5Z"/>',
@@ -88,6 +89,49 @@ const emptyReaderHTML = () => `<div class="reader-empty">
   <p>목록에서 기사를 누르거나 <kbd>J</kbd> <kbd>K</kbd>로 넘기세요. 단축키 전체는 <kbd>?</kbd></p>
 </div>`;
 
+// ---------- 홈: 지수 + 데스크별 브리핑 ----------
+
+const num = (x) => x.toLocaleString('ko-KR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+function marketsHTML(markets) {
+  if (!markets) return '<p class="markets-note">지수는 다음 호부터 표시됩니다.</p>';
+  const tiles = markets.map((m) => {
+    if (m.error) return `<div class="tile"><p class="tile-name">${esc(m.name)}</p><p class="tile-price is-missing">불러오지 못함</p></div>`;
+    const dir = m.change > 0 ? 'up' : m.change < 0 ? 'down' : 'flat';
+    return `<div class="tile ${dir}">
+      <p class="tile-name">${esc(m.name)}</p>
+      <p class="tile-price">${num(m.price)}</p>
+      <p class="tile-change">${{ up: '▲', down: '▼', flat: '' }[dir]} ${num(Math.abs(m.change))}<span>${m.changePct > 0 ? '+' : ''}${m.changePct.toFixed(2)}%</span></p>
+    </div>`;
+  }).join('');
+  const day = (id, timeZone) => {
+    const m = markets.find((x) => x.id === id && !x.error);
+    return m && new Date(m.time).toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', timeZone });
+  };
+  const kr = day('kospi', 'Asia/Seoul');
+  const us = day('sp500', 'America/New_York');
+  const note = [kr && `한국 ${kr}`, us && `미국 ${us}`].filter(Boolean).join(', ');
+  return `<div class="tiles">${tiles}</div>${note ? `<p class="markets-note">${note} 거래 기준</p>` : ''}`;
+}
+
+function homeHTML() {
+  const briefs = issue.desks.map((d) => `
+    <article class="brief" style="${deskStyle(d.id)}">
+      <header class="brief-head"><h3>${esc(d.name)}</h3><span class="brief-unread" data-unread="${d.id}"></span></header>
+      ${d.error ? `<p class="notice">${esc(d.error)}</p>` : `
+        <p class="brief-overview">${esc(d.overview)}</p>
+        <ul class="brief-top">${d.stories.slice(0, 3).map((s, i) => `
+          <li><button type="button" class="brief-story" data-goto="${d.id}:${i}">${esc(s.title)}</button></li>`).join('')}
+        </ul>`}
+      <button type="button" class="brief-more" data-open-desk="${d.id}">${d.error ? '데스크 보기' : `${d.stories.length}건 모두 보기`}${svg(ICON.right)}</button>
+    </article>`).join('');
+  return `<div class="home-inner">
+    <h2 class="home-title">오늘의 브리핑</h2>
+    <section class="markets" aria-label="주요 지수">${marketsHTML(issue.markets)}</section>
+    <div class="briefs">${briefs}</div>
+  </div>`;
+}
+
 const archiveHTML = () => `<ul class="archive-list">${issues.map((i, n) => `
   <li><button type="button" class="archive-item" data-date="${i.date}" aria-current="${i.date === issue.date}">
     ${fmt(i.date).short}${n === 0 ? '<span class="badge">최신</span>' : ''}
@@ -105,7 +149,11 @@ function renderIssue(date) {
   $('#next-issue').disabled = idx <= 0;
   $('#archive').innerHTML = archiveHTML();
 
-  $('#desk-nav').innerHTML = issue.desks.map((d, i) => `
+  $('#home').innerHTML = homeHTML();
+  $('#desk-nav').innerHTML = `
+    <button type="button" class="desk-link" data-desk-tab="home">
+      ${svg(ICON.home)}<span>홈</span><span></span><kbd>0</kbd>
+    </button>` + issue.desks.map((d, i) => `
     <button type="button" class="desk-link" data-desk-tab="${d.id}" style="${deskStyle(d.id)}">
       <span class="shot" aria-hidden="true"><span class="shot-fill"></span></span>
       <span>${esc(d.name)}</span><span class="count"></span><kbd>${i + 1}</kbd>
@@ -119,7 +167,7 @@ function renderIssue(date) {
   for (const k of Object.keys(selected)) delete selected[k];
   deskId = null;
   const saved = store.get('desk');
-  selectDesk(issue.desks.some((d) => d.id === saved) ? saved : issue.desks[0].id, { instant: true });
+  selectDesk(saved === 'home' || issue.desks.some((d) => d.id === saved) ? saved : 'home', { instant: true });
 }
 
 // 읽은 기사는 흐려지고, 데스크마다 남은 개수와 잔(shot)이 차오른다
@@ -134,6 +182,10 @@ function updateProgress() {
       el.classList.toggle('is-read', r);
       el.classList.toggle('is-selected', d.id === deskId && selected[d.id] === i);
     });
+    $$(`[data-goto^="${d.id}:"]`).forEach((el) => el.classList.toggle('is-read', isRead(d.id, +el.dataset.goto.split(':')[1])));
+    $$(`[data-unread="${d.id}"]`).forEach((el) => {
+      el.textContent = d.error ? '' : read === total ? '다 읽음' : `${total - read}건 안 읽음`;
+    });
     $$(`[data-desk-tab="${d.id}"]`).forEach((b) => {
       $('.count', b).textContent = d.error || read === total ? '' : total - read;
       const fill = $('.shot-fill', b);
@@ -145,14 +197,18 @@ function updateProgress() {
 // ---------- 동작 ----------
 
 function selectDesk(id, { instant = false } = {}) {
-  if (!deskOf(id)) return;
+  if (id === 'home' && !desktop.matches) id = issue.desks[0].id; // 모바일 홈은 아직 없다
+  if (id !== 'home' && !deskOf(id)) return;
   const changed = id !== deskId;
   deskId = id;
   store.set('desk', id);
   $$('[data-desk-tab]').forEach((b) => b.setAttribute('aria-current', String(b.dataset.deskTab === id)));
   $$('.desk').forEach((s) => s.classList.toggle('is-active', s.dataset.desk === id));
+  $('.app').classList.toggle('is-home', id === 'home');
 
-  if (desktop.matches) {
+  if (id === 'home') {
+    if (changed) $('#home').scrollTop = 0;
+  } else if (desktop.matches) {
     if (changed) $('#desks').scrollTop = 0;
     selected[id] === undefined ? ($('#reader').innerHTML = emptyReaderHTML()) : openStory(selected[id]);
   } else {
@@ -306,6 +362,12 @@ document.addEventListener('click', (e) => {
     openStory(+t.dataset.story);
   } else if (t.dataset.step) openStory(selected[deskId] + +t.dataset.step);
   else if (t.dataset.chip !== undefined) toggleChip(t);
+  else if (t.dataset.openDesk) selectDesk(t.dataset.openDesk);
+  else if (t.dataset.goto) {
+    const [id, i] = t.dataset.goto.split(':');
+    selectDesk(id);
+    openStory(+i);
+  }
   else if (t.dataset.date) go(t.dataset.date);
   else if (t.hasAttribute('data-theme-toggle')) cycleTheme();
   else if (t.hasAttribute('data-close')) closeSheet();
@@ -317,17 +379,18 @@ document.addEventListener('click', (e) => {
 scrim.addEventListener('click', closeSheet);
 
 document.addEventListener('keydown', (e) => {
-  if (!issue || e.metaKey || e.ctrlKey || e.altKey || e.target.closest('input, textarea, select')) return;
+  if (!issue || e.metaKey || e.ctrlKey || e.altKey || e.target.closest?.('input, textarea, select')) return;
   if (e.key === 'Escape') { closeSheet(); return; }
   if ($('#help').open) return;
   const d = deskOf(deskId);
   const key = e.key.toLowerCase();
   if (key === 'j' || key === 'k') {
-    if (!d.stories?.length) return;
+    if (!d?.stories?.length) return;
     const cur = selected[deskId];
-    const next = cur === undefined ? 0 : cur + (key === 'j' ? 1 : -1);
+    const next = cur === undefined ? 0 : cur + (key === 'k' ? 1 : -1);
     openStory(Math.min(d.stories.length - 1, Math.max(0, next)));
-  } else if (/^[1-9]$/.test(key) && issue.desks[key - 1]) selectDesk(issue.desks[key - 1].id);
+  } else if (key === '0') selectDesk('home');
+  else if (/^[1-9]$/.test(key) && issue.desks[key - 1]) selectDesk(issue.desks[key - 1].id);
   else if (key === '[') $('#prev-issue').click();
   else if (key === ']') $('#next-issue').click();
   else if (key === 't') cycleTheme();

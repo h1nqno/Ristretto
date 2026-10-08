@@ -11,6 +11,8 @@
   --ai: #6e56cf;
   --kr: #e5484d;
   --us: #12a594;
+  --up: #e5484d;
+  --down: #3e7bfa;
   --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   --ease-out: cubic-bezier(0.32, 0.72, 0, 1);
   color-scheme: light;
@@ -29,6 +31,8 @@
     --ai: #a493ff;
     --kr: #ff6b70;
     --us: #3fd4b4;
+    --up: #ff6b70;
+    --down: #6e9bff;
     color-scheme: dark;
   }
 }
@@ -45,6 +49,8 @@
   --ai: #a493ff;
   --kr: #ff6b70;
   --us: #3fd4b4;
+  --up: #ff6b70;
+  --down: #6e9bff;
   color-scheme: dark;
 }
 
@@ -397,6 +403,83 @@ kbd {
 .reader-empty p { margin: 0; }
 .reader-empty-title { margin-bottom: 8px !important; font-size: 17px; font-weight: 650; color: var(--ink); }
 
+/* ---------- 홈 (데스크톱) ---------- */
+.home { display: none; }
+.home-inner { max-width: 1120px; padding: 40px 28px 56px; animation: fade 0.25s ease; }
+.home-title { margin: 0; font-size: 26px; line-height: 1.2; font-weight: 750; letter-spacing: -0.03em; }
+.markets { margin-top: 22px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 10px; }
+.tile {
+  padding: 14px 16px 13px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+.tile p { margin: 0; }
+.tile-name { font-size: 13px; font-weight: 600; color: var(--muted); }
+.tile-price {
+  margin-top: 6px !important;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.tile-change { margin-top: 2px !important; font-size: 13px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tile-change span { margin-left: 6px; }
+.tile.up .tile-change { color: var(--up); }
+.tile.down .tile-change { color: var(--down); }
+.tile-price.is-missing { font-size: 14px; font-weight: 500; color: var(--muted); }
+.markets-note { margin: 10px 0 0; font-size: 12.5px; color: var(--muted); }
+
+.briefs { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 32px; }
+.brief {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 22px 16px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+}
+.brief-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.brief-head h3 {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 720;
+  letter-spacing: -0.02em;
+}
+.brief-head h3::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--desk); }
+.brief-unread { font-size: 12px; font-weight: 650; color: var(--desk); }
+.brief-overview { margin: 14px 0 0; font-size: 15px; line-height: 1.7; color: var(--ink-2); }
+.brief-top { list-style: none; margin: 16px -8px 0; padding: 12px 0 0; border-top: 1px solid var(--line); }
+.brief-story {
+  display: block;
+  width: 100%;
+  padding: 7px 8px;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  transition: background 0.15s, color 0.2s;
+}
+.brief-story:hover { background: var(--hover); }
+.brief-story.is-read { color: var(--muted); font-weight: 500; }
+.brief-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 12px 0 2px;
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--desk);
+}
+.brief-more:hover { text-decoration: underline; }
+
 /* ---------- 지난 호 목록 (사이드바·시트 공용) ---------- */
 .archive-list { list-style: none; margin: 0; padding: 0; }
 .archive-item {
@@ -580,6 +663,8 @@ kbd {
     scroll-snap-type: none;
   }
   .desk { display: none; overflow: visible; padding: 40px 28px 56px; }
+  .app.is-home .desks, .app.is-home .reader { display: none; }
+  .app.is-home .home { display: block; grid-column: 2 / -1; min-height: 0; overflow-y: auto; }
   .desk.is-active { display: block; animation: fade 0.25s ease; }
 
   .reader {
