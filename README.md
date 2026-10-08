@@ -56,6 +56,8 @@ npm run dev     # 빌드 후 http://localhost:4173
 
 1. 브라우저의 claude.ai를 **새 계정으로 먼저 로그인** — `setup-token`은 브라우저에 로그인된 계정으로 토큰을 만든다.
 2. 터미널에서 `claude setup-token` → 출력된 토큰 복사.
+   터미널이 80자에서 줄을 꺾어 보여 줘서 **줄바꿈이 같이 복사된다**(첫 실행이 이걸로 실패했다).
+   복사한 뒤 `pbpaste | tr -d '\n\r ' | pbcopy` 로 줄바꿈을 지우고, `pbpaste | wc -c` 가 110인지 확인.
 3. repo Settings → Secrets and variables → Actions → `CLAUDE_CODE_OAUTH_TOKEN` → Update.
 4. Actions → "조간 발행" → Run workflow 로 한 번 돌려 새 계정 사용량이 늘었는지 확인.
 
