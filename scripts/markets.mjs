@@ -19,15 +19,23 @@ async function quote({ symbol, ...ix }, retry = 1) {
   if (!res) return quote({ symbol, ...ix }, retry - 1);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const r = (await res.json()).chart?.result?.[0];
-  const closes = (r?.indicators?.quote?.[0]?.close ?? []).filter((x) => x != null);
-  if (closes.length < 2) throw new Error('not enough data');
-  const [prev, price] = closes.slice(-2);
+  const m = r?.meta;
+  // 일봉의 마지막 종가가 비어(null) 오는 날이 있다(2026-10-09 KOSPI). 그때 null을 건너뛰면 하루 전 값을 오늘 값으로 착각한다.
+  // 그래서 현재가는 meta.regularMarketPrice, 비교 기준은 '현재가 날짜보다 앞선 날'의 마지막 종가로 잡는다.
+  const day = (t) => new Date((t + (m?.gmtoffset ?? 0)) * 1000).toISOString().slice(0, 10);
+  const closes = r?.indicators?.quote?.[0]?.close ?? [];
+  const before = (r?.timestamp ?? [])
+    .map((t, i) => ({ d: day(t), c: closes[i] }))
+    .filter((x) => x.c != null && m && x.d < day(m.regularMarketTime));
+  const price = m?.regularMarketPrice;
+  if (price == null || !before.length) throw new Error('not enough data');
+  const prev = before.at(-1).c;
   return {
     ...ix,
     price: round(price),
     change: round(price - prev),
     changePct: round((price / prev - 1) * 100),
-    time: new Date(r.meta.regularMarketTime * 1000).toISOString(),
+    time: new Date(m.regularMarketTime * 1000).toISOString(),
   };
 }
 
