@@ -13,6 +13,8 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Ristretto">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <!-- 로고 글꼴: 로고에 쓰는 글자(r s t e o)만 받아 온다 -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600&text=rsteo&display=swap">
   <link rel="stylesheet" href="/style.css">
   <!-- 저장된 테마를 CSS보다 먼저 적용해 깜빡임을 막는다 -->
   <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -20,7 +22,7 @@
 <body>
   <div class="app">
     <aside class="sidebar">
-      <p class="brand">Ristretto<span class="brand-dots" aria-hidden="true"><i></i><i></i><i></i></span></p>
+      <p class="brand" role="img" aria-label="Ristretto"><span>r</span><span class="brand-i"><span class="brand-stem"></span><svg class="brand-drop" viewBox="0 0 10 14"><path d="M5 0.5C5 0.5 0.6 6.3 0.6 9a4.4 4.4 0 0 0 8.8 0C9.4 6.3 5 0.5 5 0.5Z"/></svg></span><span>stretto</span></p>
       <div class="issue-head">
         <div>
           <h1 class="date-main" id="date-main"></h1>
@@ -43,7 +45,7 @@
     </aside>
 
     <header class="topbar">
-      <p class="brand">Ristretto<span class="brand-dots" aria-hidden="true"><i></i><i></i><i></i></span></p>
+      <p class="brand" role="img" aria-label="Ristretto"><span>r</span><span class="brand-i"><span class="brand-stem"></span><svg class="brand-drop" viewBox="0 0 10 14"><path d="M5 0.5C5 0.5 0.6 6.3 0.6 9a4.4 4.4 0 0 0 8.8 0C9.4 6.3 5 0.5 5 0.5Z"/></svg></span><span>stretto</span></p>
       <button type="button" class="date-btn" id="date-button" aria-label="다른 날짜 보기"><span id="date-button-label"></span><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></button>
       <button type="button" class="icon-btn" data-theme-toggle></button>
     </header>

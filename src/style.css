@@ -11,6 +11,8 @@
   --ai: #6e56cf;
   --kr: #e5484d;
   --us: #12a594;
+  --brand-ink: #201a16;
+  --brand-drop: #b07a45;
   --up: #e5484d;
   --down: #3e7bfa;
   --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
@@ -31,6 +33,7 @@
     --ai: #a493ff;
     --kr: #ff6b70;
     --us: #3fd4b4;
+    --brand-ink: #efe9e3;
     --up: #ff6b70;
     --down: #6e9bff;
     color-scheme: dark;
@@ -49,6 +52,7 @@
   --ai: #a493ff;
   --kr: #ff6b70;
   --us: #3fd4b4;
+  --brand-ink: #efe9e3;
   --up: #ff6b70;
   --down: #6e9bff;
   color-scheme: dark;
@@ -93,17 +97,15 @@ kbd {
 .brand {
   margin: 0;
   display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 17px;
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  align-items: baseline;
+  font: 600 22px/1 "Sora", var(--font);
+  letter-spacing: -0.045em;
+  color: var(--brand-ink);
 }
-.brand-dots { display: inline-flex; gap: 3px; }
-.brand-dots i { width: 5px; height: 5px; border-radius: 50%; }
-.brand-dots i:nth-child(1) { background: var(--ai); }
-.brand-dots i:nth-child(2) { background: var(--kr); }
-.brand-dots i:nth-child(3) { background: var(--us); }
+/* 로고의 ı: 글꼴의 ı는 왼쪽 위 삐침이 r에 붙어 n처럼 보여서, 측정한 기둥만 그린다. 점은 에스프레소 한 방울 */
+.brand-i { position: relative; display: inline-block; width: 0.28em; height: 0.5425em; }
+.brand-stem { position: absolute; left: 0.105em; bottom: 0; width: 0.14em; height: 0.5425em; background: currentColor; }
+.brand-drop { position: absolute; left: 0.065em; bottom: 0.64em; width: 0.22em; height: 0.3em; fill: var(--brand-drop); }
 
 .icon-btn {
   width: 34px;
