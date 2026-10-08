@@ -103,6 +103,18 @@ const SCHEMA = {
           title: { type: 'string' },
           summary: { type: 'string' },
           sourceIds: { type: 'array', items: { type: 'integer' } },
+          impacts: {
+            type: 'array',
+            items: {
+              type: 'object',
+              required: ['name', 'kind', 'effect'],
+              properties: {
+                name: { type: 'string' },
+                kind: { enum: ['stock', 'sector'] },
+                effect: { enum: ['good', 'bad'] },
+              },
+            },
+          },
         },
       },
     },
@@ -119,7 +131,11 @@ const promptFor = (desk) => `너는 한 사람만 읽는 개인 조간신문의 
 2. 각 story: title은 사실 위주의 한국어 한 줄, summary는 한국어 2~3문장. 근거로 쓴 기사 번호를 sourceIds에 모두 넣는다.
 3. overview: 오늘 이 분야의 흐름을 한국어 2문장으로.
 4. keywords: ${desk.keywordGuide}
-
+${desk.impacts ? `5. impacts: 각 story가 특정 종목이나 섹터에 호재 또는 악재라고 기사에 근거가 있을 때만 적는다.
+   name은 종목명(예: 삼성전자, 엔비디아) 또는 섹터명(예: 반도체, 방산), kind는 stock 또는 sector, effect는 good(호재) 또는 bad(악재).
+   한 story에 최대 3개. 기사에 근거가 없으면 빈 배열로 두고, 추측으로 채우지 않는다.
+   코스피·코스닥·나스닥 같은 시장 전체는 섹터가 아니므로 적지 않는다.
+` : ''}
 규칙
 - 목록에 없는 사실·숫자·날짜를 만들지 않는다. 발췌에 없는 수치는 쓰지 않는다.
 - 담당 범위에 맞는 기사가 없으면 stories와 keywords를 빈 배열로, overview에 그 사실을 쓴다.
@@ -151,6 +167,16 @@ function runClaude(prompt, input) {
   });
 }
 
+// 호재·악재 표시는 형식이 맞는 것만, 중복 없이 최대 3개
+function cleanImpacts(list = []) {
+  const seen = new Set();
+  return list
+    .filter((x) => x.name?.trim() && ['stock', 'sector'].includes(x.kind) && ['good', 'bad'].includes(x.effect))
+    .filter((x) => !seen.has(x.name + x.effect) && seen.add(x.name + x.effect))
+    .slice(0, 3)
+    .map(({ name, kind, effect }) => ({ name: name.trim(), kind, effect }));
+}
+
 async function edit(desk) {
   const { items, failedFeeds } = await collect(desk);
   const base = { id: desk.id, name: desk.name, itemCount: items.length, failedFeeds };
@@ -167,6 +193,7 @@ async function edit(desk) {
         sources: [...new Set(s.sourceIds)]
           .filter((n) => items[n - 1])
           .map((n) => ({ title: items[n - 1].title, url: items[n - 1].url, source: items[n - 1].source })),
+        ...(desk.impacts && { impacts: cleanImpacts(s.impacts) }),
       }))
       .filter((s) => s.sources.length);
     const dropped = out.stories.length - stories.length;

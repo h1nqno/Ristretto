@@ -46,6 +46,11 @@ function sourceLine(sources) {
 
 // ---------- 그리기 ----------
 
+// 호재는 초록, 악재는 빨강. 종목은 이름만, 섹터는 '○○ 섹터'
+const impactsHTML = (list = []) => list.length
+  ? `<span class="impacts">${list.map((x) => `<span class="impact ${x.effect}">${esc(x.name)}${x.kind === 'sector' ? ' 섹터' : ''} ${x.effect === 'good' ? '호재' : '악재'}</span>`).join('')}</span>`
+  : '';
+
 function deskHTML(d) {
   const failed = d.failedFeeds?.length ? `<p class="desk-foot">이번 호에 못 가져온 출처: ${esc(d.failedFeeds.join(', '))}</p>` : '';
   const head = `<header class="desk-head"><h2>${esc(d.name)}</h2>${d.error ? '' : `<p class="desk-meta">수집한 ${d.itemCount}건에서 ${d.stories.length}건을 골랐습니다</p>`}</header>`;
@@ -59,6 +64,7 @@ function deskHTML(d) {
     <li><button type="button" class="story" data-story="${i}">
       <span class="story-dot" aria-hidden="true"></span>
       <span class="story-title">${esc(s.title)}</span>
+      ${impactsHTML(s.impacts)}
       <span class="story-meta">${esc(sourceLine(s.sources))}</span>
     </button></li>`).join('');
   return `<section class="desk" data-desk="${d.id}" style="${deskStyle(d.id)}" aria-label="${esc(d.name)}">
@@ -75,6 +81,7 @@ function readerHTML(d, i) {
   return `<div class="reader-inner" style="${deskStyle(d.id)}">
     <p class="reader-meta"><span class="reader-desk">${esc(d.name)}</span><span>${i + 1} / ${d.stories.length}</span></p>
     <h2 class="reader-title">${esc(s.title)}</h2>
+    ${s.impacts?.length ? `<div class="reader-impacts">${impactsHTML(s.impacts)}<p class="impact-note">기사 내용을 바탕으로 AI가 분류했습니다.</p></div>` : ''}
     <p class="reader-summary">${esc(s.summary)}</p>
     <h3 class="reader-sources-head">출처 ${s.sources.length}건</h3>
     <ul class="sources">${links}</ul>
