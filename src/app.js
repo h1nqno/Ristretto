@@ -47,9 +47,16 @@ function sourceLine(sources) {
 // ---------- 그리기 ----------
 
 // 호재는 빨강, 악재는 파랑(지수 상승·하락과 같은 색). 종목은 이름만, 섹터는 '○○ 섹터'
+const impactLabel = (x) => `${x.name}${x.kind === 'sector' ? ' 섹터' : ''} ${x.effect === 'good' ? '호재' : '악재'}`;
 const impactsHTML = (list = []) => list.length
-  ? `<span class="impacts">${list.map((x) => `<span class="impact ${x.effect}">${esc(x.name)}${x.kind === 'sector' ? ' 섹터' : ''} ${x.effect === 'good' ? '호재' : '악재'}</span>`).join('')}</span>`
+  ? `<span class="impacts">${list.map((x) => `<span class="impact ${x.effect}">${esc(impactLabel(x))}</span>`).join('')}</span>`
   : '';
+// 리더에서는 이유가 있는 표시를 누르면 한 줄 설명이 펼쳐진다
+const impactButtonsHTML = (list) => `<div class="impacts">${list.map((x, n) => x.reason
+  ? `<button type="button" class="impact ${x.effect}" data-impact="${n}" aria-expanded="false">${esc(impactLabel(x))}${svg('<path d="m4.5 6.5 3.5 3.5 3.5-3.5"/>')}</button>`
+  : `<span class="impact ${x.effect}">${esc(impactLabel(x))}</span>`).join('')}</div>`;
+
+const PANEL = '<div class="chip-panel" aria-hidden="true"><div class="chip-panel-inner"><p class="chip-desc"></p></div></div>';
 
 function deskHTML(d) {
   const failed = d.failedFeeds?.length ? `<p class="desk-foot">이번 호에 못 가져온 출처: ${esc(d.failedFeeds.join(', '))}</p>` : '';
@@ -58,7 +65,7 @@ function deskHTML(d) {
     return `<section class="desk" data-desk="${d.id}" style="${deskStyle(d.id)}">${head}<p class="notice">${esc(d.error)}</p>${failed}</section>`;
   }
   const chips = d.keywords.length
-    ? `<div class="chips">${d.keywords.map((k, i) => `<button type="button" class="chip" data-chip="${i}" aria-expanded="false">${esc(k.term)}</button>`).join('')}</div><div class="chip-panel" aria-hidden="true"><div class="chip-panel-inner"><p class="chip-desc"></p></div></div>`
+    ? `<div class="chips">${d.keywords.map((k, i) => `<button type="button" class="chip" data-chip="${i}" aria-expanded="false">${esc(k.term)}</button>`).join('')}</div>${PANEL}`
     : '';
   const rows = d.stories.map((s, i) => `
     <li><button type="button" class="story" data-story="${i}">
@@ -81,7 +88,7 @@ function readerHTML(d, i) {
   return `<div class="reader-inner" style="${deskStyle(d.id)}">
     <p class="reader-meta"><span class="reader-desk">${esc(d.name)}</span><span>${i + 1} / ${d.stories.length}</span></p>
     <h2 class="reader-title">${esc(s.title)}</h2>
-    ${s.impacts?.length ? `<div class="reader-impacts">${impactsHTML(s.impacts)}<p class="impact-note">기사 내용을 바탕으로 AI가 분류했습니다.</p></div>` : ''}
+    ${s.impacts?.length ? `<div class="reader-impacts">${impactButtonsHTML(s.impacts)}${PANEL}<p class="impact-note">기사 내용을 바탕으로 AI가 분류했습니다.</p></div>` : ''}
     <p class="reader-summary">${esc(s.summary)}</p>
     <h3 class="reader-sources-head">출처 ${s.sources.length}건</h3>
     <ul class="sources">${links}</ul>
@@ -282,26 +289,37 @@ function go(date) {
   renderIssue(date);
 }
 
-function toggleChip(btn) {
-  const sec = btn.closest('.desk');
-  const k = deskOf(sec.dataset.desk).keywords[+btn.dataset.chip];
-  const panel = $('.chip-panel', sec);
-  const desc = $('.chip-desc', sec);
+// 키워드 칩과 호재·악재 표시가 같이 쓰는 펼침 상자. group 안의 버튼 하나만 열린다.
+function togglePanel(btn, group, html, tone) {
+  const panel = $('.chip-panel', group);
+  const desc = $('.chip-desc', panel);
   const wasOpen = btn.getAttribute('aria-expanded') === 'true';
   const switching = !wasOpen && panel.classList.contains('is-open');
   const from = panel.getBoundingClientRect().height; // 지금 화면에 보이는 높이(애니메이션 중이면 그 중간값)에서 출발
-  $$('.chip', sec).forEach((c) => c.setAttribute('aria-expanded', 'false'));
+  $$('[aria-expanded]', group).forEach((c) => c.setAttribute('aria-expanded', 'false'));
   // 펼치고 접는 건 CSS가 높이를 애니메이션한다. 닫을 땐 글을 지우지 않아야 접히는 동안 내용이 보인다.
   panel.classList.toggle('is-open', !wasOpen);
   panel.setAttribute('aria-hidden', String(wasOpen));
   if (wasOpen) return;
   btn.setAttribute('aria-expanded', 'true');
-  desc.innerHTML = `<strong>${esc(k.term)}</strong>${esc(k.desc)}`;
+  desc.innerHTML = html;
+  if (tone) panel.dataset.tone = tone;
   if (!switching || reduceMotion.matches) return;
   panel.morph?.cancel();
   const to = panel.getBoundingClientRect().height;
   panel.morph = panel.animate([{ height: `${from}px` }, { height: `${to}px` }], { duration: 380, easing: 'cubic-bezier(0.32, 0.72, 0, 1)' });
   desc.animate([{ opacity: 0, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }], { duration: 280, easing: 'ease-out' });
+}
+
+function toggleChip(btn) {
+  const sec = btn.closest('.desk');
+  const k = deskOf(sec.dataset.desk).keywords[+btn.dataset.chip];
+  togglePanel(btn, sec, `<strong>${esc(k.term)}</strong>${esc(k.desc)}`);
+}
+
+function toggleImpact(btn) {
+  const x = deskOf(deskId).stories[selected[deskId]].impacts[+btn.dataset.impact];
+  togglePanel(btn, btn.closest('.reader-impacts'), `<strong>${esc(impactLabel(x))}</strong>${esc(x.reason)}`, x.effect);
 }
 
 // ---------- 모바일: 데스크 스와이프 + 세그먼트 ----------
@@ -409,6 +427,7 @@ document.addEventListener('click', (e) => {
     openStory(+t.dataset.story);
   } else if (t.dataset.step) openStory(selected[deskId] + +t.dataset.step);
   else if (t.dataset.chip !== undefined) toggleChip(t);
+  else if (t.dataset.impact !== undefined) toggleImpact(t);
   else if (t.dataset.openDesk) selectDesk(t.dataset.openDesk);
   else if (t.dataset.goto) {
     const [id, i] = t.dataset.goto.split(':');

@@ -365,6 +365,14 @@ kbd {
 .impact.good { color: var(--up); background: color-mix(in srgb, var(--up) 13%, transparent); }
 .impact.bad { color: var(--down); background: color-mix(in srgb, var(--down) 13%, transparent); }
 .story.is-read:not(.is-selected) .impact { opacity: 0.6; }
+button.impact { gap: 3px; padding-right: 6px; cursor: pointer; transition: background 0.15s, transform 0.1s; }
+button.impact.good:hover, button.impact.good[aria-expanded="true"] { background: color-mix(in srgb, var(--up) 22%, transparent); }
+button.impact.bad:hover, button.impact.bad[aria-expanded="true"] { background: color-mix(in srgb, var(--down) 22%, transparent); }
+button.impact:active { transform: scale(0.96); }
+button.impact svg { width: 13px; height: 13px; transition: transform 0.3s var(--ease-out); }
+button.impact[aria-expanded="true"] svg { transform: rotate(180deg); }
+.chip-panel[data-tone="good"] .chip-desc strong { color: var(--up); }
+.chip-panel[data-tone="bad"] .chip-desc strong { color: var(--down); }
 .reader-impacts { margin-top: 14px; }
 .reader-impacts .impact { height: 26px; padding: 0 10px; font-size: 13px; }
 .impact-note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }
