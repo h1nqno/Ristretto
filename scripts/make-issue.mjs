@@ -122,7 +122,8 @@ const SCHEMA = {
   },
 };
 
-const promptFor = (desk) => `너는 한 사람만 읽는 개인 조간신문의 '${desk.name}' 데스크 편집자다.
+// 증시 데스크(impacts: true)는 금융 애널리스트 역할을 앞에 붙인다
+const promptFor = (desk) => `${desk.impacts ? '당신은 전문 금융 애널리스트입니다.\n' : ''}너는 한 사람만 읽는 개인 조간신문의 '${desk.name}' 데스크 편집자다.
 입력은 지난 ${WINDOW_HOURS}시간 동안 수집한 기사 목록이다. 각 줄은 [번호] (출처) 제목 — 발췌 형식이다.
 
 담당 범위: ${desk.scope}
