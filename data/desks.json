@@ -14,7 +14,12 @@
       { "name": "OpenAI", "url": "https://openai.com/news/rss.xml" },
       { "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml" },
       { "name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml" },
-      { "name": "Google News", "url": "https://news.google.com/rss/search?q=(Claude+OR+Anthropic+OR+ChatGPT+OR+Gemini+OR+Cursor+OR+Codex)+(launch+OR+launches+OR+released+OR+introduces+OR+%22new+feature%22)+when:1d&hl=en-US&gl=US&ceid=US:en" }
+      { "name": "Claude", "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_claude.xml", "hours": 48 },
+      { "name": "Anthropic", "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml", "hours": 48 },
+      { "name": "TechCrunch", "url": "https://techcrunch.com/category/artificial-intelligence/feed/" },
+      { "name": "The Verge", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" },
+      { "name": "The Decoder", "url": "https://the-decoder.com/feed/" },
+      { "name": "TestingCatalog", "url": "https://www.testingcatalog.com/rss/" }
     ]
   },
   {

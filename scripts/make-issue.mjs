@@ -1,7 +1,7 @@
 // 오늘 자 신문 한 부를 만든다: RSS 수집 → 데스크별 Claude 편집 → data/issues/YYYY-MM-DD.json
 // Claude는 `claude -p`(Claude Code CLI)로 부른다 — 로컬은 로그인한 구독, CI는 CLAUDE_CODE_OAUTH_TOKEN.
 import { spawn } from 'node:child_process';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { fetchMarkets } from './markets.mjs';
 
@@ -14,6 +14,13 @@ const MODEL = process.env.RISTRETTO_MODEL || 'sonnet';
 const root = new URL('..', import.meta.url);
 const desks = JSON.parse(await readFile(new URL('data/desks.json', root), 'utf8'));
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // KST
+
+// 지난 호에 이미 실린 기사 주소. 수집 창이 24시간보다 긴 피드(hours)나 늦게 돈 날 겹친 글을 다시 싣지 않는다.
+const issuesDir = new URL('data/issues/', root);
+const prevFile = (await readdir(issuesDir).catch(() => [])).filter((f) => f < `${today}.json`).sort().at(-1);
+const published = new Set(prevFile
+  ? JSON.parse(await readFile(new URL(prevFile, issuesDir), 'utf8')).desks.flatMap((d) => d.stories?.flatMap((s) => s.sources.map((x) => x.url)) ?? [])
+  : []);
 
 // ---------- RSS / Atom ----------
 
@@ -48,7 +55,8 @@ async function fetchFeed(feed, retry = 1) {
   if (!res) return fetchFeed(feed, retry - 1);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const xml = await res.text();
-  const since = Date.now() - WINDOW_HOURS * 3600e3;
+  // 날짜만 있고 시각이 00:00인 피드(Claude·Anthropic)는 hours: 48로 창을 넓힌다
+  const since = Date.now() - (feed.hours ?? WINDOW_HOURS) * 3600e3;
   return [...xml.matchAll(/<(item|entry)\b[\s\S]*?<\/\1>/gi)]
     .map(([x]) => ({
       source: clean(tag(x, 'source')) || feed.name, // Google News는 <source>에 실제 언론사가 있다
@@ -75,7 +83,7 @@ async function collect(desk) {
     }
     for (const it of r.value) {
       const key = it.title.replace(/\s+-\s+[^-]+$/, '').replace(/\W/g, '').toLowerCase();
-      if (seen.has(it.url) || seen.has(key)) continue;
+      if (seen.has(it.url) || seen.has(key) || published.has(it.url)) continue;
       seen.add(it.url).add(key);
       items.push(it);
     }
@@ -164,6 +172,7 @@ const promptFor = (desk) => `${desk.impacts ? '당신은 전문 금융 애널리
 할 일
 1. 담당 범위에 맞는 기사만 고르고, 같은 사건을 다룬 기사는 하나로 묶어 stories를 만든다. 중요한 순서로 최대 12개.
    다룰 만한 소식이 적은 날은 적게 낸다. 개수를 채우려고 한 사건을 쪼개거나 범위에서 벗어난 약한 기사를 넣지 않는다.
+   같은 회사 소식이라도 서로 다른 발표·제품은 따로 다룬다. 'OO 관련 소식'처럼 주제로 묶은 story는 만들지 않는다.
 2. 각 story: title은 사실 위주의 한국어 한 줄, summary는 한국어 2~3문장. 근거로 쓴 기사 번호를 sourceIds에 모두 넣는다.
 3. overview: 오늘 이 분야의 흐름을 한국어 2문장으로.
 4. keywords: ${desk.keywordGuide}
