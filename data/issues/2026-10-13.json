@@ -1,0 +1,810 @@
+{
+  "date": "2026-10-13",
+  "generatedAt": "2026-10-13T00:57:59.634Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 6107.9,
+      "change": -276.34,
+      "changePct": -4.33,
+      "time": "2026-10-13T00:37:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 831.44,
+      "change": -60.83,
+      "changePct": -6.82,
+      "time": "2026-10-13T00:37:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 27245.9,
+      "change": -120.27,
+      "changePct": -0.44,
+      "time": "2026-10-12T21:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7807.24,
+      "change": -4.3,
+      "changePct": -0.06,
+      "time": "2026-10-12T20:35:01.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 51850.55,
+      "change": 195.6,
+      "changePct": 0.38,
+      "time": "2026-10-12T20:43:51.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 71,
+      "failedFeeds": [],
+      "overview": "Meta가 에이전트용 Muse Wonder 모델군을 공개해 프런티어 경쟁에 합류했고, Google은 Gemini 4 Argon을 내놓았다. 개발 도구 쪽에서는 Codex CLI 상주 데몬 논란과 코딩 에이전트 운영 설정 노하우가 화제였다.",
+      "keywords": [
+        {
+          "term": "Active Memory",
+          "desc": "AI가 대화가 끝난 뒤에도 사용자의 중요한 정보를 기억해 두었다가 다음 대화에서 필요할 때 꺼내 쓰는 기능이다."
+        },
+        {
+          "term": "장기 작업 수행",
+          "desc": "AI 에이전트가 한 번의 질문·답변을 넘어, 여러 단계로 이어지는 긴 일을 스스로 끌고 가며 처리하는 능력이다."
+        },
+        {
+          "term": "상주 데몬",
+          "desc": "사용자가 창을 닫아도 백그라운드에서 계속 돌아가는 프로그램이다. Codex CLI가 이를 기본으로 실행해 논란이 됐다."
+        },
+        {
+          "term": "코딩 에이전트 운영 설정",
+          "desc": "Claude Code·Codex 같은 에이전트가 일을 잘하도록 완료 기준, 검증 방법 등을 정해 두는 설정이다. 성능 문제의 상당수가 모델보다 이 설정에서 비롯된다고 한다."
+        },
+        {
+          "term": "도메인 특화 모델",
+          "desc": "범용 모델과 달리 법률처럼 특정 분야 업무에 맞춰 따로 훈련한 AI 모델이다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Meta, 에이전트용 AI 모델 Muse Wonder·Wonder Full 공개",
+          "summary": "Meta가 개인용·업무용 에이전트를 겨냥한 Muse Wonder와 Muse Wonder Full을 공개했다. 코딩, 전문 지식 활용, 대화 간 기억(Active Memory), 장기 작업 수행을 강화했다고 한다. 한 매체는 Opus 5.5와 같은 가격대이지만 벤치마크에서는 뒤처진다고 보도했다.",
+          "sources": [
+            {
+              "title": "Meta Launches Muse Wonder AI Model to Challenge ChatGPT and Claude - CEOWORLD magazine",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjdoVURSNFowLUVzYkpyc0VUUFl6R1QtNFZOTzdjOWtmTVluUDc3VFQtNWxsNVBJRkN5RnE2WG11MFBka1RZdzNFbnpnY2k3Tkx5NTVRSjlUcERHVjJ1TkJScGdoWll0V3RZbE9ub1VPdUc1TzNFd3hvUTlTSmwtQlNicWRuN1hmOHZHOUxUdlhMallGY29zX3Y3Uk9VMVFD?oc=5",
+              "source": "CEOWORLD magazine"
+            },
+            {
+              "title": "Meta launches Muse Wonder, catching OpenAI, Anthropic: How to try it, benchmark results - Mashable",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jQWhkclNlSmV2TEZzY19JYW8wQ3pkZVhFNzFLaElxdHh2bFprTGwyYWxIVmtMd2tEMEw3bjVaMFJfQU9xU0lVQ2Q1S2owb185YXFpdElfZzVxTnJ6b1FMSWdZaFJSTFFWb1dTRzBqbjJjcngyb0E?oc=5",
+              "source": "Mashable"
+            },
+            {
+              "title": "Meta launches Wonder AI models to rival ChatGPT, Claude; Zuckerberg steps up AI race - Moneycontrol.com",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnZHYU1uRkhSSUxMQ191WDhiS185LUNzVS13TmhSN2U5NHpydFlYSENScFZmek1KTmt6TFZ4ZkRwRW1GV0k2eEV0YXZMdHlvOG5sMFBIOVIwQmh1bkIwTFpuWnRBVU5oOXZfTkFybDBYaGFhMUk2YTJrQVVwbXdqSGhuMGdRQ1E4ZjJ5SkVDQjU2QmF6RzlMMkJ0WkliaDAxaWZjQXBRMklFdHhnbEZ0c2dGWDRCdzVDN0dIU2lFZzVONHV6d0xMMmlndTQ3RHVMaDc1Vnktc0dpUmtF0gHiAUFVX3lxTE90U2NiMXU3SXdxRHFKRTdfZk1aVWZMUHV4aXRlUUJIazNBY1YwSnk5ZU12Nm1NamU1c3RGVHVEZDZKQl9fUDRxUDJ6LTFCN3Q4bnZESlJPbTRtTkw1UzhOd3RTSm1Id2xLV0FNZEdodHpsOUtWYkpzN3hNWjJPRGhwQTVFUFVMMG5pVjdKbS1VTUFSSUNOa1BzUXhOdk8yZ0RFcEVGejNjaUh6UjNpMEYwT0JWNUlQZHVQUE4tV0ZnVF9Fc21NSnA1LUNXdXc5VG1aWnZKQmNqOXB5UHN2amRBLWc?oc=5",
+              "source": "Moneycontrol.com"
+            },
+            {
+              "title": "Meta Enters AI Frontier With New “Wonder” Models - ProPakistani",
+              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVlLVGsxY3JhOEhWT1dOeDBUcGNWMGw0RTBaNlVqY3JZYTNadktBMlhTYXZsekI5MDdXRm9VZlNySVlSNm5pbDNZNHpVN0MwVng1LWFmWjROSVZlNkx3WjdUc0Q2b2ZuTjRvVmJGZDJlYnBELWNEWVFPX2I4b0xubDhpRV9TcXpidEHSAY8BQVVfeXFMTm94Z3VvX1A0MjBtdXM0a3NCUUdEMTlRS3lyX1A4TmJ1OWw3S3BWQUpJZGxOQllFbDN4elp4OGpXRk9nMzBYZHFPbzBZd3NxS0pmMW4zMUhRNXdOaksybzk0TTFzUGYyUHFhcnQ0b0pveUNuU0FzNXpxcmJYTE5NSnNqdEVQSmoxLXJXQWZMZUU?oc=5",
+              "source": "ProPakistani"
+            },
+            {
+              "title": "Meta launches new AI models to rival OpenAI and Anthropic - BGNES",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd1pTXzVwbmgzTURIOFJxLThqOWFOcC16ZVNONWhRNXlYZXJZZGxmbTR3bUhGY1NLU1dGb1VFODV6T0hleGl4WW1ncGliNEdRMk1TcVRlbUFZenhySjZSdk5FWUlHYXhwVTFYZ3JlUkN2ZnNYby0xWFlVYjlGNVNWMHhjRkw4V0E0cmdIM3pNYW8?oc=5",
+              "source": "BGNES"
+            },
+            {
+              "title": "Meta Muse Wonder models launch to challenge OpenAI, Anthropic - ABC Money",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEFubXRaWnVhUGRFSWY0MTBUemNXNG8wYVR2X3lFel9PSEVFM3pZVE9GU1NGUUVIREpWUUN5VFpid1A1ZUZUcm5fWWt1aW1oLWxXaEJQQWI1VEFSWUhiLUpNQ2RTYnlqb1dHNzNpemVGSy1JWVVVZTg1Ym1XOGV3dDhiQW5mdVZ2My1EbUJjNVo3UndoeDlHck1aSDQ?oc=5",
+              "source": "ABC Money"
+            },
+            {
+              "title": "Muse Wonder launches at Opus 5.5 prices but trails it in benchmarks - Pasquale Pillitteri",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWY5MlZYYlVXdFpkUDRFZno1ZEpSZ21lOXY0dEZuMHVVRGpSX2lyUFI2TTI1ek5HMThRRnIyTGRhek5NNFhQYVRMNTdwcXZ2Q3daa1RlcEdhekszdGtRUEd6NEllMGkzVUJzTTFlVlAySlU2QldDdld6SjR4Q1hWUTJkN1lwVHVNeGlRRVgzVzhQSjNCRllOTVBvb2luSGs?oc=5",
+              "source": "Pasquale Pillitteri"
+            },
+            {
+              "title": "Meta launches Muse Wonder models to challenge OpenAI, Anthropic - NewsBytes",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmloU2dkZ3AtSWtNRXI4R1d6OVYzd2dTdENsMFJWaDgzcFRaX2t6QkhYNWNyb1ZHMVUwbGhoakpUNjBNRTNjOWhoMmFyck9KUGxVMUFhbWh0MGFfZFJ1bGprYWlIODlvQmdiU21hLXg4REhrTmpQeGg1UHhaN1R4VGR3Y0NBNmlKYm1sRDZhajdTZ3FIX2o1cXZXaFVnTXVYNmRDN2dIMTVvWE4yc0E?oc=5",
+              "source": "NewsBytes"
+            },
+            {
+              "title": "Meta says its massive new AI model has caught up to frontier labs like OpenAI and Anthropic - Business Insider",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGFMVjI1M2NvVW42OW5IZS1Pc21UQmVqWW5EVEk0Q0FLY3FkQ3lLZUlDYmhhZ1ktR1JKdndqeElZRkEtd0JBREtyaFpZYjliXzQ0RkRUZmFGdmpJeDUzOVVkVFNRWGUxWV9wdktZUTVyX0s4WUViR3Z1dlVyTnltWmJqdENmdUQybWhRcXNEUmtua0JZdGJlRkluRnFadDFNbFdNdVkwTHY?oc=5",
+              "source": "Business Insider"
+            },
+            {
+              "title": "Muse Wonder - 대화 간 기억과 장기 작업 수행을 강화한 Meta의 AI 모델",
+              "url": "https://news.hada.io/topic?id=35251",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Meta releases Muse Wonder AI models to challenge Anthropic and OpenAI - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWVqemVLdThXMGhqbFNrdkZ1NDUtWjNkdEVfenp5RUp6RXNwNjhlV0JRS3BJcEl0eHl3ZVZBY09HSl80RVV2RHhueXZzTUZQUUlpWnlDVFFTNkZGa1BqQlBxQUl3WlNudDlwNVNFYjVJNFZ1ajRNUUMxODlrWmhTV3Nha3dGQnhSUzNtamNicDR3ekVHRmpRRnZEbDJhV1pHb1Y2TUdac0VtTUE?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Meta launches Muse Wonder AI model family with frontier-level performance - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN21uMUdIRlZ3NzFkYzFKcHNCNEprVU9MUEgtQU0tYXdRVDh4TXh0XzhYZUlSTU9SejJyeUpfV2ZGRWJzQnZUcmk2a0diTmI2V2RlWjJWdzB1dVZfNDlsZVd4NTBkSjlvVzVSREJtdlYxT3VMZGhVVkRoZzZBcGlmR3Z6YnE3bjZjZEF6Z245RUltWjNHSEtONHRMTjJmazJ5Qk1Ebl9XYTl1MVQ3UmVfcndwZmU4S2VPQ1A3UzVrb3B5cmZqN2dUOXlFZTVlQQ?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Meta Launches Muse Wonder & Wonder Full AI to Rival ChatGPT, Claude - LatestLY",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON3liTXRlN0F2SDZPVEdJLTFXVG5ITEFYQWU3RnIwaGlQUUhFUklBRGZEVjRiUlB0cldfM01KMnVoTWJIblJ0VEt6WXlwZG1EQXFBckNHaUtsYkw2SXk1S0FtTkF5WVdZMkNjaHF2NlgyQ1hydmZqXzRQc2ZBeWs0N01aeDVZN09KMFU0OTJsSTFBNUhWWEkyWXF3bFJNb2JEbXRqNzQ4ZV83U1VIbTc0UmJXd9IBuAFBVV95cUxOempoVkJSMWU3empSZXZ4dFkwN3o5ZkdtM0dLclFSR1dDN0lHY1RMN0Z5dEw3eEpXU3NXMlRxeDNZbldlSU9aeUJIVDhja3dOVEZvaG9fOW5vNVZrakVEUV9vWGpYN3N2NlRUV1hPMFMyQkJWRzlKWnhMNW1fckg1d0xBeWJtb0xjYUk3S3FwckRjT0R0OFFsNFBUSGdRT3NvbE94YjRKQWgzcW14VXBVTy1HYlpXR3By?oc=5",
+              "source": "LatestLY"
+            },
+            {
+              "title": "Meta launches Muse Wonder AI model to rival ChatGPT and Claude - Quartz",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WenFrTmVyQVQ0dWVoRXJFblU1eWEwaTUzckQ5RndaUjhFLVZ6eDFjX3hhLVY2bEZLYWlJdW9raGZPSjdFUG9MN1R0ZmJXdENUc2MyOGZBREZXT1Ftd29URWloSks?oc=5",
+              "source": "Quartz"
+            }
+          ]
+        },
+        {
+          "title": "Google, Gemini 4 Argon 공개와 Gemini 기반 에이전트 확산",
+          "summary": "Google이 차세대 모델 Gemini 4 Argon을 발표했다. 어떤 벤치마크를 보느냐에 따라 Claude Sonnet 5.5와의 우열이 달라진다는 분석도 나왔다. Google Cloud는 기업 업무용 Gemini 에이전트를 내놓았고, Acalvio는 Gemini 마켓플레이스에 보안 에이전트를 올렸다.",
+          "sources": [
+            {
+              "title": "Gemini 4 Argon: our next era of frontier intelligence - blog.google",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcTJSaTZIUWN0aGhNSzV3Umt3cGpxcmxTSnVPMGNZdGprNXJGNm1jMVBuVk5iakF5Z09jb3hURDRpTmhnRFlDNDJramJZbnRocTQ2bEZLYk5BUkVONVRNSFZTbjVUNi1MMDM3SFlVT25XZGdvN3UtRW1ZUWsyTHV6bU45QU1pWlo2ZHh5Z1EwRXV3MmthZmlEZA?oc=5",
+              "source": "blog.google"
+            },
+            {
+              "title": "Is Gemini 4 Argon Weaker Than Claude Sonnet 5.5? It Depends Which Scoreboard You Trust - Memeburn",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYenhPd2lsQm9iY1VUeHZTLVFNVXh6SDFDcVkxSDhyVWp1aXh1N0tyb1FqWkVtSmNycE5IeURacWl4b3hndXozRUJlWnlmczdQeDFQTXdwLWZQT1BocFQ2anBWbTc3UzVh?oc=5",
+              "source": "Memeburn"
+            },
+            {
+              "title": "Google Cloud introduces Gemini AI agent for enterprise workflows - Tech Wire Asia",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUjl4N1BjYlJVSkFsVUNaQzB2WFM5ZXp6bHlVVEpoVWhESmJxXzVCQXR0ZEkzZk5kWjRYRjB1V1dJZlpmUjdxQldsMUtSNlU3V0NmTThKeWVPbEpkZVc5clVsMTdPY041V252ODc5d2h6YVpVRXZqdjJWeHVDRU5JSnBRUQ?oc=5",
+              "source": "Tech Wire Asia"
+            },
+            {
+              "title": "Acalvio launches ShadowPlex AI Agent in Gemini marketplace - SecurityBrief Asia",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNzRBWVAybThHV1ktZ3M2a3NmVHF4TndzZjlfUVJpSjlRLU4yODNKVUg4b2kyV3Bmcl9lSzM3V2JoWjlhOEJZcU9weHhyRWVzaTlUS1lHVUd0VlFUandxc1NsYndyclAwZEQ0RXF5dnJxeFJGcEpLemNDaElER3Q4VlRvNGVmQVk4WXpVRDZsQ1BrOV92NGc?oc=5",
+              "source": "SecurityBrief Asia"
+            }
+          ]
+        },
+        {
+          "title": "Codex CLI 0.157.0, 상주 데몬 기본 실행과 자동 업데이트로 반발",
+          "summary": "Codex CLI 0.157.0은 Linux/WSL2에서 대화형 세션을 열면 백그라운드 데몬을 자동 실행하고, 모든 창을 닫아도 남는다는 사용자 보고가 나왔다. 약 374MB의 패키지를 별도로 복사해 실행하며, 독립적으로 자동 업데이트도 한다. Hacker News에서도 444점으로 크게 화제가 됐다.",
+          "sources": [
+            {
+              "title": "Codex CLI 0.157.0, 상주 데몬의 기본 실행과 자동 업데이트에 사용자 반발",
+              "url": "https://news.hada.io/topic?id=35256",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Codex CLI installs a persistent, self-updating background daemon by default",
+              "url": "https://github.com/openai/codex/issues/48195",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "title": "코딩 에이전트 세팅이 실패하는 15가지 패턴 정리",
+          "summary": "Claude Code·Codex·Gemini CLI를 몇 주 쓰면 일은 많이 한 것 같은데 실제 반영은 없는 상태가 되기 쉽다. 원인은 대부분 모델 성능보다 운영 설정이라고 한다. 예를 들어 완료 기준에 실제 실행한 명령과 결과를 넣게 하라고 권한다.",
+          "sources": [
+            {
+              "title": "AI 코딩 에이전트(Claude Code·Codex·Gemini CLI) 세팅이 실패하는 15가지 패턴과 해결법",
+              "url": "https://news.hada.io/topic?id=35266",
+              "source": "GeekNews"
+            },
+            {
+              "title": "\"Just Ask Claude\" Is a Rare and Valuable Skill",
+              "url": "https://justismills.substack.com/p/just-ask-claude-is-a-rare-and-valuable",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "title": "Linus Torvalds, Claude Code로 리눅스 커널 병목 개선 진행",
+          "summary": "Linus Torvalds가 Claude Code를 활용해 여러 스레드가 한 파일을 읽을 때 생기는 커널 병목을 개선하고 있다. folio 참조 카운팅 경합이 원인이며, folio 참조 없이 페이지 캐시를 읽도록 메모리 관리 코드를 바꾸는 패치 시리즈다.",
+          "sources": [
+            {
+              "title": "Linus Torvalds, Claude Code로 Linux 커널의 대폭 개선 작업 진행 중",
+              "url": "https://news.hada.io/topic?id=35265",
+              "source": "GeekNews"
+            }
+          ]
+        },
+        {
+          "title": "xAI, Grok·Cursor·X Premium 묶은 'The X Subscription' 출시",
+          "summary": "xAI(SpaceX)가 Grok, Cursor, X Premium을 하나로 묶은 통합 구독 'The X Subscription'을 내놓았다. 월 8달러부터 시작한다고 보도됐다.",
+          "sources": [
+            {
+              "title": "SpaceX Super Intelligence Announces Unified Grok, Cursor, and X Premium Plans, Launches The X Subscription - www.ababnews.com",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94YkFfN0dnUzNEaUpWN1lnZFZxMGZLZFF1d0lwNGpqb2NZTGdWQ2t2M2JhdFEydVNXNE1LYldFUnhBMzVpcmhXQjROYnBEWkJHNncxSTZmTmtSTmhzZjFUUUtndTRGN2xVanV6LWVTS01pZ256?oc=5",
+              "source": "www.ababnews.com"
+            },
+            {
+              "title": "X Launches 'The X Subscription': Grok, Cursor, and Premium in One Plan From $8/Month - BASENOR - Tesla Accessories",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVA3NXZUQVJxek1sZ25iTjZPQm12SUswd2xLOUt2TGlic3liS3o1dFF6WWZwa0ZsbHZyc2dBa2hiSVVkejBVM0pETTR5MzEwMWhTQl9YcmlnOXdOakpfMDlpeTBGQXpZWHlwLTlfa0FKa2VRcEdiRWlzOWhhUG9teC1sQ1JZcGY2bHNPQU1xV3lWUGdMblYzVnhQYl9ieFB2bkZOcUVSeU02OEhBRlhqZnQtMA?oc=5",
+              "source": "BASENOR - Tesla Accessories"
+            },
+            {
+              "title": "xAI Launches X Subscription Combining Grok, Grok Bot, Cursor, And X Premium - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWm8zUXBJUUpQYW55c3kwZ3JCZjRVamRVdVJJdUp6NWg5bVRxbWs3TUlFLXc3ZmRvcDJuTHdnYzJHSTZKRW1IdTRzMlpYbnpPN2kyQjU3MEg3aFZrTjQ4RzZEUmlZSEFpMzJYMElJTzJuZ1RBQWxtOU1zeVQ4UDVmUTdNcE12cTZNZDNTakplMXVhSl90ZTBvLXVpb0h1Z2JzRGdqS0IxdXhLdWhqM3BleGRBdUptLWF4Uml5cUlwTG15eFlvYTFObTZaRXFsYVo4dF81TmRIQVVoZw?oc=5",
+              "source": "TradingView"
+            }
+          ]
+        },
+        {
+          "title": "Z.ai, 법률 특화 모델 GLM-Legal 공개",
+          "summary": "Z.ai가 GLM-5.3-Flash 기반의 법률 특화 모델 GLM-Legal을 공개했다. 원문 분석부터 법규 적용, 논증 구성, 문서 작성까지 이어지는 업무를 대상으로 훈련했다. 계약 조항 수정안 작성, 증거 문서 간 모순 연결, 국가별 개인정보 규제 출시 체크리스트 생성을 지원한다.",
+          "sources": [
+            {
+              "title": "GLM-Legal - 계약 검토와 증거 분석, 법률 문서 작성을 위한 AI 모델",
+              "url": "https://news.hada.io/topic?id=35252",
+              "source": "GeekNews"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 80,
+      "failedFeeds": [],
+      "overview": "코스피가 중국 CXMT의 차세대 D램 기술 소식과 유가 급등이 겹치며 5거래일 연속 하락해 장중 4%대 급락, 6100선이 무너졌습니다. 삼성전자·SK하이닉스 등 반도체 대형주가 낙폭을 주도했고 외국인 매도와 원화 강세 등 수급 부담이 이어졌습니다.",
+      "keywords": [
+        {
+          "term": "CXMT 충격",
+          "desc": "중국 창신메모리(CXMT)가 국내 업체보다 앞선 차세대 D램 기술을 내세워 국내 메모리주 불안이 커졌습니다."
+        },
+        {
+          "term": "외국인 매도·원화 강세",
+          "desc": "외국인 순매도가 이어지는 가운데 원화 강세가 수급 악화를 키운다는 분석이 나왔습니다."
+        },
+        {
+          "term": "SK하이닉스 실적·목표가",
+          "desc": "하나증권과 SK증권이 3분기 실적이 기대에 부합하거나 웃돌 것으로 보고 목표가를 유지했습니다."
+        },
+        {
+          "term": "AI 데이터센터 전력",
+          "desc": "LS일렉트릭의 미국 수주 등 데이터센터 전력 설비 수요가 부각됐습니다."
+        },
+        {
+          "term": "거래대금 감소",
+          "desc": "조정장이 길어지며 3분기 거래대금과 ETF 순자산이 줄었습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 5거래일 연속 하락, CXMT 충격에 장중 4%대 급락·6100선 붕괴",
+          "summary": "13일 코스피는 중국 CXMT의 D램 기술 진전 주장과 국제유가 급등 우려로 장 초반 3~4%대 하락하며 6100선을 내줬고, 코스닥도 3%대 급락했습니다. 삼성전자와 SK하이닉스가 5~6% 안팎 떨어졌고, 매도 사이드카도 발동됐습니다. 코스피 시가총액 감소분의 69%가 반도체 투톱이라는 집계가 나왔습니다.",
+          "sources": [
+            {
+              "title": "中 반도체 공습에 코스피도 '휘청'…삼전·닉스 급락에 장중 6100선 위협 - www.hidomin.com",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BSHRQTTRycUtpZjZMUk1KLVBFRmhac0lkbV9NWXhHZVd0NFdWaHpQM1FvWVdCa3daNmQwRWNROTZnc1ZyWVpzRnZVaXNiWnpUTk9GNTB3Z3NTaThpYlFYMndiaUdFME9CTWc?oc=5",
+              "source": "www.hidomin.com"
+            },
+            {
+              "title": "코스피 매도 사이드카 발동…지난 8월 이후 두 달여 만 - 연합인포맥스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KcFVUTTBfYnlKVWZ5V1lpU1lWREptSmcteFRFNUYyMXU1bU12azVzOEhJNkdOZF9OdHBtcmY2VktkREk4VFBhZk92Q2RmdWRzSURWeVdJREQ0OHctcU15RnBTdTNlRTl2THo0ZUZUVFPSAXRBVV95cUxNOHpJRklJWXZ1YzQzbUlmYklWdzQwVGV4NjhDMmxZTXdVX1ZBajNDd3ktMVdJTUJac2ZETTdaLWVFaEdBYkQyYTVoZWhPRjJoSjlPT2d0cWctVWp3ZWpfOFFyZUhjOEFnRUt3dDE2Nkt5S3IwQQ?oc=5",
+              "source": "연합인포맥스"
+            },
+            {
+              "title": "[개장시황] CXMT 충격에 코스피 6100선 붕괴…5거래일째 하락 - 자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUa19pbEVnSDNZR2hUVlZuVkhRSkctMzRsMEI5b3hyb3BoWFRhSkxXRUp0Mnh1MWdxVHlfVnhoam9fTGF3WkNxaEhpVlpKZWxDNjZ1QTRjWmtMbmZJbGE0eWl2d1YwVm8?oc=5",
+              "source": "자본시장뉴스"
+            },
+            {
+              "title": "또 무너진 증시…코스피 4%대 급락, 6000선도 위태 [fn오전시황] - 파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CZDV6WS1pTXpaX0h3Rm9nazM0eng3Wll2QmxQWENqZGRDZmRiM0M2YWhmNnI2R21uVEZjVl93Z3o4bU9pQ0lVdllnOE01cUtnN2gxb2VOM3hkQQ?oc=5",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "코스피 6,092.28 코스닥 824.52 - KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WY21SNTFOdTh2VmN6R2ZsaXROSndua1dmNDdEZkd4VjdKaHVrVE9YSkR6MUZ6WWs0bEkzdFFVRGN6aDBBQlZzV01IUlFHT3J6OWdpZDZ4OGRKazg?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "[뉴스1 PICK] '中 창신메모리發 쇼크' 6,100선까지 밀린 코스피 - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mb0JnM19WaVBaN3RjQjJuUk5iMEJpWWxfamw3ak9makVVOWxhbW1SdWFubnZaTF94UTVNaW4yZnZOWWhzSm1IMU5xcmpqOHhnZ3RLRlB2WWdXMFE?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "中 메모리 공습에 코스피 4.6% 급락…장중 6100선 붕괴[개장시황] - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LY3daY0xhaGFtNUFIeTczZFlISlFxWXcweWFFMDdQQjZYakcyUHA1NENtMmwyQ3pfMndKZnFnN1pDYnpndmhlcEFDS1hCNlFEbUNZdTZ3ODlpX00?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "코스피, 3.11% 내린 6180선 출발…장중 6000선까지 밀려 - 글로벌이코노믹",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXJMMi1LT3pvbGF0NE52Y2paaU13R285b2ZtSGhuRzN5SkVoeWNKLVRUY1gyTC1jMFdwUG9GRHkzSHhkMkxDeHBEZDNQMWVLOU1MV0FCQzlHeFZsYVVEQlJfenJPOWR1cG5IUjlQVGtIUmd1YXRvaFVEVE5LX2dOcTB5VHVnZHo1?oc=5",
+              "source": "글로벌이코노믹"
+            },
+            {
+              "title": "2182조 사라진 코스피, 69%는 '반도체 투톱' … SK하이닉스만 908조 - 뉴데일리",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fWXVCOUo4ZVhsTnEyVjdRSlREVnBzNVVZb1JiUHhiQ0lyMS1kSlIzQXhIenRuQmhzcXJ6RDhqazZWaVh2TW56NkFKa1NKV2JEakZfc015T3AxWmlGczY2LXZKVF9IcTRpY3ZOcWdIaGpncGYtc3JpSVVzUdIBgAFBVV95cUxPY2hXSVJvNlc3TnM4NGZXR0ZfSlk1UzQ0RXVqMGhmQ2RJUGI5cnRzV0FGRFQ5aDdkZFpmTDE5RVRkS21uVVoxM2JYMURPY2tLZnU1SHJsckFUTEE5YUs5c2g5SlNLZl9USzZCZ2NQdjNIQVdhX2JKRFNxWWVvN2dBVA?oc=5",
+              "source": "뉴데일리"
+            },
+            {
+              "title": "코스피·코스닥, 연이틀 급락세…장초반 3~4%대 하락(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261013037851008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 中 CXMT 충격 6100선 후퇴… 삼전닉스 급락 - IT조선",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vMjVHbEJoOE0tVjJZRTNrZDhhTWt5a1kzRUJDOGlwdmF2UjBVOFFlb3lYenJZd21UQ3h4NkRlSmotNGFtRExOMUlQNkh1OWdHZGY4amdFLXlEYjd0THZWdWpMWGVWYnBFVUNQZFZiRkbSAXRBVV95cUxNcWhhSDdZQlItZ2U4OTVfcGh1WUlBbmJFVkxGckNMLTZhZUxPV3BrQURHaVZRaGxYSF9wdFA5bVVIOGhuTDF3c1JDczVUZ1lfaEFic0JQaWZkV0lUaTY1Q01wSlhEN1U3WDBWaEg0Nzl6MFdrUw?oc=5",
+              "source": "IT조선"
+            },
+            {
+              "title": "코스피 장 초반부터４%대 하락...中 CXMT 충격·유가 급등 이중 악재 지속 - 한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyNUtHOWQ1dVlxdGd2R2ZfWHJkUG11bzVhdFJ2bk1seDBRLUtqRUNxbnI0QTNzaW5NM1lCYmVXX041c1MyX0tXa1V0RDdYMlYxMGZKd2owUWJmdw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "[개장시황] 코스피, 5거래일 연속 하락…4%대 급락에 6100선 이탈 - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1idGZqOHJJcFA4V2FGVm5vVHBBd3drMUVaXzg5NWtldFIyQ3IyMGpOYXRhbUVMUEUtTktXN29TNFAyX2JJWFNCYTJnb3N3NHJ6MGpJZjRrUTlUZGk5?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "코스피, 장중 4%대 폭락…5거래일 연속 하락 - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MVGlyWHNJcXZNN3FHSnFtTUJ1NFg2VUU1SjlWX2ZqNXd1ZVhacXh2ZWx3M0gxcU5uQzVsLVVDbDVqNl8tN3gybjRCTEhFY3BsQm5JeGRjaUdPZXVCTElIZFpn?oc=5",
+              "source": "아시아경제"
+            },
+            {
+              "title": "5거래일 만에 7000선에서 6000선으로… 코스피, 오늘도 하락 출발 - 천지일보",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUdm8xZjZoWTJWQUt0RXNiZUR5bHVKeE91MmpSazlSYk5WcEdXRHB0UWQ0YWx6aEp6UXhqUVNkaTg4UXJfMld2bFU4S1FadW1zZkVZMTNQM0VUbWRfb2lnTHJsWmNlSm0tN1E?oc=5",
+              "source": "천지일보"
+            },
+            {
+              "title": "“이틀 새 530포인트 증발”…코스피 6100선 붕괴, 6000선마저 위태 - 디지털데일리",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43SnlOeTNRcmZ1eGN3R19SS19STzdYWmRMaXV0OExuWFVXejlaT1JFUFIzZjhMUVk5MVV3WUxXekFtQmdzcGttRmh6c3dnZ2k5bWJuckxSWE9ZUkNpdnVOSWN4TDc?oc=5",
+              "source": "디지털데일리"
+            },
+            {
+              "title": "6천선 위태롭다…美반도체 부진 속 코스피 4%대 하락 - 노컷뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TQnplZWxCTmNtelVndFFSUzJhUGxBeFhDQmxibWpEcGwyanhYZUtMblZ5VllCMk9KazVzelVfWHQtNXVVX2ZLS21wYXlHU0Z2MVE?oc=5",
+              "source": "노컷뉴스"
+            },
+            {
+              "title": "반도체 무너지자 코스피 3% 급락 출발‥6,100선까지 밀려 - MBC 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MbEZuWWlmSEFLMXA0Zy16MjY0WXcwckRMeXlKbURtTzJJYURHNndkSEp6QldYLXFXQmY4Q2x0X1BsQkpHcnF1SEhOQ0V0YW5YN1pWVV96N2gzRUNiVmpseGNILUItYW40VUM0OEw4TlgzeVYw0gF0QVVfeXFMTWFxRlpBallhVDZlUU5jeDU0elNZLURZR3NJRmlPS2hTX3ZYNEV2VXp4eHh0V1ZQdG1RZWhta2JWZDhXUTV2dTRJLXdCZ2JwZWFITG5oZWdxdmRscEY3NDlQYmYyWGdIM0gzRWg0dVZwcVNZMWc?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "‘23만 전자·150만 닉스’로 밀렸다…코스피 4%대 급락 - 국민일보",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXBmTWFrUlZ1N09XTzFUNVZaN1NVOG5jQUhsZXZmRkdGeURNRGVVaU5IaVpNVi1vNUVMbzl0T3BGazdkclg1dG5DX0JkY0E4X1YxNmhESHp1Z3dUTWxfclFkMXVxMmtlamdCUXZxczhtRGdSeVYzMzlYVjh6bFJCRm5vSXBfN29w0gFsQVVfeXFMUE9lM1hHalpqbEh4TnRDRVdCc243WFZfaFZjeWs4VFJfekpOYkxOTnZocUJUWUtYUTZWNDFWN2RKVHQ1dUp5aWw5X19qNGhmVTVlUUZTUkhhVmFRbHZjU2l0aTVyQnZEbVRMWUN3?oc=5",
+              "source": "국민일보"
+            },
+            {
+              "title": "[특징주] 삼전·닉스, 5~6% 급락…'23만 전자·150만 닉스'로",
+              "url": "https://www.yna.co.kr/view/AKR20261013042100008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 투매 속 4%대 빠져 6100선 위협…코스닥도 급락",
+              "url": "https://www.hankyung.com/article/2026101378606",
+              "source": "한국경제"
+            },
+            {
+              "title": "[속보] 코스피, 3%대 급락 출발…코스닥도 3%↓",
+              "url": "https://www.yna.co.kr/view/AKR20261013036900008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스닥] 25.50p(3.00%) 내린 823.69(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261013036800008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스피] 198.16p(3.10%) 내린 6,186.08(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261013037000008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "中 \"D램 기술 진전\" 주장에 반도체주 약세…국제유가도 급등 [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026101375226",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "중국 CXMT가 국내보다 앞선 차세대 D램 기술을 내세워 경쟁 부담이 커짐"
+            }
+          ]
+        },
+        {
+          "title": "중국 CXMT, 삼성보다 2년 빠른 4F² 서버용 D램 주장",
+          "summary": "CXMT가 국내 기업들도 아직 연구 단계인 4F² 기술을 적용한 서버용 D램을 내놨다고 주장했습니다. 이 소식이 이날 국내 반도체주 약세의 직접적 배경으로 꼽힙니다.",
+          "sources": [
+            {
+              "title": "“삼성보다 2년 빠르다” 선전포고한 中 D램의 정체",
+              "url": "https://www.mk.co.kr/news/stock/12174148",
+              "source": "매일경제"
+            },
+            {
+              "title": "[뉴스1 PICK] '中 창신메모리發 쇼크' 6,100선까지 밀린 코스피 - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mb0JnM19WaVBaN3RjQjJuUk5iMEJpWWxfamw3ak9makVVOWxhbW1SdWFubnZaTF94UTVNaW4yZnZOWWhzSm1IMU5xcmpqOHhnZ3RLRlB2WWdXMFE?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "中 \"D램 기술 진전\" 주장에 반도체주 약세…국제유가도 급등 [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026101375226",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "외국인 이탈과 원화 강세, 증시 수급 부담",
+          "summary": "iM증권은 원화 강세가 외국인 매도를 부추겨 코스피 부진이 깊어졌다고 분석했습니다. 외국인은 코스피에서 대거 매도한 반면 반도체·원자력 ETF는 사들였고, 12개월 선행 PER은 5.11배까지 낮아졌습니다.",
+          "sources": [
+            {
+              "title": "코스피서 200조 팔아치운 외국인, 반도체·원자력 ETF '싹쓸이' - 글로벌이코노믹",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmY0enFUWmpnMDU2Q05GbFI5Ul9TU0Yxb09FbU5iMVdEeDg3Tm9lODBQUDVzT2R0ODBFVm5xRTExSjhCZjNNVHBZeURnNllEcDRtVDlHSlVOQVNlV1NDaGxjNUs0VUtELVM0RzJVbml4WFMyRjR6T1dweDNVOWgwWl9PeHZlUXMw?oc=5",
+              "source": "글로벌이코노믹"
+            },
+            {
+              "title": "iM증권 \"원화 강세가 외국인 매도 부추겨…코스피 부진 심화\"",
+              "url": "https://www.yna.co.kr/view/AKR20261013031600008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"삼전닉스 보유하고도 B급 취급\"…외국인 떠나는 진짜 이유 [분석+]",
+              "url": "https://www.hankyung.com/article/2026101271706",
+              "source": "한국경제"
+            },
+            {
+              "title": "“주식 도대체 왜 떨어지는데요”…삼성전자 100조 실적도 못살리네",
+              "url": "https://www.mk.co.kr/news/stock/12173990",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "증권가, SK하이닉스 3분기 실적 기대 유지…목표가 360만~400만원",
+          "summary": "하나증권은 D램 가격과 출하 증가가 환율 부담을 상쇄한다며 목표가 360만원을 유지하고 내년 영업이익 전망을 405조원으로 소폭 상향했습니다. SK증권은 3분기 실적이 시장 기대를 웃돌 것으로 보고 목표가 400만원을 유지했습니다.",
+          "sources": [
+            {
+              "title": "환율 부담에도 버틴 D램…“SK하이닉스, 3분기 실적 기대치 부합할 것”",
+              "url": "https://www.mk.co.kr/news/stock/12174111",
+              "source": "매일경제"
+            },
+            {
+              "title": "주가는 연일 떨어지는데…SK하이닉스 목표가 400만원 유지하는 이유",
+              "url": "https://www.mk.co.kr/news/stock/12174092",
+              "source": "매일경제"
+            },
+            {
+              "title": "“SK하이닉스, 내년 영업이익 전망 405조원”…하나증권, 0.5%↑",
+              "url": "https://www.mk.co.kr/news/stock/12174091",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"SK하이닉스, 내년 영업익 전망치 405조원으로 상향 조정\"-하나",
+              "url": "https://www.hankyung.com/article/2026101375386",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "D램 가격·출하 증가로 환율 부담을 넘어 이익 증가세가 이어질 전망"
+            }
+          ]
+        },
+        {
+          "title": "개별 종목: 에이피알·현대로템 목표가 하향, LS일렉트릭 수주",
+          "summary": "SK증권이 에이피알 3분기 영업이익이 기대치를 밑돌 것으로 보고 목표가를 낮췄고, 한국투자증권은 수주 시점 불확실성을 이유로 현대로템 목표가를 27만원에서 19만원으로 내렸습니다. LS일렉트릭은 블룸에너지와 1천853억원 규모 미국 데이터센터 배전설비 공급 계약을 맺었습니다.",
+          "sources": [
+            {
+              "title": "[특징주] 에이피알, 실적 기대 하회 전망에 11%대 급락",
+              "url": "https://www.yna.co.kr/view/AKR20261013044600008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "SK증권, 에이피알 목표가↓…\"3분기 실적 기대치 밑돌 듯\"",
+              "url": "https://www.yna.co.kr/view/AKR20261013029400008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "'어닝쇼크' 우려에…6개월 만에 목표주가 내렸다",
+              "url": "https://www.hankyung.com/article/202610137697i",
+              "source": "한국경제"
+            },
+            {
+              "title": "“수주시점 아직 불확실”…한투, 현대로템 목표주가 29% 낮췄다",
+              "url": "https://www.mk.co.kr/news/stock/12174090",
+              "source": "매일경제"
+            },
+            {
+              "title": "LS일렉, 미국 데이터센터에 1천853억원 규모 배전설비 공급",
+              "url": "https://www.yna.co.kr/view/AKR20261013039200003",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "현대로템",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "신규 수주 시점이 불확실해 2027년 이익 추정치가 하향됨"
+            },
+            {
+              "name": "LS일렉트릭",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "블룸에너지와 1천853억원 규모 공급 계약을 체결함"
+            },
+            {
+              "name": "에이피알",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "3분기 영업이익이 시장 기대치를 밑돌 것으로 전망됨"
+            }
+          ]
+        },
+        {
+          "title": "3분기 거래대금 34% 급감, 조정장에 자금 이탈",
+          "summary": "길어진 조정장으로 3분기 국내 증시 거래대금이 34% 줄고 결제대금도 12% 감소했으며, ETF 순자산은 54조원 빠졌습니다. 한편 유안타증권은 내년 코스피 상단을 1만 이상으로 제시했습니다.",
+          "sources": [
+            {
+              "title": "“이제 국장투자 더는 못하겠습니다”…3분기 거래대금 34% 급감",
+              "url": "https://www.mk.co.kr/news/stock/12174057",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피 6천선 눈앞이지만…유안타, 내년 상단 '1만' 제시 - 연합인포맥스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUYUQ0V1VnaTB2MU1qZE8xT3FKaUVSeHAweFdKLTBKM3NZSkgxb0QtMExTTE9jVkk4Z05YQ3ZvaDhoa05NdDQyeFRMWjNvRFRqc3hOOThQMkpRYUZ0aEhiNV9iajdXNnYwb09nbEItdGE?oc=5",
+              "source": "연합인포맥스"
+            },
+            {
+              "title": "“내년엔 코스피 1만2000 간다”…6000선도 위태로운데 근거는 [오늘 나온 보고서]",
+              "url": "https://www.mk.co.kr/news/stock/12174113",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 43,
+      "failedFeeds": [],
+      "overview": "뉴욕 증시는 S&P 500이 사상 최고치 부근에서 혼조를 보였고, 반도체·광학 통신 관련주가 AI 지출 우려로 약세를 보이며 나스닥이 하락했습니다. 유가 상승에 에너지주가 강세였고, 연준 인사의 금리 인상 시사와 끈적한 물가 전망, 대형 은행 실적 발표를 앞두고 경계감이 이어졌습니다.",
+      "keywords": [
+        {
+          "term": "AI 반도체·광학주 조정",
+          "desc": "엔비디아·AMD의 AI 발표가 투자자를 다시 끌어들이지 못했고, 광학 통신주는 AI 지출에 대한 신중한 발언 영향으로 크게 하락했습니다."
+        },
+        {
+          "term": "연준·물가",
+          "desc": "클리블랜드 연은 총재가 인플레이션 기대 고착을 막으려면 더 높은 금리가 필요할 수 있다고 밝혔습니다. 예측시장도 물가가 끈적할 것으로 보고 있습니다."
+        },
+        {
+          "term": "에너지·유가",
+          "desc": "글로벌 분쟁으로 유가가 오르면서 에너지주가 상승했습니다."
+        },
+        {
+          "term": "강세장 4주년",
+          "desc": "S&P 500이 2022년 10월 저점 대비 약 120% 올라 강세장이 4년을 맞았고, 5년째 지속 가능성을 두고 논의가 이어집니다."
+        },
+        {
+          "term": "은행 실적 시즌",
+          "desc": "이번 주 대형 은행 실적 발표가 예정돼 있어 시장의 관심이 쏠려 있습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "반도체·광학 통신주 하락에 나스닥 약세, 다우는 상승",
+          "summary": "S&P 500은 사상 최고치 부근에서 혼조였고 나스닥은 반도체주 급락으로 내렸습니다. 광학 통신주 시에나와 루멘텀은 AI 지출에 대한 신중한 발언 영향으로 가장 크게 하락한 종목에 들었습니다. 엔비디아와 AMD는 미래 AI 데이터센터용 하드웨어·소프트웨어 설계를 내놨지만, 매출 기여는 아직 먼 것으로 평가돼 하락했습니다.",
+          "sources": [
+            {
+              "title": "US Stock Market today: Reasons behind S&P 500, Nasdaq fall in Wall Street, top, worst performing sectors, - The Economic Times",
+              "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOT0NSUjB6Qnlkb2hLSEdYOGd2eHgzS2hObWlDVklEbE9oOFctUld5WWpmQ2FWRVhQbkhtcFNoWDJzTm80aUtydTkyVWtOZXU1UEdIczdic3Bha29JMWtYQW9qdmZmdlJMSEYwTzlSSnU4Ykp4cElhdXpWRG55RHVSREZNZTJYZ2NvN3N2LXdhWkp4cjZ1TzlPVWZmYm5zb0JVekEzTDhZTEY4bVNWTzFuR1B3LWJwZUQ1UmM2UTBfcHl5OUFpY2RpV1ltWDBOUVFJQXpfaXpBbDN1ajhBQ2N4bXhyVVk2b3RGbU9ncFZzT2xESDFZdlIwT0psNU9sdk5iczlGb19DdTFxUGViUmdj0gGUAkFVX3lxTE1zX0RCUWllNXJPOEZrRGwtQWdhc2ZObEdCVHk5TUF4cUdKNGd4Y0VESlZuYXN0T1lfaHVUZEZ0c3JOU3VIclR2aGhMZzNpQ3RGdE4tU2p6LVZVcHd4X1AxVGlLNGROVDN4UFM1SXNLQlVwZnlLcWFLYm4zVkNxTmdwU3ZfUW1OWmFqdXVORnY1REhiQkVlV0FCUzZVLUpmUUJOYWZtczNUbldCZ3hPU1lIWXVCUlVPWUQyUEJkRGg5UDhQZjBiNkphMEw4cjRCbC1TbTBEODFUQUlZY25Jd3FNWUNHVmRWM1pYV3U5Tm4xcTZ4MUdObGpzS21ibXVxRXpWcVFiX1JOY3VnZ2NfaWk2WnJ6Sw?oc=5",
+              "source": "The Economic Times"
+            },
+            {
+              "title": "ASX edges down after slow session on Wall Street; Tech stocks fall, energy stocks gain - SMH.com.au",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmMyY3FiX1pranFmdzRQY0ZvVUd6a09PNWRpUERJZXRiSmtXMUhsS3o0cm1ZMmRFSWVZNVdCUnZpRFR2OTlqZnAxNEowdGF3bjI0ZmZveDJqX3FCLWU1dHdvd0dwS2pnclZicGJzRDFiRURZWTVqN1dPN3VZWERNWDRUaldmQ0ZRRWNzcEdqQTl3RExyOGM4N3VoTTdPVXM?oc=5",
+              "source": "SMH.com.au"
+            },
+            {
+              "title": "Wall Street Mixed: Dow Rises, Nasdaq Falls as Semiconductor Stocks Plunge - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtYVUzWERkb1NmTm5TOGNNY3VCUlh6WHVYQTZJX0U0YVVVVUdrNEVYajJTZHJ6YVBCUC1FRVNsMWo5UkNvOXdNR0hIZmFrSGVvdHp5M2gxeFNUUnQzdFJHZ1pZMFNuaWhIUWhwd3JPQjN5ZkdqX2c?oc=5",
+              "source": "BigGo Finance"
+            },
+            {
+              "title": "Asian Stocks to Fall After US Chipmaker Selloff: Markets Wrap - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFBheWMzUVJ3M2R4VFh3WEJWcG9sRHg5TlJtdUZKV1NScHpsZy1BcDA0TXZUSGU1OUItbnJFY3RIMlB3Sjd6ZjJXMEF6b1dleng3WGJka1pxbzdSSXFCMG9fSzE4b0M2THRmZlBHY01RdkJaRGpjQlkzWWwwNXVCSnI4N3BDYWttWjJtaWttb2laU19w?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "Tech stocks slip as Wall Street hovers near its record high - CommBank",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ3JhVHZMRWU2dmRHZi1PbW5SSk90N0h4MWEtVW55aWRJdXZZUF9uN1JFQ0JWckZlUlRnX2dIbk1pRk5mS0g4MElmS3pEbTVjamY1aDNyUURFcnlXRjBWVDVqNWNtME00aERreHdCTy1fM1dlWkhqaFZuUGh4bnUwU3lQZ3RqUzNxZGRGTVkydDctQmZyc3I2bUlkcGRZNDAzaDZuYlZldTJXUQ?oc=5",
+              "source": "CommBank"
+            },
+            {
+              "title": "Nvidia and AMD shares fall as new AI announcements fail to re-energize investors",
+              "url": "https://www.marketwatch.com/story/nvidia-and-amd-shares-fall-as-new-ai-announcements-fail-to-re-energize-investors-4a0dd766?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "U.S. stocks hover near their latest record in mixed trading on Wall Street - Los Angeles Times",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeUlrdWFHQ3NWb0FGYm5KX25fcnFYV05uVU94bEJ5OTlRSW5BRDhscTc1SFpnZlpzYjNuTHhmZTB5VmhJN2hWd25EVXEwcXJVSDNJSnRrVFdyU0ZadmhZNkVyaUduS3pSYU1tVU9BNFN5WVpCTkdOSTExS2JuZnVaRE9ROURGYmRoYllmZFNTT2RvQ25Lak9weEZMNmxBejVvM2p5NnJDMjVFa0h6eU5xd3JBWkNwN3BIbjlkeno4SFg?oc=5",
+              "source": "Los Angeles Times"
+            },
+            {
+              "title": "US stocks hover near their latest record in mixed trading on Wall Street - the-journal.com",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUnNKdmR0RnlOdl9DRExmZWdsVmFEaHZaRnBKdjBYbUV2UTlMU1piVXZOWUZOcTJkYTdDTnRUdWpOZUVmMnFvUWxrUEFVaVhuZ3QwTzBqanI4UzQ3ZXpmWEUxRWhUci1BWHczbXRQRm55dHV1NmdCNlRDVFZTbW42dDVvTFZpVFcxQU9FQkc0ZWNBcFZtYndpdXIyaHFqVk90djF5VEJZdm02U2JEV3ozU2JkRXpOcVRHVW5JUGRuN2VQWXlNQlZSZ3g1eVFBeVZSVjVzcDNINS11WlA2bFJPT0dvZzdYMGM?oc=5",
+              "source": "the-journal.com"
+            },
+            {
+              "title": "Why Ciena, Lumentum and other optical stocks were among the market’s biggest losers on Monday",
+              "url": "https://www.marketwatch.com/story/why-ciena-lumentum-and-other-optical-stocks-were-among-the-markets-biggest-losers-on-monday-b3e53f6a?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Nasdaq falls ahead of earnings, economic data while oil rallies - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOck00LVRZX0lQNUw5SGlYU09FOWw1dUVTNjZTQ0p6YklVVUlRSms1eVZRcDd6VjRySF9rOEptM3Nrd19mSURMa1dmbTdIOE1VZjJKdThIR0tabGRTdjBiX0JCWkVndjJFNkZrT0w4NzZ2VWVibjlyeVZHRmszeXRraWRfT0p2SDhSQnFTY3QycG05eHpjQVVLYk9yRF9UYzZ0VmZ6Sw?oc=5",
+              "source": "Reuters"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "광학 통신",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "AI 지출에 대한 최근 신중한 발언이 수요 기대를 낮춤"
+            },
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "새 AI 데이터센터 설계의 매출 기여가 아직 먼 것으로 평가됨"
+            }
+          ]
+        },
+        {
+          "title": "클리블랜드 연은 총재 \"인플레 기대 고착 막으려면 금리 인상 필요할 수 있다\"",
+          "summary": "해머크 총재는 인플레이션 기대 고착을 피하려면 더 높은 금리가 필요할 수 있다고 밝혔습니다. 예측시장은 올해 물가가 정점을 지났지만 끈적할 것으로 보며, 근원 물가가 2.2%로 내려갈 가능성은 낮게 봅니다.",
+          "sources": [
+            {
+              "title": "Higher rates could be needed to avoid 'inflationary mindset' taking hold, says Fed's Hammack",
+              "url": "https://www.cnbc.com/2026/10/12/beth-hammack-fed-inflation-policy.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Inflation likely peaked for 2026 but will remain sticky, according to prediction markets",
+              "url": "https://www.cnbc.com/2026/10/12/inflation-will-remain-sticky-in-2026-according-to-prediction-markets.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "글로벌 분쟁에 유가 상승, 에너지주 강세",
+          "summary": "글로벌 분쟁으로 유가가 오르면서 에너지주가 상승했습니다. 기술주가 내리는 동안 에너지가 강세 업종으로 꼽혔습니다.",
+          "sources": [
+            {
+              "title": "ASX edges down after slow session on Wall Street; Tech stocks fall, energy stocks gain - SMH.com.au",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmMyY3FiX1pranFmdzRQY0ZvVUd6a09PNWRpUERJZXRiSmtXMUhsS3o0cm1ZMmRFSWVZNVdCUnZpRFR2OTlqZnAxNEowdGF3bjI0ZmZveDJqX3FCLWU1dHdvd0dwS2pnclZicGJzRDFiRURZWTVqN1dPN3VZWERNWDRUaldmQ0ZRRWNzcEdqQTl3RExyOGM4N3VoTTdPVXM?oc=5",
+              "source": "SMH.com.au"
+            },
+            {
+              "title": "Energy Stocks Rise as Global Conflicts Push Up Oil Prices - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc0JBVExySU9STHJOY2JkTGRjUTRmX1BBclBDMGYtQ2hDQTJRWjhXUVRJQTJEd1lpLVdBMDdIWEVkcV82eVRNaUQ4OWlSQW5XSkJOOGpITXVUZThCSkM2ZmFpcE82cmRILUJIbk9kdEFHUHhHTVNNNlh2VXEtRVduMFZ2REdtQUZEZ2ZvdV9tZGRrcGlvaW5XcUNTUW91XzdCZl80?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Nasdaq falls ahead of earnings, economic data while oil rallies - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOck00LVRZX0lQNUw5SGlYU09FOWw1dUVTNjZTQ0p6YklVVUlRSms1eVZRcDd6VjRySF9rOEptM3Nrd19mSURMa1dmbTdIOE1VZjJKdThIR0tabGRTdjBiX0JCWkVndjJFNkZrT0w4NzZ2VWVibjlyeVZHRmszeXRraWRfT0p2SDhSQnFTY3QycG05eHpjQVVLYk9yRF9UYzZ0VmZ6Sw?oc=5",
+              "source": "Reuters"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "에너지",
+              "kind": "sector",
+              "effect": "good",
+              "reason": "글로벌 분쟁으로 유가가 올라 수익성 기대가 커짐"
+            }
+          ]
+        },
+        {
+          "title": "마이크로소프트 시총 4조 달러 회복, 메타 신규 AI 모델 공개",
+          "summary": "마이크로소프트가 월요일 시가총액 4조 달러를 되찾았고 신고가도 가시권에 있다고 전해졌습니다. 메타는 뮤즈 원더 모델군을 공개했고, 애널리스트들은 이것이 새로운 사업 기회로 이어질 것으로 기대합니다. 마이크론은 월가 최고 강세론자가 목표가를 다시 올렸습니다.",
+          "sources": [
+            {
+              "title": "Microsoft hits a big milestone that solidifies its revival",
+              "url": "https://www.marketwatch.com/story/microsoft-is-nearing-a-big-milestone-that-solidifies-its-revival-580d1ba8?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Meta is back on the AI leaderboard with its new family of Wonder models",
+              "url": "https://www.marketwatch.com/story/meta-is-back-on-the-ai-leaderboard-with-its-new-family-of-wonder-models-a704b6cc?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Wall Street’s Biggest Micron Bull Just Raised Its Target Again. It Now Sees the Stock Nearly Tripling - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamlaVUp2OHFMdy1WR0FEcU95OTJPSTdtSkw5UFBpQzVXR0h4aVh4U19JeWhHSTVVay1jSE9KR1d0cFJhcS1UdFotYmxJdVJCNWFBbWI4Qi14X0hma3Q3VmNEMGo3eVRLcElJNGpTN3dEVG5ua1JPTGg2Z2Jady1TYlRwRk9TQnRYaXpmMnE1VkJkTGFCYlZQREVEQ3Q?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "메타",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "신규 AI 모델 공개로 새 사업 기회가 열릴 것으로 기대됨"
+            },
+            {
+              "name": "마이크론",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "월가 강세론자가 목표가를 다시 상향함"
+            }
+          ]
+        },
+        {
+          "title": "SpaceX 위협에 베른스타인, 통신주 추천 철회",
+          "summary": "베른스타인 애널리스트는 주요 통신주 중 어느 것도 추천하지 않는다고 밝혔습니다. SpaceX 위협으로 AT&T 주가의 변동성이 장기간 이어질 수 있다고 경고했습니다.",
+          "sources": [
+            {
+              "title": "The SpaceX threat could loom over AT&T’s stock for a prolonged stretch, analyst cautions",
+              "url": "https://www.marketwatch.com/story/the-spacex-threat-could-loom-over-at-ts-stock-for-a-prolonged-stretch-analyst-cautions-71436853?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "AT&T",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "SpaceX 위협이 길게 이어져 변동성이 커질 수 있다는 경고가 나옴"
+            }
+          ]
+        },
+        {
+          "title": "강세장 4주년, 5년째 지속 여부 논쟁과 은행 실적 주목",
+          "summary": "S&P 500은 2022년 10월 12일 저점 이후 약 120% 올랐고, 투자자들은 5년째 진입이 쉽지 않을 수 있다고 봅니다. 반면 강세장이 나이 때문에 끝나지는 않는다는 분석도 나왔습니다. 이번 주에는 대형 은행 4곳의 실적 발표가 예정돼 있습니다.",
+          "sources": [
+            {
+              "title": "Investors worry the bull market is getting old. But history shows it can continue to age gracefully.",
+              "url": "https://www.marketwatch.com/story/investors-worry-the-bull-market-is-getting-old-but-history-shows-it-can-continue-to-age-gracefully-0402e69c?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "4 Big Bank Earnings to Watch This Week as Wall Street Turns Bullish - BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50b0MtdWJyc1ZuZDByNGtsejZyWXNKbUZTMjZvbWJfUm9vbldmdG1sdW1uUlhmV284RFFKRkFoSVYzdi1oZTlwVGZLUXZiU05JdWtNeGdjbFV1bFRrMFg1d0MtQ202X3phdnByRHZwejE?oc=5",
+              "source": "BeInCrypto"
+            },
+            {
+              "title": "The bull market turned 4 years old on Monday. Investors say reaching a fifth birthday could be challenging",
+              "url": "https://www.cnbc.com/2026/10/12/the-bull-market-just-turned-four-after-climbing-a-wall-of-worry.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "US markets brief: Is the US stock market starting to broaden, or will big tech stay on top? - Morningstar Australia",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3RmX3daSzdreWNuWk1LbmQ3NjBKQ2dodndObS1fd1A5anVxempDSW5yMU10N1dxX2pCd2MtWFRfRDFRZjdwbTBZQ0RFWDBwZzQ5a2E4OS1VSExwR2NvN1NicnNUMWpsRDQ3c0hQNG15LWV4dVJqeW1xbjFnRXpUYnk0SzBFRGZVdFFibk8zaVNqeVhnQVFHREZhQ1AyTngxZjNacUl6YmxHNkNmd2VYc28yMDVPOUpq?oc=5",
+              "source": "Morningstar Australia"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
