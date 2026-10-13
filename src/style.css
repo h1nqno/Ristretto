@@ -681,7 +681,8 @@ button.impact[aria-expanded="true"] svg { transform: rotate(180deg); }
   .issue-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; }
   .date-main {
     margin: 0;
-    font-size: 34px;
+    font-size: 32px; /* "12월 28일"이 화살표 옆 146px 안에 들어가는 크기 */
+    white-space: nowrap;
     line-height: 1.05;
     font-weight: 780;
     letter-spacing: -0.04em;
