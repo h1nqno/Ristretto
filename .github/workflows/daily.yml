@@ -2,9 +2,10 @@ name: Daily Issue
 
 on:
   schedule:
-    - cron: "20 21 * * *" # 매일 06:20 KST. 미국 장 마감(겨울 06:00 KST) 뒤에 지수를 찍는다.
-    # GitHub는 예약 실행을 늦추거나 건너뛸 수 있다(2026-10-09 06:20이 실제로 건너뛰어졌다).
-    # 예비 실행: 오늘 자가 이미 있으면 바로 끝나므로 두 번 발행되지 않는다.
+    # GitHub는 예약 실행을 몇 시간씩 늦추거나 건너뛴다(2026-10-09·10 실제로 10시 넘어 실행).
+    # 그래서 여러 번 걸고, 먼저 도는 것이 발행한다. 나머지는 오늘 자가 있으면 바로 끝난다.
+    - cron: "0 20 * * *" # 05:00 KST
+    - cron: "20 21 * * *" # 06:20 KST (겨울 미국 장 마감 06:00 KST 뒤)
     - cron: "0 22 * * *" # 07:00 KST
     - cron: "0 23 * * *" # 08:00 KST
   workflow_dispatch:
@@ -20,13 +21,20 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Skip if today's issue is already published (scheduled runs only)
+      - name: Skip if already published or the US market is still open (scheduled runs only)
         id: check
         if: github.event_name == 'schedule'
         run: |
           git pull -q --ff-only
           if [ -f "data/issues/$(TZ=Asia/Seoul date +%F).json" ]; then
             echo "Today's issue already exists. Skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # 뉴욕 평일 09:30~16:15(마감 직후 15분 여유)면 미국 지수가 아직 종가가 아니다 → 다음 예약에 맡긴다
+          ny=$(TZ=America/New_York date +%u%H%M)
+          if (( ${ny:0:1} <= 5 && 10#${ny:1} >= 930 && 10#${ny:1} < 1615 )); then
+            echo "US market still open (New York $(TZ=America/New_York date '+%a %H:%M')). Leaving it to the next schedule."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
 
