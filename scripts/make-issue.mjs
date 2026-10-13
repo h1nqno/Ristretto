@@ -7,7 +7,8 @@ import { fetchMarkets } from './markets.mjs';
 
 const WINDOW_HOURS = 24;
 const PER_FEED = 30;      // 피드 하나에서 가져올 최대 건수 (최신순)
-const PER_DESK = 80;      // Claude에 넘길 최대 건수
+const PER_DESK = 120;     // Claude에 넘길 최대 건수
+const ARTICLE_CHARS = 6000; // 원문 한 페이지에서 Claude에 넘길 최대 글자 수
 const MODEL = process.env.RISTRETTO_MODEL || 'sonnet';
 
 const root = new URL('..', import.meta.url);
@@ -83,6 +84,38 @@ async function collect(desk) {
   return { items: items.slice(0, PER_DESK), failedFeeds };
 }
 
+// ---------- 원문 본문 (fullText 데스크) ----------
+
+// 원문 페이지에서 본문 텍스트만 뽑는다. 막히거나(403 등) 본문이 짧으면 빈 문자열.
+async function articleText(url) {
+  try {
+    const res = await fetch(url, {
+      headers: { 'user-agent': 'Mozilla/5.0 (compatible; Ristretto/1.0)' },
+      signal: AbortSignal.timeout(15_000),
+    });
+    if (!res.ok || !/html/.test(res.headers.get('content-type') ?? '')) return { text: '' };
+    const html = (await res.text()).slice(0, 2e6);
+    const body = html.replace(/<(script|style|noscript|svg|nav|header|footer|aside|form)\b[\s\S]*?<\/\1>/gi, ' ');
+    const text = clean(tag(body, 'article', 'main', 'body') || body).slice(0, ARTICLE_CHARS);
+    // GeekNews 글은 원문 요약이라 원문 링크도 따라간다
+    const origin = html.match(/href='(https?:[^']+)' class='[^']*topic-title-link/)?.[1];
+    return { text: text.length >= 300 ? text : '', origin };
+  } catch {
+    return { text: '' };
+  }
+}
+
+// Google News 링크는 리다이렉트라 본문이 없다 → 그 밖의 출처에서 처음 읽히는 것 하나
+async function storyText(s) {
+  for (const { url } of s.sources.filter((x) => !x.url.includes('news.google.com')).slice(0, 2)) {
+    const a = await articleText(url);
+    if (!a.text) continue;
+    const o = a.origin ? await articleText(a.origin) : null;
+    return [a.text, o?.text].filter(Boolean).join('\n\n');
+  }
+  return '';
+}
+
 // ---------- Claude 편집 ----------
 
 const SCHEMA = {
@@ -129,7 +162,8 @@ const promptFor = (desk) => `${desk.impacts ? '당신은 전문 금융 애널리
 담당 범위: ${desk.scope}
 
 할 일
-1. 담당 범위에 맞는 기사만 고르고, 같은 사건을 다룬 기사는 하나로 묶어 stories를 만든다. 중요한 순서로 3~8개.
+1. 담당 범위에 맞는 기사만 고르고, 같은 사건을 다룬 기사는 하나로 묶어 stories를 만든다. 중요한 순서로 최대 12개.
+   다룰 만한 소식이 적은 날은 적게 낸다. 개수를 채우려고 한 사건을 쪼개거나 범위에서 벗어난 약한 기사를 넣지 않는다.
 2. 각 story: title은 사실 위주의 한국어 한 줄, summary는 한국어 2~3문장. 근거로 쓴 기사 번호를 sourceIds에 모두 넣는다.
 3. overview: 오늘 이 분야의 흐름을 한국어 2문장으로.
 4. keywords: ${desk.keywordGuide}
@@ -149,10 +183,10 @@ ${desk.impacts ? `5. impacts: 각 story가 특정 종목이나 섹터에 호재 
 - 담당 범위에 맞는 기사가 없으면 stories와 keywords를 빈 배열로, overview에 그 사실을 쓴다.
 - 매수·매도 권유나 전망 단정은 하지 않는다.`;
 
-function runClaude(prompt, input) {
+function runClaude(prompt, input, schema = SCHEMA) {
   return new Promise((resolve, reject) => {
     // cwd를 임시 폴더로: 이 저장소의 CLAUDE.md 같은 개발용 지침이 편집에 섞이지 않게
-    const p = spawn('claude', ['-p', prompt, '--model', MODEL, '--tools', '', '--output-format', 'json', '--json-schema', JSON.stringify(SCHEMA)], {
+    const p = spawn('claude', ['-p', prompt, '--model', MODEL, '--tools', '', '--output-format', 'json', '--json-schema', JSON.stringify(schema)], {
       cwd: tmpdir(),
       stdio: ['pipe', 'pipe', 'pipe'],
     });
@@ -194,6 +228,46 @@ function cleanImpacts(list = []) {
     .map(({ name, kind, effect, reason }) => ({ name: name.trim(), kind, effect, reason: reason?.trim().slice(0, 120) || '' }));
 }
 
+const POINTS_SCHEMA = {
+  type: 'object',
+  required: ['stories'],
+  properties: {
+    stories: {
+      type: 'array',
+      items: { type: 'object', required: ['id', 'points'], properties: { id: { type: 'integer' }, points: { type: 'array', items: { type: 'string' } } } },
+    },
+  },
+};
+
+const pointsPrompt = (desk) => `너는 한 사람만 읽는 개인 조간신문의 '${desk.name}' 데스크 편집자다.
+입력은 오늘 고른 기사들의 원문 페이지 텍스트다. 각 기사는 [번호] 제목 줄로 시작하고 그 아래가 본문이다.
+
+각 기사의 points(핵심 정리)를 한국어로 만든다.
+- 여러 항목을 나열하는 글(예: "15가지 패턴", "10가지 팁")이면 본문에 나온 항목을 빠짐없이 순서대로 하나씩 적는다.
+  본문에 일부만 있으면 있는 것만 적는다. 개수를 맞추려고 지어내지 않는다.
+- 그 밖의 글은 독자가 직접 써 보거나 판단하는 데 필요한 요점 3~5개.
+- 항목 하나는 한 문장. 이름이 있는 항목이면 "이름: 설명" 형식으로.
+- 본문에 없는 사실·숫자를 만들지 않는다. 메뉴·댓글·추천 글·광고처럼 본문이 아닌 부분은 무시한다.
+- 본문이 제목과 무관하거나 읽을 내용이 없으면 points를 빈 배열로 둔다.`;
+
+// 고른 기사의 원문을 읽어 points를 붙인다. 실패해도 요약만 있는 기사로 발행한다.
+async function addPoints(desk, stories) {
+  const texts = await Promise.all(stories.map(storyText));
+  const ids = stories.map((_, i) => i).filter((i) => texts[i]);
+  console.log(`  ${desk.id}: full text for ${ids.length}/${stories.length} stories`);
+  if (!ids.length) return;
+  const input = ids.map((i) => `[${i + 1}] ${stories[i].title}\n${texts[i]}`).join('\n\n');
+  try {
+    const out = await runClaude(pointsPrompt(desk), input, POINTS_SCHEMA);
+    for (const { id, points } of out.stories) {
+      const list = points.map((p) => p.trim()).filter(Boolean).slice(0, 20);
+      if (texts[id - 1] && list.length) stories[id - 1].points = list;
+    }
+  } catch (e) {
+    console.warn(`  ⚠ ${desk.id} points: ${e.message}`);
+  }
+}
+
 async function edit(desk) {
   const { items, failedFeeds } = await collect(desk);
   const base = { id: desk.id, name: desk.name, itemCount: items.length, failedFeeds };
@@ -215,6 +289,7 @@ async function edit(desk) {
       .filter((s) => s.sources.length);
     const dropped = out.stories.length - stories.length;
     if (dropped) console.warn(`  ⚠ ${desk.id}: dropped ${dropped} stories with no valid source`);
+    if (desk.fullText) await addPoints(desk, stories);
     return { ...base, overview: out.overview, keywords: out.keywords, stories };
   } catch (e) {
     console.warn(`  ⚠ ${desk.id}: ${e.message}`);

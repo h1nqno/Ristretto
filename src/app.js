@@ -89,6 +89,7 @@ function readerHTML(d, i) {
     <h2 class="reader-title">${esc(s.title)}</h2>
     ${s.impacts?.length ? `<div class="reader-impacts">${impactButtonsHTML(s.impacts)}${PANEL}<p class="impact-note">기사 내용을 바탕으로 AI가 분류했습니다.</p></div>` : ''}
     <p class="reader-summary">${esc(s.summary)}</p>
+    ${s.points?.length ? `<h3 class="reader-points-head">핵심 정리</h3><ol class="reader-points">${s.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>` : ''}
     <h3 class="reader-sources-head">출처 ${s.sources.length}건</h3>
     <ul class="sources">${links}</ul>
     <nav class="reader-nav" aria-label="기사 이동">
