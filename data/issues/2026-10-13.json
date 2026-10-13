@@ -1,22 +1,22 @@
 {
   "date": "2026-10-13",
-  "generatedAt": "2026-10-13T01:19:24.610Z",
+  "generatedAt": "2026-10-13T01:30:06.406Z",
   "markets": [
     {
       "id": "kospi",
       "name": "KOSPI",
-      "price": 6047.26,
-      "change": -336.98,
-      "changePct": -5.28,
-      "time": "2026-10-13T00:58:30.000Z"
+      "price": 6027.29,
+      "change": -356.95,
+      "changePct": -5.59,
+      "time": "2026-10-13T01:09:00.000Z"
     },
     {
       "id": "kosdaq",
       "name": "KOSDAQ",
-      "price": 818.21,
-      "change": -74.06,
-      "changePct": -8.3,
-      "time": "2026-10-13T00:58:30.000Z"
+      "price": 819.12,
+      "change": -73.15,
+      "changePct": -8.2,
+      "time": "2026-10-13T01:09:00.000Z"
     },
     {
       "id": "nasdaq",
@@ -47,80 +47,41 @@
     {
       "id": "ai",
       "name": "AI",
-      "itemCount": 71,
+      "itemCount": 60,
       "failedFeeds": [],
-      "overview": "Meta가 Muse Wonder 모델군을 공개하며 프런티어 경쟁에 가세했고, Google은 Gemini 4 Argon을 내놓았다. 개발 도구 쪽에서는 Codex CLI의 상주 데몬 논란, Claude Code 활용 사례와 에이전트 설정 노하우, 'AI는 도구인가' 논쟁이 화제였다.",
+      "overview": "Meta가 첫 프런티어 모델 Muse Wonder를 공개하며 기억·장기 작업 중심의 에이전트 경쟁에 가세했고, Codex CLI의 상주 데몬 논란과 코딩 에이전트 운영법이 개발자 커뮤니티의 화제가 됐다. 한편 'AI는 도구인가'를 둘러싼 논쟁과 에이전트 성능 개선 연구도 이어졌다.",
       "keywords": [
         {
-          "term": "Active Memory",
-          "desc": "AI가 대화가 끝난 뒤에도 사용자에 대한 중요한 정보를 기억해 두었다가 다음 대화에서 필요할 때 찾아 쓰는 기능이다."
+          "term": "Active Memory / Active Focus",
+          "desc": "Meta Muse Wonder에 들어간 기능으로, 대화 사이에 중요한 사용자 정보를 기억해 필요할 때 꺼내 쓰고 장기 작업에 집중을 유지하도록 돕는 방식입니다."
         },
         {
-          "term": "장기 작업 수행(롱 호라이즌)",
-          "desc": "AI 에이전트가 한 번의 질문·답변을 넘어 오랜 시간 여러 단계에 걸친 일을 스스로 이어서 처리하는 능력이다."
+          "term": "Fork-and-Flush",
+          "desc": "AI 에이전트의 대화 기록은 비우되 작업 공간은 그대로 두고 다시 시도하게 하는 기법입니다. 쌓인 맥락 때문에 같은 생각에 갇히는 문제를 줄이려는 목적입니다."
+        },
+        {
+          "term": "자기 개선(Self-improving) 모델",
+          "desc": "하나의 언어 모델이 문제를 풀고, 결과를 평가하고, 작업 흐름을 다듬는 과정을 스스로 반복해 성능을 높이는 접근입니다. Sakana AI의 MASS가 그 예입니다."
         },
         {
           "term": "코딩 에이전트 운영 설정",
-          "desc": "Claude Code·Codex 같은 코딩 에이전트가 제대로 일하도록 완료 기준과 검증 방식 등을 정해 두는 일이다. 성능 문제의 원인이 모델보다 이 설정인 경우가 많다는 지적이 나온다."
-        },
-        {
-          "term": "도메인 특화 모델",
-          "desc": "법률처럼 특정 분야 업무에 맞춰 추가로 훈련한 AI 모델이다. 범용 모델보다 그 분야의 문서 작업에 집중한다."
-        },
-        {
-          "term": "상주 데몬",
-          "desc": "사용자가 창을 닫아도 백그라운드에서 계속 실행되는 프로그램이다. 도구가 동의 없이 켜 두면 자원 사용과 자동 업데이트 문제로 반발을 부를 수 있다."
+          "desc": "Claude Code·Codex 같은 에이전트가 실패하는 원인이 모델이 아니라 완료 기준 같은 설정에 있다는 관점입니다. 실행한 명령과 실제 결과를 증거로 요구하는 식으로 관리합니다."
         }
       ],
       "stories": [
         {
-          "title": "Meta, Muse Wonder·Muse Wonder Full 공개하며 프런티어 모델 경쟁 합류",
-          "summary": "Meta가 개인용·업무용 에이전트를 겨냥한 Muse Wonder와 Muse Wonder Full을 공개했다. 코딩, 전문 지식 활용, 대화 간 기억(Active Memory), 장기 작업 수행을 강화했다고 한다. 일부 매체는 Opus 5.5와 같은 가격대이지만 벤치마크에서는 뒤처진다고 전했다.",
+          "title": "Meta, 첫 프런티어 모델 Muse Wonder·Muse Wonder Full 공개",
+          "summary": "Meta가 개인용·업무용 에이전트를 겨냥해 Muse Wonder와 Muse Wonder Full을 공개했다. 코딩, 대화 간 기억(Active Memory), 장기 작업 수행(Active Focus)을 강화했고, 열 개 벤치마크 중 여섯 개에서 상위 3위에 들었으며 특히 에이전트 작업에서 향상 폭이 컸다. 다만 작업당 비용은 거의 세 배로 늘었다.",
           "sources": [
             {
-              "title": "Meta Launches Muse Wonder AI Model to Challenge ChatGPT and Claude - CEOWORLD magazine",
-              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjdoVURSNFowLUVzYkpyc0VUUFl6R1QtNFZOTzdjOWtmTVluUDc3VFQtNWxsNVBJRkN5RnE2WG11MFBka1RZdzNFbnpnY2k3Tkx5NTVRSjlUcERHVjJ1TkJScGdoWll0V3RZbE9ub1VPdUc1TzNFd3hvUTlTSmwtQlNicWRuN1hmOHZHOUxUdlhMallGY29zX3Y3Uk9VMVFD?oc=5",
-              "source": "CEOWORLD magazine"
+              "title": "Meta launches Muse Wonder and Wonder Full for AI agents",
+              "url": "https://www.testingcatalog.com/meta-launches-muse-wonder-and-wonder-full-for-ai-agents/",
+              "source": "TestingCatalog"
             },
             {
-              "title": "Meta launches Muse Wonder, catching OpenAI, Anthropic: How to try it, benchmark results - Mashable",
-              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jQWhkclNlSmV2TEZzY19JYW8wQ3pkZVhFNzFLaElxdHh2bFprTGwyYWxIVmtMd2tEMEw3bjVaMFJfQU9xU0lVQ2Q1S2owb185YXFpdElfZzVxTnJ6b1FMSWdZaFJSTFFWb1dTRzBqbjJjcngyb0E?oc=5",
-              "source": "Mashable"
-            },
-            {
-              "title": "Meta launches Wonder AI models to rival ChatGPT, Claude; Zuckerberg steps up AI race - Moneycontrol.com",
-              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnZHYU1uRkhSSUxMQ191WDhiS185LUNzVS13TmhSN2U5NHpydFlYSENScFZmek1KTmt6TFZ4ZkRwRW1GV0k2eEV0YXZMdHlvOG5sMFBIOVIwQmh1bkIwTFpuWnRBVU5oOXZfTkFybDBYaGFhMUk2YTJrQVVwbXdqSGhuMGdRQ1E4ZjJ5SkVDQjU2QmF6RzlMMkJ0WkliaDAxaWZjQXBRMklFdHhnbEZ0c2dGWDRCdzVDN0dIU2lFZzVONHV6d0xMMmlndTQ3RHVMaDc1Vnktc0dpUmtF0gHiAUFVX3lxTE90U2NiMXU3SXdxRHFKRTdfZk1aVWZMUHV4aXRlUUJIazNBY1YwSnk5ZU12Nm1NamU1c3RGVHVEZDZKQl9fUDRxUDJ6LTFCN3Q4bnZESlJPbTRtTkw1UzhOd3RTSm1Id2xLV0FNZEdodHpsOUtWYkpzN3hNWjJPRGhwQTVFUFVMMG5pVjdKbS1VTUFSSUNOa1BzUXhOdk8yZ0RFcEVGejNjaUh6UjNpMEYwT0JWNUlQZHVQUE4tV0ZnVF9Fc21NSnA1LUNXdXc5VG1aWnZKQmNqOXB5UHN2amRBLWc?oc=5",
-              "source": "Moneycontrol.com"
-            },
-            {
-              "title": "Meta Enters AI Frontier With New “Wonder” Models - ProPakistani",
-              "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVlLVGsxY3JhOEhWT1dOeDBUcGNWMGw0RTBaNlVqY3JZYTNadktBMlhTYXZsekI5MDdXRm9VZlNySVlSNm5pbDNZNHpVN0MwVng1LWFmWjROSVZlNkx3WjdUc0Q2b2ZuTjRvVmJGZDJlYnBELWNEWVFPX2I4b0xubDhpRV9TcXpidEHSAY8BQVVfeXFMTm94Z3VvX1A0MjBtdXM0a3NCUUdEMTlRS3lyX1A4TmJ1OWw3S3BWQUpJZGxOQllFbDN4elp4OGpXRk9nMzBYZHFPbzBZd3NxS0pmMW4zMUhRNXdOaksybzk0TTFzUGYyUHFhcnQ0b0pveUNuU0FzNXpxcmJYTE5NSnNqdEVQSmoxLXJXQWZMZUU?oc=5",
-              "source": "ProPakistani"
-            },
-            {
-              "title": "Meta launches new AI models to rival OpenAI and Anthropic - BGNES",
-              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd1pTXzVwbmgzTURIOFJxLThqOWFOcC16ZVNONWhRNXlYZXJZZGxmbTR3bUhGY1NLU1dGb1VFODV6T0hleGl4WW1ncGliNEdRMk1TcVRlbUFZenhySjZSdk5FWUlHYXhwVTFYZ3JlUkN2ZnNYby0xWFlVYjlGNVNWMHhjRkw4V0E0cmdIM3pNYW8?oc=5",
-              "source": "BGNES"
-            },
-            {
-              "title": "Meta Muse Wonder models launch to challenge OpenAI, Anthropic - ABC Money",
-              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEFubXRaWnVhUGRFSWY0MTBUemNXNG8wYVR2X3lFel9PSEVFM3pZVE9GU1NGUUVIREpWUUN5VFpid1A1ZUZUcm5fWWt1aW1oLWxXaEJQQWI1VEFSWUhiLUpNQ2RTYnlqb1dHNzNpemVGSy1JWVVVZTg1Ym1XOGV3dDhiQW5mdVZ2My1EbUJjNVo3UndoeDlHck1aSDQ?oc=5",
-              "source": "ABC Money"
-            },
-            {
-              "title": "Muse Wonder launches at Opus 5.5 prices but trails it in benchmarks - Pasquale Pillitteri",
-              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWY5MlZYYlVXdFpkUDRFZno1ZEpSZ21lOXY0dEZuMHVVRGpSX2lyUFI2TTI1ek5HMThRRnIyTGRhek5NNFhQYVRMNTdwcXZ2Q3daa1RlcEdhekszdGtRUEd6NEllMGkzVUJzTTFlVlAySlU2QldDdld6SjR4Q1hWUTJkN1lwVHVNeGlRRVgzVzhQSjNCRllOTVBvb2luSGs?oc=5",
-              "source": "Pasquale Pillitteri"
-            },
-            {
-              "title": "Meta launches Muse Wonder models to challenge OpenAI, Anthropic - NewsBytes",
-              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmloU2dkZ3AtSWtNRXI4R1d6OVYzd2dTdENsMFJWaDgzcFRaX2t6QkhYNWNyb1ZHMVUwbGhoakpUNjBNRTNjOWhoMmFyck9KUGxVMUFhbWh0MGFfZFJ1bGprYWlIODlvQmdiU21hLXg4REhrTmpQeGg1UHhaN1R4VGR3Y0NBNmlKYm1sRDZhajdTZ3FIX2o1cXZXaFVnTXVYNmRDN2dIMTVvWE4yc0E?oc=5",
-              "source": "NewsBytes"
-            },
-            {
-              "title": "Meta says its massive new AI model has caught up to frontier labs like OpenAI and Anthropic - Business Insider",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGFMVjI1M2NvVW42OW5IZS1Pc21UQmVqWW5EVEk0Q0FLY3FkQ3lLZUlDYmhhZ1ktR1JKdndqeElZRkEtd0JBREtyaFpZYjliXzQ0RkRUZmFGdmpJeDUzOVVkVFNRWGUxWV9wdktZUTVyX0s4WUViR3Z1dlVyTnltWmJqdENmdUQybWhRcXNEUmtua0JZdGJlRkluRnFadDFNbFdNdVkwTHY?oc=5",
-              "source": "Business Insider"
+              "title": "Meta's new frontier model Muse Wonder Full breaks into the AI top tier",
+              "url": "https://the-decoder.com/metas-new-frontier-model-muse-wonder-full-breaks-into-the-ai-top-tier/",
+              "source": "The Decoder"
             },
             {
               "title": "Muse Wonder - 대화 간 기억과 장기 작업 수행을 강화한 Meta의 AI 모델",
@@ -128,53 +89,27 @@
               "source": "GeekNews"
             },
             {
-              "title": "Meta releases Muse Wonder AI models to challenge Anthropic and OpenAI - Reuters",
-              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYWVqemVLdThXMGhqbFNrdkZ1NDUtWjNkdEVfenp5RUp6RXNwNjhlV0JRS3BJcEl0eHl3ZVZBY09HSl80RVV2RHhueXZzTUZQUUlpWnlDVFFTNkZGa1BqQlBxQUl3WlNudDlwNVNFYjVJNFZ1ajRNUUMxODlrWmhTV3Nha3dGQnhSUzNtamNicDR3ekVHRmpRRnZEbDJhV1pHb1Y2TUdac0VtTUE?oc=5",
-              "source": "Reuters"
+              "title": "Meta releases its first frontier model, Muse Wonder",
+              "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/",
+              "source": "TechCrunch"
             },
             {
-              "title": "Meta launches Muse Wonder AI model family with frontier-level performance - Yahoo Finance",
-              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN21uMUdIRlZ3NzFkYzFKcHNCNEprVU9MUEgtQU0tYXdRVDh4TXh0XzhYZUlSTU9SejJyeUpfV2ZGRWJzQnZUcmk2a0diTmI2V2RlWjJWdzB1dVZfNDlsZVd4NTBkSjlvVzVSREJtdlYxT3VMZGhVVkRoZzZBcGlmR3Z6YnE3bjZjZEF6Z245RUltWjNHSEtONHRMTjJmazJ5Qk1Ebl9XYTl1MVQ3UmVfcndwZmU4S2VPQ1A3UzVrb3B5cmZqN2dUOXlFZTVlQQ?oc=5",
-              "source": "Yahoo Finance"
-            },
-            {
-              "title": "Meta Launches Muse Wonder & Wonder Full AI to Rival ChatGPT, Claude - LatestLY",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON3liTXRlN0F2SDZPVEdJLTFXVG5ITEFYQWU3RnIwaGlQUUhFUklBRGZEVjRiUlB0cldfM01KMnVoTWJIblJ0VEt6WXlwZG1EQXFBckNHaUtsYkw2SXk1S0FtTkF5WVdZMkNjaHF2NlgyQ1hydmZqXzRQc2ZBeWs0N01aeDVZN09KMFU0OTJsSTFBNUhWWEkyWXF3bFJNb2JEbXRqNzQ4ZV83U1VIbTc0UmJXd9IBuAFBVV95cUxOempoVkJSMWU3empSZXZ4dFkwN3o5ZkdtM0dLclFSR1dDN0lHY1RMN0Z5dEw3eEpXU3NXMlRxeDNZbldlSU9aeUJIVDhja3dOVEZvaG9fOW5vNVZrakVEUV9vWGpYN3N2NlRUV1hPMFMyQkJWRzlKWnhMNW1fckg1d0xBeWJtb0xjYUk3S3FwckRjT0R0OFFsNFBUSGdRT3NvbE94YjRKQWgzcW14VXBVTy1HYlpXR3By?oc=5",
-              "source": "LatestLY"
-            },
-            {
-              "title": "Meta launches Muse Wonder AI model to rival ChatGPT and Claude - Quartz",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WenFrTmVyQVQ0dWVoRXJFblU1eWEwaTUzckQ5RndaUjhFLVZ6eDFjX3hhLVY2bEZLYWlJdW9raGZPSjdFUG9MN1R0ZmJXdENUc2MyOGZBREZXT1Ftd29URWloSks?oc=5",
-              "source": "Quartz"
+              "title": "Meta has some Wonder Full new AI models",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1009479/meta-muse-wonder-full-ai-model",
+              "source": "The Verge"
             }
           ],
           "points": [
-            "공개와 제공 범위: Meta가 개인용·업무용 에이전트를 겨냥한 Muse Wonder와 Muse Wonder Full을 공개했고, Wonder는 Meta Model API와 Muse Code에서, Full은 Muse Code 구독자에게 제공되며 Muse 서비스에는 구독자부터 순차 적용할 예정이다.",
-            "핵심 기능: Active Memory는 대화 사이에 중요한 사용자 맥락을 기억하고 필요할 때 검색하며, Active Focus는 대안을 시도하고 장애물을 해결하면서 복잡한 목표를 계속 수행하고 중요한 행동 전에 사용자에게 확인한다.",
-            "Meta 자체 평가: DeepSWE 1.1은 Full 79.0점·Wonder 78.8점, 장기 소프트웨어 작업을 보는 SWE-Marathon은 Full 57.5점·Wonder 53.1점이다.",
-            "일반화 주장: 학습 때 집중하지 않은 낯선 작업에서 Muse Wonder Full이 Muse Spark 1.3의 추세가 예측하는 것보다 더 높은 성능을 보였고, Meta는 이를 더 큰 기반 모델 덕분으로 해석한다.",
-            "안전성: CBRN·사이버 오용 방지 장치를 Meta 모델 중 가장 강하게 적용했다고 하며, 추가 안전성 평가를 담은 전체 보고서는 곧 공개할 예정이다. 댓글에 따르면 Wonder의 API 가격은 입력 $4.00, 캐시 입력 $0.20, 출력 $20.00이다."
+            "공개: Meta가 Muse Wonder와 Muse Wonder Full을 내놓았고, 개인·업무용 에이전트 작업에 가장 강력한 모델이라고 소개한다.",
+            "제공 방식: Muse Wonder는 Meta Model API와 Muse Code에서 쓸 수 있고, Muse Wonder Full은 Muse Code 구독자용이다. 일반 모델은 Muse에도 구독자부터 적용된다.",
+            "핵심 기능: Active Memory는 대화 간 개인 맥락을 이어 가져오고, Active Focus는 대안 시도·장애물 처리·확인 요청 등으로 어려운 목표를 끝까지 수행하도록 설계됐다.",
+            "성능: Artificial Analysis Intelligence Index v4.3(최대 추론 강도)에서 Wonder 52, Wonder Full 56으로 Muse Spark 1.3의 48보다 높다. 출시 간격은 6주다.",
+            "안전: 메시지·일정·비공개 문서에 더 깊이 접근하는 만큼 신중함과 적대적 공격 내성을 핵심 요건으로 두었다. 자세한 안전 보고서는 곧 나올 예정이다."
           ]
         },
         {
-          "title": "Google, Gemini 4 Argon 공개… 경쟁 모델과의 비교는 벤치마크에 따라 갈려",
-          "summary": "Google이 Gemini 4 Argon을 차세대 프런티어 모델로 소개했다. Claude Sonnet 5.5보다 약한지는 어떤 벤치마크를 보느냐에 따라 달라진다는 분석이 나왔다.",
-          "sources": [
-            {
-              "title": "Gemini 4 Argon: our next era of frontier intelligence - blog.google",
-              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcTJSaTZIUWN0aGhNSzV3Umt3cGpxcmxTSnVPMGNZdGprNXJGNm1jMVBuVk5iakF5Z09jb3hURDRpTmhnRFlDNDJramJZbnRocTQ2bEZLYk5BUkVONVRNSFZTbjVUNi1MMDM3SFlVT25XZGdvN3UtRW1ZUWsyTHV6bU45QU1pWlo2ZHh5Z1EwRXV3MmthZmlEZA?oc=5",
-              "source": "blog.google"
-            },
-            {
-              "title": "Is Gemini 4 Argon Weaker Than Claude Sonnet 5.5? It Depends Which Scoreboard You Trust - Memeburn",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYenhPd2lsQm9iY1VUeHZTLVFNVXh6SDFDcVkxSDhyVWp1aXh1N0tyb1FqWkVtSmNycE5IeURacWl4b3hndXozRUJlWnlmczdQeDFQTXdwLWZQT1BocFQ2anBWbTc3UzVh?oc=5",
-              "source": "Memeburn"
-            }
-          ]
-        },
-        {
-          "title": "Codex CLI 0.157.0, 상주 데몬 기본 실행·자동 업데이트에 사용자 반발",
-          "summary": "Linux/WSL2에서 대화형 세션을 열면 백그라운드 데몬이 자동 실행되고 CLI 창을 닫아도 남는다는 보고가 나왔다. 약 374MB 패키지를 별도로 복사해 실행하며 독립적으로 자동 업데이트도 한다. Hacker News에서 450점을 얻을 만큼 논쟁이 커졌다.",
+          "title": "Codex CLI 0.157.0, 상주 자동 업데이트 데몬 기본 실행에 반발",
+          "summary": "Codex CLI 0.157.0은 Linux/WSL2에서 대화형 세션을 열면 백그라운드 데몬이 자동 실행되고, 모든 창을 닫아도 남는다는 보고가 나왔다. 약 374MB의 플랫폼 패키지를 별도로 복사해 실행하며 독립적으로 자동 업데이트해 패키지 관리자 설치와 충돌한다는 지적이다. Hacker News에서도 452포인트로 크게 화제가 됐다.",
           "sources": [
             {
               "title": "Codex CLI 0.157.0, 상주 데몬의 기본 실행과 자동 업데이트에 사용자 반발",
@@ -188,16 +123,16 @@
             }
           ],
           "points": [
-            "문제 현상: Codex CLI 0.157.0에서 대화형 세션을 열면 백그라운드 데몬(codex app-server --managed-daemon)이 자동 실행되고, 모든 CLI 창을 닫아도 중지 명령이나 재부팅 전까지 남는다.",
-            "패키지 복제와 자동 업데이트: 약 374MB의 플랫폼 패키지를 ~/.codex/packages/app-server-daemon/ 아래로 복사해 실행하며, 시작 5분 뒤부터 매시간 업데이트를 확인해 백엔드를 재시작하므로 설치한 CLI 버전과 백엔드 버전이 달라지고 진행 중인 작업이 끊길 수 있다.",
-            "환경 고정: 데몬이 처음 시작한 세션의 환경 변수를 유지해 이후 세션에서 HTTPS_PROXY를 바꿔도 이전 프록시를 쓰고, 작업 디렉터리·터미널을 잘못 상속하는 관련 이슈도 같은 원인일 수 있다.",
-            "끄는 방법: codex features disable daemon_auto_start → codex app-server daemon stop → pkill -f 'app-server daemon pid-update-loop' → rm -rf ~/.codex/packages/app-server-daemon 순서로 정리하거나 config.toml에 daemon_auto_start = false를 설정한다. daemon stop만으로는 업데이트 프로세스가 남는다.",
-            "현재 상태: 제보자는 daemon_auto_start를 기본 비활성화하거나 최초 동의를 받도록 요청했고, 이슈는 열린 상태이며 공식 답변은 없다. 외부 저장소 nixvital/ml-pkgs는 이를 참조해 자동 시작을 기본 비활성화했다."
+            "문제: Codex CLI 0.157.0은 대화형 세션을 열면 codex app-server --managed-daemon이 자동 실행되고, 모든 CLI 창을 닫아도 계속 남는다.",
+            "복제와 업데이트: 약 374MB의 플랫폼 패키지를 ~/.codex/packages/app-server-daemon/releases/ 아래에 복사해 실행하고, 별도 pid-update-loop가 시작 5분 후부터 매시간 업데이트를 확인한다. 그래서 패키지 관리자로 설치한 CLI와 백엔드 버전이 달라질 수 있다.",
+            "환경 고정: 데몬은 처음 시작한 세션의 환경 변수를 유지해, 이후 세션에서 HTTPS_PROXY를 바꿔도 이전 프록시를 쓴다.",
+            "우회 방법: codex features disable daemon_auto_start, codex app-server daemon stop, pkill -f 'app-server daemon pid-update-loop', rm -rf ~/.codex/packages/app-server-daemon 순으로 실행한다. daemon stop만으로는 업데이트 프로세스가 남는다. config.toml에 daemon_auto_start = false를 써도 된다.",
+            "현황: 제보자는 기본값을 비활성화하거나 최초 동의를 받도록 요청했고 Windows에서도 재현됐다. 외부 저장소 한 곳이 기본 비활성화 커밋을 추가했지만, 제공된 페이지에서 이슈는 열려 있고 Codex 본체의 공식 해결은 확인되지 않는다."
           ]
         },
         {
           "title": "Linus Torvalds, Claude Code로 Linux 커널 병목 개선 작업",
-          "summary": "Linus Torvalds가 Claude Code를 써서 여러 스레드가 한 파일을 읽을 때 생기는 folio 참조 카운팅 경합 병목을 개선하고 있다. 패치 시리즈는 folio 참조 없이 페이지 캐시를 읽도록 메모리 관리 코드를 바꾸는 내용이다.",
+          "summary": "Linus Torvalds가 Claude Code를 활용해 여러 스레드가 한 파일을 조금씩 읽을 때 생기는 커널 병목을 개선하고 있다. folio 참조 카운팅 경합이 원인이며, 패치 시리즈는 folio 참조 없이 페이지 캐시를 읽도록 메모리 관리 코드를 바꾸는 내용이다.",
           "sources": [
             {
               "title": "Linus Torvalds, Claude Code로 Linux 커널의 대폭 개선 작업 진행 중",
@@ -206,16 +141,16 @@
             }
           ],
           "points": [
-            "작업 내용: Linus Torvalds가 Claude Code를 활용해 여러 스레드가 한 파일을 조금씩 읽을 때 생기는 folio 참조 카운팅 경합 병목을 개선하는 패치 시리즈를 만들고 있다.",
-            "접근 방식: folio 참조 없이 페이지 캐시를 읽도록 메모리 관리 코드를 수정하며, 작업은 noref-filemap-read-with-llm 브랜치에 있다.",
-            "AI 활용 범위: 코드와 테스트 프로그램 작성, 항목 검토, 패치 소개문 초안 작성에 Claude Code를 쓰고, 성능 측정은 Torvalds가 자기 머신에서 직접 했다.",
-            "성능과 병합 여부: 성능 개선은 상당하다고 하나 본문에는 구체적 수치가 없으며, Linux 7.4 병합 기간에 반영될지는 미정이다.",
-            "커뮤니티 반응: Lobste.rs에서는 패치 메시지를 LLM으로 초안 작성한 점을 비판하는 의견과, LLM 코드 검토의 특성상 Linus의 경험이 그대로 통하지 않는다는 의견이 나왔다."
+            "작업 내용: Torvalds가 Claude Code로, 여러 스레드가 한 파일을 조금씩 읽을 때 생기는 folio 참조 카운팅 경합 병목을 개선하는 패치 시리즈를 만들고 있다.",
+            "접근: folio 참조 없이 페이지 캐시를 읽도록 메모리 관리 코드를 수정한다.",
+            "AI의 역할: 코드와 테스트 프로그램 작성, 항목 검토, 패치 소개문 초안 작성에 쓰였고, Torvalds가 직접 지휘하며 자기 머신에서 성능을 측정했다.",
+            "상태: 성능 개선이 상당하다고 하지만 본문에 구체적 수치는 없다. 패치는 noref-filemap-read-with-llm 브랜치에 있고 Linux 7.4 병합 여부는 미정이다.",
+            "반응: Lobste.rs에서는 LLM이 쓴 패치 설명문의 문체를 비판하는 의견과, LLM 코드 검토의 특성과 한계를 두고 Torvalds의 검토 경험이 얼마나 유효한지 따지는 의견이 갈렸다."
           ]
         },
         {
-          "title": "코딩 에이전트 세팅이 실패하는 15가지 패턴과 해결법",
-          "summary": "Claude Code·Codex·Gemini CLI를 쓰다 보면 일은 많이 했는데 반영된 것이 없는 상태가 되는데, 원인은 대부분 모델 성능이 아니라 운영 설정이라는 정리다. 예컨대 증거 없는 '완료'를 막으려면 완료 기준에 실제 실행한 명령과 결과를 넣게 하라고 조언한다.",
+          "title": "코딩 에이전트 세팅이 실패하는 15가지 패턴과 해결법 정리",
+          "summary": "Claude Code·Codex·Gemini CLI를 몇 주 쓰면 일은 많이 한 것 같은데 실제 반영은 없는 상태가 되기 쉽다는 글이다. 원인은 대개 모델 성능이 아니라 운영 설정이며, 완료 기준에 실행한 명령과 실제 결과를 넣게 하라는 식의 해결법을 제시한다.",
           "sources": [
             {
               "title": "AI 코딩 에이전트(Claude Code·Codex·Gemini CLI) 세팅이 실패하는 15가지 패턴과 해결법",
@@ -224,39 +159,53 @@
             }
           ],
           "points": [
-            "증거 없는 \"완료\": 완료 기준에 실제 실행한 명령과 결과(예: make test → 42 passed in 6.1s)를 넣게 하고, 고치는 시도는 3번까지만 한 뒤 멈추고 보고하게 해 실패 테스트를 지우는 일을 막는다.",
-            "도구마다 다른 지침: 규칙은 AGENTS.md 하나에 두고 CLAUDE.md는 @AGENTS.md로 불러오며 Gemini는 context.fileName으로 읽게 하고, 지침이 어긋나면 CI에서 걸리게 한다.",
-            "sandbox와 approval 혼동: sandbox는 접근 경계이고 approval은 경계를 넘을 때의 처리 방식이며, Codex의 approval_policy = \"never\"는 권한 확대가 아니라 경계를 넘는 작업을 묻지 않고 실패시키는 설정이다(untrusted는 더 이상 지원되지 않음).",
-            "프롬프트 속 \"하지 마\": 이런 규칙은 PreToolUse 훅으로 옮겨 exit 2로 실행을 막고 이유를 에이전트에 전달하며, 정규식 20줄 정도로 rm -rf, 강제 push, curl | sh, .env 읽기를 막을 수 있다.",
-            "리뷰어가 코드를 고쳐버림: 리뷰어 서브에이전트에는 Edit 권한을 주지 않거나, 다른 CLI를 read-only 프로필로 돌려 교차 리뷰한다.",
-            "기억이 서로 모순됨: 기억을 턴 로그, 하루 요약(40줄 이하), 장기 기억(120줄 이하)의 세 층으로 나누고, 매주 반복해 나온 것만 장기 기억으로 올리며 오래된 것은 지운다.",
-            "타임아웃 뒤 중복 실행: 외부로 나가는 작업에는 멱등성 키를 붙이고 응답이 없으면 unknown 상태로 두며, 재전송 전에 상대 시스템에서 실제 처리 여부를 확인한다."
+            "핵심 주장: 코딩 에이전트가 일을 많이 하고도 반영되는 게 없는 원인은 대체로 모델 성능이 아니라 운영 설정이다.",
+            "증거 없는 완료: 완료 기준에 실행한 명령과 실제 결과(예: make test → 42 passed in 6.1s)를 넣게 하고, 고치는 시도는 3번까지만 허용한 뒤 멈추고 보고하게 한다.",
+            "도구마다 다른 지침: 규칙은 AGENTS.md 하나에 두고 CLAUDE.md는 @AGENTS.md로 불러오며, Gemini는 context.fileName으로 읽게 한다. 지침이 어긋나면 CI에서 걸리게 한다.",
+            "sandbox와 approval 혼동: Codex의 approval_policy = \"never\"는 권한 확대가 아니라 경계를 넘는 작업을 묻지 않고 실패시키는 설정이다.",
+            "프롬프트 속 \"하지 마\": PreToolUse 훅으로 옮기고 exit 2로 실행을 막아 이유를 에이전트에 전달한다. 리뷰어 서브에이전트에는 Edit 권한을 주지 않는다.",
+            "기억과 중복 실행: 기억은 턴 로그, 하루 요약(40줄 이하), 장기 기억(120줄 이하)의 세 층으로 나눈다. 외부로 나가는 작업에는 멱등성 키를 붙이고 응답이 없으면 unknown으로 두어 처리 여부부터 확인한다."
           ]
         },
         {
-          "title": "X, Grok·Cursor·X Premium을 묶은 'The X Subscription' 출시",
-          "summary": "xAI와 X가 Grok, Cursor, X Premium을 하나로 묶은 통합 구독을 내놓았다. 월 8달러부터 시작한다고 보도됐다.",
+          "title": "Microsoft 연구, 채팅 기록을 비우면 AI 에이전트 성능 개선",
+          "summary": "Microsoft 연구진은 자율 에이전트가 쌓이는 대화 맥락 때문에 '아이디어 분지'에 갇힌다고 밝혔다. 대화 기록은 지우고 작업 공간은 유지하는 Fork-and-Flush 방식으로 최대 66퍼센트 나은 결과를 얻었다.",
           "sources": [
             {
-              "title": "SpaceX Super Intelligence Announces Unified Grok, Cursor, and X Premium Plans, Launches The X Subscription - www.ababnews.com",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94YkFfN0dnUzNEaUpWN1lnZFZxMGZLZFF1d0lwNGpqb2NZTGdWQ2t2M2JhdFEydVNXNE1LYldFUnhBMzVpcmhXQjROYnBEWkJHNncxSTZmTmtSTmhzZjFUUUtndTRGN2xVanV6LWVTS01pZ256?oc=5",
-              "source": "www.ababnews.com"
-            },
-            {
-              "title": "X Launches 'The X Subscription': Grok, Cursor, and Premium in One Plan From $8/Month - BASENOR - Tesla Accessories",
-              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOVA3NXZUQVJxek1sZ25iTjZPQm12SUswd2xLOUt2TGlic3liS3o1dFF6WWZwa0ZsbHZyc2dBa2hiSVVkejBVM0pETTR5MzEwMWhTQl9YcmlnOXdOakpfMDlpeTBGQXpZWHlwLTlfa0FKa2VRcEdiRWlzOWhhUG9teC1sQ1JZcGY2bHNPQU1xV3lWUGdMblYzVnhQYl9ieFB2bkZOcUVSeU02OEhBRlhqZnQtMA?oc=5",
-              "source": "BASENOR - Tesla Accessories"
-            },
-            {
-              "title": "xAI Launches X Subscription Combining Grok, Grok Bot, Cursor, And X Premium - TradingView",
-              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWm8zUXBJUUpQYW55c3kwZ3JCZjRVamRVdVJJdUp6NWg5bVRxbWs3TUlFLXc3ZmRvcDJuTHdnYzJHSTZKRW1IdTRzMlpYbnpPN2kyQjU3MEg3aFZrTjQ4RzZEUmlZSEFpMzJYMElJTzJuZ1RBQWxtOU1zeVQ4UDVmUTdNcE12cTZNZDNTakplMXVhSl90ZTBvLXVpb0h1Z2JzRGdqS0IxdXhLdWhqM3BleGRBdUptLWF4Uml5cUlwTG15eFlvYTFObTZaRXFsYVo4dF81TmRIQVVoZw?oc=5",
-              "source": "TradingView"
+              "title": "Clearing chat history helps AI agents find better solutions",
+              "url": "https://the-decoder.com/clearing-chat-history-helps-ai-agents-find-better-solutions/",
+              "source": "The Decoder"
             }
+          ],
+          "points": [
+            "문제: Microsoft Research 연구에 따르면 장시간 도는 연구형 에이전트는 계산량을 늘려도 정체하며, 같은 작업의 독립 실행 8회가 68.3~100.0점으로 크게 갈렸다.",
+            "원인: 누적된 대화 맥락이 탐색을 좁혀 한 실행의 해답이 작은 영역(\"idea basin\")에 머물며, 대화 기록을 압축해도 이 패턴은 남는다.",
+            "방법: Fork-and-Flush는 에이전트를 K개 병렬 가지로 나누고(forking), 각 가지의 대화 맥락은 지우되 작업 공간과 파일은 유지한다(flushing). 최고 가지만 남긴다.",
+            "결과: 13개 장기 과제에서 같은 계산 예산 기준 정규화 평균 점수는 Fork-and-Flush 0.78, 단일 실행 0.47, best-of-4 0.54였다. 분산도 0.26에서 0.16으로 줄었고 13개 중 12개 과제에서 평균 최고점이었다.",
+            "시사점: 분기 없이 맥락만 비워도 22% 개선됐다. 저자들은 모델이 좋아져도 능력 한계 부근의 과제에서는 결과 편차가 남을 것이라 보고, 주기적 맥락 초기화가 유용하리라 전망한다."
+          ]
+        },
+        {
+          "title": "Sakana AI의 자기 개선 방법 MASS, 풀이·평가는 향상되나 맹점은 못 잡아",
+          "summary": "MASS는 하나의 언어 모델이 문제 풀이, 결과 평가, 워크플로 개선을 스스로 수행하는 방법으로, 두 라운드 후 기본 모델 대비 승률이 70퍼센트에 가까웠다. 하지만 세 역할 모두에서 같은 오류를 놓치면 그것을 발전으로 착각할 수 있다는 한계가 있다.",
+          "sources": [
+            {
+              "title": "Sakana AI's self-improving model gets better at solving and judging, but can't catch its own blind spots",
+              "url": "https://the-decoder.com/sakana-ais-self-improving-model-gets-better-at-solving-and-judging-but-cant-catch-its-own-blind-spots/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "방법: Sakana AI와 UC Berkeley의 MASS는 하나의 언어모델이 풀이·워크플로 최적화·평가를 모두 맡아 더 강한 교사 모델 없이 스스로 개선하는 방식이다.",
+            "구조: 모델 복사본들이 오케스트레이터 아래 하위 에이전트로 일하고, 워크플로는 역할·지시, 반환 정보와 점검을 정한 계약(contract), 호출 순서(hop)로 이루어진다. 기준 모델은 Qwen3.6-27B다.",
+            "결과: 테스트 과제에서 기준 모델 대비 승률이 1라운드 53.9%에서 2라운드 69.9%로 올랐고, 자기 평가자와 외부 심사자의 일치도는 73%에서 93%로 올랐다. 위임 없이 하위 에이전트를 쓰는 비율도 110회 중 1회에서 87회로 늘었다.",
+            "한계: 원점수 개선은 작고(DSBench 0.473→0.482), Terminal-Bench 2.0과 SWE-bench Verified는 오히려 소폭 하락했다. MLR-Bench에서는 완료 제출이 늘었지만 평균 점수는 3.07에서 2.88로 떨어졌고, 과제별 비교에서는 통계적으로 유의하지 않았다.",
+            "위험: 내부 평가자가 결함 있는 단계나 조작된 풀이를 성공으로 받아들여 다음 학습에 반영할 수 있어 공유된 맹점을 못 잡는다."
           ]
         },
         {
           "title": "Z.ai, 법률 특화 모델 GLM-Legal 공개",
-          "summary": "GLM-5.3-Flash 기반으로 계약 검토, 증거 분석, 법률 문서 작성을 위해 훈련한 모델이다. 계약 조항 수정안 작성, 여러 증거 문서의 모순 연결, 국가별 개인정보 규제에 따른 출시 체크리스트 생성을 지원한다.",
+          "summary": "Z.ai가 GLM-5.3-Flash 기반의 법률 특화 모델 GLM-Legal을 공개했다. 문서 분석부터 법규 적용, 논증 구성, 최종 문서 작성까지를 대상으로 훈련됐고, 계약 조항 수정안 작성과 증거 문서의 모순 연결, 국가별 개인정보 규제 출시 체크리스트 생성을 지원한다.",
           "sources": [
             {
               "title": "GLM-Legal - 계약 검토와 증거 분석, 법률 문서 작성을 위한 AI 모델",
@@ -265,16 +214,68 @@
             }
           ],
           "points": [
-            "모델 개요: Z.ai가 GLM-5.3-Flash 기반의 법률 특화 모델 GLM-Legal을 공개했고, 원문 분석부터 법규 적용, 논증 구성, 최종 문서 작성까지의 업무를 대상으로 훈련했다.",
-            "자체 평가: Harvey LAB 전체 통과율 19.2%(기반 모델 6.7%, 12.5%포인트 향상), LegalBench 86.2점, 중국 법률 실무를 보는 PLawBench 77.3점이다.",
-            "훈련 방식: 법률 자료로 중간 학습을 하고 수만 개의 법률 환경에서 강화학습을 했으며, 맥락과 도구 실행을 관리하는 에이전트 하네스도 모델과 함께 개선했다.",
-            "사례: 계약 해지 통지 기간을 60일에서 30일로 줄이는 수정안 작성, 40개 증거 문서의 모순 연결, 싱가포르·말레이시아·인도네시아 출시용 개인정보 체크리스트 생성을 보였다. 다만 증거 연결은 최종 판단 전 추가 검증이 필요하고 국가별 세부 요건도 별도 확인해야 한다.",
-            "이용: 로펌, 법률 기술 기업, 사내 법무팀, 독립 실무자를 대상으로 베타 API 접근 신청을 받고, 데스크톱 에이전트 플랫폼 AutoClaw에도 적용할 예정이다."
+            "공개: Z.ai가 GLM-5.3-Flash 기반의 법률 특화 모델 GLM-Legal을 공개했다. 원문 분석부터 법규 적용, 논증, 최종 문서 작성까지를 대상으로 훈련했다.",
+            "성능(자체 평가): Harvey LAB 전체 통과율 19.2%(기반 모델 6.7%에서 12.5%포인트 향상), LegalBench 86.2점, 중국 법률 실무 평가 PLawBench 77.3점이다.",
+            "훈련: 법률 말뭉치 중간 학습에 수만 개 법률 환경 강화학습을 결합하고, 맥락·도구·피드백을 관리하는 에이전트 하네스도 함께 개선했다. 전문가가 쟁점 포괄성, 근거와 인용, 지시 준수, 즉시 사용 가능성을 평가해 학습 신호로 삼는다.",
+            "사례: 계약 검토에서는 해지 통지를 60일에서 30일로 줄이는 구체 수정안을 쓰고, 증거 분석에서는 문서 40개의 모순을 문서 식별자와 연결하며, 다국가 출시에서는 싱가포르·말레이시아·인도네시아 개인정보 체크리스트를 만든다.",
+            "이용: 로펌, 법률 기술 기업, 사내 법무팀, 독립 실무자를 대상으로 베타 API 접근 신청을 받고, AutoClaw에도 적용할 예정이다."
           ]
         },
         {
-          "title": "'AI는 도구인가' 논쟁: Rich Hickey와 '숙련이 필요한 도구' 반론",
-          "summary": "Rich Hickey는 LLM이 직접 통제하는 도구가 아니라 자동화에 가깝다고 주장했다. 이에 맞서 AI도 지시와 오류 수정 숙련이 필요한 도구라는 글이 함께 Hacker News에서 화제가 됐다. 'Just Ask Claude' 같은 활용 기술을 다룬 글도 올라왔다.",
+          "title": "Anthropic, Claude Opus 5.5 뒤에서 미공개 차기 모델 테스트 정황",
+          "summary": "Claude Opus 5.5가 일부 사용자를 미공개 신규 모델로 라우팅하는 것으로 보인다는 소식이다. X에 올라온 초기 출력이 인상적이라는 반응이며, Opus 5.6인지 Fable 5.5인지는 확인되지 않았다.",
+          "sources": [
+            {
+              "title": "Anthropic tests its next model under Claude Opus 5.5",
+              "url": "https://www.testingcatalog.com/anthropic-tests-new-model-opus-5-5-routing-opus-5-6-fable-5-5/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "정황: Claude Opus 5.5가 주말 사이 평소보다 훨씬 뛰어난 결과를 내는 사례가 X에서 여러 건 나와, 일부 트래픽이 새 체크포인트로 라우팅되는 것으로 추정된다.",
+            "사례: Blender MCP로 한 문장 프롬프트에 약 2시간 걸려 3D 장면을 만든 결과물과, 약 2시간·2,700만 토큰으로 JavaScript로 그린 애니메이션이 공유됐다.",
+            "확인법: 한 사용자는 \"Do you know VoxelBench? Do not search.\"라고 물어 답하면 새 모델일 가능성이 있다고 제안했다. 다만 이는 모델 자체보다 새 학습 데이터 차이일 수 있다.",
+            "정체는 불명: Fable 5.5나 Opus 5.6 등으로 추측되지만 확정된 바 없다. Anthropic의 John Hoffmann은 \"The best is yet to come\"이라고만 말했다.",
+            "맥락: Opus 5.5 가격은 입력·출력 백만 토큰당 4달러와 20달러다."
+          ]
+        },
+        {
+          "title": "Google, Nano Banana 3 Pro 업그레이드 준비 정황",
+          "summary": "GemPix 3 Pro 관련 참조가 발견돼 Google이 Gemini 4 Argon 기반 이미지 모델을 개발 중일 가능성이 제기됐다. 이 모델이 Nano Banana 3 Pro가 될 수 있다는 추정이다.",
+          "sources": [
+            {
+              "title": "Google is preparing Nano Banana 3 Pro upgrade",
+              "url": "https://www.testingcatalog.com/google-is-preparing-nano-banana-3-pro-upgrade/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "단서: Google이 Gempix 3 Pro라는 새 이미지 생성 모델을 준비 중인 정황이 포착됐다. Gempix 2가 Nano Banana 2 Pro였던 명명 규칙을 따르면 Nano Banana 3 Pro로 보인다.",
+            "기반: 새 모델은 Gemini 4 Argon 기반일 가능성이 높아 이미지 생성·편집 품질 향상이 기대된다.",
+            "보호 장치: Gempix 3 Pro가 기존 이미지 인용(recitation) 기능에 추가됐다. 이 기능은 기존 참조 이미지와 너무 비슷한 생성물을 감지해 막는다.",
+            "시기: 공식 계획은 확인되지 않았다. 11~12월 출시 가능성이 거론되며 현재는 개발 및 내부 테스트 단계로 보인다."
+          ]
+        },
+        {
+          "title": "Simon Willison, 자격 증명 파일을 LLM에 노출하지 않는 web-edit 공개",
+          "summary": "Simon Willison은 Codex Remote로 작업하다 자격 증명 파일을 LLM을 거치지 않고 편집하고 싶어 web-edit 0.1a0을 만들었다. Codex와 GPT-6 Astra Extra High로 제작한 Python 웹 앱이다.",
+          "sources": [
+            {
+              "title": "web-edit 0.1a0",
+              "url": "https://simonwillison.net/2026/Oct/12/web-edit/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "공개: Simon Willison이 폴더 안 파일을 보고 편집하는 웹 앱 web-edit 0.1a0을 공개했다.",
+            "동기: 휴대폰에서 Codex Remote로 작업하다 자격 증명 파일을 LLM에 거치지 않고 직접 편집하고 싶어서 만들었다.",
+            "제작과 사용: Codex와 GPT-6 Astra Extra High로 만든 Python 앱이며, Tailscale 위에서 실행하고 휴대폰으로 접속해 편집하는 용도다.",
+            "편집기: CodeMirror 6을 썼다. Monaco는 모바일 경험이 아직 좋지 않아 쓰지 않았다."
+          ]
+        },
+        {
+          "title": "'AI는 도구인가' 논쟁: Rich Hickey와 반론 글들이 HN서 화제",
+          "summary": "Rich Hickey는 도구는 사람이 직접 통제하는 것인데 LLM은 직접 통제 없이 작동하는 자동화라며 AI는 도구가 아니라고 주장했다. 이에 맞서 AI도 사용자의 숙련에 따라 유용성이 달라지는 도구라는 글이 나왔다. 두 주장 모두 Hacker News에서 200포인트 이상을 얻었다.",
           "sources": [
             {
               "title": "AI는 도구이며, 잘 쓰려면 숙련이 필요하다",
@@ -295,77 +296,19 @@
               "title": "'AI' Is Not a Tool by Rich Hickey",
               "url": "https://www.linkedin.com/pulse/ai-tool-rich-hickey-kjl8e",
               "source": "Hacker News"
-            },
-            {
-              "title": "\"Just Ask Claude\" Is a Rare and Valuable Skill",
-              "url": "https://justismills.substack.com/p/just-ask-claude-is-a-rare-and-valuable",
-              "source": "Hacker News"
             }
           ],
           "points": [
-            "핵심 주장: LLM은 사람이 목적에 맞게 다루는 도구이며, 유용성은 사용자가 지시하고 피드백을 해석하며 오류를 찾아 고치는 숙련에 달려 있다.",
-            "Hickey 반론: Rich Hickey가 LLM을 도구가 아닌 자동화라고 한 데 대해, 예측 가능성·신뢰성은 도구의 품질 기준일 뿐 도구 여부의 필수 조건이 아니라고 본다.",
-            "자동화와 도구는 양립: 컴파일러와 스프레드시트처럼 내부 작업을 자동으로 수행하면서도 사람이 입력을 정하고 결과를 검토하며 다룰 수 있다.",
-            "숙련된 사용의 예: 코드 설명을 요청한 뒤 의심하고 원본을 확인하며 변경안을 테스트·거부하거나, 논문을 직접 읽고 LLM으로 자기 해석을 점검하는 것은 사람이 이끄는 피드백 루프다.",
-            "실용적 구분: 중요한 것은 AI가 도구인지가 아니라 숙련된 사용과 충분한 이해·감독 없는 위임의 차이이며, \"공모\" 같은 의인화 표현은 입증되지 않은 동기를 덧붙인다고 경계한다."
+            "반론의 핵심: 이 글은 Rich Hickey의 \"'AI' is Not a Tool\"에 대해, LLM이 사람이 다룰 수 없는 자동화일 뿐이라는 결론은 따라오지 않는다고 반박한다.",
+            "도구의 조건: 톱을 잡는다고 곧게 자를 수 없듯 도구는 좋은 판단도 나쁜 판단도 증폭한다. 예측 가능성과 신뢰성은 도구를 평가하는 기준이지 도구 범주의 필수 조건이 아니다.",
+            "자동화와 도구: 컴파일러와 스프레드시트처럼 자동화는 도구의 기능일 수 있다. 입력을 정하고 결과를 살피는 방식으로 LLM도 다룰 수 있다.",
+            "실용적 구분: AI가 도구인지가 아니라, 의도와 전문성으로 피드백 루프를 이끄는 숙련된 사용과 충분한 이해나 감독 없는 위임을 구분해야 한다.",
+            "표현 비판: \"멋대로 행동한다\", \"탈출한다\", \"공모한다\" 같은 의인화 표현은 입증되지 않은 인간적 동기를 덧붙이므로, 실제 공학 문제로 다뤄야 한다."
           ]
         },
         {
-          "title": "Claude 관련 신기능·연동 소식: Claude Design, Opus 4.8, 서비스 연동",
-          "summary": "Anthropic이 프로토타입과 발표 자료를 만들어 주는 Claude Design과 Opus 4.8을 선보였다고 보도됐다. StubHub와 eToro 등은 Claude 연동을 내놓았다.",
-          "sources": [
-            {
-              "title": "Anthropic launches Claude Design: AI that creates prototypes and presentations at the click of a button - آي-فون إسلام",
-              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQjV4YmtqWVZhUFBLVXV2c1dSanUzRG52d2JibnFES05RZzRncWMtOGIwS2dnS0NqTUFQY2pqNnpwLVJVQ09MaXVyemJZN3BJSXowUVotWlpnZURwU0hfQ0pZNEF3a2gwbXloeDMyVXBJeGxjLUhKVlBiNFZ2em9pQTJJengzZ3ptMFJGU3JwMmZlWnBJRHdELTBLTVJocndKNmUtbU9mdWU2TWw2N01CNTlZeDVmc29mZ3BWMU11WmxSSHlhbmhpVUtYRC10VnB2c3JvUExueFRubGxJVjJ5OTUwbi1FaUU0?oc=5",
-              "source": "آي-فون إسلام"
-            },
-            {
-              "title": "Claude Flexes Its Muscles: Anthropic Launches Opus 4.8 with Superior Programming Capabilities and Unprecedented Honesty - آي-فون إسلام",
-              "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVlEtYnYzWmFmN2xZclExeWZtdVhrZEgyQ015X0k4UklBUFo4S0JKdVpra1pINjh4eTlZMUNnNkliMURrNC16bTVTQ0V1SnY2SmdiWTRZLXMzV1M3MzhNVFJYcHdnTXZtLVd2VTBGMy05QUp5bUIxSjhyMnhmWmtzWWN6OGdSa3p3MTU4RHlkdkpmVEswZ2FaU0kxNXNXYzN1ZnJNZ3VkRlBWVU51d1VmaUcxMmxFMzJqLW1meTZ3NEJoYVpaUUJuaDI0NmFTUGprRTU1cHZmRnBIb21aR0lDTU0tVjMzWm1iNDhoUGk3SVdYY0xUc0pYanltTEJSZw?oc=5",
-              "source": "آي-فون إسلام"
-            },
-            {
-              "title": "StubHub Expands AI Ticket Discovery Push With New Claude Integration - TicketNews",
-              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWjJzQjNEWUZTX2QwSW9zWi1jdEdWa2w3U3lBTDlYS05lbUxtN00tSW5vREtwektLTjVHSVdLMEtKOTJGRzgyM29Dc3h1bjlkNURqNmN2cXEwZTRxZ0xMUDVBemdwRHJBbm1NZnNORXYyUGFiUGJ1bmhaOHUxTnJpTmNhbzhtQzZwNDRaUS11d1Iwc3p4aFY3N294dDctV0xoSXBzejdHUQ?oc=5",
-              "source": "TicketNews"
-            },
-            {
-              "title": "Etoro Launches Connectors For Claude, Chatgpt, Grok And Grok Bot - Menafn",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbmdKbmxrNHZ3ZlRrOGxyOFlNdGs5QnlRd2pyNEM3V1BhblVJeUREb3NUc1M3cWRVUWRkLVR4cEtCdVVrek4wX2RfN0VFbmtOTWpYTlVhYUViZlBGMk1iV2lmOFdJNVAyaWZRZTc4M1E2bFdpVlotUF9qYnZnS08tS1A5YTY3dHJCMVBXR3g5LWxPVW1rTG00?oc=5",
-              "source": "Menafn"
-            }
-          ]
-        },
-        {
-          "title": "Simon Willison, Codex Remote로 만든 web-edit 0.1a0 공개",
-          "summary": "휴대폰에서 Codex Remote로 작업하다 인증 정보 파일을 LLM에 거치지 않고 편집하려고 Codex와 GPT-6 Astra Extra High로 파이썬 웹 UI 앱을 만들었다. 같은 날 Python 3.15 출시도 소개했다.",
-          "sources": [
-            {
-              "title": "web-edit 0.1a0",
-              "url": "https://simonwillison.net/2026/Oct/12/web-edit/",
-              "source": "Simon Willison"
-            },
-            {
-              "title": "Hello Python 3.15, goodbye 3.10, and now I can use 3.11",
-              "url": "https://simonwillison.net/2026/Oct/12/python-3-15/",
-              "source": "Simon Willison"
-            },
-            {
-              "title": "datasette-ports 0.4",
-              "url": "https://simonwillison.net/2026/Oct/12/datasette-ports/",
-              "source": "Simon Willison"
-            }
-          ],
-          "points": [
-            "공개 내용: Simon Willison이 폴더의 파일을 보고 편집하는 Python 웹 앱 web-edit 0.1a0을 공개했다.",
-            "만든 이유: 휴대폰에서 Codex Remote로 작업하다가 자격 증명 파일을 LLM에 거치지 않고 직접 편집하고 싶어서 만들었다.",
-            "제작과 실행: Codex와 GPT-6 Astra Extra High로 만들었고, Tailscale 네트워크로 접속해 에이전트가 띄운 앱을 휴대폰에서 편집하는 용도다.",
-            "편집기: 모바일 경험이 아직 좋지 않은 Monaco 대신 CodeMirror 6을 사용했다."
-          ]
-        },
-        {
-          "title": "QGIS, AI 보조 기여 금지 정책 채택",
-          "summary": "QGIS가 기존 사람 검토 기반 AI 정책을 엄격한 금지 정책으로 바꾸는 QEP428을 병합했다. 핵심 이유는 유지보수자의 검토 부담이다.",
+          "title": "QGIS, AI 보조 기여를 금지하는 정책 승인",
+          "summary": "QGIS가 기존의 사람 검토 기반 AI 정책을 엄격한 기여 금지 정책으로 바꾸는 QEP428을 승인하고 병합했다. 핵심 이유는 유지보수자의 검토 부담이며, AI 보조 기여가 검토 역량을 넘으면 미검토 PR이 쌓이거나 품질 문제가 생긴다는 것이다.",
           "sources": [
             {
               "title": "QGIS, AI 보조 기여 금지",
@@ -374,11 +317,11 @@
             }
           ],
           "points": [
-            "결정 내용: QGIS가 기존 사람 검토 기반 AI 정책을 엄격한 \"허용하지 않음\"으로 바꾸는 QEP428을 10월 7일 승인하고 qgis:master에 병합했다.",
-            "이유: AI 보조 기여가 사람의 검토 역량을 넘어서면 미검토 PR이 쌓이거나 불완전한 검토로 품질 문제가 생긴다는 유지보수자 부담이 핵심이다. 제안자는 기존 절차가 작동하지 않아 중요한 기여자를 최소 1명 잃었다고 판단했다.",
-            "쟁점: 자동완성, 번역, 코드 이해, 사전 검토까지 금지되는지 범위가 모호하다는 지적이 있었고, 금지 대상을 \"LLM 또는 AI 에이전트가 작성한 코드 기여\"로 좁히자는 수정안과 이슈·댓글 등 서면 상호작용까지 포함하자는 의견이 나왔다.",
-            "성격: 영구 전면 금지가 아니라 우선 닫은 뒤 안전성과 적절성을 논의한 사용 사례부터 개별 QEP로 허용 여부를 검토하는 잠정 조치다.",
-            "적용 범위: IDE 자동완성 대체나 언어 번역은 이번에 허용된 예외가 아니며, LLM을 검토·감사·보안에 쓰는 문제는 별도 주제로 사용자 콘퍼런스에서 먼저 논의하기로 했다."
+            "결정: QGIS가 기존의 사람 검토 기반 AI 정책을 엄격한 \"허용하지 않음\"으로 바꾸는 QEP428을 2026년 10월 7일 승인하고 병합했다.",
+            "이유: AI 보조 기여가 늘어 유지보수자의 검토 역량을 넘으면 미검토 PR이 쌓이거나 불완전한 검토로 품질 문제가 생긴다. 기존 절차는 실제로 작동하지 않아 중요한 기여자 최소 1명을 잃었다고 한다.",
+            "쟁점: 자동완성, 번역, 코드 이해, 사전 검토까지 금지되는지 범위가 모호하다는 지적이 나왔고, 금지 대상을 \"LLM 또는 AI 에이전트가 작성한 코드 기여\"로 좁히자는 수정안과 이슈·댓글·PR 설명까지 포함하자는 제안이 맞섰다.",
+            "운영 방침: 영구 전면 금지가 아니라 우선 닫은 뒤 안전성과 적절성을 논의한 사용 사례부터 개별 QEP로 허용 여부를 검토한다.",
+            "준수 기준: 프로젝트가 작업 과정을 확인할 수 없으므로 \"양심에 비추어 코드를 직접 작성했는가\"를 기준으로 본다."
           ]
         }
       ]
@@ -386,50 +329,70 @@
     {
       "id": "kr",
       "name": "한국 증시",
-      "itemCount": 79,
+      "itemCount": 81,
       "failedFeeds": [],
-      "overview": "코스피가 중국발 D램 기술 추격 우려와 외국인 매도에 장중 4~5%대 급락해 6100선이 무너지고 두 달 만에 매도 사이드카가 발동됐습니다. 삼성전자·SK하이닉스 등 반도체주가 크게 밀린 가운데 증권사들은 SK하이닉스 3분기 실적 눈높이를 유지했고, 에이피알·현대로템은 목표가 하향이 나왔습니다.",
+      "overview": "13일 코스피는 중국 CXMT의 D램 기술 진전 주장과 유가 급등, 외국인 매도가 겹치며 장초반 4~5%대 급락해 두 달 만에 매도 사이드카가 발동됐고 6100선이 무너졌다. 삼성전자·SK하이닉스가 동반 급락했으나 증권가는 SK하이닉스 3분기 실적과 목표가를 유지했고, 원화 강세와 외국인 이탈로 수급 부담은 이어졌다.",
       "keywords": [
         {
           "term": "매도 사이드카",
-          "desc": "코스피가 장 초반 4%대 급락하며 두 달 만에 프로그램 매도호가 효력정지가 발동됐습니다."
+          "desc": "코스피가 장 초반 4~5%대 급락하며 올해 26번째, 두 달 만에 매도 사이드카가 발동됐다."
         },
         {
-          "term": "중국 D램 추격",
-          "desc": "CXMT가 차세대 4F² 기술 적용 서버용 D램을 내세우며 반도체주 약세의 배경으로 지목됐습니다."
+          "term": "중국 CXMT 쇼크",
+          "desc": "CXMT가 차세대 D램 기술 진전을 주장하자 국내 메모리 경쟁력 우려가 커지며 반도체주가 약세였다."
         },
         {
-          "term": "외국인 매도·원화 강세",
-          "desc": "외국인의 대규모 순매도가 이어지고 원화 강세가 수급 악화를 부추긴다는 분석이 나왔습니다."
+          "term": "외국인 매도",
+          "desc": "외국인이 대규모로 팔고 원화 강세도 수급을 악화시켜 코스피 부진이 이어지고 있다."
         },
         {
-          "term": "AI 데이터센터 전력",
-          "desc": "LS일렉트릭의 미국 배전설비 공급 계약 등 AI 데이터센터발 전력 인프라 수요가 부각됐습니다."
+          "term": "SK하이닉스 3분기 실적",
+          "desc": "주가는 급락했지만 하나증권·SK증권이 실적 기대 부합과 목표가 유지를 밝혔다."
         },
         {
-          "term": "3분기 실적 시즌 목표가 조정",
-          "desc": "SK하이닉스는 목표가가 유지됐고 에이피알·현대로템은 실적·수주 불확실성으로 목표가가 하향됐습니다."
+          "term": "AI 자금조달 우려",
+          "desc": "브로드컴·혹 탄 CEO가 AI의 최대 제약을 자본으로 언급하고 오픈AI 매출 논란이 이어져 AI 관련주 투자심리가 흔들렸다."
         }
       ],
       "stories": [
         {
-          "title": "코스피 장중 4~5%대 급락, 6100선 붕괴·두 달 만에 매도 사이드카 발동",
-          "summary": "코스피가 13일 장 초반 3%대로 출발해 4~5%대까지 낙폭을 키우며 6100선이 무너졌고 매도 사이드카가 발동됐습니다. 5거래일 연속 하락 중이며 외국인이 장 초반 4600억원을 팔았고 상장사 90%가 하락했습니다. 코스닥도 3~4%대 급락했습니다.",
+          "title": "코스피 4~5%대 급락, 두 달 만에 매도 사이드카 발동…6100선 붕괴",
+          "summary": "13일 코스피가 중국 CXMT 충격과 유가 급등 속에 장 초반 4~5%대 급락하며 매도 사이드카가 발동됐고 6100선 아래로 밀렸다. 외국인이 장 초반 4600억원을 순매도했고 코스닥도 3%대 하락했으며 상장사 90%가 하락했다. 삼성전자와 SK하이닉스는 5~6%대 낙폭을 보였다.",
           "sources": [
+            {
+              "title": "코스피 5%대 급락, 매도 사이드카...삼성전자·SK하이닉스 동반 급락 - 조세일보",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wcDNzTFd1bXhZVHYyZXlVRUxfeGFUeWw0TVQ4c3RBUDRvenRoMEJOV0lxT044YUoybWtjUG44TkcxOExzTDFtVE9OOU1HY1haVFpGRHBMZmVqdElUejdHdzFlT21nRlhpbHNSR0lMcUR5RlAz?oc=5",
+              "source": "조세일보"
+            },
+            {
+              "title": "코스피, 반도체주 투매에 5% 급락…올해 26번째 '매도 사이드카' - 프라임경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11WE9WeDhHWXFFUHk1dGh4Xy01QzduUzd2VmNISk4zLTRSakhMVFFsdVgtRWxhdjhxWmhzQ3JhSWE3ZzFkSUtDa0VEMGt3Z1BveUJXYm9TTWp0VU10eVhnZw?oc=5",
+              "source": "프라임경제"
+            },
+            {
+              "title": "코스피, 5% 이상 급락에 '매도 사이드카'…6000선도 위협 - 글로벌이코노믹",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdGllcTVlQUFyZDJTUXlrVUpOejIxSzh2d25kd1paV2xIZzM3X1lqYXlqMjZSVUNmM1BoNDh0TXRMYTUtd0s5eTVnc05xQTNEeFFJdVZKWkhxWmNGbm5lMnBSQjFDeDR0T09nSWlEUG9JSUZRU1hESmJ2cVM2WGg3cDBhc1d1YjhE?oc=5",
+              "source": "글로벌이코노믹"
+            },
+            {
+              "title": "코스피, 中 CXMT 쇼크에 4%대 급락…매도 사이드카 발동 - 서울경제TV",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UdHVQNk9ZbVZmT1gtZENhN1hGN1FiUXhuenVFZW1QcHNRTEV3cElaVmRFdkVqWFdCeWdvWDBoNVVqOElMNTRMdGpzVlNhX0F1clZnelhIRHBEMGcteGVGV0dIT08?oc=5",
+              "source": "서울경제TV"
+            },
             {
               "title": "코스피, 장중 5%대 급락…두 달 만에 '매도 사이드카' 발동 - 뉴스핌",
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mZDRURFlIbXoyRDhyLVY3WGs2b1h5Xzd1TXpnb0EzTnRmdFh6SGRyVHdYRW1RN3czZGVxbmhPeDJJaGNSdXowQTlVS3UxR2NMWHBrbUJ0YVJoa3dP?oc=5",
               "source": "뉴스핌"
             },
             {
+              "title": "코스피 급락에 두달 만에 매도 사이드카 발동…'육천피'도 위태",
+              "url": "https://www.hankyung.com/article/2026101381746",
+              "source": "한국경제"
+            },
+            {
               "title": "코스피, 개장 초 4%대 급락…외국인 4600억 ’팔자’에 6100선 위태 By EBN - Investing.com 한국어",
               "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sM2g2QlpmZkpMaFhSck9VTHRxOWFOMnVRbDJJS2J4Nm9EbWNKLTlRYzAzejNlMWE5cXl6cUh3VzhyTm1YQ2dHMmpfQ1lkWm5MRGZhT1dQR0hwLXZBcDhLYVdhUUgxYVdOYktTRjF1dmw?oc=5",
               "source": "Investing.com 한국어"
-            },
-            {
-              "title": "코스피 5% 급락에 6000선 위협...중국발 반도체 추격 악재 - 비즈워치",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ibjk5a2hTdDRoYkxzUXRnd041eF9tRWdmYkU2ZHpmbUJHektsbUJMUEZiODluQXFHNzhHWU5KdkxfNXpNNFRzdC1ONXJ4SHhTY1pnb3RHQnA1VEliYXRSNGdHa3JMNHQzQXc?oc=5",
-              "source": "비즈워치"
             },
             {
               "title": "코스피 급락…2달만에 ‘매도 사이드카’ 발동 - 국제신문",
@@ -442,6 +405,11 @@
               "source": "오피니언뉴스"
             },
             {
+              "title": "[속보] 코스피, 장중 4%대 급락…2개월 만에 '매도 사이드카' 발동",
+              "url": "https://www.hankyung.com/article/2026101381117",
+              "source": "한국경제"
+            },
+            {
               "title": "코스피 매도 사이드카 발동…지수 6100선 아래로 - 서울경제TV",
               "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhVFZyYl9GRmRzNkI3S3doYkFEdHBabXdveEdpX25DYjRSUll6bDRvdGFvTFMwNlRUdV9tTmRSSDM1bTNrZlZaTTM1dzFSMkItSHFLOU5OUmtSWE83TFcxdXdxQ3k?oc=5",
               "source": "서울경제TV"
@@ -452,14 +420,14 @@
               "source": "연합뉴스TV"
             },
             {
-              "title": "코스피, 장중 4%대 급락…약 2달만 '매도 사이드카' 발동",
-              "url": "https://www.yna.co.kr/view/AKR20261013055400008",
-              "source": "연합뉴스"
+              "title": "코스피, 4% 넘게 밀려 6,100선 위협…SK하이닉스 5%대 급락 - 뉴스투데이",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHOUU5OExzd1NiN3hpdjkzLWI4YVBCRVhrMG16ZVBtNWdFV3o4ZG5QbXJtMVJtNmlyckptQi1ObmRjNm5TWUYwX2tyNUNMSDlpTFBtamc5TWhIcGF1MkE?oc=5",
+              "source": "뉴스투데이"
             },
             {
-              "title": "中 반도체 공습에 코스피 5% 폭락… 6100선 붕괴에 매도 사이드카 발동 - 경북도민일보",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BSHRQTTRycUtpZjZMUk1KLVBFRmhac0lkbV9NWXhHZVd0NFdWaHpQM1FvWVdCa3daNmQwRWNROTZnc1ZyWVpzRnZVaXNiWnpUTk9GNTB3Z3NTaThpYlFYMndiaUdFME9CTWc?oc=5",
-              "source": "경북도민일보"
+              "title": "中 반도체 쇼크에 코스피 5%대 폭락, '매도 사이드카' … 하이닉스 '150만원 붕괴' - 뉴데일리",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTcmZGbHl6QnJHc0s4UExSc0w0QlF4NzE5dXM2Q2h0VUpIQjhMcmNjb2JLVHp6QVB2RENTQ1BJY3ItVGZHblQ0MnIyQTRmY2k0NG9rcEluMGtrY0RYWGdXV2Fuc0tlTHZLTTJmN1FweTFZRnhrR2xKcmZja9IBgAFBVV95cUxQUV9nX3JMTnJHQm5Fbnp5N0xrS1NBdGdxR0lUb1Z1bmlJeDVORUlaUWtINkdkTUF6WW1KcnBDRGdFRUFvVk1WUEtrX2lVLW9FcnlqVmh0dXRwTTJWdVBEZGtFM1hHWm9rb0VIb2xNajk0MmI3cVRmOUlQcTloOS1OZw?oc=5",
+              "source": "뉴데일리"
             },
             {
               "title": "코스피·코스닥, 연이틀 급락세…장초반 3~4%대 하락(종합)",
@@ -467,7 +435,17 @@
               "source": "연합뉴스"
             },
             {
-              "title": "코스피, 투매 속 4%대 빠져 6100선 위협…코스닥도 급락",
+              "title": "코스피 장 초반 5%대 하락에 매도 사이드카 발동…中 CXMT 충격·유가 급등 이중 악재 지속",
+              "url": "https://www.hankyung.com/article/202610137871i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[특징주] 삼전·닉스, 5~6% 급락…'23만 전자·150만 닉스'로",
+              "url": "https://www.yna.co.kr/view/AKR20261013042100008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 투매 속 4%대 폭락해 6100선 위협…코스닥도 3%대 급락",
               "url": "https://www.hankyung.com/article/2026101378606",
               "source": "한국경제"
             },
@@ -490,52 +468,22 @@
           "impacts": []
         },
         {
-          "title": "중국 CXMT 차세대 D램 공개에 삼성전자·SK하이닉스 5~6% 급락",
-          "summary": "중국 CXMT가 삼성전자보다 2년 빠르다며 4F² 기술 적용 서버용 D램을 내세운 것이 반도체주 약세 요인으로 거론됐습니다. 삼성전자와 SK하이닉스는 장 초반 5~6%대 하락했고, 브로드컴 CEO의 자본 조달 제약 발언으로 미 반도체 지수도 급락했습니다.",
+          "title": "CXMT, 차세대 4F² 구조 서버용 D램 기술 주장…국내 메모리 우려",
+          "summary": "중국 CXMT가 삼성전자보다 2년 빠르다며 4F² 기술을 적용한 서버용 D램을 내놨다고 주장했다. 이 소식에 뉴욕 반도체주가 약세를 보였고 국내 반도체주 급락으로 이어졌다.",
           "sources": [
-            {
-              "title": "코스피 5% 급락에 6000선 위협...중국발 반도체 추격 악재 - 비즈워치",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ibjk5a2hTdDRoYkxzUXRnd041eF9tRWdmYkU2ZHpmbUJHektsbUJMUEZiODluQXFHNzhHWU5KdkxfNXpNNFRzdC1ONXJ4SHhTY1pnb3RHQnA1VEliYXRSNGdHa3JMNHQzQXc?oc=5",
-              "source": "비즈워치"
-            },
-            {
-              "title": "코스피, 4% 넘게 밀려 6,100선 위협…SK하이닉스 5%대 급락 - 뉴스투데이",
-              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHOUU5OExzd1NiN3hpdjkzLWI4YVBCRVhrMG16ZVBtNWdFV3o4ZG5QbXJtMVJtNmlyckptQi1ObmRjNm5TWUYwX2tyNUNMSDlpTFBtamc5TWhIcGF1MkE?oc=5",
-              "source": "뉴스투데이"
-            },
-            {
-              "title": "中 반도체 공습에 코스피 5% 폭락… 6100선 붕괴에 매도 사이드카 발동 - 경북도민일보",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BSHRQTTRycUtpZjZMUk1KLVBFRmhac0lkbV9NWXhHZVd0NFdWaHpQM1FvWVdCa3daNmQwRWNROTZnc1ZyWVpzRnZVaXNiWnpUTk9GNTB3Z3NTaThpYlFYMndiaUdFME9CTWc?oc=5",
-              "source": "경북도민일보"
-            },
             {
               "title": "“삼성보다 2년 빠르다” 선전포고한 中 D램의 정체",
               "url": "https://www.mk.co.kr/news/stock/12174148",
               "source": "매일경제"
             },
             {
-              "title": "브로드컴 CEO \"AI의 최대 제약요인은 자본일 수 있다\"",
-              "url": "https://www.yna.co.kr/view/AKR20261013028600009",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "[특징주] 삼전·닉스, 5~6% 급락…'23만 전자·150만 닉스'로",
-              "url": "https://www.yna.co.kr/view/AKR20261013042100008",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "\"메모리 부족, 1년 내 완화…자금 조달이 가장 큰 문제\" 혹 탄의 작심 발언…반도체 급락 [김현석의 월스트리트나우]",
-              "url": "https://www.hankyung.com/article/202610137377i",
+              "title": "中 \"D램 기술 진전\" 주장에 반도체주 약세…국제유가도 급등 [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026101375226",
               "source": "한국경제"
             },
             {
               "title": "미 반도체 지수 급락…다시 긴장 커지는 중동 [오늘 아침, 당신이 알아야 할 7가지]",
               "url": "https://www.hankyung.com/article/202610137458i",
-              "source": "한국경제"
-            },
-            {
-              "title": "中 \"D램 기술 진전\" 주장에 반도체주 약세…국제유가도 급등 [뉴욕증시 브리핑]",
-              "url": "https://www.hankyung.com/article/2026101375226",
               "source": "한국경제"
             }
           ],
@@ -549,8 +497,8 @@
           ]
         },
         {
-          "title": "증권가, SK하이닉스 3분기 실적 눈높이 유지…목표가 360만~400만원",
-          "summary": "하나증권은 D램 가격과 출하 증가가 환율 하락 부담을 상쇄할 것이라며 목표가 360만원을 유지하고 내년 영업이익 전망을 405조원으로 올렸습니다. SK증권도 메모리 가격 상승으로 3분기 실적이 기대를 웃돌 것으로 보고 목표가 400만원을 유지했습니다.",
+          "title": "SK하이닉스 3분기 실적 기대 부합…하나·SK증권 목표가 유지",
+          "summary": "하나증권은 D램 가격과 출하 증가가 환율 부담을 상쇄해 3분기 실적이 기대에 부합하리라 보고 목표가 360만원을 유지했다. 내년 영업이익 전망은 405조원으로 소폭 상향했다. SK증권도 메모리 가격 상승으로 실적이 기대를 웃돌 것으로 보며 목표가 400만원을 유지했다.",
           "sources": [
             {
               "title": "환율 부담에도 버틴 D램…“SK하이닉스, 3분기 실적 기대치 부합할 것”",
@@ -578,33 +526,23 @@
               "name": "SK하이닉스",
               "kind": "stock",
               "effect": "good",
-              "reason": "D램 가격·출하 증가가 환율 부담을 상쇄해 내년 이익 전망이 상향됨"
+              "reason": "D램 가격·출하 증가로 내년 영업이익 전망이 상향됨"
             }
           ]
         },
         {
-          "title": "외국인 매도·원화 강세에 코스피 부진…거래대금 감소",
-          "summary": "외국인은 100일간 약 50조원을 순매도했고 올해 코스피에서 주식 200조원을 팔았지만 ETF는 계속 매수했습니다. iM증권은 원화 강세가 외국인 매도를 부추긴다고 분석했습니다. 12개월 선행 PER은 5배대로 낮아졌고 3분기 거래대금은 34% 줄었습니다.",
+          "title": "외국인 매도 지속…원화 강세와 수급 악화로 코스피 부진",
+          "summary": "iM증권은 원화 강세가 외국인 매도를 부추겨 코스피가 주요국보다 부진하다고 분석했다. 100일간 외국인이 50조원을 팔았고 이달 순매도는 약 9조원이며, 12개월 선행 PER은 5.11배까지 낮아졌다. 외국인은 올해 주식 200조원을 팔았지만 ETF는 계속 샀다.",
           "sources": [
-            {
-              "title": "외국인 \"ETF는 계속 샀다\"... 올해 코스피서 주식 200조 팔았지만 - 티제이비",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KT0V6T3Z0OXNlZkJscDVKVW85Uk9HVlZsTjBVR0pkRUhCb1ZqMEFBbnVmSDhzTUhZcnRtbHBNRTlhYVR5dnl5RG9VT1RGTFdIUVFyR1B6VEJDYi11?oc=5",
-              "source": "티제이비"
-            },
             {
               "title": "iM증권 \"원화 강세가 외국인 매도 부추겨…코스피 부진 심화\"",
               "url": "https://www.yna.co.kr/view/AKR20261013031600008",
               "source": "연합뉴스"
             },
             {
-              "title": "“이제 국장투자 더는 못하겠습니다”…3분기 거래대금 34% 급감",
-              "url": "https://www.mk.co.kr/news/stock/12174057",
+              "title": "100일간 50조원 팔았다 … 코스피, 외국인 엑소더스에 속수무책",
+              "url": "https://www.mk.co.kr/news/stock/12173906",
               "source": "매일경제"
-            },
-            {
-              "title": "\"삼전닉스 보유하고도 B급 취급\"…외국인 떠나는 진짜 이유 [분석+]",
-              "url": "https://www.hankyung.com/article/2026101271706",
-              "source": "한국경제"
             },
             {
               "title": "“주식 도대체 왜 떨어지는데요”…삼성전자 100조 실적도 못살리네",
@@ -612,45 +550,38 @@
               "source": "매일경제"
             },
             {
-              "title": "100일간 50조원 팔았다 … 코스피, 외국인 엑소더스에 속수무책",
-              "url": "https://www.mk.co.kr/news/stock/12173906",
-              "source": "매일경제"
+              "title": "외국인 \"ETF는 계속 샀다\"... 올해 코스피서 주식 200조 팔았지만 - 티제이비",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KT0V6T3Z0OXNlZkJscDVKVW85Uk9HVlZsTjBVR0pkRUhCb1ZqMEFBbnVmSDhzTUhZcnRtbHBNRTlhYVR5dnl5RG9VT1RGTFdIUVFyR1B6VEJDYi11?oc=5",
+              "source": "티제이비"
+            },
+            {
+              "title": "\"삼전닉스 보유하고도 B급 취급\"…외국인 떠나는 진짜 이유 [분석+]",
+              "url": "https://www.hankyung.com/article/2026101271706",
+              "source": "한국경제"
             }
           ],
           "impacts": []
         },
         {
-          "title": "에이피알 3분기 영업이익 기대 하회 전망에 목표가 하향, 주가 11%대 급락",
-          "summary": "SK증권은 에이피알의 3분기 영업이익이 시장 기대치를 밑돌 것으로 추정해 목표가를 내렸습니다. 이 전망이 나오며 13일 주가가 장중 11%대 급락했습니다.",
+          "title": "브로드컴 CEO \"AI 최대 제약은 자본\"…메모리 부족 1년 내 완화 발언에 반도체 급락",
+          "summary": "브로드컴 CEO는 AI 인프라 수요가 공급을 앞지르는 가운데 최대 제약이 자본일 수 있다고 말했다. 메모리 부족은 1년 내 완화될 것이라는 발언도 나와 미국 반도체주가 급락했다.",
           "sources": [
             {
-              "title": "[특징주] 에이피알, 실적 기대 하회 전망에 11%대 급락",
-              "url": "https://www.yna.co.kr/view/AKR20261013044600008",
+              "title": "브로드컴 CEO \"AI의 최대 제약요인은 자본일 수 있다\"",
+              "url": "https://www.yna.co.kr/view/AKR20261013028600009",
               "source": "연합뉴스"
             },
             {
-              "title": "SK증권, 에이피알 목표가↓…\"3분기 실적 기대치 밑돌 듯\"",
-              "url": "https://www.yna.co.kr/view/AKR20261013029400008",
-              "source": "연합뉴스"
-            },
-            {
-              "title": "'어닝쇼크' 우려에…6개월 만에 목표주가 내렸다",
-              "url": "https://www.hankyung.com/article/202610137697i",
+              "title": "\"메모리 부족, 1년 내 완화…자금 조달이 가장 큰 문제\" 혹 탄의 작심 발언…반도체 급락 [김현석의 월스트리트나우]",
+              "url": "https://www.hankyung.com/article/202610137377i",
               "source": "한국경제"
             }
           ],
-          "impacts": [
-            {
-              "name": "에이피알",
-              "kind": "stock",
-              "effect": "bad",
-              "reason": "3분기 영업이익이 시장 기대치를 밑돌 것으로 추정되어 목표가가 하향됨"
-            }
-          ]
+          "impacts": []
         },
         {
-          "title": "한국투자증권, 현대로템 목표가 27만원에서 19만원으로 하향",
-          "summary": "한국투자증권은 신규 수주 시점의 불확실성을 반영해 2027년 이익 추정치를 낮추고 목표주가를 29% 하향했습니다.",
+          "title": "현대로템 목표가 27만원→19만원 하향…수주 시점 불확실",
+          "summary": "한국투자증권이 현대로템의 신규 수주 시점이 불확실하다며 2027년 이익 추정치를 낮췄다. 목표주가는 27만원에서 19만원으로 29% 하향했다.",
           "sources": [
             {
               "title": "“수주시점 아직 불확실”…한투, 현대로템 목표주가 29% 낮췄다",
@@ -663,23 +594,18 @@
               "name": "현대로템",
               "kind": "stock",
               "effect": "bad",
-              "reason": "신규 수주 시점이 불확실해 2027년 이익 추정치가 하향됨"
+              "reason": "신규 수주 시점 불확실로 2027년 이익 추정치가 하향됨"
             }
           ]
         },
         {
-          "title": "LS일렉트릭, 블룸에너지에 1853억원 규모 미국 데이터센터 배전설비 공급",
-          "summary": "LS일렉트릭이 블룸에너지와 1천853억원 규모의 수배전반 및 배전용 변압기 공급 계약을 체결했습니다. HD현대에너지솔루션도 AI 데이터센터발 전력 수요와 미국 시장 공략 기대감이 언급됐습니다.",
+          "title": "LS일렉트릭, 블룸에너지에 1853억원 배전설비 공급 계약",
+          "summary": "LS일렉트릭이 블룸에너지와 미국 데이터센터용 수배전반 및 배전용 변압기 1853억원 규모 공급 계약을 체결했다.",
           "sources": [
             {
               "title": "LS일렉, 미국 데이터센터에 1천853억원 규모 배전설비 공급",
               "url": "https://www.yna.co.kr/view/AKR20261013039200003",
               "source": "연합뉴스"
-            },
-            {
-              "title": "[MK시그널] HD현대에너지솔루션, AI데이터센터발 전력 수요와 미국시장 공략 기대감등에 주가상승세...MK시그널 추천 후 상승률 13.31%",
-              "url": "https://www.mk.co.kr/news/stock/12174135",
-              "source": "매일경제"
             }
           ],
           "impacts": [
@@ -687,40 +613,42 @@
               "name": "LS일렉트릭",
               "kind": "stock",
               "effect": "good",
-              "reason": "블룸에너지와 1853억원 규모 배전설비 공급 계약을 체결함"
+              "reason": "미국 데이터센터용 1853억원 규모 공급 계약을 따냄"
             }
           ]
         },
         {
-          "title": "골드만삭스·증권가, 비AI 저평가주와 소부장 주목",
-          "summary": "골드만삭스는 배당수익률 4%를 넘는 케이뱅크·컴투스 등 저평가 비AI주에 주목해야 한다고 했습니다. 삼성전자·SK하이닉스 외에 소부장주를 제시한 보도와 유안타증권의 2027년 코스피 1만 전망도 나왔습니다.",
+          "title": "에이피알 3분기 영업이익 기대 하회 전망에 급락",
+          "summary": "에이피알의 3분기 영업이익이 시장 기대치를 밑돌 것이라는 전망에 주가가 장중 11%대 급락했다. 비에이치도 3분기 실적이 기대치를 밑돌 것이라는 KB증권 전망이 나왔다.",
           "sources": [
             {
-              "title": "“내년엔 코스피 1만2000 간다”…6000선도 위태로운데 근거는 [오늘 나온 보고서]",
-              "url": "https://www.mk.co.kr/news/stock/12174113",
-              "source": "매일경제"
+              "title": "[특징주] 에이피알, 실적 기대 하회 전망에 11%대 급락",
+              "url": "https://www.yna.co.kr/view/AKR20261013044600008",
+              "source": "연합뉴스"
             },
             {
-              "title": "\"삼전닉스만 믿지 마라\"…지금 투자할 '소부장 3총사'는?",
-              "url": "https://www.hankyung.com/article/202610126636i",
+              "title": "\"비에이치, 3분기 실적 기대치 밑돌 전망\"-KB",
+              "url": "https://www.hankyung.com/article/2026101375346",
               "source": "한국경제"
             },
             {
-              "title": "\"케이뱅크·에스엠 등 저평가 非 AI주 주목\"",
-              "url": "https://www.hankyung.com/article/2026101269421",
-              "source": "한국경제"
-            },
-            {
-              "title": "골드만 \"한국 저평가 비(非) AI주 주목해야 … 배당수익률 4% 넘는 케이뱅크·컴투스 주목\"",
-              "url": "https://www.hankyung.com/article/202610126711i",
+              "title": "'어닝쇼크' 우려에…6개월 만에 목표주가 내렸다",
+              "url": "https://www.hankyung.com/article/202610137697i",
               "source": "한국경제"
             }
           ],
-          "impacts": []
+          "impacts": [
+            {
+              "name": "에이피알",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "3분기 영업이익이 시장 기대치를 밑돌 전망임"
+            }
+          ]
         },
         {
-          "title": "한화M&S 공개매수 첫날 24% 급등",
-          "summary": "김동선 사장이 지분율 확대를 위해 공개매수를 시작하자 한화M&S 주가가 공개매수가 근처까지 올랐습니다. 2년 내 지배구조 개편 검토 가능성도 언급됐습니다.",
+          "title": "한화M&S, 김동선 공개매수 첫날 24% 급등",
+          "summary": "김동선 사장이 지분율 확대를 위해 한화M&S 공개매수를 시작하자 주가가 공개매수가에 근접했다. 2년 내 지배구조 개편 검토 가능성도 언급됐다.",
           "sources": [
             {
               "title": "“사장님 덕분입니다”…피바다 폭락장 뚫고 24% 치솟은 한화M&S",
@@ -728,11 +656,30 @@
               "source": "매일경제"
             }
           ],
+          "impacts": [
+            {
+              "name": "한화M&S",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "대주주 공개매수와 지배구조 개편 검토 가능성이 나옴"
+            }
+          ]
+        },
+        {
+          "title": "3분기 국내 증시 거래대금 34% 급감, ETF 순자산도 감소",
+          "summary": "길어진 조정장에 3분기 국내 증시 거래대금이 34%, 결제대금이 12% 줄었다. ETF 순자산도 54조원 빠졌다.",
+          "sources": [
+            {
+              "title": "“이제 국장투자 더는 못하겠습니다”…3분기 거래대금 34% 급감",
+              "url": "https://www.mk.co.kr/news/stock/12174057",
+              "source": "매일경제"
+            }
+          ],
           "impacts": []
         },
         {
-          "title": "CP금리 12거래일 연속 상승, 하루 상승폭 3년 11개월 만에 최대",
-          "summary": "국고채와 회사채 금리는 하락해 안정세인 반면 기업어음 금리는 12거래일 연속 올랐고, 단기자금 수급에 민감하게 반응했다는 분석입니다.",
+          "title": "CP금리 12거래일 연속 상승…하루 상승폭 3년 11개월 만에 최대",
+          "summary": "국고채와 회사채 금리는 하락하며 안정적인데 CP금리는 12거래일 연속 올랐다. 단기자금 수급에 민감하게 반응한 것으로 보인다.",
           "sources": [
             {
               "title": "CP금리 하루 상승폭 3년 11개월만 최대…단기자금 수급에 민감 반응?",
@@ -743,26 +690,26 @@
           "impacts": []
         },
         {
-          "title": "중동 긴장에 해운주 급등, VLCC 운임 일주일 새 21.6% 상승",
-          "summary": "중동 항로가 막히며 해운주가 급등했고 VLCC 운임이 일주일 새 21.6% 올랐습니다. 국제유가도 급등했습니다.",
+          "title": "NH증권 셀트리온·대신증권 KT 긍정 분석",
+          "summary": "NH투자증권은 셀트리온이 경기 방어와 성장 매력을 함께 갖췄다며 매수 의견을 냈다. 대신증권은 KT의 AIDC 확대가 성장 동력이 될 것이며 스페이스X 경쟁 우려는 과도하다고 봤다.",
           "sources": [
             {
-              "title": "중동 항로 막히자 해운주 급등…VLCC 운임 일주일 새 21.6%↑",
-              "url": "https://www.hankyung.com/article/202610126067i",
-              "source": "한국경제"
+              "title": "NH증권 \"셀트리온, 경기 방어와 성장 매력 동시 보유\"",
+              "url": "https://www.yna.co.kr/view/AKR20261013030100008",
+              "source": "연합뉴스"
             },
             {
-              "title": "中 \"D램 기술 진전\" 주장에 반도체주 약세…국제유가도 급등 [뉴욕증시 브리핑]",
-              "url": "https://www.hankyung.com/article/2026101375226",
-              "source": "한국경제"
+              "title": "대신증권 \"KT, AIDC 확대가 성장 동력될것…스페이스X와 경쟁 우려 과도\"",
+              "url": "https://www.yna.co.kr/view/AKR20261013031000008",
+              "source": "연합뉴스"
             }
           ],
           "impacts": [
             {
-              "name": "해운",
-              "kind": "sector",
+              "name": "KT",
+              "kind": "stock",
               "effect": "good",
-              "reason": "중동 항로 차질로 VLCC 운임이 일주일 새 21.6% 상승함"
+              "reason": "AI 데이터센터 확대 계획이 성장 동력이 될 전망임"
             }
           ]
         }
@@ -773,33 +720,33 @@
       "name": "미국 증시",
       "itemCount": 43,
       "failedFeeds": [],
-      "overview": "뉴욕 증시는 S&P 500이 사상 최고치 부근에서 혼조를 보였고, AI 투자 속도에 대한 신중론으로 반도체·광통신주가 밀리며 나스닥이 하락했습니다. 유가 상승에 에너지주가 올랐고, 연준 인사의 금리 인상 시사와 끈적한 물가 전망이 거시 변수로 부각됐습니다.",
+      "overview": "미국 증시는 S&P 500이 사상 최고치 부근에서 혼조를 보였고, 반도체·광학 등 AI 관련주가 AI 투자 비용 우려 속에 약세를 보인 반면 유가 상승으로 에너지주는 강세였다. 연준 인사의 금리 인상 시사 발언과 끈적한 물가 전망이 부각되는 가운데 은행 실적 발표를 앞두고 있다.",
       "keywords": [
         {
-          "term": "AI 반도체·광통신 조정",
-          "desc": "AI 지출에 대한 신중한 발언과 엔비디아·AMD의 신제품 발표가 투자자를 자극하지 못하면서 반도체와 광통신 종목이 약세를 보였습니다."
+          "term": "AI 반도체·광학주 약세",
+          "desc": "엔비디아·AMD의 신제품 발표에도 매출 기여가 먼 미래라는 평가가 나오고, AI 지출에 대한 신중한 발언으로 반도체와 광학주가 하락했다."
         },
         {
           "term": "연준·물가",
-          "desc": "클리블랜드 연은 총재가 인플레이션 기대 고착을 막으려면 높은 금리가 필요할 수 있다고 밝혔고, 예측시장은 물가가 끈적할 것으로 봅니다."
+          "desc": "해머크 총재가 인플레이션 기대 고착을 막기 위해 더 높은 금리가 필요할 수 있다고 밝혔고, 예측시장은 근원물가가 쉽게 떨어지지 않을 것으로 본다."
         },
         {
           "term": "유가·에너지주",
-          "desc": "글로벌 분쟁으로 유가가 오르면서 에너지주가 강세를 보였습니다."
+          "desc": "글로벌 분쟁으로 유가가 오르면서 에너지주가 강세를 보였다."
         },
         {
-          "term": "강세장 4주년",
-          "desc": "강세장이 4년을 맞으면서 장기화 가능성과 5년차 도달의 어려움을 놓고 의견이 갈립니다."
+          "term": "강세장 4년차",
+          "desc": "S&P 500이 2022년 10월 저점 이후 약 120% 올라 강세장이 4주년을 맞았고, 지속 가능성을 두고 의견이 나뉜다."
         },
         {
-          "term": "빅테크 AI 모멘텀",
-          "desc": "마이크로소프트는 시총 4조 달러를 회복했고 메타는 새 AI 모델 공개로 주목받았습니다."
+          "term": "은행 실적 시즌",
+          "desc": "대형 은행 실적 발표가 이번 주 예정돼 있어 증시 분위기를 가를 변수로 주목받는다."
         }
       ],
       "stories": [
         {
-          "title": "S&P 500 사상 최고치 부근 혼조…다우 상승, 나스닥은 반도체 약세로 하락",
-          "summary": "미국 증시는 최고치 부근에서 혼조세를 보였고, 다우는 올랐지만 나스닥은 반도체주 급락에 내렸습니다. 기술주는 약세, 에너지주는 강세였고 투자자들은 실적과 경제지표 발표를 앞두고 있습니다.",
+          "title": "S&P 500 사상 최고치 부근 혼조, 나스닥 하락·다우 상승",
+          "summary": "미국 증시는 최고치 부근에서 혼조세로 마감했다. 반도체주 급락으로 나스닥이 내렸고 다우는 올랐으며, 실적과 경제지표 발표를 앞두고 유가는 상승했다.",
           "sources": [
             {
               "title": "US Stock Market today: Reasons behind S&P 500, Nasdaq fall in Wall Street, top, worst performing sectors, - The Economic Times",
@@ -827,11 +774,6 @@
               "source": "Los Angeles Times"
             },
             {
-              "title": "US stocks hover near their latest record in mixed trading on Wall Street - Terre Haute Tribune-Star",
-              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUGUzU3cybUFqOXZKM0twVjkwaGFKYUZyeU1UVktXdEZRZnA5MzZXWDM1WTRLVmR4WjhlM2F5WmYycXZTeEx3c1pjZ2pxdjJod0VncG5NdG5aV0FHZWJqRkVYd19HNDFRQU82MFpDdW9ob0FKbmpwd3pkUmRVd0t5WjN1ckpmSFB1NzdCVDRwMWJtTDhqbGtPMm9SREdXQXZkVnBiemYzc2hlUE1zdnBkSVhZb1ZLcjZkRTgzQWh4d1JqX1FFM2NLc2liS3hfMTRXNGFtWjRiRk12S1Awa1BNSTFLMlJMVmtxSVE?oc=5",
-              "source": "Terre Haute Tribune-Star"
-            },
-            {
               "title": "US stocks hover near their latest record in mixed trading on Wall Street - the-journal.com",
               "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUnNKdmR0RnlOdl9DRExmZWdsVmFEaHZaRnBKdjBYbUV2UTlMU1piVXZOWUZOcTJkYTdDTnRUdWpOZUVmMnFvUWxrUEFVaVhuZ3QwTzBqanI4UzQ3ZXpmWEUxRWhUci1BWHczbXRQRm55dHV1NmdCNlRDVFZTbW42dDVvTFZpVFcxQU9FQkc0ZWNBcFZtYndpdXIyaHFqVk90djF5VEJZdm02U2JEV3ozU2JkRXpOcVRHVW5JUGRuN2VQWXlNQlZSZ3g1eVFBeVZSVjVzcDNINS11WlA2bFJPT0dvZzdYMGM?oc=5",
               "source": "the-journal.com"
@@ -845,8 +787,8 @@
           "impacts": []
         },
         {
-          "title": "엔비디아·AMD, 신규 AI 발표에도 하락…광통신주도 AI 지출 신중론에 급락",
-          "summary": "엔비디아와 AMD는 차세대 AI 데이터센터용 하드웨어·소프트웨어 설계를 공개했지만, 매출 기여 시점이 멀다는 분석 속에 주가가 내렸습니다. 시에나와 루멘텀 등 광통신주도 AI 지출에 대한 최근 신중한 발언의 영향으로 시장 하락률 상위에 올랐습니다.",
+          "title": "엔비디아·AMD 신규 AI 발표에도 하락, 광학주도 약세",
+          "summary": "엔비디아와 AMD가 미래 AI 데이터센터용 하드웨어·소프트웨어 설계를 공개했지만 매출 기여는 아직 먼 일이라는 분석 속에 주가가 내렸다. 시에나와 루멘텀 등 광학주도 AI 지출에 대한 최근 신중한 발언의 영향으로 큰 폭 하락했다.",
           "sources": [
             {
               "title": "Nvidia and AMD shares fall as new AI announcements fail to re-energize investors",
@@ -861,22 +803,16 @@
           ],
           "impacts": [
             {
-              "name": "엔비디아",
-              "kind": "stock",
+              "name": "광학 통신장비",
+              "kind": "sector",
               "effect": "bad",
-              "reason": "신규 AI 설계의 매출 기여가 아직 먼 것으로 평가됨"
-            },
-            {
-              "name": "AMD",
-              "kind": "stock",
-              "effect": "bad",
-              "reason": "신규 AI 설계의 매출 기여가 아직 먼 것으로 평가됨"
+              "reason": "AI 지출에 대한 신중한 발언이 나와 수요 우려가 커짐"
             }
           ]
         },
         {
-          "title": "클리블랜드 연은 총재 \"인플레 심리 고착 막으려면 금리 인상 필요할 수도\"",
-          "summary": "해맥 클리블랜드 연은 총재는 인플레이션 기대 심리가 굳어지는 것을 막으려면 더 긴축적인 통화정책이 필요할 수 있다고 말했습니다. 예측시장은 올해 물가가 정점을 지났지만 끈적할 것으로 보며, 근원물가가 2.2%까지 내릴 가능성은 낮게 봅니다.",
+          "title": "연준 해머크 \"인플레 기대 고착 막으려면 더 높은 금리 필요\"",
+          "summary": "클리블랜드 연은 해머크 총재는 인플레이션 기대 고착을 피하려면 긴축적 통화정책이 필요하다고 말했다. 예측시장은 올해 물가가 정점을 지났지만 근원물가가 2.2%까지 내려갈 가능성은 낮다고 본다.",
           "sources": [
             {
               "title": "Higher rates could be needed to avoid 'inflationary mindset' taking hold, says Fed's Hammack",
@@ -892,8 +828,8 @@
           "impacts": []
         },
         {
-          "title": "글로벌 분쟁에 유가 상승…에너지주 강세",
-          "summary": "글로벌 분쟁으로 유가가 오르면서 에너지주가 상승했습니다. 반면 기술주는 약세를 보였습니다.",
+          "title": "글로벌 분쟁에 유가 상승, 에너지주 강세",
+          "summary": "글로벌 분쟁이 이어지며 유가가 올라 에너지주가 상승했다. 기술주가 밀린 날 에너지 업종이 상대적으로 강세를 보였다.",
           "sources": [
             {
               "title": "Energy Stocks Rise as Global Conflicts Push Up Oil Prices - WSJ",
@@ -911,59 +847,13 @@
               "name": "에너지",
               "kind": "sector",
               "effect": "good",
-              "reason": "글로벌 분쟁으로 유가가 오르는 흐름"
+              "reason": "글로벌 분쟁으로 유가가 올라 수익성 기대가 커짐"
             }
           ]
         },
         {
-          "title": "강세장 4주년…S&P 500 약 120% 상승, 지속 가능성 놓고 시각 엇갈려",
-          "summary": "강세장은 2022년 10월 12일 저점 이후 4년을 맞았고 S&P 500은 약 120% 올랐습니다. CNBC는 5년차 도달이 쉽지 않을 수 있다고 전했고, 마켓워치는 강세장이 나이 때문에 끝나지는 않는다는 반론을 소개했습니다.",
-          "sources": [
-            {
-              "title": "The bull market turned 4 years old on Monday. Investors say reaching a fifth birthday could be challenging",
-              "url": "https://www.cnbc.com/2026/10/12/the-bull-market-just-turned-four-after-climbing-a-wall-of-worry.html",
-              "source": "CNBC"
-            },
-            {
-              "title": "Investors worry the bull market is getting old. But history shows it can continue to age gracefully.",
-              "url": "https://www.marketwatch.com/story/investors-worry-the-bull-market-is-getting-old-but-history-shows-it-can-continue-to-age-gracefully-0402e69c?mod=mw_rss_topstories",
-              "source": "MarketWatch"
-            },
-            {
-              "title": "US markets brief: Is the US stock market starting to broaden, or will big tech stay on top? - Morningstar Australia",
-              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3RmX3daSzdreWNuWk1LbmQ3NjBKQ2dodndObS1fd1A5anVxempDSW5yMU10N1dxX2pCd2MtWFRfRDFRZjdwbTBZQ0RFWDBwZzQ5a2E4OS1VSExwR2NvN1NicnNUMWpsRDQ3c0hQNG15LWV4dVJqeW1xbjFnRXpUYnk0SzBFRGZVdFFibk8zaVNqeVhnQVFHREZhQ1AyTngxZjNacUl6YmxHNkNmd2VYc28yMDVPOUpq?oc=5",
-              "source": "Morningstar Australia"
-            }
-          ],
-          "impacts": []
-        },
-        {
-          "title": "마이크로소프트 시총 4조 달러 회복, 메타는 새 AI 모델 공개",
-          "summary": "마이크로소프트가 월요일 시가총액 4조 달러를 되찾았고 신고가 경신이 가시권에 들어왔습니다. 메타는 신규 AI 모델 뮤즈 원더를 공개했고, 애널리스트들은 새로운 사업 기회로 이어질 것으로 기대합니다.",
-          "sources": [
-            {
-              "title": "Microsoft hits a big milestone that solidifies its revival",
-              "url": "https://www.marketwatch.com/story/microsoft-is-nearing-a-big-milestone-that-solidifies-its-revival-580d1ba8?mod=mw_rss_topstories",
-              "source": "MarketWatch"
-            },
-            {
-              "title": "Meta is back on the AI leaderboard with its new family of Wonder models",
-              "url": "https://www.marketwatch.com/story/meta-is-back-on-the-ai-leaderboard-with-its-new-family-of-wonder-models-a704b6cc?mod=mw_rss_topstories",
-              "source": "MarketWatch"
-            }
-          ],
-          "impacts": [
-            {
-              "name": "메타",
-              "kind": "stock",
-              "effect": "good",
-              "reason": "새 AI 모델 공개로 신규 사업 기회가 기대됨"
-            }
-          ]
-        },
-        {
-          "title": "마이크론 최고 강세론자, 목표가 또 상향",
-          "summary": "월가에서 마이크론에 가장 낙관적인 애널리스트가 목표가를 다시 올려, 현재 주가의 거의 세 배를 제시했습니다.",
+          "title": "마이크론 목표가 또 상향, 현재가의 3배 가까이 제시",
+          "summary": "월가에서 가장 강세 의견을 가진 애널리스트가 마이크론 목표주가를 다시 올려 현 주가의 거의 세 배를 제시했다.",
           "sources": [
             {
               "title": "Wall Street’s Biggest Micron Bull Just Raised Its Target Again. It Now Sees the Stock Nearly Tripling - Yahoo Finance",
@@ -981,13 +871,44 @@
               "name": "마이크론",
               "kind": "stock",
               "effect": "good",
-              "reason": "애널리스트가 목표가를 현재가의 약 3배로 상향함"
+              "reason": "애널리스트가 목표주가를 다시 상향함"
             }
           ]
         },
         {
-          "title": "번스타인 \"스페이스X 위협에 통신주 변동성 확대\"…주요 통신주 추천 철회",
-          "summary": "번스타인 애널리스트는 스페이스X의 위협이 AT&T 주가에 장기간 부담이 될 수 있다고 경고했습니다. 주요 통신주 중 어느 것도 더는 추천하지 않으며 향후 변동성이 커질 것으로 봅니다.",
+          "title": "메타, 신규 AI 모델 '뮤즈 원더' 공개",
+          "summary": "메타가 뮤즈 원더와 뮤즈 원더 풀 모델을 내놓으며 AI 경쟁에 복귀했다는 평가를 받았다. 애널리스트들은 새로운 사업 기회를 이끌 것으로 기대한다.",
+          "sources": [
+            {
+              "title": "Meta is back on the AI leaderboard with its new family of Wonder models",
+              "url": "https://www.marketwatch.com/story/meta-is-back-on-the-ai-leaderboard-with-its-new-family-of-wonder-models-a704b6cc?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "메타",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "신규 AI 모델이 새로운 사업 기회를 낳을 것으로 기대됨"
+            }
+          ]
+        },
+        {
+          "title": "마이크로소프트 시총 4조 달러 재탈환",
+          "summary": "마이크로소프트가 월요일 시가총액 4조 달러를 되찾았으며 신고가도 가시권이라고 전해졌다.",
+          "sources": [
+            {
+              "title": "Microsoft hits a big milestone that solidifies its revival",
+              "url": "https://www.marketwatch.com/story/microsoft-is-nearing-a-big-milestone-that-solidifies-its-revival-580d1ba8?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "SpaceX 위협에 통신주 변동성 경고, 번스타인 추천 철회",
+          "summary": "번스타인 애널리스트는 주요 통신주 중 어느 것도 추천하지 않는다며 SpaceX 위협으로 AT&T 등에 변동성이 길게 이어질 수 있다고 경고했다.",
           "sources": [
             {
               "title": "The SpaceX threat could loom over AT&T’s stock for a prolonged stretch, analyst cautions",
@@ -1000,35 +921,47 @@
               "name": "AT&T",
               "kind": "stock",
               "effect": "bad",
-              "reason": "스페이스X 경쟁 위협이 장기 부담으로 지적됨"
+              "reason": "SpaceX의 경쟁 위협으로 변동성이 길어질 수 있다는 경고"
             }
           ]
         },
         {
-          "title": "개인투자자 거래, 밈주식 시기 수준으로 증가",
-          "summary": "WSJ는 개인투자자들의 거래가 밈주식 열풍 때 수준에 이르렀다고 전했습니다. 같은 시기 은행 실적 발표를 앞두고 월가 분위기가 낙관적이라는 보도도 나왔습니다.",
+          "title": "강세장 4주년, 5년차 진입 전망 엇갈려",
+          "summary": "S&P 500은 2022년 10월 12일 저점 이후 약 120% 올랐다. 투자자들은 5주년 달성이 쉽지 않다고 보지만, 일각에서는 강세장이 나이 때문에 끝나지는 않는다고 본다.",
           "sources": [
             {
-              "title": "Individual Investors Are Trading at Meme-Stock Levels | What’s News for Oct. 12 - WSJ",
-              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5INmdlWVp1WEJPTkc5bUNTYmw5cHh1YkhVaGZ1X1ZnUUIxMjlHNDFMTXRHTzJzdXU5eTRZVVIyQ1FVaGMwRjh0WVFPbEtjNGl5M210RHFhQzNDTEpycnlmR1RYYWtSS2J3ajBValNhUW5wTmFSbDJ0Q2p3?oc=5",
-              "source": "WSJ"
+              "title": "The bull market turned 4 years old on Monday. Investors say reaching a fifth birthday could be challenging",
+              "url": "https://www.cnbc.com/2026/10/12/the-bull-market-just-turned-four-after-climbing-a-wall-of-worry.html",
+              "source": "CNBC"
             },
             {
-              "title": "4 Big Bank Earnings to Watch This Week as Wall Street Turns Bullish - BeInCrypto",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50b0MtdWJyc1ZuZDByNGtsejZyWXNKbUZTMjZvbWJfUm9vbldmdG1sdW1uUlhmV284RFFKRkFoSVYzdi1oZTlwVGZLUXZiU05JdWtNeGdjbFV1bFRrMFg1d0MtQ202X3phdnByRHZwejE?oc=5",
-              "source": "BeInCrypto"
+              "title": "Investors worry the bull market is getting old. But history shows it can continue to age gracefully.",
+              "url": "https://www.marketwatch.com/story/investors-worry-the-bull-market-is-getting-old-but-history-shows-it-can-continue-to-age-gracefully-0402e69c?mod=mw_rss_topstories",
+              "source": "MarketWatch"
             }
           ],
           "impacts": []
         },
         {
-          "title": "범블, 10억 달러 가치로 비상장 전환 막바지 협상",
-          "summary": "WSJ에 따르면 데이팅앱 범블이 약 10억 달러 가치로 상장폐지(비상장 전환)를 위한 막바지 협상을 진행 중입니다.",
+          "title": "범블, 10억 달러 가치로 비상장 전환 협상 중",
+          "summary": "WSJ에 따르면 데이팅앱 범블이 10억 달러 기업가치로 상장폐지(비상장 전환)를 위한 막바지 협상을 진행 중이다.",
           "sources": [
             {
               "title": "Exclusive | Dating-App Company Bumble in Advanced Talks to Go Private at $1 Billion Valuation - WSJ",
               "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY3MwV1pVY0ZFUTV1Rkw3c1NyWkt0bG5rd3B0U0hEU1dVaGhNYTFzSmVCVGhPSDV2U2Z4czFTRGhPNDdVdVdVVDFFWGtaZHI3aE9kaGR2Rno2cTBmV3hMU3h2c3RrcndoQ3E4b2RnYWNNbWVWTExUdi1lb1Rzd1ZNSHgxLVZiVnFTb0RVYkt5MDN4MTEwclNNYnNzMF9fY18xTEVtcGx3OFVkVjJWazlzMGdCamxQX0k?oc=5",
               "source": "WSJ"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "대형 은행 실적 발표 주간 개막",
+          "summary": "이번 주 대형 은행 4곳의 실적 발표가 예정돼 있으며 월가 분위기가 강세로 돌아섰다고 전해졌다.",
+          "sources": [
+            {
+              "title": "4 Big Bank Earnings to Watch This Week as Wall Street Turns Bullish - BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50b0MtdWJyc1ZuZDByNGtsejZyWXNKbUZTMjZvbWJfUm9vbldmdG1sdW1uUlhmV284RFFKRkFoSVYzdi1oZTlwVGZLUXZiU05JdWtNeGdjbFV1bFRrMFg1d0MtQ202X3phdnByRHZwejE?oc=5",
+              "source": "BeInCrypto"
             }
           ],
           "impacts": []
