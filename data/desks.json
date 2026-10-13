@@ -2,15 +2,18 @@
   {
     "id": "ai",
     "name": "AI",
-    "scope": "AI 분야의 새 소식. 새 모델·제품 출시, 요즘 뜨는 개념이나 기법, 주목할 연구, AI 업계의 큰 움직임. 일반 IT·스타트업 소식이나 AI와 무관한 글은 제외한다.",
+    "scope": "AI 트렌드. 새로 나온 AI 도구·앱·기능(예: Claude Code·Codex·Cursor 같은 개발 도구의 새 기능, 애드온·플러그인·확장, 에이전트), 새 모델 공개, 개발자 커뮤니티에서 화제인 프로젝트와 활용법, 떠오르는 개념. 기업 실적·투자·주가·규제·소송·사건사고처럼 직접 써 볼 수 있는 변화가 아닌 업계 뉴스는 위 소식이 부족할 때만 뒤쪽에 다룬다.",
     "keywordGuide": "최근 기사들에서 반복해서 등장하거나 새로 떠오르는 AI 개념·기법·용어 3~5개. desc는 처음 듣는 사람도 이해할 수 있게 1~2문장으로 쉽게 풀어 쓴다.",
     "feeds": [
       { "name": "GeekNews", "url": "https://news.hada.io/rss/news" },
       { "name": "Hacker News", "url": "https://hnrss.org/frontpage?points=150" },
-      { "name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml" },
+      { "name": "Hacker News", "url": "https://hnrss.org/newest?q=Claude%20OR%20Anthropic%20OR%20OpenAI%20OR%20Gemini%20OR%20LLM%20OR%20Codex%20OR%20Cursor&points=30" },
+      { "name": "Claude Code", "url": "https://github.com/anthropics/claude-code/releases.atom" },
+      { "name": "Simon Willison", "url": "https://simonwillison.net/atom/everything/" },
       { "name": "OpenAI", "url": "https://openai.com/news/rss.xml" },
       { "name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml" },
-      { "name": "Google News", "url": "https://news.google.com/rss/search?q=AI+model+OR+LLM+when:1d&hl=en-US&gl=US&ceid=US:en" }
+      { "name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml" },
+      { "name": "Google News", "url": "https://news.google.com/rss/search?q=(Claude+OR+Anthropic+OR+ChatGPT+OR+Gemini+OR+Cursor+OR+Codex)+(launch+OR+launches+OR+released+OR+introduces+OR+%22new+feature%22)+when:1d&hl=en-US&gl=US&ceid=US:en" }
     ]
   },
   {
