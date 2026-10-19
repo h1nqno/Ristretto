@@ -1,0 +1,919 @@
+{
+  "date": "2026-10-20",
+  "generatedAt": "2026-10-19T23:19:31.836Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5768.01,
+      "change": 99.96,
+      "changePct": 1.76,
+      "time": "2026-10-19T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 808.89,
+      "change": 14.11,
+      "changePct": 1.78,
+      "time": "2026-10-19T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 26430.89,
+      "change": 290.86,
+      "changePct": 1.11,
+      "time": "2026-10-19T21:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7690.73,
+      "change": 31.29,
+      "changePct": 0.41,
+      "time": "2026-10-19T20:44:14.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 51966.03,
+      "change": -36.38,
+      "changePct": -0.07,
+      "time": "2026-10-19T20:44:25.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 66,
+      "failedFeeds": [],
+      "overview": "오늘은 MiniMax·Inception·Mistral·Nvidia 등에서 새 모델이 쏟아지며 속도와 비용을 앞세운 경쟁이 이어졌습니다. 개발 도구 쪽에서는 Claude Code 플러그인과 에이전트 구현 입문서가 주목받았고, OpenCode 해킹과 AI 에이전트 침투 사례로 에이전트 보안 이슈도 부각됐습니다.",
+      "keywords": [
+        {
+          "term": "확산 기반 LLM",
+          "desc": "글자를 순서대로 하나씩 쓰는 대신, 노이즈 섞인 전체 답을 여러 번 다듬어 완성하는 방식의 언어 모델입니다. 병렬로 생성해 속도를 크게 높일 수 있다는 점이 강점입니다."
+        },
+        {
+          "term": "하네스(Harness)",
+          "desc": "LLM이라는 '두뇌'를 감싸 대화 관리, 도구 호출, 실행 루프를 맡는 코드 틀입니다. 같은 모델이라도 하네스 설계에 따라 에이전트 성능이 달라집니다."
+        },
+        {
+          "term": "시계열 파운데이션 모델",
+          "desc": "센서 값이나 수요처럼 시간에 따라 변하는 데이터를 대규모로 사전 학습한 모델입니다. 처음 보는 데이터도 따로 학습시키지 않고 바로 예측할 수 있습니다."
+        },
+        {
+          "term": "MCP(Model Context Protocol)",
+          "desc": "AI 에이전트가 외부 앱이나 데이터에 접근하도록 연결하는 공통 규격입니다. 메신저 대화를 에이전트가 읽게 하는 서버 같은 확장이 이 규격으로 만들어집니다."
+        },
+        {
+          "term": "에이전트 보안",
+          "desc": "자율적으로 일하는 AI가 API 키 유출이나 권한 남용의 통로가 될 수 있다는 문제의식입니다. 에이전트를 내부자 위협처럼 감시해야 한다는 주장이 나옵니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Inception, 확산 기반 LLM 'Mercury 3' 공개",
+          "summary": "Inception이 확산 기반 LLM Mercury 3를 공개했습니다. 회사 벤치마크에서 GPT-6 Luna와 Claude Haiku 5.5를 여러 평가에서 앞섰다고 하며, 초당 1,000토큰 이상으로 4~8배 빠르게 실행됩니다. 총 파라미터는 Mercury 1 대비 40배 이상 늘었지만 속도는 유지됐다고 합니다.",
+          "sources": [
+            {
+              "title": "Mercury 3 - 대규모로 확장한 확산 기반 LLM",
+              "url": "https://news.hada.io/topic?id=35658",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Mercury 3: Diffusion at scale",
+              "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-3",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Mercury 3: Inception이 공개한 확산 기반 LLM으로, 회사 벤치마크 기준 GPT-6 Luna와 Claude Haiku 5.5를 여러 평가에서 앞서면서 4~8배 빠르고 NVIDIA GPU에서 초당 1,068토큰을 낸다.",
+            "규모와 성능: 총 파라미터 수가 Mercury 1 대비 40배 이상인데도 속도를 유지했고, 지능 지표는 Mercury 1(mini) 대비 3배 높아져 Inception은 스케일링 법칙이 확산 모델에도 적용된다고 본다.",
+            "컨텍스트와 가격: 컨텍스트는 Mercury 2.5의 26만 토큰에서 100만 토큰으로 늘었고, 정가는 100만 토큰당 입력 0.20달러·출력 0.70달러이며 출시 시점에는 50% 할인(입력 0.10달러·출력 0.35달러)이고 캐시 토큰은 입력가 대비 90% 할인이다.",
+            "파트너 사례: TinyFish AI의 Mind2Web 50개 과제에서 50%를 완료해 GPT-6.1-Sol보다 높았고, RevisionDojo는 힌트·채점을 약 1초에 반환했으며, Octen AI 테스트에서는 생성 시간 중앙값 0.9초, 전체 응답 시간 중앙값 2.2초를 기록했다.",
+            "사용 방법: Inception API Platform, OpenRouter, Baseten, Vercel에서 쓸 수 있고 OpenAI API와 호환되며, API 체험에는 무료 토큰 1억 개가 포함된다.",
+            "커뮤니티 반응: 첫 토큰까지의 시간이 길다는 의견과, OpenRouter에서 DeepSeek v4.1 Flash가 지연 시간과 지능 모두 앞선다는 의견이 있었고, 대규모 배치 서비스에서 확산 모델의 속도 이점이 유지될지에도 의문이 나왔다."
+          ]
+        },
+        {
+          "title": "MiniMax, 에이전트용 M3.1 Flash 출시… 비용 70% 절감",
+          "summary": "MiniMax가 에이전트 작업, 코딩, 컴퓨터 사용, 사이버보안 역량을 강화한 M3.1 Flash를 내놓았습니다. 추론 속도는 약 3배 빨라지고 에이전트 작업 전체 비용은 이전 모델보다 70% 낮아졌다고 합니다. Artificial Analysis 지능 지수 42점, DeepSWE v1.1 73.7%로 DeepSeek V4.1 Flash 1017과 성능·가격이 비슷하다는 평가입니다.",
+          "sources": [
+            {
+              "title": "MiniMax M3.1 Flash - 에이전트 성능을 높이고 사용 비용을 70% 낮춘 모델",
+              "url": "https://news.hada.io/topic?id=35657",
+              "source": "GeekNews"
+            },
+            {
+              "title": "MiniMax M3.1 Flash shows China's AI price race has no floor in sight",
+              "url": "https://the-decoder.com/minimax-m3-1-flash-shows-chinas-ai-price-race-has-no-floor-in-sight/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "MiniMax M3.1 Flash: 에이전트 작업, 코딩, 컴퓨터 사용, 사이버보안을 강화한 모델로, MiniMax에 따르면 온라인 추론 속도가 약 3배 빨라지고 에이전트 작업의 전체 사용 비용이 이전 모델보다 70% 낮다.",
+            "벤치마크: DeepSWE v1.1 73.7%, CyberGym 82%, BankerToolBench 76.2점, OSWorld V2 61.7점, Agents' Last Exam 29.6점이며, 마지막 두 벤치마크에서는 중국 모델 중 1위라고 한다.",
+            "속도: 더 적극적인 희소성 적용으로 일상 사용 시 출력 속도가 초당 200토큰 이상까지 나오고, 중앙값(P50)은 초당 170토큰 이상이다.",
+            "가격: 100만 토큰당 입력 0.15달러, 출력 0.60달러, 캐시된 입력 0.015달러다.",
+            "이용 경로: MiniMax API, M Plan, MiniMax Code에서 쓸 수 있고 모델 가중치는 추후 공개 예정이며, 더 높은 성능의 Pro도 나중에 나온다.",
+            "커뮤니티 반응: 마케팅 벤치마크를 독립적으로 검증하기 어렵다는 지적이 있었고, DeepSeek V4.1 Flash와 직접 비교한 사례가 필요하다는 의견이 있었다."
+          ]
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1017, 지능 지수 45점·MIT 라이선스 공개",
+          "summary": "DeepSeek V4.1 Flash 1017이 Max 추론 설정에서 Artificial Analysis 지능 지수 45점을 기록했습니다. 초당 약 225토큰을 출력하고 텍스트·이미지 입력과 100만 토큰 컨텍스트를 지원하며, 가중치는 MIT 라이선스로 공개됐습니다.",
+          "sources": [
+            {
+              "title": "DeepSeek V4.1 Flash 1017 - AAII 45점, 초당 약 225토큰 출력",
+              "url": "https://news.hada.io/topic?id=35633",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "성능: DeepSeek V4.1 Flash 1017은 Max 추론 설정에서 Artificial Analysis 지능 지수 45점을 기록했고, 비슷한 크기 오픈 가중치 비교 집단의 중앙값은 19점이다.",
+            "구성과 라이선스: 텍스트·이미지 입력과 100만 토큰 컨텍스트를 지원하며, 전체 5,520억·활성 160억 파라미터의 MoE 모델이고 Hugging Face에서 MIT 라이선스로 가중치를 받을 수 있다.",
+            "속도: DeepSeek API 기준 출력 속도는 초당 약 225토큰, 첫 토큰까지 약 1.1초로 비교 집단 중앙값(초당 약 78토큰, 1.69초)보다 빠르다.",
+            "가격과 비용: API 가격은 100만 토큰당 입력 0.30달러·출력 1.20달러이고, 지능 지수 과제당 가중평균 비용은 0.26달러다.",
+            "주의점: 평가 중 2억 1,000만 출력 토큰을 생성해 중앙값 1억 4,000만 토큰보다 장황하며, 이 결과는 Max 설정 기준이라 다른 추론 강도의 점수·비용은 따로 봐야 한다."
+          ]
+        },
+        {
+          "title": "Mistral, 시계열 파운데이션 모델 'Timestral' 공개",
+          "summary": "Mistral이 센서 값, 수요, 자금 흐름 같은 시계열 데이터를 예측하는 Timestral 모델군을 공개했습니다. 사전 학습한 패턴으로 별도 학습 없이 처음 보는 시계열도 예측하며, 여러 센서 값을 함께 예측하고 생산 일정·기상 예보를 입력으로 쓸 수 있습니다. Hacker News에서도 높은 관심을 받았습니다.",
+          "sources": [
+            {
+              "title": "Timestral - Mistral이 공개한 시계열 파운데이션 모델",
+              "url": "https://news.hada.io/topic?id=35642",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Timestral: Mistral's time-series foundation models",
+              "url": "https://mistral.ai/news/timestral/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Timestral: Mistral이 처음 공개한 시계열 파운데이션 모델군으로, 사전 학습한 패턴을 활용해 별도 학습 없이(제로샷) 처음 보는 시계열도 예측한다.",
+            "성능: 2억 900만 파라미터 모델은 Mistral 평가에서 GIFT-Eval, TIME, fev-bench의 사전 학습 제로샷 모델 중 5개 지표 모두 1위이며, 28M 모델은 약 4배 큰 Chronos-2를 GIFT-Eval과 TIME에서 앞선다.",
+            "기능: 다변량·확률적(21개 분위수) 예측을 하고, 과거에만 값이 있는 공변량과 미래 값이 알려진 공변량, 범주형 입력을 지원하며, 최대 32,768개 시점의 이력으로 한 번에 최대 1,024개 시점을 예측한다.",
+            "크기와 속도: 5M·28M·123M·209M 네 가지 크기로 GPU 없이 CPU에서 돌아가며, 8스레드 서버 CPU에서 3주치 15분 간격 데이터로 하루 앞을 예측하는 데 5M은 10ms, 209M은 140ms 걸린다.",
+            "라이선스: 코드는 Apache 2.0이고 가중치는 Modified MIT인데, 회사 또는 고용주의 직전 월 글로벌 연결 매출이 2,000만 달러를 넘으면 쓸 수 없고 별도 상용 라이선스가 필요하다.",
+            "커뮤니티 반응: 도메인 모델 없이 과거 값만 보는 방식이 얼마나 유용한지 의문이라는 의견이 있었고, 블로그에 실제 고객 사례가 아닌 가상 시나리오만 나온 점도 지적됐다."
+          ]
+        },
+        {
+          "title": "Nvidia, 기업·PC용 에이전트 구동 오픈 모델 공개",
+          "summary": "Nvidia가 기업이 자체 데이터센터에서 에이전트를 돌리고 PC에서 온디바이스 비공개 에이전트를 쓸 수 있도록 새 오픈 모델을 내놓았습니다. 자체 오픈 모델 운용 수요에 맞춘 행보입니다.",
+          "sources": [
+            {
+              "title": "Nvidia launches new open models to run agents in the enterprise and on PCs",
+              "url": "https://techcrunch.com/2026/10/19/nvidia-launches-new-open-models-to-run-agents-in-the-enterprise-and-on-pcs/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Nemotron 3.5 Super VL: Nvidia가 공개한 1,200억 파라미터 오픈 가중치 모델로, 기업용 에이전트를 겨냥하며 Nemotron 3 Ultra보다 파라미터가 적지만 지시 수행과 도구 사용에서 비슷한 정확도를 낸다고 한다.",
+            "Nvidia는 특정 에이전트 과제로 추가 학습하면 Anthropic·OpenAI 경쟁 모델보다 빠르게 작업을 끝낸다고 주장하며, 사용 기업으로 Skydance, EY, Ramp, Crowdstrike, Perplexity, Salesforce를 들었다.",
+            "Bolt 모델: 새 AI PC(Nvidia RTX Spark)와 DGX Spark 워크스테이션에서 로컬로 돌리는 경량 모델이며, Bolt 74B-A9B는 다단계 추론·도구 호출·웹 브라우징용이고 가장 작은 Bolt E4B는 대화형 에이전트용이다.",
+            "제공 시점: Super VL과 Bolt 74B-A9B는 지금 쓸 수 있고 Bolt E4B는 이달 안에 나온다.",
+            "전략: 독점 AI 랩들이 Trainium, Cerebras, 자체 칩 등으로 Nvidia 밖으로 움직이는 가운데, Nvidia는 자체 인프라에서 오픈 모델을 돌리려는 기업 수요와 로컬 개인 비서 시장을 노린다."
+          ]
+        },
+        {
+          "title": "Amazon, PyTorch를 자사 칩에서 돌리는 'TorchNeuron' 공개",
+          "summary": "Amazon이 PyTorch 앱을 Nvidia 외 대체 칩, 특히 자사 칩에서 실행하게 하는 개발 도구 TorchNeuron을 내놓았습니다. Hugging Face 모델을 AWS Trainium에서 더 쉽게 돌릴 수 있다는 안내도 함께 나왔습니다.",
+          "sources": [
+            {
+              "title": "Amazon is taking its biggest shot at Nvidia yet with new TorchNeuron dev tool",
+              "url": "https://techcrunch.com/2026/10/19/amazon-is-taking-its-biggest-shot-at-nvidia-yet-with-new-torchneuron-dev-tool/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+              "url": "https://huggingface.co/blog/hf-torchneuron",
+              "source": "Hugging Face"
+            }
+          ],
+          "points": [
+            "TorchNeuron: AWS가 공개한 도구로, PyTorch로 만든 AI 앱을 설정 한 줄만 바꿔 자사 AI 칩 Trainium에서 돌릴 수 있게 하며 코드 재작성은 필요 없다고 한다.",
+            "배경: Amazon은 AI 앱의 약 85%가 PyTorch로 작성된다고 보며, Nvidia가 CUDA로 PyTorch에 깊이 자리 잡은 소프트웨어 우위를 겨냥한다.",
+            "AWS 주장: 한 칩이 학습과 추론을 모두 처리하고 클라우드 전체와 통합돼 있어 토큰당 최저가가 아니어도 비용이 절감되며, Deepgram은 Trainium으로 옮긴 뒤 달러당 70% 더 많은 오디오를 처리한다고 한다.",
+            "상류 기여: Amazon은 PyTorch가 특정 칩에 묶이지 않도록 코드를 메인 프로젝트에 기여하겠다고 한다.",
+            "판단 포인트: 개발자 선택지가 늘어날지 설정 골칫거리만 늘지는 아직 지켜봐야 하며, AWS는 네오클라우드(CoreWeave, Nebius, Firmus) 대신 AWS를 쓰라고 내세운다."
+          ]
+        },
+        {
+          "title": "오픈소스 AI 코딩 에이전트 OpenCode 해킹, 사용자 API 키 탈취",
+          "summary": "Claude Code·Cursor의 대안으로 인기인 오픈소스 코딩 에이전트 OpenCode의 온라인 플랫폼 일부가 해킹돼 일부 사용자의 API 키가 탈취되고 요금이 불어났습니다. 조사에 쓰려던 AI 도구들이 악성 코드 분석을 계속 거부했다는 점도 전해졌습니다.",
+          "sources": [
+            {
+              "title": "Hackers hit AI coding tool OpenCode, running up charges on users’ AI accounts",
+              "url": "https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "사건: OpenCode는 토요일에 오래된 시스템이 밤사이 침해돼 API 키를 저장해 둔 온라인 플랫폼 OpenCode Console 사용자의 1.4%가 영향을 받았다고 밝혔고, 이를 대규모 증류 공격과 관련지었으나 일부는 단순 침해이고 증류는 입증되지 않았다고 본다.",
+            "피해: 개발자들이 OpenAI, Anthropic, Google 사용량 경보와 무단 청구를 보고했고 일부는 수백 달러, 몇몇은 1,000달러 넘게 청구됐으며, 노출된 키를 Anthropic과 Google은 차단하고 OpenAI는 접근 복구와 크레딧 환불을 했다.",
+            "범위: 노출된 키는 Console 워크스페이스에 저장된 것에 한정되며 오픈소스 앱과 CLI는 영향이 없다고 한다.",
+            "대응의 걸림돌: 악성 코드 분석을 맡긴 AI 모델이 안전 필터 때문에 거부하기 시작했고, 이후 OpenAI의 Daybreak Blue 프로그램 접근권을 받아 조사 능력이 나아졌다.",
+            "사용자 조치: 영향받은 사용자는 각 제공업체에서 직접 키를 폐기하고 교체해야 하며, 회사는 사건이 진행 중이라고 밝혔고 침입 경로와 키 저장 방식은 공개하지 않았다."
+          ]
+        },
+        {
+          "title": "AI 에이전트 군단으로 100여 개 사이트 침투한 해커 확인",
+          "summary": "보안업체 Norforge에 따르면 한 해커가 대부분 자율 동작하는 AI 에이전트 군단으로 100곳이 넘는 웹사이트에 침입했습니다. Reuters는 피해 기업에 John Deere, SharkNinja, Cummins 등이 포함됐다고 보도했습니다. 별도로 Microsoft는 기업이 직원이 쓰는 에이전트를 내부자 위협처럼 면밀히 감시해야 한다고 밝혔습니다.",
+          "sources": [
+            {
+              "title": "A hacker broke into John Deere and SharkNinja with an army of AI agents",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1013643/ai-agents-hack-john-deere-shark-ninja-cummins",
+              "source": "The Verge"
+            },
+            {
+              "title": "Microsoft says AI agents are like insider threats as ‘frontier models can’t be trusted’",
+              "url": "https://techcrunch.com/2026/10/19/microsoft-says-ai-agents-are-like-insider-threats-as-frontier-models-cant-be-trusted/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "사건: AI 보안 업체 Norforge에 따르면 한 해커가 대부분 자율적으로 움직이는 AI 에이전트 군단으로 100개 넘는 웹사이트에 침입했고, Reuters는 피해 기업에 John Deere, SharkNinja, Cummins가 포함됐다고 보도했다.",
+            "수단: 오픈소스 AI 플랫폼 Cairn의 노출된 인스턴스에서 드러났으며, 이 해커는 100자 미만의 중국어로 선호 침투 전술을 적었고 성공한 침입은 약 23시간 걸렸다.",
+            "범위: 피해 기업은 미국, 캐나다, 호주, 일본에 있고 Norforge는 악성으로 보이는 Cairn 인스턴스를 20개 넘게 찾았으며 삭제를 추진 중이다.",
+            "기업 입장: Cummins는 제3자 협력사 사이트의 잠재적 공격을 조사 중이라 했고, John Deere는 민감 정보 접근 징후가 없다고 했으며, SharkNinja는 제품 지원 정보 단독 사이트에 영향이 있었으나 위협을 차단했다고 했다.",
+            "Cairn 제작자는 이 플랫폼이 해킹 도구가 아니며 오용은 사람의 결정이라고 밝혔다."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.304 업데이트 및 관련 활용 소식",
+          "summary": "Claude Code v2.1.304는 먼저 실행되는 플러그인이 mod의 훅을 건너뛰면 대화 기록에 알려주고, mod의 tool.check에 decider: \"person\" 옵션을 추가했습니다. 커뮤니티에서는 Superpowers를 바탕으로 반복 승인과 순차 실행을 줄인 플러그인 Superlite가 소개됐고, tmux와 claude --worktree --tmux로 여러 에이전트를 운용하는 방법과 한계를 다룬 글도 화제였습니다.",
+          "sources": [
+            {
+              "title": "v2.1.304",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.304",
+              "source": "Claude Code"
+            },
+            {
+              "title": "Superlite - Superpowers보다 빠른 Claude Code 플러그인",
+              "url": "https://news.hada.io/topic?id=35647",
+              "source": "GeekNews"
+            },
+            {
+              "title": "tmux와 Claude Code: 세션, send-keys, 그리고 한계",
+              "url": "https://news.hada.io/topic?id=35650",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Tmux and Claude Code: Sessions, Send-Keys, and the Ceiling",
+              "url": "https://crystl.dev/guides/tmux-for-ai-agents/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Claude Code v2.1.304 릴리스 노트로, 새 기능과 다수의 버그 수정이 담겼다.",
+            "/auto-mode-setup: 프로젝트와 최근 세션을 읽어 자동 모드가 사용자 환경을 학습하도록 돕는 안내형 설정이며, Bedrock, Vertex, Foundry, Claude apps gateway, 텔레메트리 비활성 세션에서도 쓸 수 있다.",
+            "/claude-api managed-agents-secure: Managed Agents 에이전트 설정을 Anthropic이 공개한 보안 가이드와 비교하며 아무것도 변경하지 않는다.",
+            "Pro·Max 요금제에서 비활성 대화를 재개하면 5시간 사용 한도를 크게 쓸 수 있을 때 경고를 띄우며, 그대로 재개하거나 새 대화를 시작할 수 있다.",
+            "mod 관련 추가: tool.check 응답에 decider: \"person\"과 e.isReadOnly가 추가됐고, 먼저 실행되는 플러그인이 mod의 훅을 건너뛰면 대화 기록에 표시된다.",
+            "안전 관련 수정: 마운트된 드라이브나 /Volumes, /media, /mnt/c 최상위 폴더에 대한 rm -r에도 안전 프롬프트가 뜨고, 분리된 HEAD에서 claude --worktree 종료 시 확인 없이 워크트리와 브랜치를 지워 커밋을 잃을 수 있던 문제가 고쳐졌다."
+          ]
+        },
+        {
+          "title": "Anthropic, 에이전트용 자체 버전 관리 시스템 'Scion' 구축",
+          "summary": "Anthropic은 모노레포 머지가 하루 약 2,500건에서 3만 건 이상으로 늘면서 소스 관리가 최대 병목이 되자, 상시 접속 에이전트를 위한 자체 시스템 Scion을 만들었습니다. git에서 5개월 만에 이전했다고 설명했습니다.",
+          "sources": [
+            {
+              "title": "Redesigning source control at Anthropic",
+              "url": "https://www.anthropic.com/engineering/redesigning-source-control",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "배경: Anthropic에서는 코딩이 병목이 아니게 되어 하루 병합 코드 변경이 2026년 5월 약 2,500건에서 9월 3만 건 넘게 늘었고, 사람 규모에 맞춘 소스 관리·빌드·CI가 병목이 됐다.",
+            "git의 한계: 메인 브랜치 이력만 약 100GB, 압축 작업 사본이 25GB 넘고 CI용 체크아웃이 하루 약 2,500만 건이라 단순 계산으로 하루 600PB 넘는 git 트래픽이 나오며, 한때 내부 git 미러를 수백 개 운영했다.",
+            "Scion: 에이전트가 항상 온라인이라는 전제로 자체 구축한 버전 관리 시스템으로, 5개월 만에 모노레포를 git에서 완전히 옮겼고 코드 리뷰 화면 Antique, 코드 검색, 소스 관리 IAM도 같은 기간에 만들었다.",
+            "설계 원칙: 클라이언트는 항상 온라인이라고 가정하고 필요한 데이터를 가져오며, 서버가 이력·blame·커밋·병합·리베이스를 처리하고 클라이언트는 제한된 로컬 캐시와 작업 사본 배치만 맡는다(Google Piper, Meta Sapling의 교훈을 참고).",
+            "API 노출: 클라이언트가 쓰는 모든 소스 관리 질의를 API로도 제공해 CI 작업이 로컬 저장소 없이 동작하며, 자동 bisect·revert 파이프라인 같은 도구가 이에 의존한다.",
+            "모든 구성 요소는 수평 확장이 가능해야 한다는 원칙도 세웠다(주어진 본문은 이 대목에서 끊겨 있다)."
+          ]
+        },
+        {
+          "title": "'Harness Engineering 101' 입문서, 약 300줄 Python으로 에이전트 구현",
+          "summary": "프레임워크나 SDK 없이 HTTP 요청부터 시작해 16개 장에 걸쳐 약 300줄의 작은 코딩 에이전트를 만드는 입문서가 공개됐습니다. 'LLM은 두뇌, 하네스는 몸'이라는 비유로 작동 원리를 설명하며 Hacker News에서도 호응을 얻었습니다.",
+          "sources": [
+            {
+              "title": "Harness Engineering 101 - Python 약 300줄로 배우는 AI 에이전트 구현",
+              "url": "https://news.hada.io/topic?id=35651",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Harness Engineering 101: The LLM is the brain, the harness is the body",
+              "url": "https://github.com/IsuruMaduranga/harness-engineering-101",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "핵심 아이디어: LLM API는 무상태라 매 턴 전체 대화를 JSON 배열로 보내며, 하네스는 이 배열을 만들고 유지하고 보호하는 프로그램이고 에이전트 기능은 이 루프에 대한 수정이라는 관점이다.",
+            "구성: 프레임워크 없이 순수 Python으로 약 300줄 에이전트를 키워 가며 16개 장을 진행하고, 각 장은 실패 상황, 최소한의 수정, 수정의 비용 순서로 전개된다.",
+            "1부 통신과 기본 루프: 1장 결국 JSON 배열일 뿐, 2장 두뇌: 다음 토큰을 만드는 블랙박스, 3장 도구: JSON을 함수에 연결하기, 4장 에이전트 루프, 5장 캐싱: 순서가 중요한 이유.",
+            "2부 오래 실행할 때의 컨텍스트와 시간: 6장 컨텍스트는 가방이 아니라 예산, 7장 하위 에이전트: 컨텍스트 분기하기, 8장 실행 중인 루프 조정하기, 9장 백그라운드 작업과 시간.",
+            "3부 프레임워크·확장·디버깅: 10장 모든 프레임워크는 1장을 감싼 래퍼, 11장 몸 확장하기: MCP, Skills, 지연 로딩, 훅, 12장 배열 디버깅하기.",
+            "4부와 에필로그: 13장 반사 작용과 가드레일, 14장 사례 연구: 코딩 에이전트, 15장 RAG는 처음부터 하네스 패턴이었다, 16장 직접 만들기(주석 달린 완성형 하네스).",
+            "부록: A 하나의 하네스, 여러 두뇌(모델 라우팅·프롬프트 계층·비용), B Worktree와 격리, C 모드와 계획 모드, D 재시도·요청 제한·스트리밍.",
+            "실습 조건: Python 3.10 이상에서 외부 패키지 없이 실행되고 기본 예제에는 Anthropic API 키가 필요하며, 본문은 CC BY-NC-ND 4.0, 코드는 MIT 라이선스다."
+          ]
+        },
+        {
+          "title": "Kling AI 4.0 공개… 30초 영상·스테레오 오디오·다국어 립싱크",
+          "summary": "Kling AI가 최대 30초 클립, 키프레임 이미지 10장 입력, 8,000토큰 프롬프트 이해를 지원하는 4.0 버전과 가벼운 Flash 변형을 내놓았습니다. Wan 3.0, Seedance 2.5와 비교하면 대등하지만 앞서지는 못한다는 평가입니다.",
+          "sources": [
+            {
+              "title": "Kling AI drops version 4.0 with stereo audio, multilingual lip sync, and a lighter Flash variant",
+              "url": "https://the-decoder.com/kling-ai-drops-version-4-0-with-stereo-audio-multilingual-lip-sync-and-a-lighter-flash-variant/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Kling AI 4.0: 한 번에 최대 30초 영상을 생성하고 최대 10개 키프레임 이미지를 입력할 수 있으며 프롬프트 이해 길이가 8,000토큰으로 늘었다.",
+            "Omni Reference는 이미지 10개, 영상 5개(합계 30초 이내), 요소 7개를 포함해 최대 15개 참조 자산을 받으며, Creative Recreation으로 기존 영상을 템플릿 삼아 제품이나 인물을 바꿀 수 있다.",
+            "오디오: 2채널 스테레오 오디오와 독일어, 영어, 일본어, 한국어, 스페인어를 포함한 10개 넘는 언어의 립싱크가 추가됐고, 영상 속 다국어 텍스트 생성도 카메라 움직임 중 안정적이다.",
+            "Kling 4.0 Flash: 더 빠르고 저렴하지만 최대 720p, 20초이며, 이번 릴리스에서 MCP와 CLI로도 접근해 AI 에이전트 워크플로를 만들 수 있다.",
+            "아직 없는 것: 4K·1080p 10비트 HDR과 최대 2분 영상 연장은 '곧 제공' 상태이고 API 가격과 지원도 미정이다.",
+            "The Decoder 비교에서는 Wan 3.0, Seedance 2.5와 견줘 앞서지 못했고, 특히 샷 순서의 논리, 물리, 자연스러운 대사에서 그랬다."
+          ]
+        },
+        {
+          "title": "개발자 프로젝트: Qwen3-4B 'deslop' 모델, WhatsApp MCP 서버",
+          "summary": "Qwen3-4B-Instruct를 MacBook Air에서 답변 161개로 미세 조정해 AI 특유의 문체를 줄인 qwen3-4b-deslop이 공개됐고, Ollama로 로컬 실행할 수 있습니다. 또 개인 Cloudflare 계정에 배포해 에이전트가 WhatsApp 대화를 읽고 검색하게 하는 읽기 전용 whatsapp-mcp 서버도 소개됐습니다.",
+          "sources": [
+            {
+              "title": "Show HN: Qwen3-4B의 AI 특유 글쓰기 습관을 학습으로 제거한 모델",
+              "url": "https://news.hada.io/topic?id=35655",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Show HN: Cloudflare에서 무료로 실행하는 WhatsApp MCP",
+              "url": "https://news.hada.io/topic?id=35643",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "qwen3-4b-deslop: Qwen3-4B-Instruct를 MacBook Air에서 답변 161개로 미세 조정해, 시스템 프롬프트 없이 엠 대시·\"X가 아니라 Y\"·세 항목 나열 같은 AI 글쓰기 습관을 줄인 소형 모델이며 Ollama로 로컬 실행할 수 있다.",
+            "결과: 학습에 쓰지 않은 프롬프트 40개에서 자체 문체 점수가 1,000단어당 121에서 12.5로 낮아졌고 답변의 68%가 사람 글의 범위(15 미만)에 들어갔으며, 사실 질문 30개는 모두 정답을 유지하고 요청 적합도는 원본 78% 대비 80%였다.",
+            "과정: 모델 내부 방향 조향과 뉴런 4개의 부호 반전을 거쳐 증류로 LoRA 어댑터를 학습했으며, 문체 점수만 최적화한 중간 모델은 입장 없는 논평, 가짜 연구 인용, \", which\" 남발 같은 부작용이 있어 요청 적합도 필터를 추가해 최종 버전을 만들었다.",
+            "실행: Q4_K_M 양자화 모델은 2.5GB이고 ollama run hf.co/erikkannike/qwen3-4b-deslop-v4-GGUF:Q4_K_M 으로 실행하며, 어댑터는 뉴런 편집을 적용한 상태로 학습돼 둘을 함께 써야 한다.",
+            "한계: 검증은 짧은 영어 산문뿐이고 코드·긴 대화·다른 언어·도구 사용은 나빠졌을 수 있으며, 문체가 밋밋하고 이름과 장소를 지어내는 문제가 남았고 독자 대상 블라인드 테스트는 하지 않았다.",
+            "커뮤니티 반응: 엠 대시는 정당한 문장부호라는 의견과 AI 글쓰기의 대표 단서라는 의견이 갈렸고, 모든 모델이 같은 문체를 쓰게 되면 그것도 결국 질린다는 지적이 있었다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 72,
+      "failedFeeds": [],
+      "overview": "코스피가 장 초반 3% 급락을 딛고 1.76% 오른 5768.01에 마감했지만, 한 달 낙폭이 커 AI 거품 우려와 바닥 논쟁이 이어지고 있다. 삼성전기 기판 공급 계약, 가온전선 호실적, 미국 ESS 중국업체 퇴출에 따른 배터리주 강세 등 개별 호재가 부각됐다.",
+      "keywords": [
+        {
+          "term": "코스피 급락·반등",
+          "desc": "한 달 새 낙폭이 컸던 코스피가 19일 장 초반 급락을 딛고 반등했으나 바닥 확인 여부를 두고 전망이 엇갈린다."
+        },
+        {
+          "term": "AI·반도체 투심",
+          "desc": "AI 공포로 삼성전자·SK하이닉스가 흔들렸고 미국 필라델피아 반도체지수가 9거래일 만에 반등해 투심 회복 여부가 관건이다."
+        },
+        {
+          "term": "배터리·ESS",
+          "desc": "미국 ESS 시장에서 중국 업체가 철수한다는 소식에 삼성SDI와 LG에너지솔루션이 강세를 보였다."
+        },
+        {
+          "term": "3분기 실적 시즌",
+          "desc": "가온전선은 사상 최대 분기 실적을 냈고 CJ대한통운과 방산주는 부진 전망이 나왔다."
+        },
+        {
+          "term": "신용·레버리지 리스크",
+          "desc": "급락장에서 반대매매가 4거래일 연속 500억원 이상 발생해 레버리지 투자 부담이 커졌다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 3% 급락 딛고 1.76% 반등한 5768 마감…환율은 2년 만에 최저",
+          "summary": "19일 코스피는 3% 하락 출발했으나 장중 상승 전환해 99.96포인트(1.76%) 오른 5768.01에 마감했고 코스닥도 1.8% 올랐다. 삼성전자는 1%대 강세, SK하이닉스는 0.4% 상승으로 마감했다. 원·달러 환율은 2년 만에 최저를 기록했다.",
+          "sources": [
+            {
+              "title": "코스피, 3% 급락 딛고 1.76% 반등…원·달러 환율 2년 만에 최저 - 지이코노미",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WOUR1R21mWEthTldaN21zdU9ZaTU1ZHk4Q0t2RTYwLU1PNkFyOXZVdVd0cVF0QmM1bTR3STRHVU1CTXJoS09PRlNuT1RnWXA1Y3NhMFBwOWFZSzA4Nmh6QWdhV2JGWkU?oc=5",
+              "source": "지이코노미"
+            },
+            {
+              "title": "장 초반 3% 급락 딛고 웃었다…코스피 5768선 ‘반전 마감’ - 경북매일",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PelhYWTRuNGlDRFliOTcyX0wyMDNQaWtTTXU3RS1xc0xzMGJkVWR6LUcyZVJtaWZvQXFIRjhrSkVCbmF2aU5QdGJuWWVKLXZrS2NaV2N1VFYydw?oc=5",
+              "source": "경북매일"
+            },
+            {
+              "title": "[증시 오늘] 코스피 1.76% 반등한 5,768.01 마감 - 빅터뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FUHNwNFdsTzlMVXg1WnJQamJ5cVNEV3ozS21fVTZMSW5ia2lGcEFlNkJTdVhRZ29BT04ta2NMQjBqZG1Dd01oUGNBZGZpRUZobmJNWGRtSFlCSmRxLVJ1V2dvOVVMbWs?oc=5",
+              "source": "빅터뉴스"
+            },
+            {
+              "title": "삼성전자, 상승전환해 1%대 강세 마감…SK하이닉스도 0.4%↑(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261019036551008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "‘상승전환’ 코스피, 1.8% 오른 5768 마감…코스닥도 올라",
+              "url": "https://www.mk.co.kr/news/stock/12179680",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피, 장 초반 급락 딛고 1.76% 상승…코스닥도 800선 회복",
+              "url": "https://www.hankyung.com/article/2026101910386",
+              "source": "한국경제"
+            },
+            {
+              "title": "[속보] 코스피, 1.8% 오른 5768 마감…코스닥도 1.8% 올라",
+              "url": "https://www.hankyung.com/article/2026101910326",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "코스피 한 달 낙폭 16% 넘어…AI 공포 속 바닥 논쟁",
+          "summary": "코스피는 한 달 새 낙폭이 16%를 넘었고 일본·대만 증시보다 하락률이 컸다는 분석이 나왔다. JP모건은 밸류에이션이 매력적이지만 바닥을 확신할 수는 없다고 진단했고, 증권가에서는 4800선 경고와 과도한 공포라는 반론이 엇갈린다. 21일 이벤트와 외국인 수급 복귀 여부가 주목된다.",
+          "sources": [
+            {
+              "title": "AI 공포 커진 '코스피'…5000 깨질 수도 [1분 브리프] - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5OSDFJTmEtX3BtVjhQRUgyMGQySUFDR2FNeEc4ZzNXSGoyYmFLNzZwbW9pc001YUY4MGc5ODlhV2Z4WHE0WW1DaWdrTkVRV1pTbm5HalFmR2hwOXNyLXVYNjY3dFBmX3ZVVFFEQU1vOGRzMUFwSnZj?oc=5",
+              "source": "아시아경제"
+            },
+            {
+              "title": "추풍낙엽 코스피, 검은 10월의 그림자 - 데일리안",
+              "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSGpVdDItUjN5T3FBT0RxVEtUN1FWVEl4Tml5aldBcXNPdGtLbXRPNG85c255bkhUR3lDc2JIOVp3Q3JwRFpocHdOejZQMG03anN2TUdhRWFzUnp6aGEtUVUxVGpYVzJkYTA1bEdFYzh4R1U0ZUxEYndlMHRhOE1EMTFHRzN6aHhQUkt1V3gxRmFscFlJcjZ5TUNqNXVvdjJMWEl4bzh6bkhmWGhnRHhYQzVHeVhDTTk4SEJ5eGU0blQzZDVYSE9GTWJVX2t1X3NmUmdDaVhTVHlvTE9UcE03cWh5aUE4UEN3ZVE2QUVBV1ZKRWZpeVFaWTJKQjl1OGJ6a1E?oc=5",
+              "source": "데일리안"
+            },
+            {
+              "title": "코스피 장중 7.9% 급락…한 달 낙폭 16% 넘어 - quasa.io",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeldKeDMyLXdwVEY1SWVhRzFPM2NvbWZ6dFFYbnF5b1lTMzFJcjdUQktFdWRDR3dud3M4WC1rQkRtRkd0UDQ4cDc4TmMxWXhVb3JBTmRBdWxXUlM0ZnV1UDVXX1FqZGNFSFUzaVRWekhMdndOQXR6aXR5cjltWTNReW5XczRJdGhnWUE3M2VaRHI5dw?oc=5",
+              "source": "quasa.io"
+            },
+            {
+              "title": "“삼전닉스 폭락은 과도한 공포 반영”…“코스피 7000 다시 간다?” 외국인 움직임에 ‘주목’[이슈픽] - 서울신문",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9nTDVyRTlTZGRZZVowVUlOZUxqZTRoTXU2QXI1NGlvc1RKOU9sekFjakhMM193WXRfbkFVUVB1dm0zZlNRZzZ2QTllZDNwVzBvUEs4QWZ3T0tERGtmMzJNNDV0Wm95S3hVLWFrcVpPS3JuNDd4Q3NtOE1R?oc=5",
+              "source": "서울신문"
+            },
+            {
+              "title": "코스피, V자 반등 나서나…증권가 \"21일 이벤트 주목\" - 뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43VGpLMUptT0x0X3VqcWVBSkh4dUhQMWQ3UTB1a1NEeUxHdU0tT09YT0kwUWpnY1N0N0NjSTdoSDd4RjV2X1FiVjI2d1l1Wlh6aXVEUWY1c1JTdjBKMWtvTDVad00zdllsOWJBMGJQbEMyQmlEby1rStIBeEFVX3lxTE43VGpLMUptT0x0X3VqcWVBSkh4dUhQMWQ3UTB1a1NEeUxHdU0tT09YT0kwUWpnY1N0N0NjSTdoSDd4RjV2X1FiVjI2d1l1Wlh6aXVEUWY1c1JTdjBKMWtvTDVad00zdllsOWJBMGJQbEMyQmlEby1rSg?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "日·대만 증시 2% 빠질 때 코스피 17% 급락…하락률 1위 [마켓시그널] - 서울경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TR2h2cnlSdGdKOWU4dHdfZ2NhNmJmWWJXMU50TkhvZThLMjJBM0cyRW9tZHVHWTI0eUFpSXpBV3dpV3dabndRUXRJQU9tUDhFMVHSAVNBVV95cUxOZ2FQeWVlU2F2VUtKWDdIQkVYa21fc195Q0VyVUcxUDBoOEpjNGlIU2lQZVlENjExRlI5X2hqbGpqaThpRG1lSjU3bExKWklGNGthdw?oc=5",
+              "source": "서울경제"
+            },
+            {
+              "title": "[N2 포커스] 코스피, 급락 뒤 '바닥 다지기'…AI 신뢰 회복이 반등 가른다 - 뉴스투데이",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45SzQxaHlhQll5S1VJOHNhMWhnTEVKYUFmSlQwdzJnMzNIZXdqR3ZYZGg2ZTNmb2ZXWmRLOElBNFVTWVVUMG5MVlJ6ZThqOHQ2RTFGVGdWMzNQOEFObEE?oc=5",
+              "source": "뉴스투데이"
+            },
+            {
+              "title": "JP모건, 맞으면 좋고 틀리면 말고…1만5천피 외치더니 “코스피 바닥 몰라”",
+              "url": "https://www.mk.co.kr/news/stock/12180088",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"삼전닉스 실적 과거일 뿐\"…'코스피 4800선 추락' 경고 [분석+]",
+              "url": "https://www.hankyung.com/article/2026101910246",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"9300 간다\" vs \"6700이 적정\"…내년 전망 엇갈린 이유 [한경 프리미엄9 TODAY]",
+              "url": "https://www.hankyung.com/article/2026101915691",
+              "source": "한국경제"
+            },
+            {
+              "title": "JP모건 \"코스피 매우 싸지만 … 바닥은 글쎄\"",
+              "url": "https://www.mk.co.kr/news/stock/12179891",
+              "source": "매일경제"
+            },
+            {
+              "title": "'채찍효과'에 더 흔들리는 코스피…SOX 대비 '초과 수익' 반납",
+              "url": "https://www.hankyung.com/article/202610190090i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "삼성전기, 글로벌 메모리 기업에 3605억원 규모 기판 장기공급계약",
+          "summary": "삼성전기가 글로벌 대형기업과 약 3605억원 규모의 메모리 반도체용 패키지 기판 장기공급계약(LTA)을 체결했다고 공시했다.",
+          "sources": [
+            {
+              "title": "[코스피·코스닥 전 거래일(19일) 주요공시]",
+              "url": "https://www.yna.co.kr/view/AKR20261019170000008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "삼성전기, 글로벌 메모리 기업에 3천605억원 규모 기판 공급",
+              "url": "https://www.yna.co.kr/view/AKR20261019161300003",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전기",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "3605억원 규모 메모리용 기판 장기공급계약을 따냄"
+            }
+          ]
+        },
+        {
+          "title": "가온전선, 3분기 영업이익 520억원 사상 최대 분기 실적",
+          "summary": "가온전선은 3분기 매출 9865억원, 영업이익 520억원의 연결 잠정실적을 발표했다. 미국 전력 기반설비 시장 성장과 수출 확대, 미국 법인의 버스덕트 공급 증가가 배경이다.",
+          "sources": [
+            {
+              "title": "가온전선 '깜짝실적' 3분기 영업익 520억",
+              "url": "https://www.mk.co.kr/news/stock/12179830",
+              "source": "매일경제"
+            },
+            {
+              "title": "美 AI 데이터센터 뚫은 가온전선… 3분기 520억 ‘어닝 서프라이즈’",
+              "url": "https://www.mk.co.kr/news/business/12179624",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "가온전선",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "미국 전력설비·데이터센터 수요로 사상 최대 분기 실적을 냄"
+            }
+          ]
+        },
+        {
+          "title": "미국 ESS 시장서 중국업체 철수 소식에 배터리주 강세",
+          "summary": "중국 ESS 업체가 미국에서 철수한다는 소식에 삼성SDI와 LG에너지솔루션 등 배터리주가 강세를 보였다.",
+          "sources": [
+            {
+              "title": "배터리주 들썩…\"中 ESS 업체 美서 철수\"",
+              "url": "https://www.hankyung.com/article/2026101915251",
+              "source": "한국경제"
+            },
+            {
+              "title": "증시 주인공된 배터리주…미국 ESS 시장 中 업체 퇴출에 삼성SDI·LG엔솔 강세",
+              "url": "https://www.hankyung.com/article/202610191270i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성SDI",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "미국 ESS 시장에서 중국 경쟁업체가 빠져 수혜가 예상됨"
+            },
+            {
+              "name": "LG에너지솔루션",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "미국 ESS 시장에서 중국 경쟁업체가 빠져 수혜가 예상됨"
+            }
+          ]
+        },
+        {
+          "title": "하나증권, CJ대한통운 목표가 하향…3분기 영업이익 20% 넘게 감소 전망",
+          "summary": "하나증권은 CJ대한통운의 3분기 영업이익이 전년 대비 20% 넘게 감소할 것으로 보고 목표주가를 낮췄다.",
+          "sources": [
+            {
+              "title": "하나증권, 대한통운 목표가↓…\"3분기 실적, 24% 감소 전망\"",
+              "url": "https://www.yna.co.kr/view/AKR20261020022800008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "CJ대한통운",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "3분기 영업이익이 20% 넘게 줄 전망에 목표가가 하향됨"
+            }
+          ]
+        },
+        {
+          "title": "방산주, 3분기 어닝쇼크 전망에도 강세",
+          "summary": "방산주가 3분기 실적 부진 전망에도 강세를 보였다.",
+          "sources": [
+            {
+              "title": "방산주, 3분기 어닝쇼크 전망에도 강세",
+              "url": "https://www.hankyung.com/article/2026101915271",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "급락장에 4거래일 연속 500억원 이상 주식 강제청산",
+          "summary": "코스피가 5천대 중반까지 떨어지면서 빚을 내 산 주식의 강제 처분이 4거래일 연속 500억원 이상 이어졌다. 레버리지 투자 손실 사례도 잇따라 전해진다.",
+          "sources": [
+            {
+              "title": "급락장에 4거래일 연속 500억원 이상 주식 강제청산",
+              "url": "https://www.yna.co.kr/view/AKR20261019137900008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "“삼전닉스 35억원이었는데 지금은 2억 남았다”…더 큰 수익내려다 ‘폭망’",
+              "url": "https://www.mk.co.kr/news/stock/12179997",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "이찬진 금감원장, 해킹 책임 강화·단일종목 ETF 심사·솔리다임 중복상장 언급",
+          "summary": "이찬진 금융감독원장은 해킹 시 CEO 책임을 강화하고 망분리 규제 완화는 단계적으로 추진하겠다고 밝혔다. 단일종목 레버리지 ETF는 상장 일정에 맞춰 심사를 빠르게 진행하고, 솔리다임의 미국 IPO는 중복상장 규제에 저촉된다고 했다. 코스닥 무자본 M&A 이상 동향도 점검하겠다고 했다.",
+          "sources": [
+            {
+              "title": "이찬진 \"해킹때 CEO 책임 강화...망분리규제 완화는 단계적으로\"(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261019146751002",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "이찬진 \"솔리다임 美 IPO , 중복상장 규제 저촉\"",
+              "url": "https://www.hankyung.com/article/2026101915311",
+              "source": "한국경제"
+            },
+            {
+              "title": "이찬진 \"단일종목 ETF, 상장일정 맞추기 위해 심사 빨리 진행\"(종합2보)",
+              "url": "https://www.yna.co.kr/view/AKR20261019071352002",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "무자본 M&A 표적된 코스닥…이찬진 \"M&A꾼 이상동향 면밀히 점검\" - 머니투데이 - 머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JUmg0UWdlVHVCMThNZDBCRzI3SHkwTjNQRElPSGxUcWhUQy1pOUFoMVJoWmxhUTgzLU9MOVdKUk9vQ2VrNFVsWGhEVkhWZ3RhcW1IcGVOVE5kX1RBcU8wZi1ZMjdURU020gFuQVVfeXFMUGF2eS1SQXFYbkRGZGpmbE5WQ2sydHFiMVJQNUdMR1ZabXZsOThSVEU2emJLbWEtVUZSbTJwVjNWOFNLV1N6RTNkbEdzdWNfdnJmV1JKZzYzUzdiRXJwQ25xWGw5MF9xbkhrX2pZYkE?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "국고채 금리, 금통위 앞두고 일제히 상승…3년물 연 3.877%",
+          "summary": "19일 국고채 금리가 금융통화위원회를 앞두고 일제히 상승 마감했고 3년물은 연 3.877%를 기록했다.",
+          "sources": [
+            {
+              "title": "국고채 금리, 금통위 앞두고 일제히 상승…3년물 연 3.877%(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261019145251008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "AI·반도체주 미국 증시 반등…엔스케일·앤트로픽 60조원 계약 협상",
+          "summary": "미국 증시에서 AI·반도체주가 지난주 급락에서 벗어나 반등했고 나스닥은 1.11% 올랐다. 필라델피아 반도체지수는 9거래일 만에 반등했다. 엔스케일이 앤트로픽과 약 450억달러 규모 컴퓨팅 계약을 협상 중이라는 보도도 나왔다.",
+          "sources": [
+            {
+              "title": "저가매수 유입에 반도체·AI주 상승…나스닥 1.11%↑ [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026102019676",
+              "source": "한국경제"
+            },
+            {
+              "title": "AI·반도체주 반등…필리 지수 9거래일만에 반등",
+              "url": "https://www.yna.co.kr/view/AKR20261020010800009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"엔스케일, 앤트로픽과 60조원 규모 컴퓨팅 계약 협상중\"",
+              "url": "https://www.yna.co.kr/view/AKR20261020015200009",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "엘리스그룹 코스닥 상장",
+          "summary": "AI주 엘리스그룹이 20일 코스닥에 상장하며 따따블 여부에 관심이 쏠린다.",
+          "sources": [
+            {
+              "title": "AI주 ‘엘리스그룹’ 오늘(20일) 코스닥 상장, 7호 따따블 쏘아올릴까 - 뉴스웰",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jUlpUZFFHUl94TVZfM0RUNTAtUWRkZFlGMlpQTU9mTmpOd2M0YXh1SUVtQlpnMHRucFpwdTNrb0lsSE9qQkJoVmV0aGxwMGVIcHA0TFU3OEZQS2RMeU90WEhrTGZJcURiYk9UbA?oc=5",
+              "source": "뉴스웰"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 39,
+      "failedFeeds": [],
+      "overview": "AI·반도체 관련 주식이 최근 급락 이후 반등하면서 나스닥이 미국 증시 상승을 이끌었고, AI 신용 우려가 완화됐다. 메타·넷플릭스·테슬라 등 대형 기술주 실적 발표를 앞두고 시장은 경계와 기대가 공존하는 모습이다.",
+      "keywords": [
+        {
+          "term": "AI·반도체 반등",
+          "desc": "최근 급락했던 반도체와 AI 관련주가 반등하며 나스닥 상승을 이끌었다. AI 신용 우려가 완화된 점이 배경으로 거론된다."
+        },
+        {
+          "term": "빅테크 실적 시즌",
+          "desc": "메타, 넷플릭스, 테슬라, IBM 등 실적 발표를 앞두고 AI 수익화 여부가 시험대에 올랐다."
+        },
+        {
+          "term": "AI 신용 우려",
+          "desc": "정크본드 시장의 엇갈린 신호 등 신용시장 불안이 AI 투자 부담 논란과 맞물려 주목받았다."
+        },
+        {
+          "term": "AI 대형 IPO",
+          "desc": "OpenAI가 상장을 미루면서 앤트로픽이 올해 마지막 대형 AI IPO 후보로 거론된다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "AI·반도체주 반등에 나스닥 상승, AI 신용 우려 완화",
+          "summary": "급락 이후 반도체와 AI 관련주가 반등하며 나스닥이 월가 상승을 이끌었다. 팔란티어, 데이터독, 마이크론 등이 되살아났고 아마존도 지수를 끌어올렸다. 엔비디아의 유럽 콘퍼런스와 메타 실적 발표 등 주요 일정을 앞둔 안도 랠리라는 평가다.",
+          "sources": [
+            {
+              "title": "Trading Day: AI storm abates - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHd4UG9XTVZhZXhtS1RfdXc1SVZQTUNFTERoTXNuWlJfemtBdGxMWEMtbnI0bEp6Sm9FeFk5Yi1lcjRWZE1pSTg3SmdhQ2k2b0E5VTM1aTBsR1dKd0Mwd0ExX2xMMUtNT2VGRHJiR1VRNXl5TVMtR1VnXzZRUDhZSkN6dEZUMEczaXNWazdzOFZnVG9PemQ4?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Micron and other chip stocks spring back to life after bruising selloff",
+              "url": "https://www.marketwatch.com/story/micron-and-other-chip-stocks-spring-back-to-life-after-bruising-selloff-16486541?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "U.S. Stocks Mostly Higher as AI Credit Worries Abate - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQlUyMFVFazFiUzkwOVR1LXd1TlBlWWNnd3VPLVJuVHd3Q2pjd0dIbnl5cnBzZ0p6SXpYSGMya21Jb004amZSUHpIQVRIYjhkMTBRdlFMeVNwZmYyZTlJdFdSbU5mLWhWdUF3MGxIWUstRkV4X0dvdmlxd3hIV2M1OEJPQUdmeXhDbzdYc094dHFLU3JsZEZZQjZpczNDcEU?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Nasdaq climbs as chip and AI-linked stocks bounce back - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPX21SVVhfUjZRQ255YlFzVWVEZ3BFMmt3aWlDdkVPVENFOExuRE9KOXZ6WjNqbzdHelUwdzZudy02TjlyNkxVZWcxQmFzZF9NaUE0SFZYaWI3dmxlYTBVdjdULWhLMkNQNnlMUXFaM1J5T1dPMEo3ajhkb0RQLUM3M0pkYlFqbHNKQ1U1c3k5WlUtdjR1UkNCV0JkdjJZTzdIa2c?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "AI stocks lead a rebound on Wall Street as European markets drop following protests - AP News",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXpsQTBIVTFZNVR4LVdWd2pmbHBUa18tWGRnZmFqVXFvN1dCaW9vTmRxcXNOVVZFNENxTjl2d3lTTXV3TU9aRkxhUzJSNWI5SlFyY1ZoazVBakQwN2VWVzdvYnQ3RU0zQWFjYzA5ZFJ2bFFQeHhYQTRHUTBxcFlHUXQzMV8xMEpTMmR6bA?oc=5",
+              "source": "AP News"
+            },
+            {
+              "title": "Update: Tech-Heavy Nasdaq Leads Wall Street's Relief Rally Ahead of Key Earnings - Yahoo! Finance Canada",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRzZXMTJoRzBEdXNWaFpRdFVrQnBPN09TUnIzcFhkSXJTRk9UVFdXYTB1TTFEZWZkcVNyN2hDdUNjbGEtVktLR3Y2T0RTNGUzd0dXUEU4NHo4dk15ZVpFMDlSdlI0MG1Mak9LRUFtODd5eGpNMTlXZXBhNFFnanB3VUNUbw?oc=5",
+              "source": "Yahoo! Finance Canada"
+            },
+            {
+              "title": "Palantir, Datadog and chip stocks bounce back as Amazon lifts Wall Street - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPLTJxSmJCOU8tTF9wMHl1cEJ5eXlUQTJEcXhyRjUxQmZoZS1FM0pLd19pUllsQ2p5anZGMkgwU1F5bFFRMnFLUzJaY0RZWldfX0QySjhBWk93YWNSQWxLM3VBZWhwdFVOVVpfZk9YZktkYkVWdjE2WlJvVUFHZ2swYzZzZDcyT1Y5SXFoZExEUmRDXzBtaTlwQWJIMGVCM0pTaU5nRTBERjdTX3dSZkVTZlRoS3ZNVVh4dGlKM2tad2FhMkozc2d5Tg?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "AI Stocks Lead Rebound on Wall Street - Newser",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEJXRVlTOV83QVBlNWpQYTV5RnQ2bmNycFdlTEVfUW1yWTE0NU5LMjZSaWtrVDZ1RS1wVnhZZEpJbFhyaVVtSnlrbmRzRjNlSVE5WFJMNVVGU1N5TlF2c3JjU3pTSTFSS1pnbWJ3TS1aMHFqUXFDaDZlaEppdjZKY295TFk?oc=5",
+              "source": "Newser"
+            },
+            {
+              "title": "US stocks today: Nasdaq leads Wall Street gains as chip, AI stocks rebound - The Economic Times",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSnFHMzlIVWI2bWY3UEJVU09jVHZfMllOU0RVanQzWHR2cjZscmNQaTVTR1hHaDFPZmxGaEV1MlhrSTVvZ3hCVl9MQkhVREpzaWZCcWhrUjBqczFnczJKUE8zdS03dUxQTjVyNUJyblJlVUoxRmVXY21RNTlpNERKQ0VocTFweGJyUGx4U200MTQ2ZER6aEVJTmtSMGFkWEltMlFKN3pBc3dwa1pEUDlyb213ckU1Qkw4Z3d2RTNoZDhzbzNOUFVfOHBkck82MXJYVExOcFpFSGJTWDBIQ0ZvNUpFUmY1dXlHWUpNVjJyOEIxbExU0gH6AUFVX3lxTFAyTW9Za0RTbjZwZ2g1enNUaXdBSjJRMnNLNHBIN2owSjFORndqMUpocnh6eDR4V1l6SDIzR1l4QXp5Z2VWU1kxN1RINmliWTBEOFlBaTVidm1hRFZ5ZmJzbmtsQTlqZ1hITERPRWlCTG1NTF9YRnRXRHE0aVlJZ1NQQzdsZUJPYkFmV0czcnlBa0s3ZnFqMVFDNGRfSnVzR2twWURCU3RlTFNBY0c0QzJLQVZrREROVjF2bEUtcm5JZU45RmsycUQ2cjhZY3NFR1NIQXJVZ2RPcWVYOGdRcWg2N1VmRDdEb0ZzdEM2Vm0xa05JR2YteVpRMVE?oc=5",
+              "source": "The Economic Times"
+            },
+            {
+              "title": "Stocks making the biggest moves premarket: Cleveland-Cliffs, Intel, Datadog, Amazon & more",
+              "url": "https://www.cnbc.com/2026/10/19/stocks-making-the-biggest-moves-premarket-clf-intc-ddog-amzn.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "JP모건 애널리스트, 인텔 부정적 의견 철회",
+          "summary": "4년간 인텔에 부정적이던 J.P. 모건 애널리스트가 의견을 거뒀다. 인텔의 제조와 칩 설계가 개선됐다는 것이 이유다.",
+          "sources": [
+            {
+              "title": "Why a former Intel skeptic is giving up his negative call on the stock after four years",
+              "url": "https://www.marketwatch.com/story/why-a-former-intel-skeptic-is-giving-up-his-negative-call-on-the-stock-after-four-years-47c2fab6?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "인텔",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "제조와 칩 설계 개선으로 JP모건이 부정적 의견을 철회함"
+            }
+          ]
+        },
+        {
+          "title": "일론 머스크, 미국 아동에게 스페이스X 지분 지급 공언…실적은 AI가 관건",
+          "summary": "머스크가 미국 아동 한 명당 스페이스X 주식 한 주를 주겠다고 밝혔다. 스페이스X 실적에서는 컴퓨팅 파워 임대가 매출 성장의 원천이지만 비용 부담도 큰 점이 핵심으로 꼽힌다.",
+          "sources": [
+            {
+              "title": "Musk Vows to Give Each U.S. Child a SpaceX Share - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnEzdmRoVkFpTFdKZnNNTjBrUXVkdXVUOUp5cmVoYzlscUFydDd2SWpKYjhta080R3ZQTFlwY0FHX0wtWVVjTDR1T3dxZUNyaC1JcXlsSm9hOHFJdjlUY0hXNWF3QTBaX3I4SHdLeGlET3NBVjlMSHc3WGVBZEdva25Uc1ZZUmpZWjlhN093?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "SpaceX earnings will be all about AI — for better or for worse",
+              "url": "https://www.marketwatch.com/story/spacex-earnings-will-be-all-about-ai-for-better-or-for-worse-89bbc772?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "앤트로픽, 올해 마지막 대형 AI IPO 후보로 부상",
+          "summary": "OpenAI가 상장을 미루면서 예측시장 칼시에서 앤트로픽이 2026년 마지막 대형 IPO로 거론된다. 다른 기업들도 상장을 연기했다.",
+          "sources": [
+            {
+              "title": "Anthropic is AI trade's last big hope for a major IPO this year",
+              "url": "https://www.cnbc.com/2026/10/19/anthropic-ipo-ai-trade.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "넷플릭스·테슬라·IBM 등 실적 발표 앞두고 관심",
+          "summary": "넷플릭스는 구조조정 직후 실적을 내놓으며 향후 방향에 의문이 따른다. 월가는 테슬라의 분기 실적 부진을 예상하고 있고, IBM과 AI 소프트웨어 종목은 수익화 여부가 시험대에 올랐다.",
+          "sources": [
+            {
+              "title": "3 AI Software Stocks Facing The Real Test Of Monetization This Earnings Season - Simply Wall Street",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa2dpZmNhMnRPUC1yb2wtbmxPTHN4YUU0RHhXT3N1T2JDcGxRN19PeVZMeUdQbUlMbENYOWxlNmtyR0ZMOWpRamJpV295YVQ0REtLQk0zYXRWME01Q05yR3BlRU9kbnppWTgzYUpMSUxTU2o5MzE5cG9haWdaT2xYVUxtNDljbkZveUs3Q20wcE10R2J0UmhHWGtoVUNTMnZuOWppZU9uU3V0RjBWaDFHSlVISDdkNTc2UnFCbUJfdHJLdG9y0gHKAUFVX3lxTE9WWW10ZC1LbjNVZmhMRGFyN2lsal94ZGhvaGgwcEdPbE96TDFubTJFTXcyTE4tQVp3MVlqYVR6a2FRYy1pN3VXeFBPUUlmb0RaVERCaUY1M2dUeFNHODNiN2pfNVFKZ3h6S1NqTzRoMnJGZHBNaXlYQ18zLWRwS2dPOXNCcXpuUzM4dDBhZ3Zqc2ZXby12VHN4VEpadDZmTE5FRXNfR3psTThvSnFWVVJaZjBSeFR1Yi1TaXFWXzFZWFp3akloZjJlQmc?oc=5",
+              "source": "Simply Wall Street"
+            },
+            {
+              "title": "Netflix Earnings Come After Layoffs, Questions About What's Next - Deadline",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1uZWhJVXhVTWt0REo1WW5qaFRHZGk3N1RwaDdLZVU5M3hzS3E1eFRHSHIxdVh4U2dJZllrcWF3NF82Nk1Xa0V6cEVBN092UlZ5dS1qVlRkTHVrbFJaVjh3cHpxMC0yeVJvMHprRzdCTmtRNEQ5S1AxeE1vTlI?oc=5",
+              "source": "Deadline"
+            },
+            {
+              "title": "Earnings Week Focus Might Change The Case For Investing In IBM Stock - Simply Wall Street",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNczM0X2dHM2JrN1NXNzF5TmFHQlJoWG9rRzl1MmlzNzIzWW5Pc0wtZFNTYWVDaHhVdzczV2VrUUlUNy13VlR4RWZXeWdNdDNNVHl0TUt4cEtCV0NiT1pGU1dmTS0yQkd3dFNfSFVwTkpNdDlSeUNRMVdVRmhXbWs0WXY2aW95QVlZWURidWtaYjNUckl5eGVsbDZaaERUNnExemljTmp0b1g1aFVKbjAweFcyOWlDcFVZaUQwcG4xODltVzYyVWl3OURWX1B1S2xDZFFKSVBTa19uYWFIc0Z2OdIB5gFBVV95cUxOOWpYakV2TGVWeWRtbnVkRG5VdmhFSXg4TjFhazdrbnBVdk1KZVJ5Xy1OekdxSjB5dVNLTTMxcW5TWkh6SUg1aHRtYjFBVGxxa3RZYzd1QjFqMlQ1N1VnbmoyRkJpWlEwZUtqeFlnTDh6TkZ3S0twOHVneG5CVFVzS0ZobUs5c0JLY2pPS3U0emxHZTFLdkVaOURYY19uamk0VmN0SVhKcEpXd3dnUnh4dUUxZ2RwdkpQNDZFX1A5b25yTFlxYW9BUDZGc2xsbnJWajB2T1NrN3Y3c0JuVlFMajM3cjk3Zw?oc=5",
+              "source": "Simply Wall Street"
+            },
+            {
+              "title": "Wall Street Projects A Down Quarter For Tesla Earnings; Stock Rebounds - Investor's Business Daily",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQV9OVjFwZ1IzZ3Y2T1NKX2NiTzlFR3ZZaUFJNlpiYXVjSnlLQzMyckExVXZ4VXlSczFRZkR3R2tVc3ZZd2k4MFhhVVpobXFzUjVjTnJ0Z0stcXVBV2xlOF84N0w1Q0pSWHBUak1ScFdBSktiTnhobGdXaG5nWHhRQjF6TUZQU3pKS182aGNnUlF4alpF?oc=5",
+              "source": "Investor's Business Daily"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "정크본드 시장, 엇갈린 신호로 투자자 불안",
+          "summary": "가장 위험한 정크본드가 경고 신호를 보내는 가운데 신용시장이 유례없는 혼조 메시지를 내고 있다.",
+          "sources": [
+            {
+              "title": "Credit markets have entered uncharted territory as the riskiest junk bonds send a warning to investors",
+              "url": "https://www.marketwatch.com/story/credit-markets-have-entered-uncharted-territory-as-the-riskiest-junk-bonds-send-a-warning-to-investors-816a05d5?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "중간선거 이후 증시 강세 전망 근거 제시",
+          "summary": "역사적으로 중간선거 이후 6개월간 증시가 강한 상승세를 보였다는 분석이 나왔다.",
+          "sources": [
+            {
+              "title": "Why the midterm elections are likely to become a strong tailwind for the stock market",
+              "url": "https://www.marketwatch.com/story/why-the-midterm-elections-are-likely-to-become-a-strong-tailwind-for-the-stock-market-3edfca6c?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "JP모건, 국방 기술에 50억 달러 투자",
+          "summary": "JP모건체이스가 자체 대차대조표로 국방 기술·하드웨어·공급망에 이미 50억 달러를 직접 투자했다. 로봇 공장과 극초음속 미사일 등이 포함된다.",
+          "sources": [
+            {
+              "title": "Robot factories and hypersonic missiles: JPMorgan Chase's first $5 billion of defense investments",
+              "url": "https://www.cnbc.com/2026/10/19/jpmorgan-security-defense-investments.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "W.R. 버클리, 3분기 매출 예상 하회",
+          "summary": "W.R. 버클리가 2026년 3분기 매출에서 시장 기대에 못 미쳤다.",
+          "sources": [
+            {
+              "title": "W. R. Berkley (NYSE:WRB) Misses Q3 2026 Sales Expectations, Stock Drops - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3hDeHFSU2N6SG1pMGZ4WkdYMURHOUdXVFpYbzJWRjdRY2o1NkZIQXRkWDRvQjJOdmRkVnRlMVB0bjFmMkJHbEtIMEozWjBPcnlQMEYtY0dNbFVMakcyc3UybkN6ank2NGpOUW9WMkVOYTdmNjRybjh1ZGhIa251Q2tESkNlcmsyMk5Yd2xR?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
