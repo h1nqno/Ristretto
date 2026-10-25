@@ -1,0 +1,605 @@
+{
+  "date": "2026-10-26",
+  "generatedAt": "2026-10-25T22:19:03.402Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5550.3,
+      "change": 16.53,
+      "changePct": 0.3,
+      "time": "2026-10-23T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 751.69,
+      "change": -12.41,
+      "changePct": -1.62,
+      "time": "2026-10-23T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 25955.34,
+      "change": -53.52,
+      "changePct": -0.21,
+      "time": "2026-10-23T21:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7623.68,
+      "change": -39.75,
+      "changePct": -0.52,
+      "time": "2026-10-23T20:38:21.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 52215.16,
+      "change": -652.82,
+      "changePct": -1.23,
+      "time": "2026-10-23T20:42:55.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 47,
+      "failedFeeds": [],
+      "overview": "오늘은 에이전트 구조를 단순화하거나 여러 에이전트를 관리하는 도구, 오픈 모델의 성능과 비용 효율을 높이는 소식이 두드러졌다. 반면 소형 CNN이 최신 LLM보다 나은 결과를 낸 사례처럼 용도에 맞는 모델 선택을 다시 보게 하는 이야기도 화제였다.",
+      "keywords": [
+        {
+          "term": "단일 에이전트 통합",
+          "desc": "여러 서브에이전트로 나누던 작업을 하나의 에이전트가 필요할 때 맥락을 불러와 처리하게 하는 방식입니다. 모델이 복잡한 일을 혼자 감당할 수 있게 되면서 주목받습니다."
+        },
+        {
+          "term": "오케스트레이션 하네스",
+          "desc": "같은 모델의 여러 인스턴스가 문제를 나눠 풀고 결과를 공유하도록 묶어 주는 실행 틀입니다. 추가 학습 없이 작은 모델의 성능을 끌어올리는 데 쓰입니다."
+        },
+        {
+          "term": "관리형 에이전트(Managed Agents)",
+          "desc": "에이전트의 도구, 트리거, 실행 기록을 한곳에서 설정하고 관리하는 서비스 형태입니다. Google AI Studio가 허브를 준비 중입니다."
+        },
+        {
+          "term": "긴 대화 성능 저하",
+          "desc": "대화가 길어질수록 AI가 앞의 내용을 놓치거나 엉뚱하게 답하는 현상입니다. 새 대화로 옮기거나 맥락을 정리해서 넘기는 방식으로 대응합니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Anthropic, 서브에이전트 여러 개 대신 단일 에이전트 전환 권고하고 마이그레이션 키트 공개",
+          "summary": "Anthropic은 모델이 복잡한 작업을 혼자 처리할 수 있게 된 만큼, 서브에이전트를 맥락을 필요할 때 불러오는 단일 에이전트로 통합할 수 있는지 검토하라고 밝혔다. 한 아키텍처 비교에서는 단일 에이전트 구성이 약 두 배 빨랐다. 전환을 돕는 마이그레이션 키트도 GitHub에 공개했다.",
+          "sources": [
+            {
+              "title": "Anthropic says one AI agent beats many subagents now that models can handle complexity alone",
+              "url": "https://the-decoder.com/anthropic-says-one-ai-agent-beats-many-subagents-now-that-models-can-handle-complexity-alone/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "핵심 권고: 전문 서브에이전트를 여러 개 두기보다, 필요할 때 컨텍스트를 불러오는 단일 에이전트로 통합할 수 있는지 평가해 보라는 것이다.",
+            "이유: 서브에이전트가 많으면 지연과 비용이 늘고 핸드오프마다 정보가 유실되며, 한 비교에서는 단일 에이전트 구조가 약 2배 빨랐다.",
+            "설계 방식: 워크플로를 스킬로 묶고 도구는 도구 검색으로 필요할 때 로드하며, 작은 중앙 팀이 시스템 프롬프트와 품질을 맡는다. 도구 정의가 30~50개를 넘으면 도구 선택이 나빠지므로 팀별 담당자가 스킬 라이브러리를 관리한다.",
+            "서브에이전트가 여전히 맞는 경우: 단일 에이전트의 컨텍스트 윈도우에서 성능 저하가 측정될 때, 별도 컨텍스트로 병렬 작업이 필요할 때, 도구 선택이 어려울 때다.",
+            "맹목적 통합은 위험하다: 한 지원 에이전트 테스트에서는 서브에이전트를 합치자 지연은 줄었지만 잘 되던 프로세스가 깨졌다. Anthropic은 단계별 마이그레이션 키트를 GitHub에 공개했다."
+          ]
+        },
+        {
+          "title": "Corgi, Claude Code·Codex 등 여러 AI 코딩 에이전트를 한눈에 관리하는 터미널 도구",
+          "summary": "작업 공간별로 에이전트와 터미널을 묶고, 어떤 에이전트가 작업 중인지와 사용자 입력이 필요한 곳을 한눈에 보여 주는 터미널 멀티플렉서다. Claude Code, Codex, Pi, OpenCode를 지원하며 기존 계정으로 새 작업을 시작하거나 이전 대화를 검색해 재개할 수 있다.",
+          "sources": [
+            {
+              "title": "Corgi - 여러 AI 코딩 에이전트를 한눈에 관리하는 터미널 도구",
+              "url": "https://news.hada.io/topic?id=35971",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Corgi는 Claude Code, Codex, Pi, OpenCode 에이전트와 터미널을 작업 공간별로 묶어 관리하는 터미널 멀티플렉서이며, 사이드바에서 작업 중·입력 필요·완료·읽지 않음 상태를 구분하고 F1로 확인이 필요한 에이전트로 이동한다.",
+            "에이전트별 컨텍스트 사용률, 토큰, 계정 한도와 최근 활동을 보여 주고, 수정 파일 diff 리뷰(줄별 메모를 에이전트에 전달)와 Git worktree 상태 확인도 지원한다.",
+            "tmux처럼 접속을 끊어도 에이전트와 개발 서버가 계속 실행되고 `corgi` 명령으로 다시 접속하며, 탭·패널을 닫으면 프로세스가 종료된다. 충돌·재부팅 후에는 화면 배치와 출력, 에이전트 대화는 복구하지만 일반 프로세스의 메모리 상태는 복원하지 않는다.",
+            "작업 공간별 CPU·메모리·디스크·GPU 사용량을 표시하고, tmux·Herdr·cmux 단축키 프리셋과 기존 작업 공간 가져오기를 제공한다. SSH는 `ssh -t host corgi`로 접속하며, 이미지 붙여넣기에는 Ghostty Nightly가 필요하다.",
+            "macOS·Linux·WSL에서 쓸 수 있고 TypeScript/Bun 기반 MIT 라이선스다. 댓글에서는 원격 머신 연동 부족, 화면 깜빡임 버그, 거대한 TS 파일에 대한 우려가 나왔고, 개발자는 원격 연결을 다음 주요 기능으로 예고했다."
+          ]
+        },
+        {
+          "title": "Qwen3.8-27B 5개를 GVS5H 하네스로 엮어 Fable 5에 필적하는 코딩 성능",
+          "summary": "GVS5H는 같은 모델의 새 인스턴스들이 문제를 쪼개고 공유 파일시스템으로 협업하는, 학습이 필요 없는 방식이다. 로컬에서 구동한 오픈 웨이트 Qwen3.8-27B가 LiveCodeBench 고난도 문제에서 단일 호출 pass@1 66.8%보다 높은 성능을 보였다.",
+          "sources": [
+            {
+              "title": "Qwen3.8-27B 모델 5개, GVS5H 하네스로 Fable 5에 필적하는 성능 달성",
+              "url": "https://news.hada.io/topic?id=35963",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "GVS5H는 학습 없이 동일 모델의 새 인스턴스들이 문제를 분해하고, 계획·메모·현재 해법을 담은 공유 파일시스템으로 협업하는 자기 오케스트레이션 방식이다.",
+            "최신 LiveCodeBench 고난도 100문제에서 로컬 Qwen3.8-27B의 pass@1은 단일 호출 66.8%에서 92.4%로 올라 Fable 5의 90.4%를 넘었고, 오케스트레이션을 적용한 Qwen3.8 Flash Next는 93.0%를 Fable 5 비용의 9%로 기록했다.",
+            "모델 11개에서 최대 25.6%포인트 향상됐지만 일부 모델은 변화가 없거나 하락했고, 성능 향상은 문제 분해와 지속적 문맥 유지에서 비롯된 것으로 분석됐다. Opus 5 결과는 이전 버전 하네스로 OpenRouter에서 1회만 실행해 조건이 다르다.",
+            "직접 돌리려면 uv와 해당 모델의 API 키가 필요하다. `--engine multiagent`는 매니저 방식, `--engine single`은 단일 호출 기준선이며, 결과는 runs/results.json에 저장된다. 코드는 MIT, 논문과 데이터는 CC BY 4.0이다.",
+            "댓글에서는 이미 포화된 낡은 벤치마크라는 점, 학습 데이터 오염 가능성, 다른 모델에 같은 하네스를 붙인 비교가 없다는 점, 도구를 쓰지 않는 벤치마크 규칙을 무시했다는 점이 한계로 지적됐다."
+          ]
+        },
+        {
+          "title": "Kimi K3.1 Pro, Artificial Analysis 지수 55점으로 가성비 상위권",
+          "summary": "Kimi K3.1 Pro는 Artificial Analysis Intelligence Index에서 55점을 기록해 비슷한 가격대 모델의 중앙값 27점을 크게 웃돌았다. 과제당 평가 비용은 2.11달러이고, Kimi API 기준 100만 토큰당 입력 2달러, 출력 10달러다.",
+          "sources": [
+            {
+              "title": "Kimi K3.1, Artificial Analysis에서 55점 기록하며 파레토 선에 위치",
+              "url": "https://news.hada.io/topic?id=35984",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Kimi K3.1 Pro는 Artificial Analysis Intelligence Index 55점으로 유사 가격대 중앙값 27점을 크게 웃돌며, 순위는 215개 모델 중 4위다.",
+            "가격은 100만 토큰당 입력 2달러, 출력 10달러(비교군 중앙값과 같음)이고, 지수 과제당 평가 비용은 2.11달러다.",
+            "출력 속도는 초당 57.5토큰으로 중앙값 82.3보다 느리지만 첫 토큰까지는 3.07초로 중앙값 3.90초보다 짧다. 지수 평가에서 출력 토큰을 1억 5,000만 개 생성해 중앙값 8,700만 개보다 장황하다.",
+            "2조 8,000억 파라미터의 독점 추론 모델로 가중치는 비공개이며, 텍스트·이미지 입력과 텍스트 출력, 100만 토큰 컨텍스트를 지원하고 API 제공업체는 2곳이다.",
+            "지수는 추론·지식·수학·코딩 등 10개 평가를 통합한 것이다. 댓글에서는 이런 벤치마크가 Opus급 실사용 체감을 반영하지 못하고 기존 벤치마크에 과최적화됐을 수 있다는 의견이 있었다."
+          ]
+        },
+        {
+          "title": "Cerebras, 여러 WSE-3T 웨이퍼로 조 단위 파라미터 모델 배포",
+          "summary": "Cerebras는 모델 가중치를 여러 웨이퍼의 온칩 메모리에 나눠 올리고 파이프라인으로 실행해, 수조 개 파라미터 모델을 초당 1,000~2,000개 이상의 토큰 속도로 구동한다고 밝혔다. 약 3조 파라미터의 Kimi K3는 4비트 가중치 양자화를 적용했다.",
+          "sources": [
+            {
+              "title": "Cerebras, 조 단위 파라미터 AI 모델 배포",
+              "url": "https://news.hada.io/topic?id=35965",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Cerebras Deploys Trillion-Parameter AI Models",
+              "url": "https://www.cerebras.ai/blog/how-we-deploy-trillion-parameter-frontier-models-on-cerebras",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Cerebras는 모델을 여러 WSE-3T 웨이퍼의 온칩 SRAM에 나눠 배치하고 파이프라인으로 실행해, 조 단위 파라미터 모델을 초당 1,000~2,000개 이상의 토큰으로 구동한다고 설명한다.",
+            "약 3조 파라미터 Kimi K3(선형 어텐션 69층, 밀집 24층)를 4비트 가중치와 8비트 KV 캐시, 요청당 평균 256k 토큰으로 가정하면 레이어당 약 16GB이고, 웨이퍼당 밀집 레이어 1개 또는 선형 레이어 2개를 놓아 총 59개 웨이퍼(35+24)가 필요하다.",
+            "레이어 전체가 44GB SRAM에 들어가므로 가중치는 이동하지 않고 활성화 값만 웨이퍼 사이를 이동하며, Ethernet 기반 RDMA의 홉당 지연은 약 2마이크로초다.",
+            "각 파이프라인 단계가 서로 다른 요청을 동시에 처리하고, 마이크로배치가 작으면 개별 요청이 빨라지고 크면 전체 처리량이 늘어난다. 동시 요청 수의 상한은 밀집 레이어 KV 캐시용 온칩 메모리가 정한다.",
+            "시스템 효율은 동시성이나 배치 크기보다 같은 출력 속도에서의 전력당 총 토큰 처리량으로 평가해야 하며, 더 큰 모델도 웨이퍼를 추가해 같은 방식으로 확장한다. 댓글에서는 4비트 양자화에 따른 품질 저하와 지원 모델 제한이 지적됐다."
+          ]
+        },
+        {
+          "title": "Nvidia, 로봇 영상 라벨링 데이터 엔진 Flora 오픈소스 공개",
+          "summary": "Flora는 로봇 영상 1시간 라벨링 비용을 GPT-6 Astra의 88달러에서 72센트로 낮추면서 품질 점수는 약간 더 높았다. 파인튜닝한 Qwen3.5 모델 3개 기반의 오픈 시스템이며, 로봇 동작 오류를 경쟁 시스템보다 훨씬 잘 잡아낸다.",
+          "sources": [
+            {
+              "title": "Nvidia open-sources Flora to make robot video labeling 125x cheaper than GPT-6 Astra",
+              "url": "https://the-decoder.com/nvidia-open-sources-flora-to-make-robot-video-labeling-125x-cheaper-than-gpt-6-astra/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Nvidia GEAR 연구실의 오픈 데이터 엔진 Flora는 로봇 영상에 필요한 세 가지 라벨(시간대별 행동 설명, 단계별 진행 평가, 작업 성공 판정)을 모두 만든다. 모델은 Hugging Face에 공개됐고, GR00T 학습에서 512개 GB300 GPU로 하루 최대 20만 시간 분량 영상을 라벨링한다고 한다.",
+            "구성은 파인튜닝한 Qwen3.5 모델 세 개다. 9B가 영상을 행동 구간으로 나누고, 27B가 앞뒤 맥락을 반영해 설명하며, 또 다른 27B인 Flora-Rewarder가 에피소드 성공도(1~5점), 0.5초 단위 단계 분류, 자체 루브릭 점수를 맡는다.",
+            "50개 영상 테스트에서 Flora는 주석 품질 57.1%로 GPT-6 Astra의 53.7%를 근소하게 넘었고, 영상 1시간당 비용은 0.72달러 대 88.49달러였다. 다만 비용은 GPU 시간당 10달러 가정에 따른 추정치이고, 평가자인 GPT-6 Astra가 시험 대상이기도 한 한계가 있다.",
+            "Flora는 행동 경계 탐지와 짧은 동작이 많은 영상에서 강했다. 한 영상에서 37개 중 34개를 찾아낸 반면 Astra는 4개였다. 중간 실패 단계는 53.3%를 잡아냈지만(경쟁 모델은 최대 11.7%) 정상 단계의 약 11%를 오탐했다.",
+            "Astra는 WGO-Bench, 로봇 영상, 루브릭 점수에서 앞섰고, Flora는 행동을 과도하게 쪼개거나 접시 닦기를 냅킨 접기로 잘못 설명하기도 한다."
+          ]
+        },
+        {
+          "title": "AI 생성 HTML 대시보드가 8개월 만에 Looker 사용량을 약 3분의 1 줄여",
+          "summary": "약 500명 규모 회사에서 AI가 만든 HTML 대시보드 서비스가 8개월 만에 Looker와 비슷한 주간 사용자를 확보했고 Looker 사용량은 약 3분의 1 감소했다. 고정된 차트 대신 원하는 디자인과 버튼, 자동 갱신을 프롬프트로 구현할 수 있어 재무·운영·마케팅 직원도 활용한다.",
+          "sources": [
+            {
+              "title": "연 15만 달러짜리 Looker를 AI가 만든 HTML 대시보드로 대체할 수 있을까?",
+              "url": "https://news.hada.io/topic?id=35975",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "약 500명 회사의 데이터 엔지니어 3명이 2026년 2월 만든 HTML 호스팅 서비스가 8개월 만에 Looker와 비슷하거나 많은 주간 사용자를 확보했고, Looker 사용량은 약 3분의 1 줄었다. Looker를 완전히 대체한 것은 아니다.",
+            "구조는 Claude가 화면을 만들고, dbt가 데이터 모델을 제공하며, Snowflake가 조회자 OAuth 토큰으로 접근 권한을 관리하는 방식이다. 자유로운 디자인과 버튼, 예약 재생성 덕분에 사용이 늘었다.",
+            "초기에는 대시보드 JavaScript가 세션과 같은 출처에서 실행되는 등 XSS 구멍에 가까웠다. 이후 대시보드마다 독립 출처의 샌드박스 iframe과 엄격한 CSP를 적용하고, 1시간짜리 콘텐츠 토큰으로 자격 증명을 분리했으며, 게시 후 메타데이터 검사와 AI 업로드 초안의 수동 Publish 단계를 더했다.",
+            "비용은 8개월 직접 지출 8,300달러(Claude 6,400달러, AWS 1,900달러)였고 연간 총액은 약 2만 달러로 추산된다. 대시보드 하나당 토큰 비용은 Opus 5.5 이후 약 2.50달러에서 0.50달러로 내려갔다. 다만 엔지니어 3명의 투입 시간은 비용에서 빠져 있다.",
+            "기존 dbt·Snowflake 플랫폼과 이를 아는 팀이 있을 때 유리하며, 새 팀을 채용해야 한다면 경제성이 달라진다. 지금 처음 시작한다면 Claude Dashboards를 먼저 검토할 만하다."
+          ]
+        },
+        {
+          "title": "10년 된 CNN이 피부암 진단에서 최신 LLM보다 높은 정확도",
+          "summary": "조직검사로 확인한 피부 병변 200개를 6개 진단으로 분류하는 시험에서 Inception v3 기반 CNN은 125개(62%)를 맞혔고, GPT-6 Astra와 Claude Fable 5.1은 각각 84개, 85개(42%)를 맞혔다. CNN은 공개 피부과 이미지로 약 20분간 미세 조정한 모델이다.",
+          "sources": [
+            {
+              "title": "10년 된 CNN, 피부암 진단에서 최첨단 LLM보다 높은 성능 기록",
+              "url": "https://news.hada.io/topic?id=35987",
+              "source": "GeekNews"
+            },
+            {
+              "title": "A 10-year-old CNN outperforms frontier LLMs for skin cancer diagnosis",
+              "url": "https://lynchlab.net/llm-skin-cancer",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "조직검사로 확진한 피부 병변 200개(6개 진단)에서 Inception v3 기반 CNN은 62%(125개)를 맞혔고, GPT-6 Astra와 Claude Fable 5.1은 각각 42%(84개, 85개)였다. 두 번째 후보까지 허용하면 173개 대 134개, 138개다.",
+            "CNN은 ISIC 이미지 68,011장으로 H100 한 대에서 약 20분 미세조정했고, 시험 병변과 같은 병변·환자의 다른 사진은 학습·검증에서 제외했다. 시험 사례는 모델 선택이나 임계값 설정에도 쓰지 않았다.",
+            "진료 종료 판단은 달랐다. 기본 임계값에서 흑색종 30개 중 CNN은 18개를 종료 대상으로 판단했고 GPT-6 Astra는 3개, Claude Fable 5.1은 4개였다. 위험 병변을 계속 진료 대상으로 남긴 수는 LLM이 97개, 96개로 CNN의 77개보다 높았지만 안전한 병변 종료는 32개, 22개 대 76개로 CNN이 더 잘 구분했다.",
+            "오류 양상도 달랐다. LLM은 특정 진단을 과도하게 선택했고(Astra는 기저세포암 25개를 75개로, Fable은 광선각화증 20개를 53개로 판단), CNN은 놓친 흑색종을 모반이나 지루각화증으로 오인했다. CNN도 기저세포암과 광선각화증에서는 LLM에 뒤졌다.",
+            "한계: 어려운 생검 사례 200개(흑색종 30개)라는 작은 표본이고 LLM은 사례당 1회만 실행했다. LLM의 학습 데이터 오염 가능성이 있고, Inception v3는 최신 피부암 AI가 아닌 기준 모델이다. 댓글에서는 신뢰구간과 혼동행렬이 없다는 점이 지적됐다."
+          ]
+        },
+        {
+          "title": "OpenMobile-2, 110개 이상 앱으로 훈련한 오픈소스 스마트폰 에이전트",
+          "summary": "연구진은 실제 인기 앱 복제본 35개를 포함해 앱 110개 이상으로 구성한 오픈 훈련 환경을 만들었다. 스마트폰 에이전트는 데이터 양보다 다양한 앱으로 훈련할 때 더 좋아지며, 실제 안드로이드 기기에서 독점 모델에 필적한다고 보고했다.",
+          "sources": [
+            {
+              "title": "OpenMobile-2 proves open-source smartphone agents can rival proprietary models",
+              "url": "https://the-decoder.com/openmobile-2-proves-open-source-smartphone-agents-can-rival-proprietary-models/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "OpenMobile-2는 110개 이상의 시뮬레이션 앱(중국 앱 35개를 새로 구현한 것 포함)에서 스마트폰 에이전트를 훈련하는 오픈소스 프로젝트다. Qwen3.5 9B와 Qwen3.6 27B 기반 모델, 훈련 환경, 데이터, 재현 방법을 공개한다.",
+            "핵심 발견은 데이터 양보다 앱의 다양성이 중요하다는 것이다. 같은 데이터량에서 앱 수만 늘렸더니 처음 보는 앱의 성공률이 60.7%에서 67.5%로 올랐다.",
+            "큰 모델은 AndroidWorld에서 67.1점에서 79.9점, MobileWorld에서 35.9점에서 50.4점으로 올랐다. 실제 기기 기준 SPA-Bench에서는 31.9점에서 59.6점으로 올라 오픈 모델 중 최고다.",
+            "50개 이상의 앱이 '장바구니 담기' 같은 직접 명령을 제공하며, 별도 훈련을 하면 최대 10.3%포인트 더 많은 작업을 풀고 약 5단계를 덜 쓴다. 다만 시뮬레이션 앱에만 있는 실험적 방식이다.",
+            "한계: 예시 데이터를 만든 교사 모델이 Gemini 3.1 Pro라서 폐쇄 모델에서 배운 셈이고, 강화학습의 추가 이득은 제한적이었다. 큰 모델의 AndroidWorld 점수는 오히려 80.8에서 79.9로 약간 낮아졌다."
+          ]
+        },
+        {
+          "title": "Google AI Studio, Managed Agents 허브 준비 중",
+          "summary": "Google AI Studio가 에이전트, 도구, 트리거, 실행을 설정하는 Managed Agents 허브를 준비하고 있다. 출시 일정은 확인되지 않았다.",
+          "sources": [
+            {
+              "title": "Google AI Studio prepares new Managed Agents hub",
+              "url": "https://www.testingcatalog.com/google-ai-studio-prepares-new-managed-agents-hub/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Google이 Google AI Studio에 Agents, Environments, Credentials, Triggers, Runs 메뉴를 갖춘 Managed Agents 전용 섹션을 준비 중이다. 에이전트 설정, 도구 연결, 실행 트리거 정의, 지난 실행 점검을 한곳에서 할 수 있으며 출시일은 확정되지 않았다.",
+            "10월 22일 발표된 Agent Compute Engine은 하드웨어 격리 microVM, 지속되는 작업 공간, 빠른 일시 중지·재개를 제공하는 서비스이며 프리뷰는 몇 달 안에 나올 예정이다. AI Studio 인터페이스와의 연결은 확인되지 않았다.",
+            "AI Studio 프로젝트 지출 한도는 청구 데이터가 약 10분 늦어 초과될 수 있어, 장시간 에이전트 작업에서는 비용 관리에 주의가 필요하다. 이 지연은 원래 24시간 넘게 걸리던 것을 줄인 것이고 Google은 실시간 버전을 추진 중이다.",
+            "Google AI Pro 구독자는 월 10달러의 GenAI·클라우드 크레딧을 받으며(AI Ultra는 더 많음), 크레딧은 지급 1년 뒤 만료된다."
+          ]
+        },
+        {
+          "title": "Meta Muse 어시스턴트에 아바타 공유 기능 개발 중",
+          "summary": "Meta가 Muse에 아바타 공유 기능을 개발 중이며, 웹 인터페이스에서 소셜 링크와 네 가지 미리보기 상태가 확인됐다.",
+          "sources": [
+            {
+              "title": "Meta is working on avatar sharing for Muse assistant",
+              "url": "https://www.testingcatalog.com/meta-is-working-on-avatar-sharing-for-muse-assistant/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Meta가 웹의 Muse 에이전트에 아바타 공유 기능을 개발 중이다. 아바타 편집 옆에 Share 옵션이 생기고, 누르면 애니메이션 아바타 팝업에서 소셜 공유나 자동 생성 링크 복사를 할 수 있다.",
+            "사용자는 작업 중 모드를 포함한 네 가지 상태로 아바타를 미리 볼 수 있다. 기능은 Muse 웹 구현에서 발견됐고 아직 공개되지 않았으며 출시일도 확정되지 않았다.",
+            "아바타 갤러리나 스토어로 이어질 수 있고, Muse는 아바타를 에이전트 정체성의 중심에 둔다는 점에서 Codex Pets와 다르다. 여러 아바타 저장·전환, 에이전트 전체 공유 지원 여부는 불확실하다.",
+            "Muse는 최근 일본에서 출시됐고, Muse Realtime Avatar는 웹에서 아직 개발 중으로 보인다."
+          ]
+        },
+        {
+          "title": "Mac 잠자기 방지·화면 끄기·잠금을 한곳에서 제어하는 도구 공개",
+          "summary": "오래 걸리는 AI 작업을 돌리면서 화면만 끄거나 잠금까지 걸어 두고 싶은 사용자를 위해 만든 도구가 Show GN에 공유됐다. 모든 AI 도구가 잠자기 방지를 지원하는 것은 아니고 caffeinate 같은 방법도 있다는 점에서 나온 대안이다.",
+          "sources": [
+            {
+              "title": "Show GN: 맥의 잠자기 방지·화면 끄기·잠금을 한곳에서 제어하는 도구",
+              "url": "https://news.hada.io/topic?id=35978",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Sleeplesshan은 맥의 잠자기 방지, 화면 끄기, 덮개 닫힘 동작을 한곳에서 제어하는 macOS 앱이다. 잠자기 금지는 `pmset disablesleep` 전역 설정을 쓰고 실제 값을 읽어 반영하므로 다른 도구에서 바꾼 값도 나타나며, 변경에는 관리자 인증이 필요할 수 있다.",
+            "'디스플레이 끄기'는 내장 디스플레이 밝기를 0으로 낮추고 마우스를 움직이면 복원한다. '잠금 후 디스플레이 끄기'는 Control–Command–Q 단축키를 보낸 뒤 1.5초 후 디스플레이 잠자기를 요청하며, 손쉬운 사용 권한이 필요하다. 잠금이 실제로 됐는지는 확인하지 않으므로 단축키를 바꿨다면 먼저 점검해야 한다.",
+            "덮개 닫힘 동작은 잠자기 금지가 켜져 있고 앱이 실행 중일 때만 동작하며, 새로 설치하면 비활성화 상태다. 이미 닫힌 덮개를 처음 관찰했을 때는 동작하지 않고 배터리 방전이나 하드웨어 보호는 우회하지 않는다.",
+            "macOS 14 이상 Apple Silicon만 지원하고 Intel 빌드는 없다. 배포본은 ad-hoc 서명이라 첫 실행이 차단될 수 있고 업데이트 시 손쉬운 사용 권한을 다시 줘야 할 수 있다. 밝기 제어는 문서화되지 않은 DisplayServices 함수를 써서 macOS 업데이트로 깨질 수 있으며 내장 패널만 지원한다.",
+            "네트워크 통신이나 사용 정보 수집이 없고 MIT 라이선스다. 한국어·영어 전환, 메뉴 막대, 로그인 시 실행을 지원하며 `--diagnose` 옵션으로 읽기 전용 진단을 할 수 있다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 51,
+      "failedFeeds": [],
+      "overview": "코스피가 한 달 새 18.8% 급락하며 5,500선까지 밀렸고, 외국인·개인 동반 매도와 거래대금 감소로 변동성이 커졌습니다. 골드만삭스가 코스피 목표를 9,000으로 낮추면서도 저평가 판단은 유지했고, 삼성E&A 등 실적 호재 종목과 저PBR 기업 명단 공개(다음 달 2일)가 관심을 끌었습니다.",
+      "keywords": [
+        {
+          "term": "코스피 급락",
+          "desc": "한 달 새 코스피가 18.8% 떨어지며 10대 그룹 시총 1100조원이 사라졌고, AI 수익성 논란과 중동 충돌이 변동성을 키웠습니다."
+        },
+        {
+          "term": "골드만삭스 목표 하향",
+          "desc": "코스피 12개월 목표를 1만2000에서 9000으로 25% 낮췄지만 저평가 판단은 유지해 상승 여력 논쟁이 이어졌습니다."
+        },
+        {
+          "term": "외국인 수급",
+          "desc": "외국인이 삼성전자·SK하이닉스를 대규모로 매도하고 개인도 팔면서 수급 부담이 커졌습니다."
+        },
+        {
+          "term": "저PBR 명단 공개",
+          "desc": "다음 달 2일 거래소의 저PBR 기업 명단 공개를 앞두고 62개 상장사가 자발적 개선계획을 공시했습니다."
+        },
+        {
+          "term": "넥스트레이드 부진",
+          "desc": "대체거래소 NXT의 거래량이 1년 새 40% 줄고 기관 참여가 적어 유동성 문제가 지적됐습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "골드만삭스, 코스피 12개월 목표 1만2000→9000으로 25% 하향",
+          "summary": "골드만삭스가 최근 증시 급락을 반영해 기업가치 평가 기준을 보수적으로 바꾸고 코스피 목표를 낮췄습니다. 다만 한국 증시 저평가 판단은 유지했고, 새 목표 기준으로도 상승 여력이 60% 이상이라고 밝혔습니다.",
+          "sources": [
+            {
+              "title": "'1만2000→9000' 골드만삭스, 코스피 목표 25% 낮췄다…\"韓 증시 저평가 판단은 유지\" - 파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jc0dUaGZ4YXVfbmVaU2NDZEtSTXRIMjJyVW4xQkl4b1lvNkh4ZjlPWlA5RUJPY0JrV1l0U1BHN3hZQ1E2NkRoblh2QkgxLVRxa25aTkxqVXc5dw?oc=5",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "\"코스피 1만2000 간다더니\"…골드만삭스, 목표치 25% 낮춘 이유 - 블루밍비트",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PT2pld1dqcUFUeWxSWVJUdS1feW5yakV5c01MU2NtbFZNRUl1RWF2eE1NZEpnZnNscDB5Ym1ERHZZQ1luMkRMY0tBNlZ1UWpE?oc=5",
+              "source": "블루밍비트"
+            },
+            {
+              "title": "[글로벌 비즈 브리핑] 골드만삭스, 코스피 목표 1만2천→9천 하향 外 - SBS Biz",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tSzZaWlplOXFFbm84N1hrREN4U0x2QUstZzctNEt6bGtjYUNaazJFQ2xBXzBFYUtzSlVsMUFXb3F2S1ZNZHkzaGtYaHdrUXo3dHFZVEFreWXSAVhBVV95cUxNbUs2WlpaZTlxRW5vODdYa0RDeFNMdkFLLWc3LTRLemxrY2FDWmsyRUNsQV8wRWFLc0pVbDFBV29xdktWTWR5M2hrWGh3a1F6N3RxWVRBa3ll?oc=5",
+              "source": "SBS Biz"
+            },
+            {
+              "title": "골드만삭스, 코스피 목표 1만2000→9000으로 하향 - 글로벌이코노믹",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjJEWG9aM2FaRWZMd056V3dCTE8xTXlDNVJLakhvQWJwLVZsZHdsS2xSbzJVdEo1MDUzTFlKdTh2bGZUZzNWMnB3LUFPNmNBZnRlOFBqUkwtRGxLYVBqUHo0QWY4NlQ1YktrUGktU3NtNmVUaXZXdGxQTlE2eTJGSUw4Q21zOXBr?oc=5",
+              "source": "글로벌이코노믹"
+            },
+            {
+              "title": "코스피 목표 9000으로 낮춘 골드만삭스…그런데 “상승 여력 60% 이상” - 주간조선",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OalM2dWVSNmwyempBUFF3ek8wQTIzUmtXZ1ZiYmNXV3lSM3lDb3g0T1Z4MGR4cHlldGV4dkJiTFZSaS1HQzBwYUNtRndtTjhXTGFnLXZIeFpvSmRDTFByc2dHakpZRmdBMVHSAW5BVV95cUxQYW9vb1czVUQ1eTNzTTlNZW1Wem5fcW02ZEdUOVo0cm9WeHVaNWxGMnFNaDVBbW11UDFIVTZGMDQ5T3JIa2FrSE5RZDNPbzNQUnZwNTFiZ3JmenhmYnVBMVpQNFppQkQtcHhoaTNfUQ?oc=5",
+              "source": "주간조선"
+            },
+            {
+              "title": "“코스피 목표 25% 낮췄는데 상승 여력 60%?”…골드만삭스의 반전 전망",
+              "url": "https://www.mk.co.kr/news/stock/12185306",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "코스피 한 달 새 18.8% 급락…10대 그룹 시총 1100조 증발",
+          "summary": "코스피가 한 달 사이 18.8% 떨어져 10대 그룹 시가총액 약 1100조원이 사라졌습니다. AI 수익성 논란과 중동 충돌 여파로 5,550선까지 밀리며 변동성이 확대됐습니다.",
+          "sources": [
+            {
+              "title": "코스피 한 달 새 18.8% 급락에…10대 그룹 시총 1100조 증발[간추린 주말 뉴스] - 뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02T3VMWDlSQjFzVWM3c1pEWFNJdVF0OVFUQWFDeUlMVzRrel94RFlqVHVHSDM2cm01MzNZcWRnbklPTTh4d0FsVmtuOWkyMjVhTnJTYjFNMkFXMXk4bkNPZ9IBeEFVX3lxTFBrUWE4TFZQU3l1X0ZZWThsZlZWMGJURG9NX2JkSFdjWkpfZjVaYlBQcV9QQ1RMMEJTYkhMOThvYkVUY0RRR3JkNm9CNFF2dGJZamRadm9aM2xENDk3M3VZOTYyajc3emhWMnJzWHd5cjNwZE11MlZjNw?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "[코스피 향방] AI 수익성 논란·중동 충돌에 코스피 5,550선 하락…변동성 확대 - CBC뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZ1dubWFCZEpuZ3JUdERualBxSGx1cm5CenZUYnVlN00yM2d4NHQtRnFNM25XR1B6OUF4bHp3YXlLeElnUmhRSXBObUFuQUstQXRiSV9TcXh6cTItSFBsLVB6TzhneTg?oc=5",
+              "source": "CBC뉴스"
+            },
+            {
+              "title": "'주식창 열기가 무섭다'…대기업 시총 한 달 새 1100조 '증발'",
+              "url": "https://www.hankyung.com/article/2026102530707",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "외국인·개인 동반 매도…코스피 5500선 위협, 삼전닉스 197조 순매도",
+          "summary": "주간 수급에서 외국인과 개인이 함께 팔며 코스피가 5,500선까지 밀렸습니다. 외국인은 삼성전자·SK하이닉스를 197조원어치 던진 반면 일부 종목은 조용히 사들였습니다.",
+          "sources": [
+            {
+              "title": "[주간수급리포트] 외인·개인 양매도 폭격…코스피 5500선 ‘털썩’ - 이투데이",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2SEZPS1psMEJGVHRBMk94SGJxamtQNllYNUU1ZVVYaWNQNnhta28zZ3pTZzZncWFFcEhNRHVpYlZabk1yTVhXcWY2UXk1azc2eE8zbjJtMjdXZVB3Z3l0d09WWG5IUUhIUE5MRWhn?oc=5",
+              "source": "이투데이"
+            },
+            {
+              "title": "삼전닉스 197조 던진 외국인…조용히 쓸어담은 '종목' 뭐길래",
+              "url": "https://www.hankyung.com/article/2026102535151",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "코스피 거래대금 33% 감소…증권사 3분기 순익 전망 줄하향",
+          "summary": "코스피 거래대금이 33% 줄면서 증권사들의 3분기 순이익 전망이 잇따라 낮아졌습니다.",
+          "sources": [
+            {
+              "title": "코스피 거래대금 33%↓…증권사 3분기 순익 전망도 줄하향 - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlR1R5Vl9JMkVDaUNwY1hqT2JkaDQxX1I0b2RHR2VCZ1prQlNvZTRYNGVYbVVsRmhScVFGS0ZtcnpraEoyTVpkMDk0VEUzdEE2MlhnVGtVZ09LR2d4VTVR?oc=5",
+              "source": "뉴스1"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "증권",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "거래대금이 줄어 증권사 3분기 순익 전망이 하향됨"
+            }
+          ]
+        },
+        {
+          "title": "삼성E&A, 3분기 영업이익 5006억 호실적에 7800억 자사주 매입 추진",
+          "summary": "삼성E&A는 3분기 잠정 영업이익이 시장 예상의 2배를 웃돌았고 7800억원 규모 자사주 매입도 추진합니다. 호재가 겹치며 목표주가가 상향됐습니다.",
+          "sources": [
+            {
+              "title": "호실적에 자사주매입까지 쐈더니…코스피 급락장 이겨낸 삼성E&A [이주의 Bull기둥]",
+              "url": "https://www.mk.co.kr/news/stock/12184992",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성E&A",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "자사주 7800억원 매입 추진과 목표주가 상향이 겹침"
+            }
+          ]
+        },
+        {
+          "title": "메모리 투자심리 '저가 매수' vs '위험' 엇갈려…주간 FOMC·삼전닉스 실적 주목",
+          "summary": "증권가에서는 메모리 반도체 주가에 대해 지금이 저가라는 시각과 아직 위험하다는 시각이 갈립니다. 이번 주 미국 FOMC와 삼성전자·SK하이닉스 실적이 코스피 바닥 확인의 변수로 꼽힙니다.",
+          "sources": [
+            {
+              "title": "메모리 투심 '지금이 저가' vs '이젠 위험'…증권가도 엇갈려",
+              "url": "https://www.hankyung.com/article/202610252718i",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피, 바닥 다지기 나설까…美 FOMC·삼전닉스 실적 주목 [주간전망]",
+              "url": "https://www.hankyung.com/article/2026102308326",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"삼전닉스 다음은 여기\"…내년 '시총 3위' 쟁탈전 막 올랐다",
+              "url": "https://www.hankyung.com/article/2026102529037",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "거래소 저PBR 기업 명단 다음 달 2일 공개…62개사 자발적 개선계획 공시",
+          "summary": "한국거래소의 저PBR 기업 명단 공개를 일주일 앞두고 62개 상장사가 개선계획을 공시했습니다. 상당수는 PBR이 낮은 원인으로 산업 구조, 공급과잉, 관세 부담 등을 들었습니다.",
+          "sources": [
+            {
+              "title": "“주가 신경 안 쓴단 딱지 떼야죠”…PBR 공개전 자발적 개선계획 낸 상장사들",
+              "url": "https://www.mk.co.kr/news/stock/12185322",
+              "source": "매일경제"
+            },
+            {
+              "title": "低PBR 낙인 찍힐라 … 62개사 개선계획 공시",
+              "url": "https://www.mk.co.kr/news/stock/12185150",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "넥스트레이드 거래량 1년 새 40% 급감…유동성 부족과 가격 왜곡 지적",
+          "summary": "대체거래소 넥스트레이드는 기관 거래량이 개인의 2%에 그치고 5% 종목에 거래가 몰리는 등 유동성 부족에 시달립니다. ETF·ETN 거래 허용 검토 같은 활성화 방안도 제기됐습니다.",
+          "sources": [
+            {
+              "title": "장 열리니 하이닉스 30% 폭락?…외면받는 넥스트레이드, 거래량 급감 이유는",
+              "url": "https://www.mk.co.kr/news/stock/12185324",
+              "source": "매일경제"
+            },
+            {
+              "title": "기관 큰손 외면받는 넥스트레이드 … 1년새 거래량 40% '뚝'",
+              "url": "https://www.mk.co.kr/news/stock/12185145",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"대체거래소 활성화하려면 … ETF·ETN 거래 허용 검토를\"",
+              "url": "https://www.mk.co.kr/news/stock/12185144",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "SK하이닉스 솔리다임 나스닥 상장 검토 중단…현대차·LG·두산 해외 IPO 차질 우려",
+          "summary": "SK하이닉스가 미국 손자회사 솔리다임의 나스닥 상장 검토를 중단하면서, 금융당국의 자회사 상장 규제 속에 해외 관계사 상장을 준비해온 다른 대기업들도 난처해졌습니다.",
+          "sources": [
+            {
+              "title": "해외 IPO 막힐라 … 현대차·LG·두산 '난처'",
+              "url": "https://www.mk.co.kr/news/stock/12185149",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "MLCC·반도체 기판, AI 반도체 고도화에 성장 기대",
+          "summary": "미래에셋자산운용은 AI 반도체가 고도화될수록 MLCC와 반도체 기판의 탑재량이 늘고 가격 인상까지 기대된다며 향후 1년 가장 성장성이 높은 분야로 꼽았습니다.",
+          "sources": [
+            {
+              "title": "“앞으로 1년 성장성은 최고입니다”…반도체 뒤에서 더 빨리 크는 이 부품",
+              "url": "https://www.mk.co.kr/news/stock/12185323",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"AI 반도체 고도화 맞춰 MLCC·기판 성장 주목\"",
+              "url": "https://www.mk.co.kr/news/stock/12185148",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "MLCC",
+              "kind": "sector",
+              "effect": "good",
+              "reason": "AI 반도체 고도화로 탑재량이 늘고 가격 인상이 기대됨"
+            }
+          ]
+        },
+        {
+          "title": "한솔아이원스 600억원 주주배정 유상증자 결정",
+          "summary": "한솔아이원스가 600억원 규모의 주주배정 유상증자를 결정했습니다. 한창은 2년 연속 감사의견 거절로 코스피에서 상장폐지됩니다.",
+          "sources": [
+            {
+              "title": "코스피·코스닥 전 거래일(23일) 주요공시는...한솔아이원스, 600억원 주주배정 유상증자 결정 - 핀포인트뉴스",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JN2V3eXdydWdUN1lBMzF4WXRBb0M1TTVYNFNkQ0x1alBudlNLVkxkV2FBRy1hRnRyaFd0Q0M4elh4cFFRdFlPYTNlS2c1TTVSWFhjX0lCVW1GVTFQRGp5TnVKeGJCbUpmOWN1UmNELXNJdEHSAXdBVV95cUxNNk96MlJueWtZQ3JMVHM0Q01MSkI1TjFSdzBXd3RlaTJlVG8xUl81QXBqTXd0RVhTY3pNeUxGcm5PM2dTNjBNOWJBaVB2LWNyRTQ5eHNFNk9QdWlDcUU3YTlBWjZES003MHpsdUJ5VWJfM2VVeTJCRQ?oc=5",
+              "source": "핀포인트뉴스"
+            },
+            {
+              "title": "한창 코스피 상장폐지…2년 연속 감사의견 거절 - 비건뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IUktldHRTcDlBNzBoaEo2ZzJVb25vRHgwRk4tRk5ZWVZBQ3VlSWFEaURkRXJEMUJfZVQtRHNKVFlFME9EZENBQXdDNm8zVkJNRWpsRUpUUnFCY3Q4TTNFZ185TVdIdw?oc=5",
+              "source": "비건뉴스"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 40,
+      "failedFeeds": [],
+      "overview": "S&P 500 편입 기업의 3분기 실적 발표가 본격화되는 가운데 시장 신뢰가 흔들리며 신중하거나 부정적인 투자심리가 이어지고 있습니다. 한편 중간선거 이후에는 S&P 500이 역사적으로 강세를 보였다는 분석도 나왔습니다.",
+      "keywords": [
+        {
+          "term": "3분기 실적 시즌",
+          "desc": "S&P 500 기업의 3분의 1 이상이 이번 주 실적을 발표해 시장 변동성이 커질 수 있다는 전망이 나옵니다."
+        },
+        {
+          "term": "시장 심리 악화",
+          "desc": "최근 증시 하락으로 시장 신뢰가 흔들리며 신중하거나 부정적인 분위기가 나타나고 있습니다."
+        },
+        {
+          "term": "중간선거",
+          "desc": "선거 이후 S&P 500이 역사적으로 강세를 보였다는 통계가 하락장 우려의 완충 요인으로 거론됩니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "S&P 500 기업 3분의 1 이상 이번 주 실적 발표, 시장 신뢰 흔들려",
+          "summary": "이번 주 S&P 500 기업 3분의 1 이상이 실적을 발표합니다. 한 전략가는 시장 심리가 신중하거나 부정적이어서 까다로운 한 주가 될 수 있다고 말했습니다.",
+          "sources": [
+            {
+              "title": "More than a third of S&P 500 companies are about to report earnings as market confidence cracks",
+              "url": "https://www.marketwatch.com/story/more-than-a-third-of-s-p-500-companies-are-about-to-report-earnings-as-market-confidence-cracks-03b7a8f1?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "중간선거 이후 S&P 500 강세 전례, 하락장 부담 덜 수 있다는 분석",
+          "summary": "1950년 이후 선거일부터 6월 30일까지 9개월간 S&P 500의 평균 수익률은 15.5%였습니다. 최근 증시 하락에 대한 우려 속에서 선거 결과와 무관하게 안도감이 올 수 있다는 분석입니다.",
+          "sources": [
+            {
+              "title": "Worried about this stock-market selloff? Relief may be coming after the midterms — no matter who wins.",
+              "url": "https://www.marketwatch.com/story/worried-about-this-stock-market-selloff-relief-may-be-coming-after-the-midterms-no-matter-who-wins-39322c07?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
