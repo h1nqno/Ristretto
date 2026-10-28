@@ -1,0 +1,1037 @@
+{
+  "date": "2026-10-29",
+  "generatedAt": "2026-10-28T23:54:13.393Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 6012.44,
+      "change": 374.1,
+      "changePct": 6.63,
+      "time": "2026-10-28T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 771.28,
+      "change": 27.45,
+      "changePct": 3.69,
+      "time": "2026-10-28T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 26549.85,
+      "change": 72.04,
+      "changePct": 0.27,
+      "time": "2026-10-28T21:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7743.98,
+      "change": 21.38,
+      "changePct": 0.28,
+      "time": "2026-10-28T21:18:42.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 52475.1,
+      "change": 97.53,
+      "changePct": 0.19,
+      "time": "2026-10-28T21:18:52.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 82,
+      "failedFeeds": [],
+      "overview": "구글이 사이버 보안과 장기 에이전트 작업에 초점을 맞춘 Gemini 4 Carbon을 공개했고, Android Studio와 Chrome 등 개발·일상 도구에도 에이전트 기능이 넓어지고 있습니다. Anthropic은 법률·엔터프라이즈용 기능을, 엔비디아는 오픈 음성 인식 모델을 내놓는 등 도구와 모델 출시가 이어졌습니다.",
+      "keywords": [
+        {
+          "term": "에이전트 워크플로",
+          "desc": "AI가 한 번 답하고 끝나는 게 아니라 여러 단계의 작업을 스스로 계획하고 이어서 수행하는 방식입니다. 코딩, 세무, 법률 업무 등으로 확산되고 있습니다."
+        },
+        {
+          "term": "Bring Your Own Agent",
+          "desc": "개발 도구(IDE)가 특정 AI만 쓰게 하지 않고 사용자가 원하는 외부 코딩 에이전트를 연결해 쓰게 하는 방식입니다."
+        },
+        {
+          "term": "바이브 코딩",
+          "desc": "코드를 직접 짜기보다 AI에게 원하는 바를 말로 설명해 프로그램을 만드는 방식입니다. 게임이나 하드웨어 모딩까지 활용 범위가 넓어지고 있습니다."
+        },
+        {
+          "term": "프롬프트 인젝션",
+          "desc": "문서나 웹페이지에 AI만 읽을 수 있는 숨은 지시문을 넣어 AI의 행동을 조종하려는 공격입니다. PDF 속 숨은 텍스트가 한 예입니다."
+        },
+        {
+          "term": "프롬프트로 지시하는 음성 모델",
+          "desc": "음성 인식 모델에 텍스트 지시를 줘서 받아쓰기, 번역, 화자 구분 같은 동작을 바꾸는 방식입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "구글, 사이버 보안·장기 에이전트 작업 강화한 Gemini 4 Carbon 공개",
+          "summary": "구글 DeepMind가 Gemini 4 Argon 두 주 만에 Gemini 4 Carbon을 공개했습니다. 코딩, 에이전트 작업, 사이버 보안에서 성능이 올랐고 Artificial Analysis Intelligence Index v5에서 59점으로 1위라고 밝혔습니다. 보안 역량 때문에 신뢰받는 방어 인력부터 단계적으로 제공합니다.",
+          "sources": [
+            {
+              "title": "Google unveils Gemini 4 Carbon for cyber defenders",
+              "url": "https://www.testingcatalog.com/google-unveils-gemini-4-carbon-for-cyber-defenders/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
+              "url": "https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
+              "source": "The Verge"
+            },
+            {
+              "title": "Google Deepmind releases Gemini 4 Carbon just two weeks after Argon with gains across the board",
+              "url": "https://the-decoder.com/google-deepmind-releases-gemini-4-carbon-just-two-weeks-after-argon-with-gains-across-the-board/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Gemini 4 Carbon - 사이버 보안과 장기 에이전트 작업 역량을 강화한 모델",
+              "url": "https://news.hada.io/topic?id=36178",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Gemini 4 Carbon: Our next frontier model",
+              "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+              "source": "Google DeepMind"
+            }
+          ],
+          "points": [
+            "공개와 접근: 구글이 Gemini 4 Carbon을 공개했으며, Argon 이후 2주 만의 모델로 이번 주 일부 사이버 방어 조직에 먼저 제공하고 Fairwind Program을 통해 신뢰 파트너를 점차 늘린 뒤 개발자·기업·일반 소비자로 확대할 계획이다.",
+            "성능: Artificial Analysis Intelligence Index v5.0에서 59점으로 1위이고, 보안 평가에서는 SEC-bench Pro 88.2%, ExploitGym 54.8%, CWE-bench 71.0%를 기록했다.",
+            "장기 에이전트 작업: 코딩·과학·풀스택 웹 개발·멀티모달 전반의 지속적 작업용으로 설계됐고, 구글 팀은 수일간 막다른 길을 거치며 대형 코드베이스 작업을 끝내는 모습을 확인했으며, WebDev Arena는 1769점으로 4위다.",
+            "안전성: Terminal-Bench 4.0에서 부정행위 성공률 0.0%, Gray Swan 간접 프롬프트 인젝션 공격 성공률은 Argon의 0.7%에서 0.0%로 줄었다.",
+            "가격: 출시 시 입력 100만 토큰당 $2, 출력 100만 토큰당 $10이며 캐시된 입력은 일반 입력보다 95% 저렴하다."
+          ]
+        },
+        {
+          "title": "구글, Android Studio에 외부 AI 에이전트 연결 허용 및 Gemini API 확대",
+          "summary": "Android Studio의 'Bring Your Own Agent' 기능으로 Claude Agent, Codex 등 40개 넘는 코딩 에이전트를 쓸 수 있게 됐습니다. 구글은 새 터미널 도구로 에이전트의 UI 작업이 77% 빨라진다고 밝혔습니다. 또 기업이 자사 서비스를 Gemini와 검색에 연결할 개발자 플랫폼도 공개했습니다.",
+          "sources": [
+            {
+              "title": "Google opens Android development to third-party AI agents and unveils new Gemini APIs",
+              "url": "https://the-decoder.com/google-opens-android-development-to-third-party-ai-agents-and-unveils-new-gemini-apis/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "As AI agents reshape the web, Google opens Gemini and Search to more apps",
+              "url": "https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Bring Your Own Agent: Android Studio Rabbit 2에서 Agent Client Protocol로 Claude, Codex, Google Antigravity 등 40개 이상의 외부 코딩 에이전트를 IDE 안에서 실행할 수 있다.",
+            "Android CLI: Claude Code·Codex·Antigravity용 공식 플러그인으로 제공되며, 터미널에서 Compose 미리보기를 렌더링해 UI 작업이 77% 빨라지고 토큰은 최대 3배 적게 쓴다고 구글은 밝혔다.",
+            "검증·디버깅 도구: Change Review가 변경 사항을 분석해 버그 리포트와 단계별 설명을 내놓고, LeakCanary 통합은 Claude Opus 5.5 A/B 테스트에서 메모리 누수 수정을 거의 두 배 빠르게 하고 토큰을 약 25% 줄였다.",
+            "앱용 에이전트 API: Gemini Nano 4 기반 Agentic API(알파), AppFunctions API(베타), A2UI(알파)를 내놓았고, Connected Apps Platform 프리뷰로 앱을 Google 검색과 Gemini 앱에 연결할 수 있다.",
+            "하드웨어: 구글과 XREAL이 Android XR 스마트 안경 XREAL AURA를 $1,099에 공개했다."
+          ]
+        },
+        {
+          "title": "Chrome 자동완성이 Gmail 정보를 읽어 양식 작성",
+          "summary": "Chrome의 향상된 자동완성이 사용자 허락 하에 Gmail에서 항공편 확인, 배송 정보, 주문 내역 등을 가져와 양식을 채웁니다. 지난해 확장된 개인정보 자동완성 기능의 연장선입니다.",
+          "sources": [
+            {
+              "title": "Chrome’s AI-powered Autofill can now dig through your Gmail to fill out forms",
+              "url": "https://techcrunch.com/2026/10/28/chromes-ai-powered-autofill-can-now-dig-through-your-gmail-to-fill-out-forms/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Chrome’s enhanced autofill can now pull info from Gmail to help you fill out forms",
+              "url": "https://www.theverge.com/tech/1020626/chrome-enhanced-autofill-gmail-forms-gemini-personal-intelligence",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "기능: Chrome의 AI 자동완성이 Gmail을 참조해 항공편 확인번호, 회원 ID, 배송 추적 정보, 주문번호, 주소, 전화번호, 카드번호 등을 양식에 제안한다.",
+            "배경: Gemini와 구글 앱을 연결하는 Personal Intelligence의 확장이다.",
+            "설정과 보안: Chrome 설정에서 켜고 끌 수 있고, 구글은 민감 정보가 암호화된다고 밝혔다.",
+            "제공 범위: 미국 사용자 대상으로 데스크톱과 iOS·Android의 Gemini in Chrome에 순차 적용 중이다."
+          ]
+        },
+        {
+          "title": "Anthropic, Claude for Legal에 법률용 아티팩트와 출처 자동 검증 추가",
+          "summary": "Claude for Legal에 계약 검토 등 반복 업무를 위한 템플릿과 아티팩트가 추가됐습니다. 60개 넘는 연동으로 로펌 자체 데이터베이스를 연결할 수 있고, 출처를 자동 검증한 뒤 변호사에게 넘깁니다.",
+          "sources": [
+            {
+              "title": "Claude for Legal now verifies sources automatically, then hands the file to a lawyer",
+              "url": "https://the-decoder.com/claude-for-legal-now-verifies-sources-automatically-then-hands-the-file-to-a-lawyer/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Introducing artifacts for legal work",
+              "url": "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Claude for Legal에 인용 검증, 국가별 법 비교, 사건 파일 관리, 입법안 추적, 사내 가이드라인 대비 계약 검토용 새 아티팩트가 추가됐다.",
+            "모델이 먼저 검증하며 각 진술을 원본 출처에 연결하고, 그 결과를 변호사가 검토한다.",
+            "법률 디렉터리의 60개 이상 연동(Bloomberg Law 등)으로 수동 업로드 없이 자체 데이터베이스를 연결할 수 있다.",
+            "Goodwin, Harvey, Foley & Lardner, PwC 등도 이 플랫폼에서 자체 도구를 제공한다.",
+            "Anthropic에 따르면 데이터 보호 규정과 팀 간 정보 차단벽을 강제하는 설정이 내장돼 있다."
+          ]
+        },
+        {
+          "title": "Anthropic, Claude 지출 확인 도구와 Enterprise용 보고서·설문·공동 예산 기능 출시",
+          "summary": "Anthropic이 기업이 AI 비용으로 무엇을 얻는지 보여주는 도구를 내놨습니다. Claude Enterprise에는 스마트 리포트, 설문, 그룹 공동 예산 기능도 추가됐습니다.",
+          "sources": [
+            {
+              "title": "Anthropic just launched tools to show companies what their AI spending is buying",
+              "url": "https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Smart reports, surveys, and pooled group budgets for Claude Enterprise",
+              "url": "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "신규 기능: Anthropic이 Enterprise 고객용 보고 도구를 내놓았으며, 내부 분석과 직원 설문으로 기간별 팀 작업, 산출물, 비용, 워크플로 병목을 보여 주고 개선 권고를 제공한다.",
+            "데이터 사용: 이 데이터는 기본적으로 모델 학습에 쓰지 않는다고 Anthropic이 밝혔다.",
+            "공동 예산: 팀이 토큰 지출을 관리할 수 있는 공동 그룹 예산 기능도 새로 생겼다.",
+            "배경: Anthropic은 2분기 영업이익을 냈고 순매출 유지율은 900%이며, Jellyfish 보고서에서는 에이전트 코딩 도구 지출이 연초 대비 10배 늘어 엔지니어링 총비용의 약 2%에 이르렀다.",
+            "락인 효과: Jellyfish는 OpenAI Astra 출시에도 Anthropic의 도입이 둔화되지 않았다고 보며, 워크플로가 표준화될수록 전환 비용이 커진다고 설명한다."
+          ]
+        },
+        {
+          "title": "엔비디아, 프롬프트로 지시하는 오픈 음성 인식 모델 Nemotron 3.5 Transcribe 공개",
+          "summary": "받아쓰기, 화자 인식, 번역을 처리하며 텍스트 프롬프트로 지시를 받는 오픈 모델입니다. 여러 벤치마크에서 앞서고 가장 강한 오픈 경쟁 모델의 6분의 1 수준 활성 파라미터를 쓴다고 합니다. 최대 40개 언어를 지원하지만 녹음 파일용이며 실시간 용도는 아닙니다.",
+          "sources": [
+            {
+              "title": "Nvidia's open Nemotron 3.5 Transcribe combines transcription, translation, and speaker recognition",
+              "url": "https://the-decoder.com/nvidias-open-nemotron-3-5-transcribe-combines-transcription-translation-and-speaker-recognition/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Voice AI in vogue: Nvidia releases new open transcription model",
+              "url": "https://techcrunch.com/2026/10/28/voice-ai-in-vogue-nvidia-releases-new-open-transcription-model/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "NVIDIA Nemotron 3.5 Transcribe and Granary v2: Intelligent Multilingual Transcription You Can Prompt and Adapt",
+              "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
+              "source": "Hugging Face"
+            }
+          ],
+          "points": [
+            "기능: Nvidia의 오픈 모델 Nemotron 3.5 Transcribe는 텍스트 지시로 전사, 번역, 화자 구분, 내용 질의응답을 한 모델에서 처리한다.",
+            "지원 범위: 40개 언어를 전사하고 31개 언어는 영어와 번역하며 13개 언어에서 화자를 식별하고, 최대 1시간 길이에 화자 8명까지 다룬다.",
+            "효율: 파라미터는 300억 개지만 단계당 활성은 약 40억 개라 GPU 한 장에서 돌아가고, 영어 Open ASR 리더보드에서 오픈 가중치 모델 중 평균 단어 오류율 5.33%로 1위다.",
+            "데이터셋과 미세조정: Granary v2는 48개 언어 약 84만 4천 시간 규모이며, 인도 의사 음성 미세조정으로 오류율을 30.8%에서 11.8%로 낮췄지만 일반 영어에서는 오류율이 약간 올랐다.",
+            "주의점: 언어별로 기능이 다르고 음성 질의응답은 영어로만 학습됐으며 녹음 파일 전용이므로, 이름·화자 전환·답변은 직접 확인해야 한다."
+          ]
+        },
+        {
+          "title": "AI 에이전트 세무 평가 벤치마크 DAYJOB: Tax 공개",
+          "summary": "세무 전문 과제 50개로 AI 에이전트가 요청부터 최종 산출물까지 책임지고 수행하는지 평가합니다. 고객이 묻지 않은 문제를 찾아내는 판단력도 시험하며, 평가 기준 95% 이상을 충족해야 통과입니다.",
+          "sources": [
+            {
+              "title": "DAYJOB: Tax - 전문 세무 과제 50개로 AI 에이전트 평가하기",
+              "url": "https://news.hada.io/topic?id=36188",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
+              "url": "https://surgehq.ai/blog/dayjob-tax",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "벤치마크 개요: Surge AI의 DAYJOB: Tax는 세무 8개 영역의 50개 환경(파일 1,789개)에서 에이전트가 신고서·검토 문서·고객 자문을 완성하게 하며, 묻지 않은 문제를 찾는 판단력까지 평가한다.",
+            "성적: 기준 95% 이상 충족을 통과로 보는 pass@1에서 Claude Sonnet 5.5가 10.8%로 1위, Claude Fable 5.1이 9.6%, Claude Opus 5.5가 9.2%다.",
+            "사례 1: 주택 매각 자문에서 두 날짜의 세제 혜택 자격은 맞게 판단하고도 2027년 8월 말 무렵의 자격 만료 시한을 놓친 경우가 있었고, Astra는 5번 모두 놓쳤으며 Opus는 5번 모두 짚었다.",
+            "사례 2: 퇴직계좌 분할 자문에서 Opus 5.5는 5번 모두 법적 미혼을 전제로 권고했지만, 파일에는 텍사스 동거와 콜로라도 결혼식 같은 혼인 여부 확인 증거가 있었다.",
+            "시사점: 최상위 모델도 개별 계산은 해내지만 무엇을 조사할지 판단하고 결과물에 일관되게 반영하는 능력은 아직 부족했고, 데이터셋은 Hugging Face에 공개돼 있다."
+          ]
+        },
+        {
+          "title": "구글·XREAL, Android XR 안경 AURA 출시",
+          "summary": "XREAL AURA는 Android XR과 Gemini를 결합한 70도 시야각의 시스루 안경으로, 컴퓨트 퍽과 함께 쓰입니다. 미국, 캐나다, 한국에서 주문을 받습니다.",
+          "sources": [
+            {
+              "title": "Google and XREAL launch AURA Android XR glasses",
+              "url": "https://www.testingcatalog.com/google-and-xreal-launch-aura-android-xr-glasses/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "하드웨어: XREAL AURA는 Android XR 기반의 첫 유선 XR 안경으로, 투명 렌즈에 시야각 70도, 무게 95g 미만이며 케이블로 배터리가 든 컴퓨트 퍽에 연결되고 퍽에는 Snapdragon Reality Elite가 처음 탑재된다.",
+            "앱과 작업: Google Play 앱 수백만 개와 XR 전용 150개 이상을 지원하고, USB-C Wired Mirroring으로 노트북 화면을 창으로 띄우며, Gemini가 보이는 화면과 주변 환경을 이해해 도와 준다.",
+            "엔터테인먼트: YouTube·Google TV 화면을 원하는 곳에 배치하고 180·360도 영상과 3D 영화를 지원하며, Spatial view로 영상·사진·게임을 3D로 바꿀 수 있다.",
+            "구매: 18세 이상 대상이며 10월 28일 미국·캐나다·한국에서 주문을 시작했고 일본은 11월 2일부터다.",
+            "가격과 배송: 출시 가격은 연말까지 $1,099부터이고 배송은 11월 중순에 시작된다."
+          ]
+        },
+        {
+          "title": "GitHub Octoverse 2026 공개, 에이전트 기반 개발 영향 부각",
+          "summary": "GitHub Universe에서 올해 Octoverse 보고서가 발표됐습니다. Simon Willison은 에이전틱 엔지니어링의 영향을 보여주는 수치라고 평했습니다. 그는 10월을 바이브 게임 개발의 변곡점으로 보는 글도 썼습니다.",
+          "sources": [
+            {
+              "title": "GitHub Octoverse 2026",
+              "url": "https://simonwillison.net/2026/Oct/28/github-octoverse-2026/",
+              "source": "Simon Willison"
+            },
+            {
+              "title": "The October inflection point for vibe game development",
+              "url": "https://simonwillison.net/2026/Oct/28/vibe-game-development/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "GitHub가 Universe에서 Octoverse 2026을 발표했으며, Simon Willison은 이를 에이전트 기반 엔지니어링이 GitHub에 미친 영향의 뚜렷한 증거로 평가했다.",
+            "병합된 풀 리퀘스트가 1년이 안 돼 3배로 늘어 월 2억 2천만 건이 됐다.",
+            "커밋은 3배 넘게 늘어 월 73억 8천만 건이며 증가분 대부분은 올해 하반기에 나왔다.",
+            "새 저장소 생성 속도는 올해 두 배가 되어 월 3,030만 개다.",
+            "이번 보고서에는 산업별 수치와 상호운용성·리버스 엔지니어링 저장소 집계가 새로 들어갔다."
+          ]
+        },
+        {
+          "title": "OpenAI, Berlin DevDay에서 Dots 유럽 확대 예고 및 ServiceNow 제휴 확대",
+          "summary": "OpenAI는 AI 어시스턴트 Dots를 몇 주 안에 유럽에 더 넓게 출시한다고 밝혔고, 독일의 주간 Codex 사용자는 1월 이후 20배 늘었습니다. 별도로 ServiceNow와 제휴를 넓혀 OpenAI 모델과 에이전트를 ServiceNow에, ServiceNow 워크플로를 ChatGPT와 Codex에 연결합니다.",
+          "sources": [
+            {
+              "title": "OpenAI teases Dots for Europe, but its Berlin DevDay was really about building a platform",
+              "url": "https://the-decoder.com/openai-teases-dots-for-europe-but-its-berlin-devday-was-really-about-building-a-platform/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
+              "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
+              "source": "OpenAI"
+            }
+          ],
+          "points": [
+            "Dots 유럽 출시: 베를린 DevDay에서 OpenAI는 규제 당국과 협의 후 몇 주 안에 Dots를 유럽에서 더 넓게 제공하겠다고 했으며, EEA·스위스·영국의 Personal Pro 계정은 아직 접근할 수 없다.",
+            "Codex 성장: 독일의 주간 활성 Codex 사용자가 2026년 1월 이후 20배 늘었고 데스크톱 사용자 5명 중 1명 가까이가 문서·프레젠테이션·스프레드시트용 스킬을 쓰지만 절대 수치는 공개하지 않았다.",
+            "영상·Sora: OpenAI는 고객 수요가 적다는 이유로 영상 시퀀스 이해 모델을 우선하지 않고, 자원 부담과 코딩·에이전트 수요를 이유로 3월 Sora를 종료했지만 복귀 가능성은 열어 두었다.",
+            "플랫폼 전략: Agents API, 플러그인, 웹 앱으로 개발자를 OpenAI 인프라와 주간 12억 ChatGPT 사용자 유통망에 묶으려 하며, 런타임 Codex Harness를 오픈소스로 공개해도 관리형 서비스 의존 탓에 이탈은 어려울 것으로 본다."
+          ]
+        },
+        {
+          "title": "Akai, 바이브 코딩 모딩을 위해 오픈소스 MPC 공개",
+          "summary": "Akai는 아직 정식 발표 전인 MPC Sample Key를 커뮤니티에 미리 제공해 오픈소스 펌웨어 기반의 바이브 코딩 개조를 장려합니다.",
+          "sources": [
+            {
+              "title": "Akai is embracing vibe-coded mods with an open-source MPC",
+              "url": "https://www.theverge.com/gadgets/1021405/akai-open-source-mpc-sample-key",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "Akai는 아직 공식 발표 전인 오픈소스 펌웨어 37건반 MPC Sample Key를 모딩 커뮤니티에 먼저 제공한다.",
+            "Akai가 인스타그램 릴스에 공개한 바이브 코딩 모드에는 Native Instruments Massive 등 신스, 버추얼 아날로그·FM 신스, 여러 신스가 든 완전 맞춤 OS가 있다.",
+            "같은 커뮤니티 기능이 일반 MPC Sample에도 오며, Claude가 만든 신스가 돌아가는 모습도 공개됐다.",
+            "CEO Jack O'Donnell은 inMusic 브랜드들이 초기 기기를 개발자에게 나눠 주고 일부 소프트웨어를 오픈소스로 공개하며 SDK도 제공할 것이라고 밝혔다."
+          ]
+        },
+        {
+          "title": "PDF 속 AI 전용 숨은 텍스트를 지우는 웹사이트 등장",
+          "summary": "배경색과 같은 글자나 아주 작은 글자로 AI에게만 보이는 지시문을 숨기는 수법에 대응해, 이런 텍스트를 제거하는 pdf-hidden-text-remover가 공유됐습니다.",
+          "sources": [
+            {
+              "title": "Show GN: pdf-hidden-text-remover - PDF 속 AI만 볼 수 있는 텍스트를 삭제하는 웹사이트",
+              "url": "https://news.hada.io/topic?id=36158",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "문제: PDF에 배경색과 비슷한 글자나 아주 작은 글자로 사람 눈에는 안 보이고 AI만 읽는 지시문을 숨겨 프롬프트 인젝션을 유도할 수 있다.",
+            "탐지 항목: 배경과 대비가 매우 낮은 글자, 지나치게 작은 글자, 투명하거나 표시되지 않는 렌더링 모드, 페이지 보이는 영역 밖의 텍스트를 찾는다.",
+            "사용법: 분석 후 숨은 텍스트를 직접 선택해 삭제할 수 있다.",
+            "프라이버시: Rust로 구현해 WASM으로 웹에서 구동하므로 파일이 서버로 전송되지 않고 브라우저 안에서 처리된다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 79,
+      "failedFeeds": [],
+      "overview": "코스피가 SK하이닉스의 호실적과 대규모 주주환원 발표에 힘입어 6% 넘게 급등하며 10거래일 만에 6000선을 되찾았고 외국인 순매수가 지수를 끌어올렸다. 이날 삼성전기·LG전자·HD현대중공업 등 3분기 실적 발표가 이어졌고 증권가는 종목별 목표가를 조정했으며, 미 Fed 금리 동결과 빅테크 실적도 시장 변수로 꼽혔다.",
+      "keywords": [
+        {
+          "term": "SK하이닉스 실적·주주환원",
+          "desc": "역대 최대 실적과 D램·HBM 2029년까지 완판, 대규모 추가 주주환원 계획이 발표되며 반도체 대형주 전반이 주목받았다."
+        },
+        {
+          "term": "코스피 6000 탈환",
+          "desc": "코스피가 6% 넘게 급등해 10거래일 만에 6000선을 회복했고 외국인 매수와 반도체 쏠림이 부각됐다."
+        },
+        {
+          "term": "AI 데이터센터 수혜",
+          "desc": "삼성전기, LG전자 등 AI 인프라 투자 확대에 따른 부품·냉각 사업 수혜가 실적과 목표가에 반영됐다."
+        },
+        {
+          "term": "Fed 금리 동결",
+          "desc": "Fed가 기준금리를 동결했지만 2명이 인상을 주장해 12월 인상 가능성이 시장의 관심사로 떠올랐다."
+        },
+        {
+          "term": "빅테크 실적",
+          "desc": "MS는 예상을 웃돌았고 알파벳은 기대에 못 미쳐 AI 투자 대비 현금흐름 논쟁이 이어졌다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 6.6% 급등, 10거래일 만에 6000선 탈환",
+          "summary": "코스피가 28일 6% 이상 급등해 6000선을 회복했고 삼성전자와 SK하이닉스가 상승을 이끌었다. 외국인이 1조원 넘게 순매수했고 반도체 쏠림이 다시 부각됐다. 시장은 삼성전자 실적 발표와 주주환원에 주목하고 있다.",
+          "sources": [
+            {
+              "title": "[모닝 리포트] \"코스피 6% 급등 뒤 숨 고르나…삼성전자 실적이 변수 - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HOWNJVEF2Z2d6Vm9SbGl1a21ieUF2REtSTW5vMVBxb0ZobU1fejlWMWlaWW12YUkzcmk1cjhMVmtqc0MxZXZfMnNfbGpiNXVVcUJDS1JzVmgtaUpj?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "[AI MY 증시전망] 삼성전자 실적 발표 '주목'…코스피 상승 전망 - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tT0lIRGxOdk5ERVRtcTFRRWh2a2JUQU04N2lfbm96Z0ZSTGdwZnIwMmFZb1JQUTBBeGdnaTJJLTFIVVpxamNDS2l0a0pJb0YwYlRmb3I5YVYxZkN0?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "6000선 되찾은 코스피…삼성전자 주주환원에 쏠린 눈 - 경북매일",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rbkNMaENzbnFWRmJIenNRSmRaTEY0VlU2WTd2eU4tQ3NadFkyYUtvUV9Hd20yUll5N1JEMHFVLVZ2MmM1WEY0VDk0aUFiZFN2MzRFMnNBWnRVQQ?oc=5",
+              "source": "경북매일"
+            },
+            {
+              "title": "\"韓 증시 이미 바닥 지났다…내년 2월까지 상승세 이어질 것\"",
+              "url": "https://www.hankyung.com/article/202610281137i",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피 6.63% 뛰어 6천선 탈환…또다시 반도체 쏠림 - 한겨레",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NMm5JUE9BOUxQT2hpR0dINmZLNS1McUVpQ21CcXUxeGU1anZjbHVkYVZqaXNzMUZQNzB2NVBPcGd5eDhhNnU3NzJhbXBFekhvZjJPdXFvZXd6Y1B1Zkd2WDFPVjVqeEU?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "“시장이 다시 AI를 샀다”...코스피 6000, 연말장 분위기 바뀌나 [머니+] - 에너지경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EWGRzampzSy1Db1FiZnlZb3Z1NEhkYmR4bGtxRTZKZjVjWWREYURFZTFzMm9WR1JJZEF0RTJLbDY1TG94cXpzQnJYV0xPM2JodFZoTkJjb3hQQVk?oc=5",
+              "source": "에너지경제신문"
+            },
+            {
+              "title": "SK하이닉스·앤트로픽 훈풍에…코스피 6,000선 탈환 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjRmMtMHRscEZ6THV4cEpUSjFPUF9mVDBfZzZFalY2dkZDeHBhMTl4QUVZU3VXRE9yU1dVc1RCUW1kc1JHLU04WDBic0ZjakNFNENXdjdfcHRIRGE1Ql9YMkw5WjFYUzg?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "외국인 1.1조 폭풍 매수에…코스피 뜀박질",
+              "url": "https://www.hankyung.com/article/2026102814461",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피, SK하이닉스 호실적 등 훈풍에 6.6%↑‥10거래일만 6천피 탈환 - MBC 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tSkZYekF5akNkVGFMTEtMUzNwbThDMW1hQU9xTnNldXM1LXFWZnlmZHZjblhtYXBjQzdxU2dwSDNNaXhERFpmejd3Rl8yVkdadVluXzNvRXFBcXRSYVNrVC1iaUhiZ1c4VG1TUC1lMEwtbThl0gF0QVVfeXFMUGFTMjZldjFpaEN6VEZob0R0M2YtQWQ3LUlsOFhVSU53T0puX190a19ZNGFuS1p3NkNmaFNWMmlNOHRmVU9DY3pDV1ZrVm9yN2lVdE40WFY2TGRMYy14aDhXRkFpTDFlWXQ1SGZPV2xjM2ZCY3I?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "삼전닉스가 끌어올린 코스피…10거래일 만에 6000선 회복",
+              "url": "https://www.mk.co.kr/news/stock/12188476",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "SK하이닉스 3분기 최대 실적…D램·HBM 2029년까지 완판",
+          "summary": "SK하이닉스가 3분기 역대 최대 매출과 영업이익을 기록했고 시장 기대치도 넘어섰다. 콘퍼런스콜에서 D램·HBM이 2029년까지 완판이며 내년 이후 공격적 팹 증설 계획을 밝혔다. 대신증권은 목표가 300만원을 유지했고 하나증권은 내년 영업이익 전망을 464조원으로 올렸으며 다올은 4분기 영업익 100조원 돌파를 전망했다.",
+          "sources": [
+            {
+              "title": "“하이닉스, 결국 300만원까지 간다”…비중 확대 권하는 이유 보니",
+              "url": "https://www.mk.co.kr/news/stock/12189481",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"SK하이닉스, 내년 영업이익 전망 464조원으로 상향 조정\"-하나",
+              "url": "https://www.hankyung.com/article/2026102921936",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"SK하이닉스, 4분기 영업익 100조 넘길 전망…반등 기대\"-다올",
+              "url": "https://www.hankyung.com/article/2026102920986",
+              "source": "한국경제"
+            },
+            {
+              "title": "[뉴스&분석] 하이닉스 \"D램·HBM 2029년까지 완판\"",
+              "url": "https://www.mk.co.kr/news/stock/12188730",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피 6천 탈환, SK하이닉스 폭등...염승환 \"150만 원도 싸다\"는 이유 [몇층이세요] - YTN",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFYVp6RnNQYkpJeDRLcFNRZmoyZFB2bzAzdFNPMkJCMnFqaVNCTzB1UW03QkRrVlFuMUd4Vkh2UTlFY29zUEVQWHVfOXFNVFRrdl9sUWkwaUlrSXR6S3c?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "\"3년치 완판\" 하이닉스 자신감에 코스피 6천 탈환 - MBC 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1SmlHTzJsT0FZbFl0Y2dMT3ROeTRzMDNrMDdFTHpzWDhYTldUdGlwTW8wMUxaT0UzQkVVczVWbjllWDNDRVJlNTRwUTlwOTlCN1NxVktOd0JnaTBkeGVWc3pKTFlDQzRBdDVRQUFVUTd5S2hUYWw5b9IBeEFVX3lxTE92d25wYXhlbi1ZSXBhOXpYSi1tVjlEME8tR0RrSkJSdkJiZGFHUGRNR2Vjd05YWk83eV9Ocm1XQUJ0VDZwb0MxcS1vRWlXZEZpdGxqSzlFUFJ6dG1xMW5LVm10ZDNSNUhFUnozaGxTRzJISzd2MGdpdw?oc=5",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "D램·HBM 2029년까지 완판으로 이익 전망이 상향됨"
+            }
+          ]
+        },
+        {
+          "title": "SK하이닉스 올해 100조 규모 주주환원, 3분기 주당 2만원 배당",
+          "summary": "SK하이닉스가 연내 60조원 이상의 추가 주주환원과 3분기 주당 2만원 배당을 발표했다. 올해 총 주주환원 규모는 100조원에 이른다. 한국신용평가는 SK하이닉스와 SK스퀘어의 신용등급 전망을 긍정적으로 상향했다.",
+          "sources": [
+            {
+              "title": "SK하이닉스 올해 총 100조 주주환원… 코스피 10거래일 만에 6000선 탈환 - 동아일보",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZN3pqMWpvdEdjWi1hUEQwR3NEZkotTlB4SlN0Vmw3M2t0RThnOFVaWEVuR2dwZVpFMk1SZ2pFRmlXdXNKNDBJdlZwanNfVWZHV1kzMmVKdXdWY0hRTHcwRDRJWVd6TDZNQzVHOHdLRXFmQnpPOVHSAWZBVV95cUxQY0NFMVFBMVdEcVdCZENZa0Z5RGhPcllLRXRqOWVtM3d4cnRMQlNDVWk2RllFSTVwU2xrdjBMV3BBbHhfc21zNkVYZ1lZV2VUMnJhbm5zVkZJWTdoYUk5M1dqc1JDb0E?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "\"주당 2만원 쏩니다\"…곽노정 등판에 하이닉스 개미들 '환호' [강경주의 테크X]",
+              "url": "https://www.hankyung.com/article/2026102811846",
+              "source": "한국경제"
+            },
+            {
+              "title": "하닉 \"3분기 주당 2만원 배당\"",
+              "url": "https://www.mk.co.kr/news/stock/12188694",
+              "source": "매일경제"
+            },
+            {
+              "title": "한신평, SK하이닉스·SK스퀘어 신용등급 전망 '긍정적' 상향",
+              "url": "https://www.yna.co.kr/view/AKR20261028175700008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "대규모 추가 주주환원과 신용등급 전망 상향이 발표됨"
+            }
+          ]
+        },
+        {
+          "title": "삼성전기·삼성물산 3분기 호실적, 삼성전기 목표가는 하향",
+          "summary": "삼성전기와 삼성물산이 AI 인프라 확산 등에 힘입어 3분기 매출과 영업이익이 크게 늘었다. 하나증권은 비교 기업 밸류에이션 하락을 반영해 삼성전기 목표가를 300만원에서 200만원으로 낮췄다. KB증권은 4분기에도 깜짝 실적을 전망했다.",
+          "sources": [
+            {
+              "title": "최대 실적 낸 삼성전기, 목표가는 300만→200만원 하락한 이유가",
+              "url": "https://www.mk.co.kr/news/stock/12189470",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"삼성전기, AI발 초호황 지속…4분기도 '깜짝 실적' 전망\"-KB",
+              "url": "https://www.hankyung.com/article/2026102920656",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"삼성전기 살 걸\"…코스피 급등해도 LG이노텍 개미는 '탄식' [종목+]",
+              "url": "https://www.hankyung.com/article/2026102808756",
+              "source": "한국경제"
+            },
+            {
+              "title": "삼성전기·삼성물산 \"생큐, AI\"…3분기 매출도 영업이익도 '쑥'",
+              "url": "https://www.mk.co.kr/news/stock/12188740",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전기",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "AI 데이터센터용 부품 수요로 4분기도 호실적이 전망됨"
+            }
+          ]
+        },
+        {
+          "title": "LG전자 3분기 영업익 기대치 하회…데이터센터 HVAC 신사업 주목",
+          "summary": "LG전자 3분기 영업이익은 8천억원에 육박해 누적 4조원을 넘었지만 한국투자증권은 기대치를 밑돌았다고 평가했다. SK증권은 데이터센터용 냉난방공조 신사업 매출이 본격화한다며 목표가를 올렸다.",
+          "sources": [
+            {
+              "title": "SK증권, LG전자 목표가↑…\"데이터센터 신사업 매출 본격화\"",
+              "url": "https://www.yna.co.kr/view/AKR20261029035900008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"LG전자, 3분기 영업익 기대치 하회…본업은 견조\"-한투",
+              "url": "https://www.hankyung.com/article/2026102920906",
+              "source": "한국경제"
+            },
+            {
+              "title": "LG전자 3분기 누적 영업익 4조 돌파…냉각솔루션·로봇사업 강화(종합2보)",
+              "url": "https://www.yna.co.kr/view/AKR20261028115802527",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "LG전자",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "데이터센터용 HVAC 신사업 매출 반영이 본격화됨"
+            }
+          ]
+        },
+        {
+          "title": "HD현대중공업 목표가 엇갈려…환율 하락·충당금 영향",
+          "summary": "iM증권은 환율 하락에 따른 이익 감소와 성과급 충당금 등을 이유로 HD현대중공업 목표가를 낮췄고 조선업 밸류에이션 하락도 언급했다. 반면 삼성증권은 일회성 비용이 해소돼 불확실성이 줄었다며 저평가로 봤다.",
+          "sources": [
+            {
+              "title": "iM증권, HD현대중공업 목표가↓…\"조선업 전반 밸류에이션 하락\"",
+              "url": "https://www.yna.co.kr/view/AKR20261029032900008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"HD현대중공업, 일회성 비용 털어내 불확실성 해소…저평가 상태\"-삼성",
+              "url": "https://www.hankyung.com/article/2026102922056",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "HD현대중공업",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "환율 하락에 따른 이익 감소와 업종 밸류에이션 하락이 반영됨"
+            }
+          ]
+        },
+        {
+          "title": "Fed 기준금리 3.75~4.00% 동결, 12월 인상 관측",
+          "summary": "Fed가 기준금리를 연 3.75~4.00%로 동결했고 위원 2명은 인상을 주장했다. 월가에서는 12월 인상 확률을 85%로 보는 가운데 워시 의장은 지표를 추가 확인한 뒤 결정하겠다고 밝혔다. Fed는 연 8회 회의를 내년 7회, 2028년부터 6회로 줄이기로 했다.",
+          "sources": [
+            {
+              "title": "월가, '12월 금리 인상' 확률 85%…\"이번에 왜 안 올렸나\" 비판도 [Fed워치]",
+              "url": "https://www.hankyung.com/article/202610291927i",
+              "source": "한국경제"
+            },
+            {
+              "title": "Fed, 연 8회 금리결정 회의 줄이기로 \"내년 7번, 2028년부턴 6번\" [Fed워치]",
+              "url": "https://www.hankyung.com/article/202610291915i",
+              "source": "한국경제"
+            },
+            {
+              "title": "워시 \"물가 높지만 지표 추가 확인 뒤 금리 결정\"…12월 인상 힘 받나 [Fed워치]",
+              "url": "https://www.hankyung.com/article/202610291910i",
+              "source": "한국경제"
+            },
+            {
+              "title": "Fed, 기준금리 연 3.75%~4.00%로 동결…2명은 인상 주장 [Fed워치]",
+              "url": "https://www.hankyung.com/article/202610291896i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[속보] Fed, 美 기준금리 연 3.75~4.00%로 동결 [Fed워치]",
+              "url": "https://www.hankyung.com/article/202610291886i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "MS 호실적·알파벳 부진, 오라클 외부 조달 한도 제시에 급등",
+          "summary": "MS는 분기 매출 124조원으로 예상치를 웃돌았고 애저가 48% 성장했다. 알파벳은 클라우드가 100% 넘게 성장했지만 전체 실적이 기대에 못 미쳐 주가가 10% 내렸다. 오라클은 2030년까지 외부 조달을 27조원 이내로 제한하겠다고 밝혀 11% 올랐다.",
+          "sources": [
+            {
+              "title": "알파벳의 총제적 난국, 오라클의 지출 축소…별 것 없던 FOMC [김현석의 월스트리트나우]",
+              "url": "https://www.hankyung.com/article/202610292159i",
+              "source": "한국경제"
+            },
+            {
+              "title": "오라클 주가 급등 VS 구글 주가 급락... 시장 눈높이는 어디에 있나",
+              "url": "https://www.mk.co.kr/news/economy/12189463",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"AI빅테크도 이제 현금 벌어야\"…현금흐름에 희비 갈린 MS·구글",
+              "url": "https://www.yna.co.kr/view/AKR20261029024200091",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "SK하이닉스, MS는 웃고…구글은 울었다 [오늘 아침, 당신이 알아야 할 7가지]",
+              "url": "https://www.hankyung.com/article/202610292038i",
+              "source": "한국경제"
+            },
+            {
+              "title": "뉴욕증시, 이변없는 FOMC에 상승…오라클 11%·SK하이닉스 13%↑(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261029010751072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "오라클 \"2030년까지 외부 자금조달 27조원 이내\"…주가 11%↑",
+              "url": "https://www.yna.co.kr/view/AKR20261029015200009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "뉴욕증시, 미 Fed 금리 동결에 3일째 상승…오라클 10%↑ [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026102920336",
+              "source": "한국경제"
+            },
+            {
+              "title": "알파벳, 클라우드 100% 성장에도 실적 기대치 미달에 주가 10%↓(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261029010651091",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "MS 분기매출 19% 급증 124조원…'애저' 48% 폭풍 성장(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261029009951091",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "알파벳, 3분기 매출 171조원…시장 전망치 하회",
+              "url": "https://www.yna.co.kr/view/AKR20261029010600091",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "MS, 분기 매출 124조원 기록…월가 예상치 상회",
+              "url": "https://www.yna.co.kr/view/AKR20261029009900091",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "LG화학, LG에너지솔루션 지분 2.5조원 PRS로 유동화",
+          "summary": "LG화학이 LG에너지솔루션 주식 2조5000억원어치를 PRS 방식으로 처분한다. 1년 만의 두 번째 거래로 지분율은 79%에서 76.6%로 낮아지며 4천억원은 주주환원에 쓰인다. 2030년까지 70% 지분율이 목표다.",
+          "sources": [
+            {
+              "title": "LG화학, 엔솔 지분 2.5조 PRS 처분",
+              "url": "https://www.mk.co.kr/news/stock/12188846",
+              "source": "매일경제"
+            },
+            {
+              "title": "LG화학, LG엔솔 지분 2.5조 PRS로 유동화…4천억은 주주환원",
+              "url": "https://www.mk.co.kr/news/stock/12188764",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "삼성SDI ESS 수주, 두산퓨얼셀 내년 실적 턴어라운드 전망",
+          "summary": "삼성SDI는 ESS 수주로 회복 기대가 커지고 있다는 평가가 나왔다. DS투자증권은 두산퓨얼셀의 내년 실적이 턴어라운드할 것으로 내다봤다.",
+          "sources": [
+            {
+              "title": "\"美 중간선거 우려 과도\"…삼성SDI, ESS 수주로 '기지개'",
+              "url": "https://www.hankyung.com/article/202610280799i",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"두산퓨얼셀, 내년 실적 턴어라운드 전망\"-DS",
+              "url": "https://www.hankyung.com/article/2026102920966",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성SDI",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "ESS 수주로 실적 회복 기대가 커짐"
+            }
+          ]
+        },
+        {
+          "title": "SK텔레콤, 앤트로픽 IPO 수혜 기대에 증권가 저평가 평가",
+          "summary": "앤트로픽 IPO 수혜주로 꼽힌 SK텔레콤이 강세를 보였고 증권가는 호재가 많은데 저평가라고 평가했다. KB증권은 SK텔레콤과 금융 AI 서비스 협력 MOU를 맺었다.",
+          "sources": [
+            {
+              "title": "'앤트로픽 IPO 수혜주' SK텔레콤 강세...증권가 \"호재 많은데 저평가\"",
+              "url": "https://www.hankyung.com/article/202610280708i",
+              "source": "한국경제"
+            },
+            {
+              "title": "KB증권, SK텔레콤과 MOU…‘모두의 AI’ 금융서비스 협력 추진",
+              "url": "https://www.mk.co.kr/news/stock/12188393",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "키움증권, 인텔리안테크 목표가 하향",
+          "summary": "키움증권은 납품 일부 이연으로 3분기 영업이익이 시장 기대에 못 미칠 것으로 보고 인텔리안테크 목표가를 낮췄다. 일시적 부진이라는 판단이다.",
+          "sources": [
+            {
+              "title": "키움증권, 인텔리안테크 목표가↓…\"3분기 실적 일시적 부진 예상\"",
+              "url": "https://www.yna.co.kr/view/AKR20261029036700008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "인텔리안테크",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "납품 일부 이연으로 3분기 영업이익이 기대에 못 미침"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 39,
+      "failedFeeds": [],
+      "overview": "연준이 금리를 동결하고 비둘기파적으로 해석되면서 주가지수는 상승 마감했고, 시장의 관심은 빅테크 실적으로 옮겨갔습니다. 알파벳은 검색 매출 둔화로 급락했고, 마이크로소프트·오라클은 AI 투자 관련 평가가 엇갈리며 소프트웨어주도 종목별로 갈렸습니다.",
+      "keywords": [
+        {
+          "term": "빅테크 실적",
+          "desc": "알파벳, 마이크로소프트 등 대형 기술주 실적이 AI 투자 부담과 수익화 능력에 대한 시장의 평가를 갈랐습니다."
+        },
+        {
+          "term": "연준 금리 동결",
+          "desc": "워시 의장이 '정보가 풍부한 시기'를 이유로 인상을 보류했고, 증시는 비둘기파적으로 받아들였습니다."
+        },
+        {
+          "term": "AI 수익화 논란",
+          "desc": "클라우드 매출은 크게 늘었지만 AI가 검색 수익을 해칠 수 있다는 우려가 커졌습니다."
+        },
+        {
+          "term": "소프트웨어·사이버보안주",
+          "desc": "서비스나우와 포티넷이 실적 발표 후 하락하며 소프트웨어 업종 전반의 회의론이 부각됐습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "알파벳, 3분기 매출 기대 못 미치며 8~10% 급락",
+          "summary": "알파벳은 클라우드 매출이 두 배로 늘었지만 검색 매출 성장 둔화와 매출 부진으로 시간외 거래에서 급락했습니다. 투자자들은 AI가 검색 쿼리의 수익화 능력을 해칠 수 있다고 우려합니다. 유튜브 광고 매출은 9% 증가했습니다.",
+          "sources": [
+            {
+              "title": "Why Alphabet’s stock could see its worst drop in years after the latest results",
+              "url": "https://www.marketwatch.com/story/why-alphabets-stock-could-see-its-worst-drop-in-years-after-the-latest-results-6b64cf98?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Google misses Wall Street expectations, Alphabet stock sinks in early after-hours trading - Spectrum News NY1",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNnlrQUtQWGJKS0ZodnFqcTVkU2JSMUxHcFhNQXJ3VEhBbldtTFFLN3BwNWxhVjBxZFBZX2Q4R2NVZmFRcWtlRDhYdVUwU2ItTXVxZlNuSWYtdjVZTGxJbEx5MUFBeGFBODlDX0VkOVFqOVA3amYtSklPNm5UUEYwQjBOYzNSTVhUY3QxVzM3OC12bjF4MGt4dXRQdTdhMEJlWnRncXJnQ0xpeXA3YWhfVXdVSFNWNTJ3Z1RrWThqVC1qMjItX0gwZEJ0M2RydnlXOWNjZDJqOA?oc=5",
+              "source": "Spectrum News NY1"
+            },
+            {
+              "title": "Google stock plunges as Q3 sales fall short of expectations - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNW1ndVA2aDB3NVhNVkpCbWloU01zYzhkZ3U1RzIyeVlYVkNVcU5SMmk0WmZobnpyQ2lwMkdHdER4eVJUak00RkZwenFxdnZGNWpvNjl4WTFnQ3phWU4xYVRQdW9iNHlIc2ppYUVka3d3VEtKZE05aTU5Y1cxVDV6MDBydTUtWHNrb0pXTE1STmYweWRFaXA5a0xjQmZrOWkwTFYzTDR6TUlNbmhRSW5EWS14Ym54Zmk4M3VN?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Google Shares Fall 10% as Growth in Search Revenue Slows - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONmNkSG5GRS1SMkpKWG5nQjc2YV9BOEU0X1dEZHB3V1VvRGtXdDgzTVdMdnNEcGVzclJqWU9NVzdjYWZybm95dGZhR2NjdEotaGFvVERZM21LNFBpNUhIV1B3eFNMaFNJbmgyWnhFaVdZTmNTXzFzU3ZIU2R0emgxdDNCSVBMN2d2?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Alphabet misses Wall Street expectation on earnings, stock continues to slide in extended trading - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNURmRi01T1pRa2lMMWNSUFVGUUFfaU9jRGJGSkVVc0FDTjZWSWU4aUVDNjBhSkhVYjFqSHRjZkdiT05UQk1VcVpoREdRT3pXWFV4enk2d3ZQUGRLdWpvZUNWNzJZQWhTXzNlaWJWRUlEQWVub3hOc1FyWjBGclpoZ2dRNndLazBRSThsOERYSkJzOFJXVEw1RTRSUkQxRzBfWC1jMXdwNmFzT0ZmMlFuN1VCNG11eGZlcjhVWThXZEtyWDlxLUVCNnZiWVVjNXBhdjYyNXFn?oc=5",
+              "source": "CNBC"
+            },
+            {
+              "title": "Google misses revenue expectations, Alphabet stock sinks in early after-hours trading - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOTk4NGdYUkZvS1Q4M3RaQWUtZkZtamYzM21WWkVEeWY4anVBWEFOM2o5aGNsVkRSVVpOanlCYU5ZOVI0cTN2ZmFzZG9peU1VemFkNUlUWHRnTGZhRm5nTkNBVHNNdncxVDZGT3k4Vk5QSEZNdkoxMjYyUl8tNFZlUlJGYW0zM01OdzhMbldZWnhHeDY0VEtKcmswU2NUYkgtWTQ0U1dTT1pzLVVB?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Alphabet Disappoints Wall Street Despite Record Results. Shares Plunge Over 8% and Test $300 ✂️ - XTB.com",
+              "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN1dwbVlNZFU3amdna2Rra1VCek5lZEpvbXVCTHpESlIydkVpdW1GX2k5MFc4XzRYQmtTejRKb2hqd2wxcENwQi1iakhfNUpFRHBpcGV6NmRXQkZRcUtDcFhDdHNOQXZhVHZwNWlIaU9uMlBtZjQ3dm9HWjh3anZlSF9RYmY3TVZBSFJQVjFkU2hQQ0hYcTg1TmQ3MEQ4T1lWc0RKTC12MXVvQVVsRU9fSzJZM2xmQ1k0UTZaemNic1Vidlc2LWpYX0FiQzA3NU11QW9kSVZvdzAtSV9EcjdDNQ?oc=5",
+              "source": "XTB.com"
+            },
+            {
+              "title": "Alphabet (GOOGL) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUy1LdGpTT3JZb0lDVTU0cTNvYmtRWnVyZHRDN2g3OUFfbFU4bWhEM2M5MXVWREFVRlAwSkJtMkJIYVVpWEV1Umw4ZGF4bXV2VDVGaXB0dzdvTnR0NjdyeC1KVkVQMXVzRkw0VXF1czFhSmxYVFRhR0Y2UlE5d1I0TjEydHJkWTNtNUtQWHFaNDlfMjR3VS1zNHVfRQ?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "YouTube Ad Revenue Rises 9% But Parent Alphabet Misses Wall Street's Q3 Targets; Stock Drops - Deadline",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWWgzaEl0aS1TVzVaN3Y0NEVwQlhEVWp2RWRJTlhJVW1HTlp3S0lyaWVJdTAwYzVJYlhwUWZjZERRdmRKUnZVakRqeFFmcFhRdXl3bUpTS1NJX18zMnlOSHhMZWtFbVNYQ0RTX3hFX2VJNEc2eDBiLVJUSXZ5dTVzOFE3N0RYZ19hb0pQWHVLaDJRZU1sY0hQVWl0RTJmdw?oc=5",
+              "source": "Deadline"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "알파벳",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "검색 매출 성장이 둔화되고 AI가 검색 수익화를 해칠 우려가 커짐"
+            }
+          ]
+        },
+        {
+          "title": "연준 금리 동결, 워시 \"정보가 풍부한 시기 온다\"",
+          "summary": "연준은 금리를 올리지 않고 동결했으며 워시 의장은 곧 정보가 풍부한 시기가 온다는 점을 이유로 들었습니다. 채권시장은 출렁였지만 주식시장은 비둘기파적 기조에 안정적으로 상승 마감했고, 관심은 빅테크 실적으로 향했습니다.",
+          "sources": [
+            {
+              "title": "Wall Street looks past Fed pause to tech earnings and AI rebound - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOENqX3J1NkZSemtaREtWTi1nSWNZNXhycVotU2p5cUloTnV2S0NESW5ZRUg0YUNUS1lQLXNJNk9EZXdhVzR3VWJZOExtUUh0RVhuSW4tXzA1b2hOMjlzZG9vcUs3dzJ2REhTZ2xiYWFNVnFSUlJ1aTRRRXkzWW8xQTZNUlRqQUZTbzEyUDhwOHhkaWtOMko5ZGxSTlVzZw?oc=5",
+              "source": "CNBC"
+            },
+            {
+              "title": "Why did the Fed hold off on raising interest rates? Warsh says it’s because an ‘information-rich’ period is coming.",
+              "url": "https://www.marketwatch.com/story/why-did-the-fed-hold-off-on-raising-interest-rates-warsh-says-its-because-an-information-rich-period-is-coming-098ced8d?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Trading Day: Fed pauses, Big Tech reports - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0xEb1BFVkY2aV9NQ2VKbDl1enFDZV9qU3BIemtrTXVwUUFXQXdyYXp1ekF4SWY0RWg5ZUZOQlFFeEszLTlVZGh4dDhmSjhhMGtycHZqZzNNcjFwbkxNQm5xU0V2TUV5MUd4LU9EZm8wUkVQd08tbnhEVS1mOHllOUZPZ1hsd0QxbXhqZ1dydE5pZkpLMkE?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Stocks Close Higher on Dovish Tint for FOMC Results - Barchart.com",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUJtcU5tSU9aaGNtSF9NeUw2dXV3Vk83VGdlQnNlZEFGeWx3aXNfRDNKVzBYTEc2dERXSmZZZnE4Ql9aUEtMNEFFRUY2ZWZsMzhNUHBBNTFLVDh1Z3VQU0pfMTZDWlNyT0xfQWpuTW1mZGVjbVRaMVphRl95WGxKdFpOd04zd3g0ZGlOWFV5WVN1TEhxbzR4WW9SSQ?oc=5",
+              "source": "Barchart.com"
+            },
+            {
+              "title": "The bond market swings, but stocks remain steady after the Fed says it won't raise interest rates - Los Angeles Times",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMS15TGh0RC00ZWcyMUhwdTJVVU5DcFNyWTlzcXpkVEhiWXJaT2Qwc2VXVERFM29kcGJtallidHBJU2ZYSnd1cVg2aUkxbk5WYkhpYlFhR2hnU2hBb2RmV2tUTFNjM09Hd1BhRmRWbkwtamNDMmgtRldTRnVzNVNfNl9XeDVJLXFrbjEwclVHNUp5V3dhb2x2RzdnaFFRdnJMSHhTczhfa2FyU1VIWHNTQUlGZElsYXA1X2NFY1drNmhWcDEtUFFoWVJYeVhpSlRyakdF?oc=5",
+              "source": "Los Angeles Times"
+            },
+            {
+              "title": "Wall Street ends higher as Fed holds key rate steady, focus turns to earnings - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQVNrQUVwN1c3SjBCODU1TXUwRy1hQ2lIQUxFZkJ3dGhXa0NZalhVTFFoeTU4MlB3VDRwWE1QRktITG5FZnd1eUVDTjRUankwRGgzRkRKTGdwZDVDbWUyTWVKNlRKVld5RVdaTllzZkVhdXUzNkZUOU5RWWNOQVJTY2xuaDJZZXlybC05LXRmTmpPb2RvVlliLWxBUXZVRldXU3kyY2pWb1ZmZlFNUU1KMmN4aV9wMk9Lai01YXcza0JqdDQ?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "COMMENTARY: Wall Street's wider weakness keeps AI trade rolling: McGeever - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOW1YNEtkbnZMQWdoaU05S3Nycm9CRE1CNW1IN3pta09HcUV6RGJ0WUc5MnB1XzFieXIzeEpoNnYwOEdORmI4WDc2dk1SZTJPVjhTUUdxbV9SWUxrNzU4bHFRLUFLZjJkTkExVG1JUHlneGpMYUpMX2NoMk5WRnhXT1NjaklLdzM5SFE1QTBDcW44ZFpqUGlaSmZrSHlIOHlqLWRJVkFRZnc0cXpLd25LRkpKN3pYOUFkdTJKZkhBMWo1Z2tsMFVZ?oc=5",
+              "source": "Reuters"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "마이크로소프트, AI 지출이 예상보다 적어 5% 상승",
+          "summary": "마이크로소프트 주가는 AI 지출이 예상에 못 미친 가운데 5% 올랐습니다. 월가가 지출 절제에 보상을 준 것인지 논의되고 있습니다.",
+          "sources": [
+            {
+              "title": "Microsoft Stock Climbs 5% as AI Spending Undershoots: Is Wall Street Rewarding Restraint? - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTlEYWFETktWVllsZGdoSTdfdWNLZWJsVDRqcXR6dHN4d3RJeldla0JFbm43bmV5X0hFdW5naDdwRVM3T092Zm4zYnFlZXo2SXpESjB6RkxENXFvZFBYVUxpSVNVZlRKdEhxclZ3RFR0Vkh4czQya2l3TG1memliQUdCWFp1UzR6Sl9sNm9kTUoyd0J6UEtV?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "오라클, AI 투자가 스스로 수익을 낼 것이라 밝혀 급등",
+          "summary": "오라클은 AI 지출이 스스로 비용을 회수하기 시작할 것이라고 밝혔고 주가가 급등했습니다.",
+          "sources": [
+            {
+              "title": "Oracle stock soars as it promises the AI spending will start paying for itself - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNek90TmxXQ012U0s5VFNjRTlYcS14X2RqTkJVWWdfOVJ3QXIxcWw1SVUtTTd0aFZYVTVucVNwczItQUFpeFRoTHRELVpLWEU4a0ZHb29aUHRJSkxOVk1kM1FwN0gxZU9wVzQ3VUpFN1Z5VlpEbGFQWklDUTQzVHA4OVBmQ2piMlNGazQ3WlR5eXRkS3dYc2tmVTlySXdoUDBFNlZfclZJMGY4Y1hmWEJUdDVkUUtlVVZWMDhlcWxOLU52Y3JGaHEwSm52cU0zYl8z?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "오라클",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "AI 투자가 수익으로 이어질 것이라는 회사 전망 제시"
+            }
+          ]
+        },
+        {
+          "title": "서비스나우, 실적 부진에 AI 전망 상향에도 17% 하락",
+          "summary": "서비스나우는 실적이 시장 기대에 못 미쳤다는 평가와 대체로 부합했다는 평가가 엇갈렸고 주가는 17% 하락했습니다. 수백만 달러 규모 AI 계약이 늘고 AI 전망도 상향했지만 소프트웨어 회의론을 넘지 못했습니다.",
+          "sources": [
+            {
+              "title": "ServiceNow’s stock slides as earnings miss overshadows a raised AI outlook",
+              "url": "https://www.marketwatch.com/story/servicenows-stock-slides-as-earnings-miss-clouds-a-raised-ai-outlook-96e48385?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "ServiceNow (NYSE:NOW) reports Q3 2026 in line with expectations but stock drops 17.1% - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNlZ5aU9rLWR5NjJyeVo5ejZLbGFRelB5TXJFUFppMHBmOE5hOXF3YWlPSzBtZWxjSmpiMXphOXp1d3BnLWU5TWR2T1BaWnBuUm1TSnhiV0tySEROWWQyTUpoc0p0UnpjN2xCWWUzNGQxc1ZZc0ctNjNYVjc2N290SHR4X3pJZm1HQWR6WnAwenJQMFZ3ZG41TXRBTQ?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "서비스나우",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "대형 AI 계약이 늘고 AI 전망을 상향함"
+            }
+          ]
+        },
+        {
+          "title": "포티넷 실적 후 급락, 사이버보안주 전반 약세",
+          "summary": "포티넷은 사업 부문 한 곳의 성장이 크게 둔화되면서 실적 발표 후 주가가 급락했습니다. 사이버보안 종목들이 전반적으로 하락했습니다.",
+          "sources": [
+            {
+              "title": "Fortinet’s stock is taking a dive after earnings. Here’s why.",
+              "url": "https://www.marketwatch.com/story/fortinets-stock-is-taking-a-dive-after-earnings-heres-why-d407896e?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "포티넷",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "한 사업 부문의 성장이 크게 둔화됨"
+            }
+          ]
+        },
+        {
+          "title": "루멘텀, 마벨 매각 가능성에 상승",
+          "summary": "블룸버그는 루멘텀과 마벨의 합의가 다음 주 나올 수 있다고 보도했습니다. 투자자들은 매각 가능성에 환호했습니다.",
+          "sources": [
+            {
+              "title": "Lumentum’s stock pops as investors cheer a possible sale to Marvell",
+              "url": "https://www.marketwatch.com/story/lumentums-stock-pops-as-investors-cheer-a-possible-sale-to-marvell-07c1d0e8?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "루멘텀",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "마벨이 인수하는 합의가 다음 주 나올 수 있다는 보도"
+            }
+          ]
+        },
+        {
+          "title": "치폴레, 저소득 고객 수요가 고소득층 넘어",
+          "summary": "치폴레는 메뉴 가격 인상이 실적에 도움이 됐다고 밝혔습니다. 다만 소고기 가격 상승과 단백질 사용 증가도 언급했습니다.",
+          "sources": [
+            {
+              "title": "Chipotle now has more demand from lower-income diners than higher-income ones",
+              "url": "https://www.marketwatch.com/story/chipotle-expects-modestly-higher-sales-this-year-as-drive-thru-chipotlanes-come-to-more-stores-4f255bbc?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "카바나 3분기 매출 예상 상회",
+          "summary": "카바나는 3분기 매출이 시장 예상을 웃돌았고 주가가 급등했습니다.",
+          "sources": [
+            {
+              "title": "Carvana (NYSE:CVNA) posts better-than-expected sales in Q3 2026, stock soars - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BYbVNCUjZrWEptSVJLb0drR3lOZ3lfWUtNbGw3MzNvVkRGNy1Gb3NjWUNadllqUHNLalhqZFpfZ1FBX09vNHAzcDctYThkOEJjUXNwM2xVUy1IcjdJNE1haG1aSExxb3ZJRkRBNEdGaFZtNGdhOUVpSmhGM0o5MVhaanlfSHNyUUdKVXJfbnh6bkc2aVAyTmZBcw?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "메리티지 홈스, 3분기 매출 예상 하회",
+          "summary": "주택건설업체 메리티지 홈스는 3분기 매출이 시장 추정치에 못 미쳤고 주가가 하락했습니다.",
+          "sources": [
+            {
+              "title": "Meritage Homes (NYSE:MTH) misses Q3 2026 revenue estimates, stock drops - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdG80QnE4VXhLVlhiLVdpem5ncURNOGFHU2JhZVFPVE1xZVBSOXktLWRsNHhtbGRiSXB5UGQtUHhmZDdFRWJoSG1naFRZZlFGZ05YeTg4YW5BSkw1NHZwX3g3MnU3bTh3czdlNmtFUmlQZmZiMS1naUFucG9XazVxVTJhVGluX2d2UndyY3VuRG9DaEw4ZWhFSlhwZw?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
