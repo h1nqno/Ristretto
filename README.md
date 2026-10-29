@@ -8,7 +8,7 @@ PC에서는 사이드바 · 기사 목록 · 리더 3단으로, 폰에서는 홈
 
 > **검증 상태 (2026-10-08 기준)**
 > 확인됨: 맥에서 수집→편집→빌드→미리보기 · Cloudflare 배포 · Access 잠금 · PC 웹과 폰 PWA · 홈 화면 아이콘 ·
-> GitHub Actions에서 구독 토큰으로 편집, 지수 5개 수집, 호재·악재 표시, `ristretto-bot` 커밋(수동 실행).
+> GitHub Actions에서 구독 토큰으로 편집, 지수 5개 수집, 호재·악재 표시, 발행 커밋·push(수동 실행).
 > 2026-10-09·10: GitHub 예약이 2~4시간씩 밀려 10시 넘어 실행됨 → 2026-10-13부터 05:00·06:20·07:00·08:00 네 번 걸고 먼저 도는 쪽이 발행. 그래도 늦으면 Cloudflare 예약으로 깨우는 방법을 검토.
 >
 > **GitHub가 매일 커밋하므로, 맥에서 작업하기 전에 항상 `git pull` 부터.**
@@ -104,7 +104,7 @@ Google News 링크(리다이렉트)·막힌 사이트(403)·자바스크립트�
                     "impacts": [{ "name": "LG전자", "kind": "stock", "effect": "bad", "reason": "…" }] }] } ] }
 ```
 
-이걸 `ristretto-bot` 이름으로 main에 커밋·push한다. 하루 30~40KB, 1년이면 10MB 남짓. 지우지 않으니 계속 쌓인다.
+이걸 내 GitHub 계정 이름(`h-wo9`)으로 main에 커밋·push한다(작성자는 [daily.yml](.github/workflows/daily.yml)의 `git config`). 하루 30~40KB, 1년이면 10MB 남짓. 지우지 않으니 계속 쌓인다.
 맥의 `data/issues/`는 `git pull`을 해야 최신 호가 들어온다.
 
 ### ⑤ 페이지 만들기 — [build.mjs](scripts/build.mjs)
