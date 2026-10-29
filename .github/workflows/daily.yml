@@ -51,8 +51,8 @@ jobs:
       - name: Commit and push (triggers Cloudflare redeploy)
         if: steps.check.outputs.skip != 'true'
         run: |
-          git config user.name "ristretto-bot"
-          git config user.email "ristretto-bot@users.noreply.github.com"
+          git config user.name "h-wo9"
+          git config user.email "ekdm023@naver.com"
           git add data/issues
           git diff --cached --quiet && exit 0
           git commit -m "Publish: $(TZ=Asia/Seoul date +%F)"
