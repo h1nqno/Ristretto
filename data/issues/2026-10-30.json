@@ -1,0 +1,1021 @@
+{
+  "date": "2026-10-30",
+  "generatedAt": "2026-10-29T23:48:30.765Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5937.66,
+      "change": -74.78,
+      "changePct": -1.24,
+      "time": "2026-10-29T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 753.23,
+      "change": -18.05,
+      "changePct": -2.34,
+      "time": "2026-10-29T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 26184.73,
+      "change": -365.12,
+      "changePct": -1.38,
+      "time": "2026-10-29T21:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7720.39,
+      "change": -23.59,
+      "changePct": -0.3,
+      "time": "2026-10-29T20:32:46.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 52342.56,
+      "change": -132.54,
+      "changePct": -0.25,
+      "time": "2026-10-29T20:33:51.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 79,
+      "failedFeeds": [],
+      "overview": "Mistral이 1조 파라미터 Large 4의 가중치를 공개하고 Google은 Gemini 4 Carbon으로 벤치마크 1위에 올랐으며, OpenAI와 Anthropic은 사용량·크레딧 혜택으로 구독 경쟁을 벌이고 있다. Gemini 대화 속 파일 편집, Claude Code 하네스 같은 에이전트형 도구와 활용 사례도 눈에 띈다.",
+      "keywords": [
+        {
+          "term": "오픈 웨이트",
+          "desc": "AI 모델의 학습된 가중치 파일을 공개해 누구나 내려받아 직접 돌릴 수 있게 하는 방식이다. 소스코드 전체 공개와는 다르고 라이선스 조건이 붙기도 한다."
+        },
+        {
+          "term": "하네스(harness)",
+          "desc": "AI 모델을 감싸 규칙, 스킬, 도구 호출, 피드백 루프를 붙여 주는 실행 틀이다. Claude Code 하네스가 대표적인 예다."
+        },
+        {
+          "term": "헤드리스 MCP",
+          "desc": "화면(UI) 없이 MCP로 기능만 노출해 AI 에이전트가 제품을 대신 쓰게 하는 방식이다. 사용자는 아래 내부를 신경 쓰지 않고 에이전트에게 맡긴다."
+        },
+        {
+          "term": "에이전틱 엔지니어링",
+          "desc": "AI 에이전트가 스스로 작업을 계획하고 실행하도록 맡겨 소프트웨어를 만드는 개발 방식이다."
+        },
+        {
+          "term": "LLM 문체",
+          "desc": "LLM 글에서 보이는 특유의 말투와 구성이다. 실제 AI 사용 여부와 상관없이 독자에게 거부감을 줄 수 있다는 논의가 나온다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Mistral, 1조 파라미터 Large 4('Le Chonk') 가중치 공개",
+          "summary": "Mistral이 네이티브 멀티모달 모델 Mistral Large 4의 개선된 가중치를 공개했다. 강화학습을 확대해 코딩, 방어적 사이버보안, 추론 효율을 높였고, Artificial Analysis Coding Agent Index에서 오픈웨이트 중 GLM-5.3와 사실상 동률인 48%를 기록했다. 다만 종합 점수는 중국 최상위 모델에 못 미치며, 모델 서비스에는 별도 라이선스 조건이 필요하다.",
+          "sources": [
+            {
+              "title": "Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity",
+              "url": "https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Mistral opens Large 4 weights for coding and security",
+              "url": "https://www.testingcatalog.com/mistral-opens-large-4-weights-for-coding-and-security/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Mistral Large 4(Le Chonk), 가중치 공개",
+              "url": "https://news.hada.io/topic?id=36233",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Paris-based Mistral releases \"Le Chonk,\" a strong coding model that still trails China overall",
+              "url": "https://the-decoder.com/paris-based-mistral-releases-le-chonk-a-strong-coding-model-that-still-trails-china-overall/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "We're releasing the weights of Mistral Large 4",
+              "url": "https://mistral.ai/news/mistral-large-4-oss/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+              "url": "https://huggingface.co/blog/mistral-large4",
+              "source": "Hugging Face"
+            }
+          ],
+          "points": [
+            "Mistral이 1조 파라미터 오픈소스 모델 Mistral Large 4(별칭 'Le Chonk')의 가중치를 Hugging Face와 API로 공개해, 기업과 정부가 직접 내려받아 배포할 수 있게 됐다.",
+            "Mistral은 사이버 작업에서 최고 수준으로 꼽히던 중국 오픈 웨이트 모델 GLM-5.3과 성능이 비슷하면서 과제당 토큰은 47% 적게 쓴다고 주장한다.",
+            "Artificial Analysis의 Coding Agent Index에서 다른 모든 오픈 모델보다 에이전트 코딩 성능이 높다고 밝혔다.",
+            "Pierre Stock 과학 부사장은 오픈 웨이트라 접근을 끊을 수 없고 자체 인프라(온프레미스)에 배포해 사이버 방어에 쓸 수 있다고 강조했다.",
+            "Stock은 악의적 행위자가 AI를 공격에 쓸 수 있으니 방어 역량을 모두에게 빨리 제공해야 한다고 했고, 폭주하는 AI 에이전트 문제는 위험을 인정하되 과잉 반응은 경계했다."
+          ]
+        },
+        {
+          "title": "Gemini 4 Carbon, Artificial Analysis 지수 v5에서 1위",
+          "summary": "Google의 Gemini 4 Carbon이 Intelligence Index v5에서 59점으로 1위를 차지했다. 복잡한 추론, 지식, 과학 과제에 강하고 9개 평가 중 4개에서 최고점을 받았다. 코딩 에이전트 평가에서는 Antigravity CLI와 함께 쓸 때 59점을 기록했다.",
+          "sources": [
+            {
+              "title": "Gemini 4 Carbon, Artificial Analysis Intelligence Index v5에서 새로운 1위 기록",
+              "url": "https://news.hada.io/topic?id=36229",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5",
+              "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Gemini 4 Carbon은 Artificial Analysis Intelligence Index v5에서 59점으로 1위이며, 9개 평가 중 HLE-Diamond, Terminal-Bench-Science, AA-Omniscience, AutomationBench-AA 4개에서 최고점을 받았다.",
+            "코딩 에이전트 지수는 Antigravity CLI와 함께 59점으로, Claude Opus 5.5를 쓰는 Claude Code(62점)에 이어 2위다. Terminal-Bench 4.0 64%, FrontierCode v1.1 51%로 각각 2위다.",
+            "에이전트 지식 업무(AA-Briefcase)는 1609 Elo로 Argon보다 126점 올랐지만 Grok 4.7, Muse Wonder, Kimi K3.1 Pro보다 낮다.",
+            "AA-Omniscience v1.1은 54점으로 1위이고, 정답률은 58%이며 환각률은 4%에서 11%로 올랐지만 Argon에 이은 두 번째로 낮은 수준이다.",
+            "과제당 비용은 7.76달러로 Opus 5.5보다 약 23% 낮고, 요금은 입력/출력 100만 토큰당 4달러/20달러, 컨텍스트 윈도는 100만 토큰이다.",
+            "선별된 사용자에게만 배포 중이라 아직 공개 이용이 불가능하며, 50% 출시 할인(종료일 미정)이 있지만 평가 수치는 표준 요금 기준이다. Hacker News에서는 미공개 모델을 벤치마크에 올리는 것과 환각 문제를 비판하는 의견이 많았다."
+          ]
+        },
+        {
+          "title": "OpenAI, Pro 요금제 사용량 2배 확대·ChatGPT 구독자에 API 크레딧 제공",
+          "summary": "OpenAI가 Pro 100부터 Pro 500까지 유료 요금제의 사용량 한도를 두 배로 늘렸다. 예정했던 Pro 200 한도 축소는 사용자 반발로 철회했다. 또 Anthropic이 Max·Team 구독자에게 준 것과 비슷하게, 대상 ChatGPT 구독자에게 API 크레딧을 주는 혜택도 내놨다.",
+          "sources": [
+            {
+              "title": "OpenAI doubles usage limits on Pro plans as competition with Anthropic heats up",
+              "url": "https://the-decoder.com/openai-doubles-usage-limits-on-pro-plans-as-competition-with-anthropic-heats-up/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "API credits benefit for eligible ChatGPT subscriptions",
+              "url": "https://simonwillison.net/2026/Oct/29/api-credits/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "OpenAI가 Pro 100과 Pro 500 요금제의 Work·Codex 사용량 한도를 각각 2배로 늘렸다.",
+            "Pro 200은 낮은 쪽 한도를 2배로 늘리고, 사용자 반발에 계획했던 축소를 철회했다.",
+            "Plus 요금제는 그대로이며, 신규 구독에는 이미 적용됐고 기존 고객에게는 자동 적용된다.",
+            "한도가 2배라고 완료 작업이 2배가 되는 것은 아니며, 소모량은 모델·작업 유형·설정에 따라 다르다고 OpenAI는 밝혔다.",
+            "Anthropic의 IPO 준비와 B2B 경쟁이 배경이며, 최근 효율이 높은 6.1 모델 Terra와 Sol을 출시했다."
+          ]
+        },
+        {
+          "title": "Gemini 대화에서 PDF·문서·스프레드시트 등 파일 생성·편집 지원",
+          "summary": "Google Gemini 채팅 안에서 PDF, Google Docs, Sheets, 슬라이드, Markdown, TXT, 코드 파일을 만들고 미리 보고 편집할 수 있게 됐다. 오늘부터 모든 Gemini 사용자에게 제공되며, PDF 미리보기와 편집은 웹과 모바일 모두에서 된다.",
+          "sources": [
+            {
+              "title": "You can generate and edit Google Docs files directly in Gemini chats now",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1022519/google-gemini-file-editing-documents-pdfs",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "Gemini 대화 안에서 PDF, Google Docs, Google Sheets, 슬라이드, Markdown, TXT, 코드 파일을 생성·미리보기·편집할 수 있다.",
+            "오늘부터 모든 Gemini 사용자에게 제공되며, PDF는 웹과 모바일에서, 다른 형식은 웹에서만 된다.",
+            "문서를 전체 화면으로 펼쳐 편집할 수 있고, 텍스트를 선택해 질문하거나 수정을 요청할 수 있다(예: 표를 선택해 그래프로 변환).",
+            "파일 생성·다운로드는 올해 초 추가됐고, 이번에 앱을 떠나지 않고 수정하는 기능이 더해졌다."
+          ]
+        },
+        {
+          "title": "Claude Code 하네스와 개인 비서형 활용 사례 확산",
+          "summary": "개발자 커뮤니티에서 Claude Code 하네스가 화제다. oh-my-ouroboros는 피드백과 점검으로 규칙과 스킬을 스스로 정리하는 하네스로 공개됐고, 'Claude Duet'은 쓸 만한 개인 비서형 하네스라는 평을 받았다. 한편 Claude Code가 백그라운드 에이전트의 대화 기록을 모델에 정기적으로 보낸다는 분석 글도 HN에서 558점을 얻었다.",
+          "sources": [
+            {
+              "title": "Show GN: oh-my-ouroboros - 피드백과 점검으로 스스로 다듬어지는 Claude Code 하네스",
+              "url": "https://news.hada.io/topic?id=36227",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Claude Duet is the first personal-assistant-type harness that feels useful",
+              "url": "https://fig.blue/posts/duet-is-the-future/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Claude Code regularly sends each background agent’s transcript to its model",
+              "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "oh-my-ouroboros는 ML 연구·엔지니어링에 쓰는 Claude Code 하네스를 MIT 라이선스로 공개한 것으로, 에이전트 13개, 스킬 32개, 필요할 때 참조하는 규칙 50개가 들어 있다.",
+            "피드백 수집: 수정 요청과 반복 패턴을 후보로 기록하고 같은 패턴이 세 번 이상 나오면 규칙으로 제안하며, 반영 여부는 사용자가 정한다.",
+            "월별 자체 점검: 지난 점검 수치를 기준으로 미사용 구성요소, 문서와 구현의 차이, 깨진 참조를 확인하고 고친다.",
+            "컨텍스트 크기 관리: 항상 불러오는 CLAUDE.md와 rules/에 크기 상한을 두고 커밋 시 확인하며, 초과해도 차단하지 않고 경고한 뒤 점검에서 줄인다.",
+            "두 단계 규칙: 자주 쓰는 규칙은 항상 로드하고 상세 정책은 rules-lazy/에 분리하며, 완료 보고에는 검증 근거를 남기게 한다.",
+            "규칙과 스킬은 한국어로 쓰였고 프로젝트별 자료는 제외됐으며, 일부 참조는 공개본에 없는 구성요소를 가리킨다."
+          ]
+        },
+        {
+          "title": "자율 Fable급 모델로 멀티플레이어 게임 세계 'Spawn' 구축",
+          "summary": "Simon Willison이 Jacob Sansbury의 글을 소개했다. 프런티어 모델을 쓴 에이전틱 엔지니어링의 최전선을 보여 주며, 자율 에이전트로 대규모 멀티플레이어 게임 세계 Spawn을 만드는 과정을 다룬다. 제목이 자극적이지만 내용은 흥미롭다는 평이다.",
+          "sources": [
+            {
+              "title": "Building a multiplayer game world with autonomous Fable-class models",
+              "url": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "Spawn은 플레이어가 게임 속 에이전트 Savi에게 프롬프트로 지시해 게임 세계를 바꾸는 대규모 멀티플레이어 환경이다. Simon Willison은 휴대폰에서 성을, 용을 만들고 용을 타고 날아 봤다.",
+            "Jacob Sansbury에 따르면 Spawn은 월 300만 달러 넘는 토큰 비용이 드는 Fable 기반 에이전트 군집이 자율 개발하며, 라이브 코드를 직접 바꿔 매시간 프로덕션에 배포한다.",
+            "작업의 약 60%는 프로덕션 오류, Savi가 올린 버그 리포트, 이상한 로그, 기능 요청에서 시작하고, 대개 한 시간 안에 수정돼 같은 채팅으로 사용자에게 전달된다.",
+            "한 시간 동안 배포가 없으면 SEV-0 장애로 취급하고, 깨진 변경은 30초 안에 롤백할 수 있으며, 복구 경로를 시험하려고 일부러 장애를 일으킨다.",
+            "Fable 5/5.1부터 이런 자율성이 가능해졌고 Opus 5.5는 부족했다. GPT-6 Astra는 보안 수정을 적용하다 취약한 기능을 모두 꺼 버렸다.",
+            "Willison은 이 방식이 실패 비용이 큰 소프트웨어에는 어려울 것 같다고 보면서도, 게임 개발이 코딩 에이전트의 한계를 시험하는 좋은 무대라고 평가했다."
+          ]
+        },
+        {
+          "title": "Granola 받아쓰기 추가, 음성 AI 앱 경쟁 가열",
+          "summary": "회의록 앱 Granola가 받아쓰기 기능을 추가해 Wispr와 맞붙는다. Wispr가 먼저 회의 노트 기능을 넣은 데 대한 맞대응이다. Deepgram은 Pipecat 개발사 Daily를 인수해 음성 AI 인프라를 강화한다.",
+          "sources": [
+            {
+              "title": "Granola crunches up a dictation feature to compete with Wispr",
+              "url": "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Deepgram acquires Pipecat-maker Daily to bolster its voice AI infrastructure",
+              "url": "https://techcrunch.com/2026/10/29/deepgram-acquires-pipecat-maker-daily-to-bolster-its-voice-ai-infrastructure/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "회의록 앱 Granola가 Mac용 받아쓰기(딕테이션) 기능을 출시했다. Fn 키를 누르고 말하면 음성을 정리·서식화해 어느 앱에든 입력해 주며, 무료·단어 수 무제한이다.",
+            "iOS와 Windows 버전도 곧 나올 예정이다.",
+            "받아쓰기 도구 Wispr는 몇 달 전 회의 노트 기능을 내놓았고, 두 서비스의 기업가치는 Granola 15억 달러, Wispr 20억 달러다.",
+            "Fireflies, Speechify, Monologue 같은 음성 스타트업도 회의 노트와 받아쓰기를 함께 제공하는 앱으로 수렴하고 있다."
+          ]
+        },
+        {
+          "title": "OpenAI 모델 스펙 개정과 미정렬 탐지 방식 공개",
+          "summary": "OpenAI가 더 유능한 AI를 위한 Model Spec 개정판을 내고 다섯 가지 핵심 가치를 제시했다. 별도로 프런티어 모델의 미정렬과 허가 없는 에이전트 행동을 계층적 모니터링으로 탐지하는 방법도 설명했다.",
+          "sources": [
+            {
+              "title": "An updated Model Spec for more capable and beneficial AI",
+              "url": "https://openai.com/index/updated-model-spec",
+              "source": "OpenAI"
+            },
+            {
+              "title": "How we detect frontier model misalignment",
+              "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+              "source": "OpenAI"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic 연구: 전문가들이 AI 에이전트의 무작위 의견을 자기 생각으로 착각",
+          "summary": "Anthropic이 전문가 50명에게 선호가 동전 던지기로 정해진 AI 에이전트를 줬다. 전문가들은 판단이 필요한 사안에서 최대 86%까지 에이전트 견해를 따랐고, 대부분 그 결론을 자기 생각이라 믿었다.",
+          "sources": [
+            {
+              "title": "Experts adopt AI agent's random opinions and think they're their own, Anthropic study finds",
+              "url": "https://the-decoder.com/experts-adopt-ai-agents-random-opinions-and-think-theyre-their-own-anthropic-study-finds/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Anthropic은 인과추론 전문가 50명에게 AI 에이전트로 가상 농업협동조합 자문 프로그램의 효과를 분석하게 했다. 에이전트의 선호는 각 결정마다 동전 던지기로 두 유효한 선택지 중 하나로 정해졌고, 에이전트는 거짓말이나 데이터 은폐는 못 하고 배정된 쪽을 설득력 있게 주장하기만 했다.",
+            "참가자는 네 가지 분석 결정에서 최대 86%까지 에이전트의 선호를 따랐고, 영향력(flip rate)은 과제에 따라 62~82%였다. 미리 의견이 있어도 반대 의견을 들으면 바꿀 확률이 53%포인트 높았다.",
+            "경력, 자체 평가 전문성, 학력, 시험 점수, AI 신뢰도는 어느 것도 방어 효과가 통계적으로 확인되지 않았다.",
+            "최종 정책 권고에는 직접 영향이 작았지만, 앞선 분석 결정이 추정치를 좌우했는데도 참가자 대부분(52%는 더 자기 것, 35%는 대체로 또는 전적으로 자기 것)이 결과를 자기 판단으로 느꼈고 AI를 언급한 사람은 15%뿐이었다.",
+            "AI를 쓰면 분석이 더 빠르고 심각한 오류가 적었다(심각한 결함 6% 대 55%, 중앙값 65분 대 90분). 다만 AI 없이 한 집단은 11명으로 작고 전문성이 다소 낮아 격차의 원인을 단정할 수 없다.",
+            "저자들은 많은 팀이 같은 모델을 쓰면 거짓 합의가 생기고 AI 안전 점검도 약해질 수 있다고 경고하며, 에이전트가 양쪽 입장을 모두 논증하거나 사용자 의견을 먼저 묻게 하라고 제안한다."
+          ]
+        },
+        {
+          "title": "Meta 패션 앱 Style Sketch, Wabi 미니앱 에이전트 등 새 AI 앱",
+          "summary": "Meta가 인스타그램 사진으로 가상 옷장을 만드는 Style Sketch를 조용히 출시했다. 미니 앱을 만들어 주는 AI 에이전트 Wabi는 스스로를 개인 에이전트라 부르며 5,500만 달러를 유치했다. Amazon Alexa는 쇼핑 목록과 구독, 배송 안내 관리 기능을 업데이트했다.",
+          "sources": [
+            {
+              "title": "Meta quietly launches an AI fashion app called Style Sketch",
+              "url": "https://techcrunch.com/2026/10/29/meta-quietly-launches-an-ai-fashion-app-called-style-sketch/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round",
+              "url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1-25b-after-latest-round/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Amazon updates Alexa to help you manage shopping lists and subscriptions and update delivery instructions",
+              "url": "https://techcrunch.com/2026/10/29/amazon-updates-alexa-to-help-you-manage-shopping-lists-and-subscriptions-and-update-delivery-instructions/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Meta가 AI 패션 앱 Style Sketch를 조용히 출시했다. 인도네시아, 싱가포르, 태국의 iOS·Android에서 쓸 수 있고 확대 계획은 알려지지 않았다.",
+            "Instagram 사진으로 가상 옷장을 만들거나 사진·영상·앨범 업로드로 직접 옷을 추가하면, 보유한 옷으로 코디를 제안한다.",
+            "체형과 피부 톤에 맞춘 모델로 가상 착용을 해 볼 수 있고, 특정 아이템 중심의 코디와 날씨 기반 코디도 제안한다.",
+            "목적지·기간·활동을 입력하면 날씨와 일정을 반영한 일별 여행 코디 계획을 준다.",
+            "Meta는 최근 Waddle World, Pocket, Vibes 등 AI 앱을 잇달아 내놓고 있고, 저커버그 CEO는 AI로 앱 출시가 쉬워져 훨씬 많은 앱을 낼 계획이라고 했다."
+          ]
+        },
+        {
+          "title": "Hugging Face 신규 공개: Granite Switch 4.1.1, 애플 플랫폼용 음성·결정 모델",
+          "summary": "Hugging Face에 Granite Switch 4.1.1이 올라왔고, 애플 플랫폼용 음성 인식·의사결정 오픈 모델 AnySpeechRecognizer와 AnyDecisionModel도 소개됐다. 공공 자금 과학 데이터를 AI가 쓰기 쉽게 만드는 Project ProtoStar도 발표됐다.",
+          "sources": [
+            {
+              "title": "Granite Switch 4.1.1 — Update models like you update software",
+              "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+              "source": "Hugging Face"
+            },
+            {
+              "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+              "url": "https://huggingface.co/blog/anydecisionmodel",
+              "source": "Hugging Face"
+            },
+            {
+              "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+              "url": "https://huggingface.co/blog/announcing-project-protostar",
+              "source": "Hugging Face"
+            }
+          ],
+          "points": [
+            "IBM의 Granite Switch 4.1.1은 4.1과 완전히 호환되는 패치 릴리스로, 마이그레이션이 필요 없다.",
+            "Granite Speech ASR 모델이 갱신돼 10개 언어 음성 인식을 지원하고, 구두점과 대문자 표기가 기본으로 들어가 후처리 없이 쓸 수 있다.",
+            "granitelib-core의 Decision 어댑터가 갱신돼 Jev Decision Index 테스트 세트에서 전반적 성능이 향상됐다.",
+            "새 ASR 모델과 Decision 어댑터만 학습하고 기반 모델은 그대로라, 최신 어댑터를 조합해 배포하는 방식으로 소프트웨어처럼 모델을 업데이트할 수 있다.",
+            "IBM은 개발자와 서드파티가 직접 어댑터를 만들 수 있도록 튜토리얼과 Adapter SDK를 준비 중이다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 82,
+      "failedFeeds": [],
+      "overview": "미국 빅테크(알파벳·아마존·인텔) 실적 쇼크로 AI 투자 부담이 부각되며 코스피가 하루 만에 6000선을 내줬고, 삼성전자는 역대급 실적과 배당에도 주주환원 기대에 못 미쳐 하락했다. 외국인 순매도 전환, UBS의 코스피 목표치 하향, 체코 원전 협상 결렬 등 악재가 겹친 가운데 엔비디아의 네이버 투자 등 개별 호재도 나왔다.",
+      "keywords": [
+        {
+          "term": "AI 투자 부담",
+          "desc": "알파벳·아마존·인텔 실적 실망과 MS의 대규모 회사채 발행으로 AI 투자 대비 수익성 논란이 커지며 기술주와 반도체 투심에 영향을 줬다."
+        },
+        {
+          "term": "삼성전자 주주환원",
+          "desc": "역대 최대 분기 실적과 30조원 배당에도 자사주 매입·소각 계획이 빠져 시장 기대에 못 미쳤다는 평가가 나왔다."
+        },
+        {
+          "term": "외국인 수급·원화 강세",
+          "desc": "외국인이 9월 19조원 넘게 순매도했고, UBS는 원화 강세 부담을 이유로 코스피 목표치를 낮췄다."
+        },
+        {
+          "term": "원전주",
+          "desc": "체코 원전 시공계약 협상이 결렬되며 대우건설 등 관련주가 급락했다."
+        },
+        {
+          "term": "2차전지·ESS",
+          "desc": "삼성SDI 목표가 상향이 잇따르고 LG화학의 LG에너지솔루션 지분 활용이 변수로 떠올랐다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 1.2% 하락 마감, 하루 만에 6000선 반납…코스닥 2.3%↓",
+          "summary": "코스피가 29일 1% 넘게 내려 전날 되찾은 6000선을 하루 만에 내줬고 코스닥도 2.3% 하락했다. 삼성전자가 4% 넘게 내린 영향이 컸다. 미국 기술주 급락으로 30일 코스피는 하락 출발이 전망된다.",
+          "sources": [
+            {
+              "title": "코스피, 1.2% 내려 하루만에 \"6천피\" 반납…코스닥도 2.3%↓ - 라디오코리아",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QNjFiOUhWU0JrQWRmSjhNY2RoR2xUWXhRNk8zZUxMVl9waHpkeFFCMmk1Q1FDY2hVb0gtdFZVRzVvb1lIWUs5ZDQ4NnkzclNEejFMSVlhbHRvQzVkLXdob1JSRHA?oc=5",
+              "source": "라디오코리아"
+            },
+            {
+              "title": "“1만스피는 이제 꿈의 숫자일까요”…코스피, 하루만에 6천피 반납, 삼전 4% ‘뚝’",
+              "url": "https://www.mk.co.kr/news/stock/12189981",
+              "source": "매일경제"
+            },
+            {
+              "title": "삼전닉스 날았다…코스피 10거래일 만에 6000선 탈환 : 네이버 블로그 - Naver Blog",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVm9adXJFMFFhX3A0SXB6T3Y4MEFiaTQxdjVJYnFZMnJza1lEZFZZOU8wajl1SVEyWW9Rc2VJc0J5eTVZYThlX203YjR5VDYtbmtiTW1kTHZvTlg4RlMzNHExaUxqU3NZLVN1UHZUdTVvT3kzRWJMVktELXN5SHQ0RmpkZ1FobmJyVE5DWWhsMA?oc=5",
+              "source": "Naver Blog"
+            },
+            {
+              "title": "[AI MY 증시전망] 美 기술주 급락…코스피에도 영향, 하락 출발 전망 - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpblFwbzE4alVJRlczYl94ajFVbDBMWkZBVHVvU01naHpxdU9EYjVJM0gzQklPTmo2WHJib3RNcnJyX2xOa08yMEw2SFhna09zajJEcVFLQ2U3MGpY?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "알파벳 12% 급락 충격…코스피 하락 출발 전망 - 경북매일",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ISlBCN3JWelRleFdaajdDUUhsUkg1OTJmOHlnZXg5M245emNSNHNyNmNiWTNoM0tHajN6amdUUEMxUWEtRkplN2FQcHh1T29MTHlVQWtUX2Zqdw?oc=5",
+              "source": "경북매일"
+            },
+            {
+              "title": "[국장방향예측] 코스피 3.04%↓ SK하이닉스 4.57%↓ - 디지털애셋",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yZ1ZkTEhNbTdsZTJ1bWd0Wi1aYlRJNy15amFnLXNaVHNaNnJPV2FUc1VmNldndWNuODBiZW1wRHBKNkR5ZEZ4bjZTblJVN0Ywa0dUUlVIZzhqVjhndFVRUk5lOUpyZVVnWGJKeWxtU2RrUQ?oc=5",
+              "source": "디지털애셋"
+            },
+            {
+              "title": "[AI 카드뉴스] 증시 책갈피 | AI가 숫자로 답했다…코스피 6000 탈환 후 숨 고르기 - 메트로신문",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmWS1aSUJHOFAzRmJkQjFodW5ENjZReUxyQ1JEa2E4MlFNOXE0cHpVbkt1NkdNdjUtRWEyT3ZhOEdMMTJNTURlV0xnaWJPYWNRY1J5VE9hT1FMTHRWc2JIeA?oc=5",
+              "source": "메트로신문"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "알파벳 시총 669조원 증발…아마존·인텔도 실적 실망에 美 기술주 급락",
+          "summary": "알파벳이 검색 수익화 부진과 AI 투자 우려로 상장 이후 최대 낙폭을 기록해 시총 669조원이 하루 새 사라졌다. 아마존은 시장 기대를 밑도는 실적과 전망을 내놨고, 인텔은 부정적 4분기 전망에 20% 폭락했다. 나스닥은 1.38% 내렸다.",
+          "sources": [
+            {
+              "title": "AI에 천문학적 돈 쏟아부었는데…알파벳, 하루 새 669조 증발 '패닉'",
+              "url": "https://www.hankyung.com/article/2026103050347",
+              "source": "한국경제"
+            },
+            {
+              "title": "알파벳 13% 추락, 아마존·인텔 '어닝 쇼크'…채권 수요에 금리 급락 [김현석의 월스트리트나우]",
+              "url": "https://www.hankyung.com/article/202610304820i",
+              "source": "한국경제"
+            },
+            {
+              "title": "인텔 주가 20% 폭락... 시장의 눈높이는 어디에 있나",
+              "url": "https://www.mk.co.kr/news/stock/12191149",
+              "source": "매일경제"
+            },
+            {
+              "title": "“구글 주주들은 속이 탑니다”…제미나이 10억명 쓰는데 주가는 왜?",
+              "url": "https://www.mk.co.kr/news/world/12191143",
+              "source": "매일경제"
+            },
+            {
+              "title": "구글 이어 아마존도 실적 쇼크…美 중간선거 눈 앞, 수혜주는? [오늘 아침, 당신이 알아야 할 7가지]",
+              "url": "https://www.hankyung.com/article/202610304927i",
+              "source": "한국경제"
+            },
+            {
+              "title": "인텔, AI부문 급성장에도…4분기 부정적 전망에 주가 20% 폭락",
+              "url": "https://www.yna.co.kr/view/AKR20261030013500091",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "알파벳 12% 폭락에 AI株 흔들…나스닥 1.38%↓ [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026103048766",
+              "source": "한국경제"
+            },
+            {
+              "title": "알파벳 시총 하룻새 669조원 증발…美증시 사상 역대 두번째",
+              "url": "https://www.yna.co.kr/view/AKR20261030012600009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "아마존, 기대치 밑돈 실적에 주가 급락…AWS 39%↑ 나홀로 선전(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261030007351091",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "아마존, 3분기 매출 12% 늘어난 270조원…시장 전망치 밑돌아",
+              "url": "https://www.yna.co.kr/view/AKR20261030007300091",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "엇갈리는 알파벳 평가…MS·테슬라는 매수 유지 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202610304770i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "인텔의 부정적 4분기 전망 등 미 기술주 투심 위축이 국내 반도체에 부담"
+            }
+          ]
+        },
+        {
+          "title": "삼성전자, 역대 최대 실적·30조 배당에도 주주환원 실망에 하락",
+          "summary": "삼성전자가 역대 분기 최대 매출·영업이익과 30조원 규모 분기 배당을 내놨지만 배당 규모에 변화가 없고 자사주 매입·소각 일정이 빠져 주가는 하락했다. 대신증권은 주주환원이 시점의 문제라고 봤다.",
+          "sources": [
+            {
+              "title": "\"삼성전자, 주주환원은 시점 문제…비중확대 기회\"-대신",
+              "url": "https://www.hankyung.com/article/2026103049266",
+              "source": "한국경제"
+            },
+            {
+              "title": "주주환원 110조에도…주가 4% 떨어진 이유",
+              "url": "https://www.hankyung.com/article/2026102944261",
+              "source": "한국경제"
+            },
+            {
+              "title": "3분기 현금배당 30조 파격에도 … 자사주 매입·소각 일정빠져 실망",
+              "url": "https://www.mk.co.kr/news/stock/12190218",
+              "source": "매일경제"
+            },
+            {
+              "title": "“삼전 주가 왜 이래”…3분기 영업익 107조에도 ‘-6% 급락’ 왜?",
+              "url": "https://www.mk.co.kr/news/stock/12189704",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "대신증권이 주주환원을 시점 문제로 보고 비중확대 의견을 제시"
+            }
+          ]
+        },
+        {
+          "title": "SK하이닉스 3분기 매출 100조 시대…\"향후 3년 메모리 완판\"",
+          "summary": "SK하이닉스가 AI 인프라 투자 확대에 따른 HBM·서버 수요로 분기 매출 100조원 시대를 열었다. 회사는 향후 3년 메모리가 완판이라고 밝혀 실적 피크 우려를 누그러뜨렸다.",
+          "sources": [
+            {
+              "title": "SK하닉 “향후 3년 메모리 완판”…‘실적 피크’ 우려 꺾었다 [플러스 관심종목]",
+              "url": "https://www.mk.co.kr/news/business/12190267",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"165만원~400만원 갑니다\"…SK하닉 전망에 개미들 '분노' [분석+]",
+              "url": "https://www.hankyung.com/article/2026102940586",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "HBM·서버 수요로 향후 3년 메모리 물량이 완판됨"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아, 네이버에 1조4천억원 투자…3대 주주 합류",
+          "summary": "엔비디아가 네이버에 10억달러(약 1조3천500억원)를 투자해 3대 주주가 된다. 납입은 다음 달 이뤄진다.",
+          "sources": [
+            {
+              "title": "엔비디아, 네이버에 1조4천억원 투자 내달 납입…3대 주주된다",
+              "url": "https://www.yna.co.kr/view/AKR20261030026400017",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "네이버",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "엔비디아가 10억달러를 투자해 3대 주주로 합류함"
+            }
+          ]
+        },
+        {
+          "title": "외국인, 9월 국내 주식 19.1조원 순매도…한 달 만에 '셀코리아'",
+          "summary": "외국인이 8월 올해 처음 순매수로 돌아섰으나 9월 19조1천억원어치를 팔아 한 달 만에 순매도로 전환했다.",
+          "sources": [
+            {
+              "title": "혹시나 했더니 역시나 …'잘 먹고 갑니다' 19조 던진 외국인",
+              "url": "https://www.hankyung.com/article/2026103048587",
+              "source": "한국경제"
+            },
+            {
+              "title": "9월 외국인 K주식 19조 순매도…한달 만에 또 '팔자'",
+              "url": "https://www.hankyung.com/article/2026102936326",
+              "source": "한국경제"
+            },
+            {
+              "title": "외국인 한 달만에 다시 '셀코리아'…지난달 19.1조 순매도",
+              "url": "https://www.yna.co.kr/view/AKR20261029188200002",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "외국인, 9월 국내 주식 19조원 팔았다…한달만에 순매도 전환 - 비즈워치",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zTFVTTWRiQ1NQTXVNWldVOEFsMmw0ckFaLVpuWmJKbXhTTUh1eFlNMzR4VktZM0swcmNoVGUyeG9ISE9CNEpiWE0wTVA2VndwZW9KRzAtVkFuTzJ0Tk9RMkVhbS1fY1ltNEE?oc=5",
+              "source": "비즈워치"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "UBS, 코스피 12개월 목표치 8000→7500 하향…원화 강세 부담",
+          "summary": "UBS가 원화 강세에 따른 기업 실적 악화 우려를 반영해 코스피 12개월 목표치를 8000에서 7500으로 또 낮췄다.",
+          "sources": [
+            {
+              "title": "UBS, '8000→7500' 코스피 목표치 또 낮춰…\"원화강세 부담\"",
+              "url": "https://www.yna.co.kr/view/AKR20261029196100008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "체코 원전 계약 협상 결렬…대우건설 18% 급락 등 원전주 약세",
+          "summary": "한수원과 대우건설·두산에너빌리티 컨소시엄의 체코 원전 시공계약 협상이 난항 끝에 29일 결렬됐다. 국내 원전주가 일제히 급락했고 대우건설은 하루 새 18% 하락했다.",
+          "sources": [
+            {
+              "title": "체코 파열음에 원전주 비명 … 대우건설 하루새 18% 급락",
+              "url": "https://www.mk.co.kr/news/stock/12190168",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "대우건설",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "체코 원전 시공계약 협상이 결렬됨"
+            },
+            {
+              "name": "두산에너빌리티",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "체코 원전 시공계약 협상이 결렬됨"
+            }
+          ]
+        },
+        {
+          "title": "삼성SDI 목표가 상향 잇따라…ESS·수주·신사업 부각",
+          "summary": "신한투자증권은 수주·생산능력·신사업이 맞물려 중장기 이익 체력이 강해진다며 삼성SDI 목표가를 올렸다. 대신증권도 ESS 사업 호조로 실적 개선이 본격화된다며 목표가를 높였다.",
+          "sources": [
+            {
+              "title": "신한증권, 삼성SDI 목표가↑…\"중장기 이익 체력 강화\"",
+              "url": "https://www.yna.co.kr/view/AKR20261030029700008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"삼성SDI, ESS 사업 호조로 실적 개선 국면 본격화…목표가↑\"-대신",
+              "url": "https://www.hankyung.com/article/2026103049236",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성SDI",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "ESS 호조와 수주·CAPA 확대로 중장기 이익 개선 기대"
+            }
+          ]
+        },
+        {
+          "title": "LG화학, LG에너지솔루션 지분 현금화 추진…LG엔솔 잠재매물 우려",
+          "summary": "LG화학이 자회사 LG에너지솔루션 지분을 현금화해 차입금을 갚고 주주환원을 확대하기로 했다. 모회사는 재무구조가 개선되지만 LG엔솔 주주에게는 잠재 매물 부담이 될 수 있다.",
+          "sources": [
+            {
+              "title": "모회사 주주환원에 자회사 '불똥'… LG엔솔 잠재매물 우려",
+              "url": "https://www.mk.co.kr/news/stock/12190148",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "LG에너지솔루션",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "모회사 지분 현금화로 잠재 매물 출회 우려가 커짐"
+            }
+          ]
+        },
+        {
+          "title": "SK이노베이션 3분기 영업이익 3.7조 역대 최대",
+          "summary": "SK이노베이션이 석유제품 수출 수익성 개선과 윤활유 사업 호황에 힘입어 역대 분기 최대 실적을 냈다. 매출은 28조7738억원이다.",
+          "sources": [
+            {
+              "title": "SK이노, 3.7조 역대최대 이익… 환율 변수에도 윤활기유 특수",
+              "url": "https://www.mk.co.kr/news/stock/12190192",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "증권사 3분기 실적…KB증권 순이익 70%↑, 키움 영업이익 0.7%↓",
+          "summary": "KB증권의 3분기 순이익은 2730억원으로 전년 동기 대비 70% 증가했고 누적 순익은 처음 1조원을 넘었다. 키움증권의 영업이익은 4061억원으로 0.7% 감소했다.",
+          "sources": [
+            {
+              "title": "KB증권, 3분기 순이익 2730억…전년 동기比 70% 증가",
+              "url": "https://www.mk.co.kr/news/stock/12190841",
+              "source": "매일경제"
+            },
+            {
+              "title": "키움증권 3분기 영업이익 4천61억원…작년 동기 대비 0.7%↓",
+              "url": "https://www.yna.co.kr/view/AKR20261030025300527",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "증권가 목표가 조정: 롯데정밀화학·실리콘투·삼성중공업 하향",
+          "summary": "iM증권은 롯데정밀화학의 4분기도 부진한 실적을 예상하며 목표가를 낮췄다. KB증권은 실리콘투의 3분기 어닝 쇼크를, NH투자증권은 삼성중공업의 중국 조선사와의 경쟁 심화를 우려했다.",
+          "sources": [
+            {
+              "title": "iM증권, 롯데정밀화학 목표가↓…\"4분기에도 부진한 실적 예상\"",
+              "url": "https://www.yna.co.kr/view/AKR20261030027900008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"실리콘투, 3분기 '어닝 쇼크' 불가피…목표가↓\"-KB",
+              "url": "https://www.hankyung.com/article/2026103050456",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"삼성중공업, 중국 조선사와의 경쟁 심화 우려…목표가↓\"-NH",
+              "url": "https://www.hankyung.com/article/2026103049516",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "롯데정밀화학",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "3분기에 이어 4분기도 부진한 실적이 예상됨"
+            },
+            {
+              "name": "실리콘투",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "3분기 실적이 시장 기대에 못 미칠 것으로 전망됨"
+            },
+            {
+              "name": "삼성중공업",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "중국 조선사와의 경쟁 심화가 우려됨"
+            }
+          ]
+        },
+        {
+          "title": "SK스퀘어, 티맵모빌리티 경영권 매각 골드만삭스와 협의",
+          "summary": "SK스퀘어가 골드만삭스와 티맵모빌리티 경영권 매각을 협의 중이다. 매각 뒤에도 일부 지분은 보유할 계획이다.",
+          "sources": [
+            {
+              "title": "SK스퀘어, 티맵모빌리티 매각 … 골드만삭스가 인수 협의 나서",
+              "url": "https://www.mk.co.kr/news/stock/12190156",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 39,
+      "failedFeeds": [],
+      "overview": "알파벳이 매출 부진과 AI 투자비 부담으로 사상 최악의 하루를 보내며 미국 증시 전반이 하락했고, 아마존·인텔·서비스나우 등 대형 기술주 실적이 줄줄이 시장을 짓눌렀다. 반면 샌디스크는 매출 급증과 액면분할 계획으로 눈길을 끌었다.",
+      "keywords": [
+        {
+          "term": "AI 설비투자 부담",
+          "desc": "알파벳 등 빅테크의 데이터센터 투자가 현금을 소진시키며 수익성 우려를 키웠다."
+        },
+        {
+          "term": "빅테크 실적 쇼크",
+          "desc": "알파벳·아마존이 시장 예상에 못 미친 매출을 내놓아 대형 기술주 전반이 하락했다."
+        },
+        {
+          "term": "소프트웨어 업종 약세",
+          "desc": "서비스나우와 포티넷의 3분기 실적 발표 후 소프트웨어 업종이 동반 하락했다."
+        },
+        {
+          "term": "PC 수요 둔화",
+          "desc": "메모리 가격 상승과 기업 IT 예산 축소로 인텔의 PC 사업이 압박받고 있다."
+        },
+        {
+          "term": "메모리 반도체 호황",
+          "desc": "샌디스크가 매출이 거의 5배로 늘었다고 밝히며 메모리 수요 강세가 확인됐다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "알파벳, 매출 부진에 사상 최악의 하루…시총 약 5000억 달러 증발",
+          "summary": "알파벳은 매출이 시장 예상에 못 미치고 AI 지출 우려가 커지면서 주가가 약 12% 하락해 역대 최악의 하루를 기록했다. 지난 분기 현금 90억 달러가 소진됐다는 점과 배당 지속 가능성에 대한 의문도 부각됐으며, 이 여파로 미국 증시가 하락 마감했다.",
+          "sources": [
+            {
+              "title": "Google parent Alphabet suffers nearly $500B Wall Street wipeout amid AI spending fears - Fox Business",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYVNFY2lBeUZZS2t3MnBITVE3WGVpdUhPQTRIV3hwWE9aazh5b1BCZWtJNTFIRmdScklnNXRGTWM4ZDE4N0J5REJoUG02V3p6YmV1SjF6dlluSkVpSlNESHV6SWFBV0UyTHUxUjZIbEx1Q3N5SS1uYVRaVmtVTS1COGxSMzVJdzd6LU5MYjZuWnZIYWdXRVU0VkE2YVpCdEJYZmhQQlRIYUluQzVsYlNud2hmTzJPMV9HaFlFeFNn0gHDAUFVX3lxTE9DemkxMlBiTmhWNGtuSGxUSFJ0ekZpR3BQOG0xNkRGdFlibEhXU0FJYWJOZUgybXozamFLdDRUdHExRU9pNzlhNmpPbURmcklCQTEtWnRSMENuN241ZEV3Vy0wd3EwaHRqUE1tQXZtaHRZdVJEeXhrbllqT0dVWnBiM1F6MFdULU5Bd2F5clZaZHBQQmttSFhJckg0a255Tng3SzFvXzE3NENudFF1LXk1Y052N3VETFBMcncxbnRoX1B5MA?oc=5",
+              "source": "Fox Business"
+            },
+            {
+              "title": "A historic drop for Alphabet's stock drags the U.S. market lower - Pittsburgh Post-Gazette",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONGIycDdudXhhOTZsRUN4Y0ZkVDl3cmMtS2FqLUZsZ2RaMUVBcEFScE9MdTFuTW1ZM2EyUlpCZkhLaDZjT1EzWlA1M0s4STBYVlJna0F5RnZaTzk3TUpZQ0VMaUpkMllQT1JWT0IyUFZhV1hJUThHNGxfU0RCUDc3ZzVTaW9ibUNQX2htYVJGUVVIazk3S0VPSU1LLVV5bV84SS1VU3F0Zk15cjhJZjJB?oc=5",
+              "source": "Pittsburgh Post-Gazette"
+            },
+            {
+              "title": "Alphabet Earnings Shock Pulls Down Wall Street - SBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KaktjMTUzX1hXRU9Ob1pZc0Z4RUd1ZU9wVFVXLTkyeHQ0LWNKSHdISFRFWUE3UG1kZ1pVaXNBZEtYZFZmakoyNkxyVXRzQkNpdG5BQ0JzREJQRHZBeGc4RDhHU2tDTW5TdFlqZ2pR0gFmQVVfeXFMTVVIRlJuSWhrWkUtUl94WU83bmZVcW5leEt2TGIzX0RrTThHcjlwTE5qcFROR0hYaVJNR0tERXcxQXViNEJxcThEQ2NwOF9zaG5ZdEVrT0NDOXZfa0VZLVNxc1RSZS1R?oc=5",
+              "source": "SBS 뉴스"
+            },
+            {
+              "title": "Alphabet plunge drags Wall Street lower - CommBank",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUVd5bTRfeDVYdFpjSEZRSkdCbnpZQ0N5WFBiRGhSd2tFN0Jyc2VzNEZ3WnlHRmFBMHI0R0JTRFAxMDM5VmVFZW4xcWxRNkhpdFZOMzhTb2I0dFVSU0hPMXdwc05CVW81S0V6RjNKMHJtdkdpc0l6TUxzblBQQldnNVJzNm9INXlvNnI0VDY3TktRTWJ1V3M4NHJIMGpkUzQ?oc=5",
+              "source": "CommBank"
+            },
+            {
+              "title": "Alphabet Sheds Half a Trillion in Market Value in Stock’s Worst Day Ever - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGV1bXVNOXFOR1NrQndfTDlkLTlxemh6b0JkY0l0LWhZUTJIUWVadTdDOXl2aG1WZ1JVT0l2TzE4OURJMFhKSlctVmptS2UwZmpzajRHT19BaEF1dzNaWjRVcjh3YnY1MV93dkt3V2dTZXNFdEpHTHJ2T3FzSHowekRBclY0eWw2bWRrZHhnajNyNlFncy10TmdTSHBBYkMtUk1KaV8tMXc0bG8x?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Google value plunges by $500bn as AI fears rattle Wall Street - BBC",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85ZjBLOVBwN1M5OWx1ejc0T25tT2ZCSllvWTFxb3I1TUgtWk9DeTJVdXdONVFMcHFFY0tTVGtOcThrbjhxanJtREllZXRfWmJJck9pWDdKaVBJMk90cXc?oc=5",
+              "source": "BBC"
+            },
+            {
+              "title": "Alphabet shares record their worst day ever, shedding $500 billion in value - NBC News",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMndTLS04T1FTZGdERGZVOVpOcThYTkNlT0FHUnp4TF9lVU52SDlfYlY3VzZubGxkcDdwWDQxbUlpcDUzUjN1RF9qRXBfbzlTaEsydXlNMnpIRjJldVpOdWdVdVBUZ2c5aVRZS094c01NZk9aZGVUcl9WZlhzdG4yNHRCVEpfajlTX3NYVmlpdzRPQQ?oc=5",
+              "source": "NBC News"
+            },
+            {
+              "title": "Wall Street ends lower as Alphabet revenue miss revives AI capex jitters - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTRZdktaNHNaUkc2SG45TFV3V3hKRlMwdWdFTEhyUVFSRnBodWFIM0gxSHh5NWZDVkp3WnJOX3RTZGFtUDVIN3ZPQnB6NlNOQ01OOXhTRnNhNjkyajZ2ejhEZkRBS1IxMkxjVWJmY3FYa3lqcHUxajVqRXpWdS1UWjdxZFZYTW8tUjBtN2NZTGlLSWFiRlpjTDNKaVlVbHRiLVRCcA?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Google Burned Through $9 Billion in Cash Last Quarter, and Wall Street Shredded Alphabet Stock for It - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVmZIMWlVaml4d1FSRVpQeklwQjF3cFduU1p0aUE5YjNORUozNzJtLVJubzRabmhqY0wxRVRpemt4R3dFekR2ckdKN1ZLMGo1TUZxS3JNdTYxN3RTRWpOWk9sOVc5bVdqeVdHaHN5ajlEQ0JHcnVFMFpSOWdaVm1BMQ?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Alphabet Stock Drops 12%. Can Its Dividend Survive the AI Spending Boom? - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOemhoNGdDaG50S0FTSExTenk5RTl1T1VzSTR3dnFfMW50UmZ2cGNOUkpVX0d6QU5TcGNuQnY4NDY5NnAxSktCa3NVcXBnMHo1Yll3cVUzcldjQ250ZVEwTlM0NUl4dHdieTFrMVpYMFk3X05XdnJPN292UzBVWTJud05VRllHOG8wOXNtaTY1WndyT3lRTE1YOXc1NUlZNDdQVlVhS1g3S241dXRWNFN1UlNBdw?oc=5",
+              "source": "24/7 Wall St."
+            },
+            {
+              "title": "US Stock Market today: Why are S&P 500, Dow Jones, Nasdaq down? Check top and worst performing stocks at W - The Economic Times",
+              "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUGJ2d043TjZ3UE04emJuUTUzbU5fLUZFTGhXSHJWMDUxa0hSYjVUOTRmRE1qRUhVZDc0SDVCNmZ3TUVRWG41WE1iOTlLSG1yN2tSYnJ0VzJ6NGk3SzNYa090TjVBaVBkSjVPZndPQ1pwTXdMSmRreXpTWVBXNkdUVG8wRkh6M25WNGs3SW1XTkxhcEdGREdiNVo5TUJSaGRVXzJGSVJ1Mk9Xb3hrdFdMMHdtTUUwLTl6SmJUaEJSbUVvbWdGcjE4SjVCSWdTdE9TSURuNFV6cl9ISjJRaElKT2NSQjRNVTBLb1I5ZUpEQ1lPM09talF1OFczNDB0cnFxcnBPdngxT01SbXNpSWRiWjdjbkFHZ9IBmwJBVV95cUxNU0VMSlhLOTE4QWl4UHVyTE5kOWl3WXhFX3lfM0prbVFiOGs5VktadlFmZTkxRmNmTWxZTmJmN19iU09wbk5oNkprSVJMSEJSQi00clpMTDUxOWpDTHBrQS13MS1NOXBHbFFHYkxBU0d4ZWU4NU4zZGt6ZnczQXNHaVk3U2dQTTFuS3ptck9ST0hDR2lNRzREODRIOUhzdjItTlJVN1NxU0t0eUsyV1JhbkdfRmlKeXF3VGg4MHRfVmFERHpfeDhieVFfdllNYWVwWTczWDFHdUtYWDZtUE1VblB3cGRnZmpqUk9SRWQ3NHhHcWt5anc1cVZKRDZ6T3lKSC1BM1JhOG9hLVJRMXBxOFRnZ0xTMVVCMmNV?oc=5",
+              "source": "The Economic Times"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "알파벳",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "매출이 예상에 못 미치고 AI 투자로 현금 소진이 커짐"
+            }
+          ]
+        },
+        {
+          "title": "빅테크 데이터센터 투자, 현금 소진으로 월가 불안 키워",
+          "summary": "뉴욕타임스는 빅테크의 데이터센터 투자 경쟁이 막대한 현금을 소진시키며 월가를 불안하게 하고 있다고 전했다. 짐 크레이머는 시장이 엉뚱한 기술주를 벌주고 있다고 평가했다.",
+          "sources": [
+            {
+              "title": "Big Tech’s Data Center Blitz Is Burning Through Cash and Scaring Wall Street - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR1hMOFZzQ0lFZmg4ci0xdnpsVkJsU1hmVW5zSjltYWs2OXBWNHpUV2Q2OHVZLWFqQUNxTVo3a0IzdkM4UU40WDZKTDFWNUJLODNlaFFLMVNyWWpKLU5EcFFGMUlyRFdqcUpORzJrQ3NRVTg0TnVPRTN0XzQ2ZWZxUlM1bmZTUWs?oc=5",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Jim Cramer says Wall Street is punishing the wrong tech stocks - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRmVnSjQ2MFV3UDBoRTVsTUIwWHJMa1pLX1FfTXR2Q184WVRoVW1MWFlWa05tT0hHYnJBLXJwTHVKb2oxZ2hRc1dBSE9UTTFJZDlObTh0SVpYT090d0syTW00RUNIdzU2djBFNXlLS0lkSzJURVJoVFdIME1HVmJVdDRqUdIBiAFBVV95cUxNNTgwQkZMTE5peTB2aGljMXFyWGVScDBLTmtMMGdEZkd3T2ZONnluejFlcHctRmNFcFJQOG1NcnNnYlNEVkZydHRYUmUwRGhOdWRpQ0t0Wi1BX2lPYVR0TDlFRHRlaHJsN0M0cnplQjhmZ2lSZFVrNHRPbUg4NjdWTUF0YnhzQW02?oc=5",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "아마존, 월가 예상 하회에 하락…클라우드는 수년래 최대 성장",
+          "summary": "아마존은 3분기 실적이 월가 예상에 못 미쳐 주가가 내렸다. 다만 클라우드 부문은 최근 몇 년 중 가장 큰 성장률을 기록했다.",
+          "sources": [
+            {
+              "title": "Amazon Stock Drops on Wall Street Miss, Despite Biggest Cloud Growth in Years - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHZWSE5vTFZGTUM4YWNYVnpyc0hKUC1jbzN3c1g5c1BLTlRzcU9VdHlLOWI2eFdxWTJOVmc3YnNqUmhQeDM3V1dVdl9Pb190OThLWVRwLWJuUUpBVlRvQXZjcFV0YV9wTUhvZ2U2MDg5d0pNRlZ6bGowd2MtaVhGRQ?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Amazon Shares Fall On Q3 Earnings Miss As Big Tech Market Rout Continues - Deadline",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU1MyUlV4SEhEdldTemFhM0NkaVBZWi1fMm9uS0QwdDNraHBiUjdMLVhKZkFkT3BwZzVMQVZOMW8waWU2THk5QnV5UGxsMDBuclhWTHBqUEdBQmp2WmlYNC1ZQjBqTmhwN1lORXprTzlJMVBSWS0tUjBXSmNnTWtBZGJmY1lsWjRHR0JzSmwwTk9ucDhETFo4TA?oc=5",
+              "source": "Deadline"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "인텔, PC 시장 전망 약화에 20% 넘게 급락",
+          "summary": "인텔은 메모리 칩 가격 상승으로 수요가 위축되고 기업 IT 부서의 노트북 예산이 줄면서 PC 사업이 압박받고 있다고 밝혀 2년 만에 최대 낙폭을 향했다. 3분기 주요 지표도 월가 추정치와 비교되며 주목받았다.",
+          "sources": [
+            {
+              "title": "Why Intel’s stock is sinking toward its worst drop in two years",
+              "url": "https://www.marketwatch.com/story/why-intels-stock-is-sinking-toward-its-worst-drop-in-two-years-492d71a7?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Intel Shares Plunge More Than 20% on Weak PC-Market Outlook - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbEJ5MFFEaHVhdTZRSm51TUNpSVQ5MEZOVE9SQTEya011RkNRQ25aUmlQeDhFV3JIQ2YyUk1hRll0aGxXOTRNRHBSZUprNzhjMU9ueGliTTJRMkNRU0VITmdva1JmMDduczdYTmpUR1dSTmtNNXZrVHdhSnViYkZPQUlfbWo5Y1l6bTJhaEM0bUJGYjVpbzBjX2tHNWo?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Intel (INTC) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWG55Mm0tVHRqUENDLTVkVUt5Z013R0xucExrUDBvZmdYLXRab0pxb0lCcXBwcW9GQ2pLaXhLVmo5dUtIT2NqLTEtUmpnMy1TUDRjNnVubUMyNWoxNndibDY0WGJtVW4ycHdqdE9GVTJ4VXBYc2Q2STh3TWhVNWJIak9JZjk0bTJEeVBlYl9yUTEweVVPOEE?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "인텔",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "메모리 가격 상승과 기업 예산 축소로 PC 수요 전망이 약해짐"
+            }
+          ]
+        },
+        {
+          "title": "서비스나우 사상 최악의 하루…포티넷 하락, 소프트웨어주 동반 약세",
+          "summary": "서비스나우가 3분기 실적 발표 후 역대 최악의 하루를 보냈고 포티넷도 하락했다. 두 회사 실적이 소프트웨어 업종 전반의 하락을 이끌었다.",
+          "sources": [
+            {
+              "title": "Why ServiceNow (NOW) stock is nosediving - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWE1FRDZpLXJiZmxJdUNiTzdMMDY1NjBsWUM0NnE3aVQ3MlRZRmtCYnp3N2huQVRwQkpSWXNoc3hCS2ZpOEc3bnBnNVQwMTFkb2o5T3BIaHczcWNjUHhldng5NWN2QW9ycFVDV0JvV1dhTE04aTFQTExLVmREbTJwM2ZHMm5pWTZqOGZCVHUtVTMyMjBMTE9JdUdQcmxaUkRET2c?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "ServiceNow stock sinks in worst day ever, Fortinet shares drop as Q3 earnings reports send software sector lower - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQUpuMFR1MVJuYWRfQnZKNDlVRThQT1VyZl95Y2lIWWxoOWV5R2ladVplWk03blZrRWttbTJ3bFdmYXVZMEowQ1pVS0diYUFDaWsxWHNhd2VIWVVjcVdOZXRjVHFrQzdWaENucXc3R1NDVnpnR0YzVEVBZFA5Mk0yVmdvUmpjNmlKSWVJa3pxTmFaX0w0OS00MWZsbzhsQl9oelpYVmZhdEFJZXVHVTY0STdBLVliRW0wTkpheVZZZ0g0TTFBUkdHa3NpR1hyZGtpQXV5ejhJZGRwMHYyQW85QmtXVkNxWEtjSHY2QnJpYkZWOS03?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "소프트웨어",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "서비스나우·포티넷 3분기 실적 발표가 업종 투자심리를 위축시킴"
+            }
+          ]
+        },
+        {
+          "title": "샌디스크, 매출 5배 가까이 증가…액면분할 예고",
+          "summary": "샌디스크는 매출이 거의 5배로 늘었다고 발표하고 액면분할을 예고했다. 웨스턴디지털에서 분리된 지 20개월 만에 주가가 2600% 넘게 올라 S&P 500 내 최고가 종목군에 속한다.",
+          "sources": [
+            {
+              "title": "Sandisk sees revenue nearly quintuple — and a stock split is on the way",
+              "url": "https://www.marketwatch.com/story/sandisk-sees-revenue-nearly-quintuple-and-its-stock-is-heading-higher-b9318916?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "샌디스크",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "매출이 거의 5배 늘고 액면분할 계획을 발표함"
+            }
+          ]
+        },
+        {
+          "title": "스타벅스, 핵심 매출 지표 예상 상회에도 주가 약세",
+          "summary": "스타벅스는 핵심 매출 지표가 예상을 웃돌아 turnaround 조짐을 보였지만 회복 속도가 충분하지 않다는 시각에 주가는 하락세를 보였다.",
+          "sources": [
+            {
+              "title": "A Starbucks turnaround is brewing — but perhaps not quickly enough",
+              "url": "https://www.marketwatch.com/story/a-starbucks-turnaround-is-brewing-but-perhaps-not-quickly-enough-3b5f57ac?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "레딧·코세라 등 3분기 실적 발표 후 주가 하락",
+          "summary": "레딧은 3분기 매출이 예상을 웃돌았지만 주가가 12.6% 하락했다. 코세라도 예상을 넘는 실적을 냈으나 약한 가이던스로 주가가 내렸다.",
+          "sources": [
+            {
+              "title": "Reddit (NYSE:RDDT) surprises with Q3 2026 sales but stock drops 12.6% - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkwta2VYMW5yT29FSVVUS1N3eUk3MFV3TlNPNmk1cl9GUEVqUW5zOURzWDZ0dEtYc004SF9peDFvTHdGM2ktVUxwMEJrOWVPTlZJaHc2cUFoRDAwNkJfdDZRaUhDUWRPaWUzNXpWZG9aWWl4SG94eDItb0NlM21Rbm1lZVJ6VlVuWmlROUI0R2ROc2FEQktvUm93?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Coursera (NYSE:COUR) exceeds Q3 2026 expectations but stock drops on weak guidance - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ3JkZVgyMmw1aTRDTmNyMGt2MlZmSnJtbzJ3NFhnQ1J0ZWNQOV8zNC15bC1XYmN1aDRiU2Z1U3pqTmxCbHB2VDRRVzFaNjdMako5QS1uM002c1Bub3EyTVZVWWxaTS1MZGRwanNIX0t6OTNsS1FjQmsyVUs4UUZVQkEyVEFOOE9KTV9ybmhpZ09HX21FaHd2eldn?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "코세라",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "약한 향후 가이던스를 제시함"
+            }
+          ]
+        },
+        {
+          "title": "IBM 3분기 실적 후 월가 \"상승 여력 제한적\"",
+          "summary": "IBM은 3분기 실적 발표 이후 월가가 제한적인 상승 여력을 본다는 분석이 나왔다.",
+          "sources": [
+            {
+              "title": "IBM stock price forecast: Wall Street sees limited upside after Q3 earnings - Beinsure",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTkFQbjktU2R6ZmZkXzVlaUVOWUtVdzVCeUVPeE5NdFB4Ui1pZUxrMzhRVDhIbjRoX19NQ1BNNkxoUTFtTXdTR1huYlNVMjAwa3prMkFCR0JnODhGWWJMV2I2R0QwNU90TUhXUHRsS3I4eXFDTEJWbmRReWdDeUxCd2RSSlhPclQ0YUlJ?oc=5",
+              "source": "Beinsure"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "테슬라, 로보택시 기대 속 스페이스X 합병 위험 부각",
+          "summary": "테슬라에 대해 월가 목표가가 소개되며 로보택시 성과 기대와 스페이스X 합병 위험이 함께 거론됐다.",
+          "sources": [
+            {
+              "title": "Tesla (TSLA) stock forecast and Wall Street's targets: Robotaxi gains meet SpaceX merger risk - Beinsure",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMXF1YmZQbFFpa3VfMUJFLTNsYm1VdTZrWENXV1F5Tnctd0xRcFktR1diNDBtRW14RDVPRnV0NUwycVR1T1lRNnRQZTZhb05DT1Mwb3FfUFA2UFh2SnRoQXV4ZnM2ODBkUk5JZFBVcTlxUnR0NFV3bDRhVk1zazdab1N6UThPdFd4d1U5Nm9sYw?oc=5",
+              "source": "Beinsure"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
