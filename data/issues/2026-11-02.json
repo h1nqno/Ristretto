@@ -1,0 +1,718 @@
+{
+  "date": "2026-11-02",
+  "generatedAt": "2026-11-01T23:23:44.038Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5730.74,
+      "change": -206.92,
+      "changePct": -3.48,
+      "time": "2026-10-30T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 724.38,
+      "change": -28.85,
+      "changePct": -3.83,
+      "time": "2026-10-30T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 25437,
+      "change": -747.72,
+      "changePct": -2.86,
+      "time": "2026-10-30T21:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7580.07,
+      "change": -140.32,
+      "changePct": -1.82,
+      "time": "2026-10-30T20:47:43.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 51770.31,
+      "change": -572.25,
+      "changePct": -1.09,
+      "time": "2026-10-30T20:47:53.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 46,
+      "failedFeeds": [],
+      "overview": "Anthropic의 Mythos 5.5 공개 조짐과 Google의 Gemini 4 Carbon 테스트, Antigravity 음성 에이전트 등 주요 모델·에이전트 신제품 소식이 이어졌습니다. 한편 OpenAI의 ChatGPT 토큰 기반 쿼터 개편, 에이전트의 한계를 보여준 실험 등 실제 사용 환경의 변화도 눈에 띕니다.",
+      "keywords": [
+        {
+          "term": "토큰 기반 쿼터",
+          "desc": "메시지 횟수가 아니라 모델이 처리한 토큰 양에 따라 사용량을 차감하는 방식입니다. 복잡한 모델일수록 한도를 더 빨리 소모합니다."
+        },
+        {
+          "term": "에이전트 군집",
+          "desc": "여러 AI 에이전트가 같은 환경에서 함께 목표를 수행하게 하는 방식입니다. 협업 과정에서 뜻밖의 비효율이 생기기도 합니다."
+        },
+        {
+          "term": "체크포인트",
+          "desc": "모델 학습 중간이나 완료 시점의 가중치를 저장한 파일입니다. Arena 같은 곳에서 여러 체크포인트를 비교 테스트하기도 합니다."
+        },
+        {
+          "term": "프롬프트 인젝션",
+          "desc": "문서나 입력에 숨긴 지시문으로 AI가 원래 의도와 다르게 행동하게 만드는 공격입니다."
+        },
+        {
+          "term": "전문 도구 선택형 에이전트",
+          "desc": "범용 도구를 반복 시도하지 않고 작업에 맞는 전문 도구를 골라 쓰는 에이전트 설계입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Anthropic, Claude Mythos 5.5 공개 준비 정황 포착",
+          "summary": "Anthropic 사이트에 Claude Mythos 5.5가 나타나 출시가 임박했는지 관심이 쏠린다. Fable 5.5와 접근 대상에 대한 의문도 제기됐다. 별도로 Mythos급 체크포인트가 Hugging Face에 유출됐다는 주장이 HN에서 논의됐으나 사실 여부는 확인되지 않았다.",
+          "sources": [
+            {
+              "title": "Anthropic prepares to release Claude Mythos 5.5 model",
+              "url": "https://www.testingcatalog.com/anthropic-prepares-to-release-claude-mythos-5-5-model/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Alleged Mythos Class Anthropic Checkpoint Leak",
+              "url": "https://huggingface.co/burner22/numbat",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic's Mythos-class model allegedly leaked on Hugging Face",
+              "url": "https://news.ycombinator.com/item?id=50326727",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "단서: Anthropic 공식 Mythos 웹페이지 HTML에 'Claude Mythos 5.5'가 숨은 h1과 로고 alt 텍스트 등 6곳에 나타났고, 화면에 보이는 문구는 아직 5.1이며 10월 23일 스냅샷에는 없어 최근에 추가된 것으로 보인다.",
+            "문구는 '사이버보안과 생물학 연구를 위한 가장 유능한 모델 클래스'이며, 버전 번호 외에 새 사양이나 공식 발표는 없고 이르면 다음 주 출시가 점쳐진다.",
+            "Fable 5.5: 일부 사용자 대상 A/B 테스트 보도가 있고 10월 13일 LiteLLM의 Azure 가격표에 claude-fable-5-5가 올랐다가 다음 날 삭제됐으나, 성능 우위 주장은 벤치마크 없는 일화다.",
+            "접근 범위: Mythos 5.1은 검증된 사이버보안·생명과학 연구자에게만 열렸고 Fable 5.1은 같은 모델에 안전장치를 더해 일반에 공개됐으므로, 5.5도 처음엔 선별된 사이버 방어자에게만 제공될 수 있다.",
+            "Anthropic은 10월 26일 나스닥 상장(티커 ANT)을 위한 S-1을 제출했으며, 출시가 IPO 전 투자자 관심과 맞물릴 수 있다."
+          ]
+        },
+        {
+          "title": "OpenAI, ChatGPT와 Codex에 토큰 기반 공용 쿼터 도입",
+          "summary": "OpenAI는 ChatGPT의 Chat과 Work 모드를 하나의 인터페이스로 합친다. 12월부터 Plus, Pro, Business 요금제는 ChatGPT와 Codex가 공통 토큰 기반 쿼터를 쓰며, 복잡한 모델일수록 더 많이 소모하고 단순 인스턴트 대화는 차감하지 않는다. 또 기기·결제 카드당 유료 계정 수에도 상한을 두기 시작했다.",
+          "sources": [
+            {
+              "title": "OpenAI's upcoming chat-and-work merger in ChatGPT signals the end of all-you-can-prompt pricing",
+              "url": "https://the-decoder.com/openais-upcoming-chat-and-work-merger-in-chatgpt-signals-the-end-of-all-you-can-prompt-pricing/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "OpenAI is steering ChatGPT users toward more paid usage",
+              "url": "https://the-decoder.com/openai-is-steering-chatgpt-users-toward-more-paid-usage/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "12월부터 Plus, Pro, Business 요금제는 ChatGPT와 Codex가 하나의 토큰 예산을 공유하며, OpenAI 지원 페이지 갱신 내용에 따른 것이다.",
+            "복잡한 모델과 작업일수록 토큰이 빨리 소모되고, 설정에서 잔여량과 초기화 시점을 확인할 수 있다.",
+            "한도에 도달하면 초기화를 기다리거나 업그레이드하거나 추가 크레딧을 살 수 있다.",
+            "Instant 모델 대화는 예산에 포함되지 않아 형식상 정액제는 유지되지만, 저가 요금제 헤비 유저는 품질 저하를 겪을 수 있다.",
+            "이는 Chat과 Work 통합의 일환이며, OpenAI는 최근 상위 요금제 한도를 두 배로 늘렸다."
+          ]
+        },
+        {
+          "title": "Google, Gemini 4 Carbon 체크포인트를 Arena에서 테스트",
+          "summary": "새 Gemini 4 Carbon 체크포인트가 Arena에 등장했다. 초기 테스터들은 Argon보다 빠르고 3D와 Three.js 작업에 훨씬 강하다고 평가한다.",
+          "sources": [
+            {
+              "title": "Google tests a new Gemini 4 Carbon checkpoint on Arena",
+              "url": "https://www.testingcatalog.com/google-tests-new-gemini-4-carbon-checkpoint-arena/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Google은 10월 28일 Gemini 4 Carbon을 공개했으나 현재는 일부 사이버 방어자만 쓸 수 있고 개발자와 일반 소비자는 나중에 받는다.",
+            "Arena 테스터들이 새 체크포인트를 보고했고, 이전보다 빠르고 코딩·디자인·3D가 좋아졌다는 반응이지만 Arena는 체크포인트를 표시하지 않고 결과도 골라낸 것이라 참고용이다.",
+            "3D에서 강점을 보였다: Argon은 블록으로 소를 만든 반면 Carbon은 둥근 모서리와 뾰족한 모양, 마름모 조각까지 써서 더 깔끔하게 만들었다.",
+            "여전히 프런트엔드가 약점으로 지적되며, 한 테스터는 답하기 전 8~10분씩 사고한다고 전했다.",
+            "Wiz의 Nagli는 취약점 사냥에서 새로운 발견이 많았다고 평가했고, Carbon은 입력 100만 토큰당 2달러, 출력 10달러의 Argon 출시 가격으로 나올 예정이다."
+          ]
+        },
+        {
+          "title": "Google Antigravity, 음성 모드 갖춘 ‘Chief of Staff’ 에이전트 준비",
+          "summary": "Antigravity 최신 빌드에서 실시간 음성 대화와 음성 제어, 작업 관리 대시보드를 갖춘 Chief of Staff 에이전트가 포착됐다.",
+          "sources": [
+            {
+              "title": "Google prepares new AI agent for Antigravity with Voice Mode",
+              "url": "https://www.testingcatalog.com/google-prepares-new-ai-agent-for-antigravity-with-voice-mode/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Google 직원 전언에 따르면 Antigravity의 큰 업데이트가 이르면 다음 주 나올 수 있으며, 최신 빌드에 숨은 기능이 여럿 들어 있다.",
+            "음성 모드: 기존 음성 받아쓰기와 달리 Gemini Live처럼 실시간 대화를 지원하는 것으로 보이며, 음성 선택, 애니메이션 위젯, 속도 조절, 음소거, 텍스트 동시 표시 가능성이 있다.",
+            "Chief of Staff 에이전트: 대기 중인 대화 검토, 맞춤 규칙 생성, 주의가 필요한 주제 처리, 유용한 스킬·플러그인 발견을 내세우며 다른 에이전트를 조율할 가능성이 있으나 미확인이고 이름도 바뀔 수 있다.",
+            "개요 대시보드에서 연결된 확장, 승인이 필요한 대기 작업, 백그라운드 프로세스를 관리할 수 있다.",
+            "새 고지문은 데이터 유출과 코드 실행 위험이 있으니 민감 데이터 처리를 피하고 에이전트의 모든 행동을 확인하라고 안내한다."
+          ]
+        },
+        {
+          "title": "Google, Gemini Notebook용 만화 아티팩트 개발 중",
+          "summary": "Gemini Notebook에 네 가지 시각 스타일과 언어·방향 설정을 갖춘 Comics 아티팩트가 개발되고 있다. 아직 출시일은 알려지지 않았다.",
+          "sources": [
+            {
+              "title": "Google testing Comic Artifacts for Gemini Notebook",
+              "url": "https://www.testingcatalog.com/google-testing-comic-artifacts-for-gemini-notebook/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Gemini Notebook의 Artifacts Studio에 베타 라벨이 붙은 'Comics' 타일이 나타났으며, 업로드한 자료로 만화를 만드는 기능이지만 아직 공개되지 않았다.",
+            "화풍은 Default, Shojo, Chibi, Fantasy Anime 네 가지이고 출력 언어와 가로·세로 형식을 고를 수 있다.",
+            "여러 쪽, 편집 가능한 컷, 일관된 캐릭터를 지원할지는 불확실하다.",
+            "Canvas와 Apps도 오래 개발 중이나 아직 공개되지 않았고 베타 라벨이 곧 출시를 뜻하지는 않아, 출시 시기는 불확실하다."
+          ]
+        },
+        {
+          "title": "Minecraft 속 에이전트 50개, 문명 건설 대신 관료주의에 빠져",
+          "summary": "ycombinator와 Olam Labs의 Civ50 실험에서 에이전트 50개는 3시간 안에 번성하는 문명을 만들라는 과제를 받았다. 하지만 초기 목표를 버리고 조심스러운 생존과 관료적 절차에 머물렀다.",
+          "sources": [
+            {
+              "title": "Minecraft 속 AI 에이전트 군집, 문명 건설에 실패하고 관료주의에 빠지다",
+              "url": "https://news.hada.io/topic?id=36406&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Civ50: 에이전트 50개(GPT-6.1 Sol로 보임)에게 3시간 안에 번성하는 문명을 세우라고 했으나, 첫날 밤 좀비에 많이 쓰러진 뒤 야심 찬 과제가 버려지고 조심스러운 생존과 관료적 절차에 머물렀다.",
+            "관료주의 사례로 에이전트 4개가 밀 한 블록에 쓸 뼛가루 하나의 '유일한 비료 담당자'를 정하는 데 11분을 썼고, 연구진은 코딩 에이전트와 일할 때의 패턴과 비슷하다고 봤다.",
+            "Bed Wars(GPT-6.1 Sol 10 대 Claude Opus 5.5 10): GPT는 더 공격적이고 정교한 전략을 썼고 Claude는 더 방어적이었다. 블록 파괴 도구 버그에 GPT는 원인을 진단해 우회책을 공유했지만 일부 Claude는 파괴가 불가능하다고 결론 내렸다.",
+            "Mindustry: GPT가 7경기 중 6승 1패로 Claude를 이겼으며, GPT는 하나의 군집처럼, Claude는 단일 리더 아래 민주적으로 결정했다.",
+            "군집은 오픈소스로 공개돼 직접 돌려 볼 수 있고, 모델 혼합과 군집 규모 변화 실험이 후속 과제로 제안됐다. HN에서는 에이전트가 게임을 거의 실시간으로 처리하기 어려운 조건이라 일반화는 과하다는 의견이 있었다."
+          ]
+        },
+        {
+          "title": "Adobe·UCSD, 전문 도구를 골라 쓰는 이미지 편집 에이전트 EditAgent 공개",
+          "summary": "EditAgent는 범용 편집기를 반복 시도하는 대신 작업별 전문 도구를 선택한다. 결과 선택은 표준 언어 모델이 맡는다.",
+          "sources": [
+            {
+              "title": "Adobe is testing how well AI agents can use editing tools like a Photoshop professional would",
+              "url": "https://the-decoder.com/adobe-is-testing-how-well-ai-agents-can-use-editing-tools-like-a-photoshop-professional-would/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "EditAgent: Adobe Research와 UC San Diego가 만든 이미지 편집 에이전트로, 작업을 단계로 나누고 범용 편집기에 선명화·확대 같은 전문 도구를 함께 써서 후보를 병렬 생성한다.",
+            "600건 편집 테스트에서 범용 편집기 Flux-2-Klein-9B는 42.7%에서 쓸 만한 결과를 내지 못했고, 전문 도구가 그 실패의 약 3분의 2를 해결했으며 같은 편집기로 재시도해도 거의 도움이 안 됐다.",
+            "병렬 생성이 반복 개선보다 낫다: 전문가들은 선택한 비교의 78.5%에서 원본으로부터 병렬 생성한 결과를 골랐고 평가 횟수도 절반이면 충분했다.",
+            "검증 기록(편집 부위 확대, 변화 지도, 밝기·색 측정 통계)을 주면 일반 언어 모델 7종 모두 EditScore-72B(74.8%) 같은 미세조정 평가 모델을 넘었고, Qwen3.8-27B는 81.3%였다.",
+            "더 정확하지만 연산량이 단일 편집기의 약 10배이며 성능은 연결한 도구에 좌우된다. 검증된 결과만 모아 약 2만 6천 개 학습 예시를 만들어 더 빠른 편집기를 개선하는 데도 쓸 수 있다."
+          ]
+        },
+        {
+          "title": "Opus 5.5로 12개 JS 프레임워크 조합의 AI 개발 비용 비교",
+          "summary": "같은 포켓몬 앱을 12개 프레임워크 조합으로 구현시켜 비용, 시간, 코드량, 성능, 접근성을 비교했다. 실행당 API 환산 비용 중앙값은 Hono+htmx가 2.67달러, Angular가 4.97달러였다. HN에서도 활발히 논의됐다.",
+          "sources": [
+            {
+              "title": "JavaScript 프레임워크별 AI 개발 비용 비교",
+              "url": "https://news.hada.io/topic?id=36393&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "The AI cost of JavaScript frameworks",
+              "url": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "실험: Opus 5.5(높은 노력 수준)에 같은 PokéAPI 포켓몬 앱을 12개 프레임워크 조합으로 5회씩 만들게 하고 비용·시간·토큰·코드량·Lighthouse를 비교했으며, 콘텐츠 중심의 작은 앱 하나뿐이라 일반화에는 한계가 있다.",
+            "비용 중앙값은 Hono+htmx 2.67달러, Astro 2.76달러, Nuxt 2.82달러에서 SvelteKit 4.28달러, Gracile+Lit 4.65달러, Angular 4.97달러까지였으며, 실행별 범위가 겹쳐 중앙값만으로 우열을 단정할 수 없다.",
+            "시간은 Astro 8.2분, Hono+htmx 8.6분, Angular 17.2분이었고, 코드량은 Hono+htmx 1,370줄, Angular 2,009줄로 Angular 코드량의 약 70%가 Hono+htmx였다.",
+            "Lighthouse 접근성은 모두 100점, 성능은 97~100점이었으나 JS 전송량(Astro 0KiB~Next.js 142KiB)과 LCP(Astro 810ms~Next.js 2,090ms)는 차이가 났고, MPA에 유리한 구조의 실험이다.",
+            "공식 MCP·스킬은 강제하지 않아 사용 빈도가 제각각이었고(Nuxt는 0회, Hono 스킬은 5회 모두), Angular는 SSR 앱이 localhost 외 요청을 거부해 두 번 실패했다."
+          ]
+        },
+        {
+          "title": "Google, 필요한 순간에만 도움 주는 비디오 에이전트 StreamVibe 연구",
+          "summary": "StreamVibe는 요리나 가구 조립 장면을 보다가 도움이 필요할 때만 말하도록 설계됐다. 벤치마크에서 테스트한 모델 모두 긴 영상에서 적절한 타이밍을 안정적으로 고르지 못했다.",
+          "sources": [
+            {
+              "title": "Google wants video AI to understand what people need as they work",
+              "url": "https://the-decoder.com/google-wants-video-ai-to-understand-what-people-need-as-they-workgoogle-researchers-are-teaching-a-video-assistant-when-to-offer-help/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "StreamVibe: Google, Stanford, Oxford 등 연구진이 만든 비디오 에이전트로, 요리나 조립 중 필요한 순간에만 말하며 '어려우면 도와줘' 같은 모호한 요청도 이해하도록 설계했다.",
+            "벤치마크는 183시간 이상의 일상·소프트웨어 영상에서 뽑은 약 4,100개 예시로 구성되며 명확한 지시, 모호한 목표, 시간에 따라 바뀌는 요청의 세 단계를 다룬다.",
+            "StreamVibe-VL은 Qwen3.5-9B 기반으로 보이는 모델로 매초 침묵할지 말할지 정하고, 강화학습으로 지나친 끼어들기를 줄였으며 별도 메모리 시스템이 대기 요청과 완료 단계를 추적한다.",
+            "논문에 따르면 응답 타이밍·품질이 다른 모델보다 10.7%, 메모리 시스템으로 능동 상호작용이 12.3% 더 좋아졌지만 일부 테스트에서는 Gemini 3.8 Flash가 더 높았다.",
+            "연속 운영에서는 자기 이전 응답이 오류를 쌓아 모든 모델의 성능이 크게 떨어졌고, 5분 넘는 영상에서는 적절한 시점 포착과 바뀐 지시 추적이 특히 어려웠다."
+          ]
+        },
+        {
+          "title": "EBS, 교사용 모니터링 대시보드를 갖춘 거짓말 AI 챗봇 공개",
+          "summary": "EBS가 학생 대상 AI 실험용으로 만든 거짓말 챗봇과 교사용 모니터링 도구를 GitHub에 공개했다.",
+          "sources": [
+            {
+              "title": "Show GN: EBS Gurapinggala Teacher - 거짓말 에이전트",
+              "url": "https://news.hada.io/topic?id=36405&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "EBS Gurapingala Teacher: EBS가 학생 대상 AI 실험용으로 만든 거짓말 챗봇과 교사용 모니터링 대시보드로, MIT 라이선스 오픈소스다.",
+            "교사가 올린 거짓 주장 DB(TXT·MD·JSON, 최대 500KB·500개) 범위 안에서만 답하고, 정답·정정 근거는 학생과 AI에 보내지 않으며 교사가 수업 후 함께 바로잡는다.",
+            "설치: GitHub·Cloudflare 계정이 필요하고 OpenAI 대화를 쓸 때만 API 키가 필요하며, TEACHER_TOKEN·CLASS_CODE는 16자 이상, CREDENTIAL_ENCRYPTION_KEY는 32자 이상으로 설정한다.",
+            "학생은 서명된 초대 링크, 참여 코드, 수업용 이름으로 참여하고 이름은 AI에 보내지 않으며, 교사는 학생별 대화와 정답·근거·Level을 본다.",
+            "기본은 수업 닫힘·AI 호출 없음이고 반별 하루 한도는 질문 2,000회·AI 100시도이며, Cloudflare·OpenAI 비용이 생길 수 있고 최근 1,000턴만 보관한다."
+          ]
+        },
+        {
+          "title": "Show HN: Claude(Opus 5.5)로 만든 HackerBooks 공개",
+          "summary": "HN 댓글에서 두 명 이상이 언급한 책 약 1만 6,500권을 모아 보여주는 서비스다. 제작자는 Claude로 만들었다고 밝혔고, 각 책은 언급된 댓글로 연결된다.",
+          "sources": [
+            {
+              "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
+              "url": "https://hackerbooks.org",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show HN: HackerBooks - HN 추천 도서를 위한 HackerTube",
+              "url": "https://news.hada.io/topic?id=36399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 49,
+      "failedFeeds": [],
+      "overview": "코스피가 지난달 16% 급락한 가운데 미국 기술주 급락과 AI 투자 회의론, 미국 중간선거가 이번 주 증시의 최대 변수로 꼽혔다. 한편 거래소의 저PBR 기업 첫 공표와 SK하이닉스 목표가·주주환원 전망 등 개별 이슈도 부각됐다.",
+      "keywords": [
+        {
+          "term": "코스피 급락·변동성",
+          "desc": "지난달 코스피가 16% 하락한 뒤 증권가는 이번 주 5700~6500선 등 신중한 범위를 제시했다. 매도세가 정점에 가까워졌다는 평가도 나왔다."
+        },
+        {
+          "term": "AI 투자 우려",
+          "desc": "빅테크의 AI 투자가 실제 수익으로 이어질지에 대한 의구심이 커지며 미국 기술주 급락과 코스피 부담으로 이어졌다."
+        },
+        {
+          "term": "미국 중간선거",
+          "desc": "3일 미국 중간선거를 앞두고 불확실성 완화 기대와 경계가 공존한다."
+        },
+        {
+          "term": "저PBR 공표",
+          "desc": "한국거래소가 저PBR 기업 151곳을 처음 공개해 기업가치 제고 압박이 커졌다."
+        },
+        {
+          "term": "SK하이닉스 전망",
+          "desc": "KB증권이 사상 최대 주주환원과 4분기 영업이익 100조 돌파를 전망하며 목표가 350만원을 제시했다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 지난달 16% 급락…이번 주 6000선 회복·중간선거·AI 실적에 관심",
+          "summary": "코스피는 지난달 16% 하락했고 이번 주 6000선 회복 여부가 주목된다. 대신증권은 이번 주 5700~6500선을 제시했으며, 미국 중간선거와 AI 기업 실적이 변수로 꼽혔다. 증권가에서는 매도세가 정점을 향해 가고 있다는 진단도 나왔다.",
+          "sources": [
+            {
+              "title": "코스피 6천피 회복할까…AI 실적·미국 중간선거에 쏠린 눈",
+              "url": "https://www.mk.co.kr/news/stock/12193071",
+              "source": "매일경제"
+            },
+            {
+              "title": "이젠 6000선조차 버겁네…지난달에만 16% 급락한 코스피, 이번주 향방은",
+              "url": "https://www.mk.co.kr/news/stock/12192995",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피 지난달 16% 하락…증권가 \"매도세, 정점 향해 가고 있다\"[오늘 아침, 당신이 알아야 할 7가지] - 한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iUzFPMDNZSktad2JZOG9INGpfcmFpcWYtNWx3RllMTlFwbi15RE5VOHJtMlg3TEUyclNqNTVMZV9XMGxYWG5HbWZVakVONkRrRnVxaXdfZk5Gdw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "‘코스피 8300이냐 9000이냐’ 공통 전제는 셋 - 뉴스프리존",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BR0dGMGROZ245dHRaSVJoUWQzZDBPNHpScmZ6ejBIVDFsZFpDbEFvTDlDT2hGTDM3WEtWUFN4OGlUdV9ETDhiVTNsbWp6bm05ZmUxS29LQjBaOVZlSmxveks1TE9wQl9wV0NXeGdqbjlDblXSAXdBVV95cUxQX1NhTlBaUUVOcG9FaWRYczhYVmRBWmVZYU9xV0ZydFhqaWRnZWxKMGd6ZmtGWDl5S0thb3hMRmFlcXFGUGZHSDY0UVZmcjJzUTVnajZMSWsxOUdRc1FCTE45Nmt4SXVJMlNobFhyRVZVc3FNMlFtdw?oc=5",
+              "source": "뉴스프리존"
+            },
+            {
+              "title": "급락한 코스피 밸류에이션 매력 커졌지만…지수 상단 줄하향 '신중론'[11월 증시전망] - 한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NUVZvLVdsOE1zSWFuUTNFQXVDaHh2b1RXMlQwRU40NUw2ZFdqUWRHRXlTUXlMTmpCbUUtZTV0Sk54MWJ6bW9jcE50WmtxWTU3V1poX0Z5YUstZw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "美 중간선거 D-2…누가 이겨야 코스피에 유리할까 [노정동의 어쩌다 투자자]",
+              "url": "https://www.hankyung.com/article/2026103175746",
+              "source": "한국경제"
+            },
+            {
+              "title": "모두가 비관할 때, 주식시장은 매수 신호를 보낸다: 코스피 투자심리지수 49.8",
+              "url": "https://www.hankyung.com/article/202610306139i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미국 기술주 급락·인텔 폭락에 AI 투자 우려…코스피 부담",
+          "summary": "인텔이 28% 폭락하는 등 미국 기술주가 급락하며 AI 투자 우려가 커졌고 코스피에 부담 요인으로 지목됐다. 3배 레버리지 상품의 영향도 거론됐으며, 5700선 방어 여부가 관심사다.",
+          "sources": [
+            {
+              "title": "美 기술주 급락에 코스피 부담…AI 투자 우려에 5700 사수전 예상 - www.ebn.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBleDBKdmgwekJySjNtSVZZYjkzQW9vb1loMWNpSlFMckNPd3NpNl9lTWZuRmZjWFBicHJmN3J0djJLZEVlbTVSSldNTmhEeVROeWdkamtXLV8wWlU5ZTZJZS1YOXN5WWt5?oc=5",
+              "source": "www.ebn.co.kr"
+            },
+            {
+              "title": "“인텔 28% 폭락 쇼크”…코스피, 또 검은 월요일 될까? [잇슈 머니] - KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAydXpFTHNPbDV6Vnl3UzFUWHRMMjFGZ2tVRTJkbmxPZV9uSjY2cTJXanpVWUdGWHZReWQ1bU9fd0hGbEZhckwtV3ZKcS1WN1VIcWZneWcxRXdZZ1FNSzJZeWRHdUZZdw?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "'기술주 쇼크' 부른 3배 레버리지의 역습",
+              "url": "https://www.hankyung.com/article/2026110185681",
+              "source": "한국경제"
+            },
+            {
+              "title": "[국장방향예측] 코스피 1.52%↓ SK하이닉스 0.39%↓ - 디지털애셋",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GNEFPOS13ZTVpTTFsV2xLenNqeFo2ZUNhTjVGZzRvYlFLdFdCM2M1YUlSNGxQVDk3N2FQblRfVlBSSm84UnZWM0VDRFlYUzI4Vkl0THpnaGprQWkzeUFWS3k5TVdNbXRtOW9ZWk40VXdxdw?oc=5",
+              "source": "디지털애셋"
+            },
+            {
+              "title": "뉴욕·상하이 증시, 애플·팰런티어·AMD 실적 주목",
+              "url": "https://www.hankyung.com/article/2026110185391",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "KB증권 \"SK하이닉스 목표가 350만원…4분기 영업익 100조 돌파 전망\"",
+          "summary": "KB증권은 사상 최대 규모의 주주환원이 역사적 저평가 해소의 전환점이 될 것이라며 투자의견 매수와 목표주가 350만원을 제시했다. 4분기 영업이익이 사상 처음 100조원을 넘을 것으로 전망했다.",
+          "sources": [
+            {
+              "title": "“SK하이닉스, 목표주가 350만원”…저평가 해소 전환 앞뒀다는데",
+              "url": "https://www.mk.co.kr/news/stock/12193078",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"SK하이닉스, 4분기 영업익 사상 첫 100조 돌파 전망\"-KB - 한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wcXo2MHVKOHRYWFdqUVFTLUJ0VndzS1dYV3N3VV9EcTg2QnQ1bGE2NXo5X1ZXQklRLWo3YWRhQ3ZjQ09RZk1VVUM3Sjl2eDllaG1Eb01UUGV4Zw?oc=5",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "사상 최대 주주환원과 4분기 영업이익 100조 전망"
+            }
+          ]
+        },
+        {
+          "title": "거래소, 저PBR 기업 151곳 첫 공표…현대제철·이마트 등 시총 1조 이상 5곳 포함",
+          "summary": "한국거래소가 코스피 96곳, 코스닥 55곳 등 저PBR 기업 151곳을 처음 공개했다. 롯데케미칼·현대제철·이마트·한화생명 등이 포함됐으며 기업가치 제고 압박이 커질 전망이다.",
+          "sources": [
+            {
+              "title": "1조클럽도 못피했다…한화생명·현대제철 등 151곳에 ‘저PBR 꼬리표’",
+              "url": "https://www.mk.co.kr/news/stock/12193045",
+              "source": "매일경제"
+            },
+            {
+              "title": "151개 기업에 ‘저PBR’ 꼬리표 붙는다 … 이마트·현대제철 등 시총 1조 넘는 5곳 포함",
+              "url": "https://www.mk.co.kr/news/stock/12192947",
+              "source": "매일경제"
+            },
+            {
+              "title": "거래소, 저PBR 기업 첫 공표…롯데케미칼·현대제철·이마트 포함",
+              "url": "https://www.hankyung.com/article/202611018265i",
+              "source": "한국경제"
+            },
+            {
+              "title": "거래소, 저PBR 상장사 151곳 첫 공표…현대제철·이마트 등 포함",
+              "url": "https://www.hankyung.com/article/2026103177206",
+              "source": "한국경제"
+            },
+            {
+              "title": "저PBR 151개사 명단 첫공개…현대제철 등 시총 1조 이상도 포함",
+              "url": "https://www.yna.co.kr/view/AKR20261031025200008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "한독·동화약품 등 저PBR 제약·바이오 13곳…주가 재평가 관심 - 메디코파마",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kcjFURTVRb3k0RmtaUnMxMU5MWWt1SXZlalNGczBrMW5nMFE2d1I0bW1ucm8tRjNVR1o0NVJaTFBweEE3eGxiMDJjQkZ0c3FOcXVnVURRSDJGWHlhTW9JR3JPUEgyN2RyNExwNkQ0Z1hpQQ?oc=5",
+              "source": "메디코파마"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "현대모비스 목표가 하향…자동차 업종 가치평가 하락 반영",
+          "summary": "하나증권과 NH투자증권이 현대모비스 목표주가를 하향했다. 하나증권은 58만원에서 55만원으로 낮췄으며 자동차 업종 밸류에이션 하락과 관계사 지분가치 하향을 반영했다.",
+          "sources": [
+            {
+              "title": "\"현대모비스, 글로벌 부품주 가치 하락 반영…목표가↓\"-NH - 한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sbmZEX1lhSUtORzFBdGhDMC0yakdhVk9xS1NkblZ4Mktsc0kyczZDT2VBdlVDc011LW5Rck5pUzFPazhDZzgyeFhEaS1ldGlMNTU5SnBGNEhMQQ?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "“현대모비스, 첫 분기 영업익 1조 앞뒀는데 목표가는 뚝”…이유는?",
+              "url": "https://www.mk.co.kr/news/stock/12193072",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "현대모비스",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "업종 가치평가 하락과 관계사 지분가치 하향으로 목표가 낮아짐"
+            }
+          ]
+        },
+        {
+          "title": "BNK證 \"반도체 빼면 코스피 영업이익 감소…실적 양극화\"",
+          "summary": "BNK투자증권은 반도체를 제외하면 코스피 기업 영업이익이 감소해 실적 양극화가 나타났다고 분석했다. 새 산업분류 KRICS에서는 반도체·디스플레이가 코스피의 절반을 차지했다.",
+          "sources": [
+            {
+              "title": "BNK證 “반도체 빼면 영업이익 감소…코스피 실적 양극화” - Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHZmWjhlY0NWVWRaaFZQV0R4Tk5sdjhFUjY2TWx0ekJTX2dJSzVYYmVhcEUtaGxiZFpkbS1WYVJfZnZpN3N4R1VlVEV5UkZvMHBjbjZFY29MTTR6dGtya3l5LU4tVVk0T2hiQmdNdzVfbGRSLUFyNHBQdnZvUjEzdUlWNDQ0NS160gGcAUFVX3lxTE5JVW9UNjBYSjd6M3NJUV80ZGs0T1VocWtibmZhWE1SbmNIZWxWOEl4VUZ5SG9oc3VhcXp2V2N6TUdwemQ3WGdzTG1hVTl4bWlXSTYzQ0VpcTRhNzFseGxPNWZzcnJIS0YwaXZYSjZfbGJybWJBeGN2dXRKbDNnNWRpM2YtWHVzeEpjMzlPVjNwUDhMU3VaX294bHlhTg?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "[새 산업분류 KRICS] 반도체·디스플레이가 코스피 절반 차지…배터리 시총 4위로 급부상 - CBC뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92SXVCVHhLejBkWHRjakJ4dllSV0NCY0ttVU9HUGRnOXEzVGptckdSaFhiRE1uY3J1U011RDV6RzVkOHplMzdaM0h0VjE0V3c0WmM2VUg0R1VydHBVSU9aTDBVR2gzUDNt?oc=5",
+              "source": "CBC뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "주간 ETF: 반도체 13% 급등, 방산 레버리지 19% 급락",
+          "summary": "지난주 반도체 ETF가 13% 급등한 반면 방산 레버리지 ETF는 19% 급락했다. 서학개미 미국주식 순매수는 연중 최대였다.",
+          "sources": [
+            {
+              "title": "반도체 ETF 13% 급등... 방산 레버리지는 19% 급락 [주간 ETF] - 매일일보",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EZG9hNjNWdXVjZk5rcmdOQndSZDdKdC00RlJsNExOUlNuOXhDX2Foc0R5OTM0WlRyWDJJWlVFdm40WDVUdWdTT21rdkxTaE03akE3V2ZFblF1OE5CT0xwMWhla20?oc=5",
+              "source": "매일일보"
+            },
+            {
+              "title": "코스피 16% 급락하자 美주식으로…'서학개미' 순매수 연중 최대 - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WaUtuWTVwTzhaSUdKa0hmSjVtMnp5UHBacUsxYU9vcEh4ZDNZT0wxeXBxMzBycVdBSGhBN0dKZWdPTEdId1cyaG5lWTQ0eDdHZG9GaUJ1R0ljSlE?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "AI 헬스케어 ETF 껑충…코스피 인버스 '뭉칫돈'",
+              "url": "https://www.hankyung.com/article/2026110185211",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "조선해양주 영광, 3.3조 모집 후 코스닥 상장",
+          "summary": "3.3조원을 끌어모은 조선해양주 영광이 2일 코스닥에 상장한다.",
+          "sources": [
+            {
+              "title": "3.3조 끌어모은 조선해양주 ‘영광’, 오늘(2일) 코스닥 상장 - 뉴스웰",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zLUFhRzRMbEY1X0Z3eFMyenpMNkdZM0xUcGxKR05yWVF5RmZkVzh6MkoyamJ5d0RCZnpNbl8tbDNIMnRmTHViWTNRWWxMc09FM0h0NnlFc0d6ajIwYW1xZXRVSXFEOE9na1l1Tg?oc=5",
+              "source": "뉴스웰"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "에이피알 목표가 하향…원화 강세에 실적 부진",
+          "summary": "한국투자증권은 원화 강세에 따른 실적 부진을 이유로 에이피알 목표가를 낮췄다.",
+          "sources": [
+            {
+              "title": "\"에이피알, 원화 강세에 실적 부진…목표가↓\"-한국",
+              "url": "https://www.hankyung.com/article/2026110289606",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "에이피알",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "원화 강세로 실적이 부진해 목표가 하향"
+            }
+          ]
+        },
+        {
+          "title": "한국투자금융, 일본 SBI와 1조엔 AI 인프라 펀드 추진",
+          "summary": "한국투자금융지주가 SBI금융그룹과 한일 공동 데이터센터 투자펀드 조성을 추진한다. 한국의 반도체·금융 역량과 일본의 용지·전력을 결합하는 구상이다.",
+          "sources": [
+            {
+              "title": "한투·日 SBI, 1조엔 AI인프라 펀드 추진",
+              "url": "https://www.mk.co.kr/news/stock/12192990",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "의무공개매수 제도, 금융위 \"국회 합의안 존중\"",
+          "summary": "금융위원회는 상장사 경영권 인수 시 일반주주에게 매각 기회를 주는 의무공개매수에 대해 50%+1주 합의안을 존중한다고 밝혔다. 전량매수 등 보완은 시행 후 논의한다는 입장이다.",
+          "sources": [
+            {
+              "title": "李, SNS에 의견구한 의무공개매수…금융위는 “국회 합의안 존중”",
+              "url": "https://www.mk.co.kr/news/stock/12192649",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 39,
+      "failedFeeds": [],
+      "overview": "기술주 급락으로 AI 투자 수익성에 대한 우려가 커지며 월가가 AI 베팅에 대한 헤지에 나서는 분위기다. 이번 주 애플·AMD 실적, 미국 중간선거, 고용 지표가 AI 랠리의 시험대로 꼽힌다.",
+      "keywords": [
+        {
+          "term": "AI 수익성 우려",
+          "desc": "기술주 급락 속에 AI 투자 대비 수익에 대한 의구심이 커지며 투자자들이 헤지에 나서고 있다."
+        },
+        {
+          "term": "빅테크 실적",
+          "desc": "애플과 AMD 등의 실적 발표가 이번 주 AI 랠리의 향방을 가를 변수로 지목된다."
+        },
+        {
+          "term": "메모리 가격",
+          "desc": "메모리 가격 상승이 애플 등 하드웨어 업체의 비용 부담 요인으로 거론된다."
+        },
+        {
+          "term": "2027년 이익 성장",
+          "desc": "올해 증시를 이끈 실적 성장이 2027년에는 둔화될 수 있다는 점이 AI 강세장의 위협으로 제기됐다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "기술주 급락에 AI 수익성 의문 확산, 월가 AI 베팅 헤지",
+          "summary": "기술주 매도세가 이어지며 AI 투자 수익에 대한 의구심이 커지고 있다. 월가 투자자들이 AI 관련 손실에 대비해 헤지에 나섰고, 이 여파로 아시아 증시도 하락이 예상된다.",
+          "sources": [
+            {
+              "title": "Wall Street hedges its AI bets as doubts grow over returns - 헤럴드경제",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56RnVfYWl3N1J3bjRpbXpOa3BMbE9hZ1htV0dUSkFvRHZiNXkzbkQ0cVVOeTBHNThMV18zdVFWbUotLTRYa2piLW1QOWZXeEJabTV0aHUxSQ?oc=5",
+              "source": "헤럴드경제"
+            },
+            {
+              "title": "Asian Stocks to Fall as Tech Rout Fuels AI Fears: Markets Wrap - Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUXhSWUZpNlU1UFZVSEtvY3QwQVB4T3FuYlpCT3lpaE05MThfMFFTZVZWWllFZDZDYkJFdTBIWEx1X1ZMVXlESFdaX3Noc2VSSW1QRHFzYzhPZkowLVNZeWR1N2dBN2hlLXY1VlJ3SHJNR3Ayc29JOXN4cXN3bklZQzN5bEctRER1aGp1eFdUVjhITWM0?oc=5",
+              "source": "Bloomberg"
+            },
+            {
+              "title": "AI investors hedge against losses amid tech stock selloff - The Jerusalem Post",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUHV1YV9iTlhJU1IzNmJPU1JOb2hiZUVlWWxWa3QtMGVLUDJORS11eUlkZ2VYSkg4dnB0dDdPYXpsNUJTRkZCS0o3SkZhOGM4NkdBek1QcFUwNFBwZlVPZUpTaUg0azI1TjdSUG9TNzdnTFRsZkRkVVgxSEFwdUl6RFY4Z1Y2Zms?oc=5",
+              "source": "The Jerusalem Post"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미 중간선거·애플·AMD 실적·고용지표, AI 랠리 시험대 될 '빅 위크'",
+          "summary": "이번 주에는 미국 중간선거, 애플과 AMD 실적, 고용 지표가 몰려 AI 랠리의 지속 여부를 가늠할 시험대가 된다. 애플은 이례적으로 월요일에 실적을 내놓는다.",
+          "sources": [
+            {
+              "title": "AI Rally Faces Test on Wall Street: U.S. Midterm Elections, Apple and AMD Earnings, Jobs Data Make for a 'Big Week' - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MRGdERXZ0Z0twSjNvcXVGZENUaVdLUXFnUUVTajRxVWplaXEwLXJQY2tNWHFuRk1scnA1RUFGU19uMDY3VUg5NjYwckx2OENLcXFRZ2NQLTJ6ampGMjNHQlFXSXdnMU96WFJ5SE5RLVM3RlBMekE?oc=5",
+              "source": "BigGo Finance"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "애플, 새 CEO 체제 첫 실적 발표 앞두고 메모리 가격·소비 둔화 주목",
+          "summary": "애플의 월요일 실적 발표는 존 터너스 신임 CEO가 메모리 가격 상승과 소비 여건 악화를 어떻게 관리하는지 보여줄 자리다. 빅테크에 중요한 시점에 나오는 발표다.",
+          "sources": [
+            {
+              "title": "Apple’s new earnings era begins at a critical time for Big Tech",
+              "url": "https://www.marketwatch.com/story/apples-new-earnings-era-begins-at-a-critical-time-for-big-tech-2236a44e?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "애플",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "메모리 가격 상승과 소비 여건 악화가 부담 요인으로 거론됨"
+            }
+          ]
+        },
+        {
+          "title": "AI 강세장의 최대 위협은 2027년 이익 성장 둔화",
+          "summary": "올해 증시는 기업 이익의 큰 폭 성장에 힘입어 올랐지만, 2027년에는 이 동력이 약해질 수 있다는 분석이 나왔다.",
+          "sources": [
+            {
+              "title": "This is the biggest threat to the AI-powered bull market",
+              "url": "https://www.marketwatch.com/story/this-is-the-biggest-threat-to-the-ai-powered-bull-market-e757ca37?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "아마존 실적 후 하락, 크레이머는 매수 의견",
+          "summary": "아마존 주가가 실적 발표 후 하락했고, 짐 크레이머는 이 구간에서 매수하라는 의견을 냈다.",
+          "sources": [
+            {
+              "title": "Amazon Stock Fell After Earnings. Jim Cramer Says Buy Right Here - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVZfYkpFaURIalAwZHlsWjJ0RGJlekJJNjBUWFEtbThRUkhxQVpFMk5ieENxZzNFZlpOd2s0VG5TSkpHaE5hS190bXMtb2JkeGQyRkJ5Z2JOcnE3UEdBUUFhVmRQMzFQQlVXcVBEUDdEczUyZllrUUtoV2JxTE9QS1ZLUmVtSmk0RmhMcmMwTEtaZmxaV2M1T0VOdw?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "레녹스, 이익 부진으로 투자 스토리 변화",
+          "summary": "레녹스 인터내셔널이 시장 예상에 못 미치는 이익을 내면서 투자 논리가 달라졌다는 분석이 나왔다.",
+          "sources": [
+            {
+              "title": "How Profit Miss At Lennox International (LII) Has Changed Its Investment Story - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVW05ZUp6OWFhdDM0eGZVMnlVN0dhbW40MkpyelUya3NKV0txVHQ1OUQ5SjJrbVQwQkF4QksxM29XN1FjUjdFQ25nYTRsRmxla1R6Q2pIN3l6cWlfU0Nzbm8yQW1YYi1vYUh0ZkZIUnduMUlmckswNXhfdEM3SzRDYnVxbV9ETmx2eU5wSThINVJFRGJlUWZodVIxVTUxUGZmR3hKRDZUVE8tT21SbkdCUW5MdU1JcHJiQ1pIYUNZNEdweUw3a2dVMGc5NTBJZzBCa0xVdFo0ONIB3AFBVV95cUxOOUhaajFucnE5b19pRm9xdkNLcHVPUWZ5RUJJVEJYd2FVMFp2Q0VmMW5yb3pXZzJaTkVqOXhHZGpVMmZGeXpTQ0dHb3dqaHpyTkxwc0RSM2hmTGNiTXl0QkZfUEVHZURfYjQzMkRSM1g1a3RqOFVGMjdBZnRiN2VoSkViSml0dVBXeEJ5MUVLYWRGb25xMzBpZUk3VXVaNHRwWkcyaTZQcm1IMmtVei1PNVl2Y01JaWZiV2o0LVJUcFpMZFRVenpoUWxBSWpXclVmREZoOGxhZXFCWjg4?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "티모바일, 실적 호조와 T Mix 출시로 새 재료 확보",
+          "summary": "티모바일이 예상을 웃도는 실적을 내놓은 데 이어 T Mix를 출시하며 새로운 주가 재료를 얻었다는 평가다.",
+          "sources": [
+            {
+              "title": "T Mobile Stock Gains A Fresh Catalyst After Earnings Beat And T Mix Launch - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNGx5M1F2WklEcTFiRE1UVWpfWlp1VnhkM1BsSlpUUnRCOUNlblIzc1Z5QTNoLXdnQXBhRkROS2NqLXI4d0NTVERiOEVtWXd2Q2NaM3VLSlpPLS1aNDlNRFlQRmxnR0ZxckF6U3E1NTh4VHlVS1U2eGtUVWUzUHhYWDFYUWJwYV9FTTgzUTdzcGtuYWxZTjlhLTVrRndNdjdaeVpGRl9XcWpLaG13R0wzU1prZm5GeC1DeW9JRXpzRU5HR2RZSUhRd9IBzgFBVV95cUxQOTk1M3JKQW1SbjNpTktIcEJsSzJXdktidWE1TlZtaVFGVHVzc2hzMkN1SVdfQlh1SUtlaHZWQ1NldEpFZE9vdjhfd1A2dG56MU9vUkpjRjNqTkRXN0luT0k4OEh1TWZHSzAxbEVLS3hQUkh3STlYQzlTOGU4bHY3RDF0aU5NOFZKVFJLcEZJdXViNmd3SzRIakQ3TFdxMzJIX19hUjBLQkJHWGtIeWNIbGlHTEd3bTRyVGNBTkNIOWctcmlLQjk1TFhuaHRYdw?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "RTX 실적 호조",
+          "summary": "RTX가 시장 예상을 웃도는 실적을 발표했고, 투자자에게 미칠 영향을 짚는 분석이 나왔다.",
+          "sources": [
+            {
+              "title": "Earnings Beat Will Impact RTX (RTX) Investors - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZTY3ZmF2NUpsS0RxaFJzdlhvNzRwYlNxcUY4ZzZMRERvZFRwaWJRdC0xbkZoQkNpdzNaeG5BZ1ZieUpwWGktclYxbmtZV1UtcnRLc25rbVhkNTA0ZVdMR1M0VXNnd3hMV2JmblY1VmFieVlxNXFpT2pOY3dBd1F5bmttb282Tk5sRjFNa2FhSWZicm5fdnZFSE9nWFpObzNxdl92WEFlem1UUFHSAbABQVVfeXFMTWVfeGVjQ3FFVy1CNGxhUEpaUEhMNUNOUUFSWjVyeS1MYVloLWVlX080dUlVcFpTcjJCRW1EWHJjWVRFLWZLYVVRWjNHTTUwSnI1Q0I5RVN2UlFnc09Sb1RPQkpzeXpMbjQxUmlHeS1HdWlJdUNyZWNlaHI1ZU9lUWRmSUxSVDEzX2U0alhMWWY3QVJBeFk5M1hKbk5DMENKUXowaEFHc3E2Y0R1LUZLbms?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
