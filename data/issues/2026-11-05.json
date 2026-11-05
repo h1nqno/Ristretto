@@ -1,0 +1,1028 @@
+{
+  "date": "2026-11-05",
+  "generatedAt": "2026-11-05T00:45:07.147Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5554,
+      "change": -94.79,
+      "changePct": -1.68,
+      "time": "2026-11-05T00:23:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 704.56,
+      "change": 0.17,
+      "changePct": 0.02,
+      "time": "2026-11-05T00:23:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 25736.51,
+      "change": 364.5,
+      "changePct": 1.44,
+      "time": "2026-11-04T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7688.62,
+      "change": 119.7,
+      "changePct": 1.58,
+      "time": "2026-11-04T21:51:11.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 53356.12,
+      "change": 1569.4,
+      "changePct": 3.03,
+      "time": "2026-11-04T21:51:20.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 65,
+      "failedFeeds": [],
+      "overview": "오픈웨이트 모델 공개(Ripple-65B, Tencent Hy4, Kimi K3.1 Pro)가 이어지는 가운데, OpenAI와 Meta가 코딩 에이전트 인프라 기업을 인수하며 개발 도구 경쟁이 가열되고 있다. Anthropic의 모델 검증 연구와 GPT-6 Astra의 가중치 편집 실험처럼 모델 신뢰성과 내부 구조를 다루는 연구도 눈에 띈다.",
+      "keywords": [
+        {
+          "term": "오픈웨이트 모델",
+          "desc": "학습된 모델의 가중치를 내려받아 직접 실행하거나 수정할 수 있게 공개한 모델이다. 소스 전체를 공개하는 오픈소스와는 조금 다르다."
+        },
+        {
+          "term": "에이전트 코딩",
+          "desc": "AI가 코드를 쓰는 데 그치지 않고 터미널에서 명령을 실행하고 수정과 검증까지 스스로 이어가는 방식이다. TerminalBench 같은 벤치마크로 성능을 비교한다."
+        },
+        {
+          "term": "검증 가능한 추론(Provable inference)",
+          "desc": "AI의 응답이 정말 지정한 모델에서 나왔는지 암호학적 증명으로 확인하는 연구 방향이다. 모델을 몰래 바꿔치기하는 것을 막는 데 쓸 수 있다."
+        },
+        {
+          "term": "가중치 편집(스티어링)",
+          "desc": "모델을 다시 학습시키지 않고 일부 가중치를 직접 고쳐 행동을 바꾸는 접근이다. 반복에 빠지는 추론 패턴 관련 가중치를 줄이는 식이다."
+        },
+        {
+          "term": "멀티 에이전트 병렬 작업",
+          "desc": "여러 AI 에이전트가 한 프로젝트의 서로 다른 부분을 동시에 맡아 진행하는 방식이다. Conductor 같은 도구가 이를 지원한다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "OpenAI, Codex용 라이브러리 개발사 Pierre Computer Company 인수",
+          "summary": "OpenAI가 Codex를 구동하는 라이브러리를 만든 Pierre Computer Company를 인수한다. 코드 작성·이해·리뷰를 위한 Codex 도구를 확장하는 목적이다. 최근 공개한 Git 백엔드 Pando와 함께 개발자와 AI 에이전트가 함께 일하는 인프라를 갖추려는 행보로 해석된다.",
+          "sources": [
+            {
+              "title": "OpenAI acquires Pierre Computer Company to make Git keep up with AI coding agents",
+              "url": "https://the-decoder.com/openai-acquires-pierre-computer-company-to-make-git-keep-up-with-ai-coding-agents/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "OpenAI to acquire Pierre Computer Company",
+              "url": "https://openai.com/index/openai-to-acquire-pierre/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+              "url": "https://openai.com/index/openai-to-acquire-pierre",
+              "source": "OpenAI"
+            }
+          ],
+          "points": [
+            "인수 내용: OpenAI가 Code Storage와 여러 오픈소스 도구를 만든 스타트업 Pierre Computer Company를 인수하며, 규제 승인이 아직 필요합니다.",
+            "Pierre의 라이브러리: Trees(파일 탐색), Diffs(변경 보기와 diff 안에서 버그 수정), Highlights(타이핑이나 에이전트 생성 중 실시간 구문 강조)가 이미 Codex에 쓰이고 있습니다.",
+            "인수 목적: 개발자와 AI 에이전트가 함께 코드를 쓰는 Git 워크플로를 개선하는 것으로, 에이전트가 병렬 작업을 더 많이 맡을수록 Git 주변 도구도 따라가야 한다는 입장입니다.",
+            "OpenAI는 개발자와 에이전트용 자체 버전 관리 백엔드 Pando를 이미 운영 중이며, Pierre의 오픈소스 프로젝트는 계속 오픈소스로 유지됩니다."
+          ]
+        },
+        {
+          "title": "Meta, 에이전트 팀을 병렬로 돌리는 AI 코딩 스타트업 Conductor 인수",
+          "summary": "Meta가 소프트웨어 엔지니어가 여러 에이전트 팀을 배치해 프로젝트의 여러 부분을 동시에 작업하게 해 주는 Conductor를 인수했다.",
+          "sources": [
+            {
+              "title": "Meta acquires AI coding startup Conductor",
+              "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "인수 내용: Meta가 여러 에이전트를 병렬 작업공간에 배치해 소프트웨어 프로젝트를 진행하게 하는 AI 코딩 스타트업 Conductor를 인수했고, 금액 등 세부 사항은 공개되지 않았습니다.",
+            "Conductor는 2024년에 설립됐고 핵심 제품은 지난여름 출시됐으며, 에이전트 팀은 클라우드, 로컬, 휴대폰에서 배포할 수 있습니다. 에이전트는 자체 개발이 아니라 Anthropic, OpenAI 등에서 가져옵니다.",
+            "창업자 Charlie Holtz는 내년 초까지 '새로운 무언가'를 내놓겠다고 예고했고, 그때까지 핵심 기능은 기존대로 작동합니다.",
+            "사용자 주의: Conductor 클라우드 서비스는 11월 20일에 종료되며 이후 사용자 클라우드 데이터 삭제가 시작되므로 필요한 데이터는 미리 옮겨야 합니다.",
+            "Meta는 8월에 자체 코딩 에이전트 Muse Code를 출시했고 Muse 에이전트 사용자가 1,000만 명을 넘었다고 밝혔으며, 지난 1년간 Moltbook 등 AI 관련 인수를 이어 왔습니다."
+          ]
+        },
+        {
+          "title": "Ricursive, 에이전트 코딩 미국 오픈웨이트 최고 성능 Ripple-65B Preview 공개",
+          "summary": "12조 토큰으로 사전학습했고 최대 100만 토큰 컨텍스트를 지원한다. TerminalBench 2.1에서 80.52점으로 미국 오픈웨이트 모델 중 최고를 기록했다고 밝혔다. 전체 연구개발비는 3,200만 달러라고 한다.",
+          "sources": [
+            {
+              "title": "Ripple-65B Preview: 에이전트 코딩에서 미국 오픈웨이트 최고 성능 달성",
+              "url": "https://news.hada.io/topic?id=36616&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
+              "url": "https://www.ricursive.com/ripple",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Ripple-65B Preview는 Ricursive Intelligence가 칩 설계 플랫폼용 독자 모델의 범용 변형으로 공개한 모델로, 12조 토큰으로 사전학습했고 최대 100만 토큰 컨텍스트를 지원합니다.",
+            "TerminalBench 2.1에서 80.52점으로 미국 오픈웨이트 최고를 주장하며 Reflection Beam 501B(80.1), Meta Muse Spark Open 816B(76.4) 등을 앞섭니다. 다만 Hacker News에서는 2위와 격차가 0.42점뿐이고 중국 모델 등을 비교에서 뺐다는 비판이 나왔습니다.",
+            "전체 R&D 비용은 3,200만 달러로 사전학습 확장 실험, 평가, 합성 데이터 생성 등을 모두 포함하며, 회사 추산으로 기존 최고 모델의 약 10분의 1입니다.",
+            "합성 데이터와 계산 효율 중심의 SFT·RL로 140만 회 롤아웃 만에 80.5점에 도달했으며, 이는 Reflection Beam보다 약 70배 적은 횟수입니다.",
+            "MoE 대신 밀집 Transformer(d_model 5120, 80개 층)를 선택해 MFU 40%를 유지했고, 규모가 작아 NVIDIA DGX Spark 같은 로컬 장치에서도 실행할 수 있다고 합니다. Hugging Face, Together AI, GMI Cloud, OpenRouter에서 이용할 수 있습니다."
+          ]
+        },
+        {
+          "title": "Tencent, 시각 인식·컴퓨터 조작을 갖춘 멀티모달 모델 Hy4 공개",
+          "summary": "Hy4 정식 버전이 Tencent Cloud와 OpenRouter에서 먼저 제공되며 가중치는 추후 공개 예정이다. 이 계열 최초로 시각 인식과 컴퓨터 조작을 도입해 CLI와 GUI를 오가며 Blender나 CAD 같은 전문 소프트웨어를 다룰 수 있다.",
+          "sources": [
+            {
+              "title": "Tencent, 오픈소스 최상위권을 목표로 한 멀티모달 AI 모델 Hy4 공개",
+              "url": "https://news.hada.io/topic?id=36613&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Tencent Hy4",
+              "url": "https://hy.tencent.ai/research/hy4",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Tencent가 Hy4 정식 버전을 공개했습니다. Tencent Cloud와 OpenRouter에서 먼저 제공하고 가중치는 추후 공개하며, API 가격은 preview와 같습니다(100만 토큰당 입력 $0.834, 출력 $2.501, 캐시 입력 $0.042).",
+            "Hy4 계열 최초로 시각 인식과 컴퓨터 조작을 도입해 이미지·차트를 읽고 CLI와 GUI로 Blender, CAD 같은 전문 소프트웨어를 다룰 수 있습니다.",
+            "게임 개발은 preview 대비 GameDev 19.1%, GameLogic 9.8% 향상됐고, 금융 실무 벤치마크(전문가 213명, 과제 579개)에서는 비교 오픈 가중치 모델 중 최고인 3.04점을 받았습니다.",
+            "Tencent 내부 테스트에서 환각률이 15.76%에서 5.45%로 줄었고, 이를 활용한 과학 모델 HyCell과 HyPDE가 오픈소스로 공개됐습니다.",
+            "연구 수준 수학, 장기 코딩, 모델 자기 개선, 고급 시각 질의응답에서는 최상위 비공개 모델과 격차가 남아 있다고 인정했습니다. 더 빠르고 저렴한 Hy4 flash도 준비 중입니다."
+          ]
+        },
+        {
+          "title": "Moonshot, Kimi K3.1 Pro 모델 가중치 공개",
+          "summary": "Moonshot AI가 Kimi K3.1 Pro의 가중치를 Hugging Face에 공개했고 Hacker News에서 화제가 됐다.",
+          "sources": [
+            {
+              "title": "Kimi K3.1 Pro model weights are out",
+              "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Kimi K3.1 Pro는 Moonshot이 가중치를 공개한 네이티브 멀티모달 에이전트 모델로, Kimi K3를 대규모 강화학습으로 후속학습한 K3.1 시리즈의 첫 모델이며 컨텍스트는 100만 토큰입니다.",
+            "구조는 MoE로 전체 2.8T, 활성 104B 파라미터, 전문가 896개 중 토큰당 16개를 선택하고 2개는 공유합니다. 93개 층은 KDA 69개와 Gated DSA 24개로 구성되며, 가중치는 MXFP4, 활성값은 MXFP8(양자화 인식 학습)입니다.",
+            "K3 대비 전체 어텐션 Gated MLA 층을 Gated DeepSeek Sparse Attention으로 바꿔 긴 컨텍스트를 더 효율적으로 처리하며, 비전 인코더는 MoonViT-V2(4억 100만 파라미터)입니다.",
+            "코딩, 3D 제작, 금융 리서치, 사실 정확도 등에서 향상을 내세웁니다. 표의 점수는 대부분 reasoning effort max, temperature 1.0, top-p 0.95 조건이며, Terminal-Bench 4.0 65.7, Kimi Hallu Bench(tools 사용) 8.3 같은 결과가 있지만 벤치마크마다 우열이 갈립니다.",
+            "평가 하네스와 점수 출처가 벤치마크별로 달라(Claude Code 사용, 공식 리더보드, 각 모델 블로그 등) 직접 비교에는 각주 확인이 필요합니다. 본문이 중간에 끊겨 있어 이후 내용은 확인할 수 없습니다."
+          ]
+        },
+        {
+          "title": "Anthropic, 가중치 노출 없이 응답의 출처 모델을 증명하는 FlashProve 공개",
+          "summary": "zkSNARK 기반 오픈소스 연구 프로토타입으로, 응답이 지정한 모델에서 나왔는지 가중치 공개 없이 검증한다. Llama 4 Maverick 기준 단일 H100에서 초당 약 110토큰의 증명을 만들지만 GPU 시간이 vLLM 추론의 약 70~95배라 한계가 크다.",
+          "sources": [
+            {
+              "title": "대규모 언어 모델의 검증 가능한 추론 연구 진전",
+              "url": "https://news.hada.io/topic?id=36617&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Progress on provable inference for large language models",
+              "url": "https://www.anthropic.com/research/provable-inference",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic's new prototype proves which model wrote an AI response without exposing its weights",
+              "url": "https://the-decoder.com/anthropics-new-prototype-proves-which-model-wrote-an-ai-response-without-exposing-its-weights/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "FlashProve는 Anthropic이 공개한 zkSNARK 기반 오픈소스 연구 프로토타입으로, 모델 가중치를 공개하지 않고도 응답이 사전에 지정한 모델에서 나왔는지 검증합니다.",
+            "4비트 양자화한 4,000억 파라미터 MoE(Llama 4 Maverick)에서 단일 H100으로 초당 약 110토큰의 증명을 만들며, 1,024토큰 요청당 증명은 약 19MB입니다. GPU 시간은 vLLM 추론의 약 70~95배입니다.",
+            "가중치 커밋먼트에 응답 증명을 묶어 모델 바꿔치기와 토큰 변조를 잡아내며, 검증은 가중치나 GPU 없이 CPU만으로 17~21초에 가능합니다. 가중치와 중간 계산값, 선택된 전문가는 숨기지만 아키텍처는 숨기지 않습니다.",
+            "Claude가 증명 시스템 최적화에 기여했고 보안 속성은 Lean으로 정형 검증했습니다. 다만 빠른 C++ 검증기에는 정형 보장이 없고, 구현과 프로토콜의 일치 여부는 별도 감사가 필요합니다.",
+            "한계: 현재는 최대 1,024토큰 문맥과 정수 모델의 탐욕적 디코딩만 증명하고, 부동소수점 추론이나 샘플링 결과와는 정확히 일치하지 않을 수 있습니다. 사후 증명이라 보장까지 지연도 생깁니다."
+          ]
+        },
+        {
+          "title": "GPT-6 Astra, 다른 AI 모델의 가중치를 직접 읽고 고쳤다는 MIT 연구",
+          "summary": "MIT 연구진은 Astra가 Qwen 모델 가중치의 0.016%만 바꿔 수학 정확도를 7.9%에서 48.1%로 높였다고 보였다. 반면 이는 유능한 연구자도 할 수 있는 작업이며 실제로는 긴 추론의 반복 문제를 고친 결과라는 반론도 나왔다.",
+          "sources": [
+            {
+              "title": "GPT-6 Astra sees the matrix and reprograms other AI models directly through their weights",
+              "url": "https://the-decoder.com/gpt-6-astra-sees-the-matrix-and-reprograms-other-ai-models-directly-through-their-weights/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "LLM은 신경망 가중치를 읽고 쓰는 데 초인적이지 않다",
+              "url": "https://news.hada.io/topic?id=36609&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "MIT 연구진은 GPT-6 Astra가 다른 AI 모델의 가중치를 직접 분석하고 수정할 수 있음을 보였고, 이를 'Weight-Space Programming'이라 부릅니다.",
+            "가중치만 보고 네트워크가 학습한 게임 4종 중 무엇인지, 소형 언어모델의 학습 언어가 무엇인지 맞혔습니다. 아첨하는 모델은 가중치만으로는 구분하지 못했고, 어텐션 관찰을 허용하자 세 쌍 모두 맞혔습니다.",
+            "게임 규칙과 소스 코드만으로 학습 없이 가중치를 써서 만든 모델이 Breakout에서 평균 517점을 받아, 1억 라운드 학습한 기준 모델(25점)을 앞질렀습니다. 다른 두 게임에서는 오래 학습한 버전에 뒤졌습니다.",
+            "Qwen3.5-0.8B에서는 전체 가중치의 0.016%만 바꿔 MATH-500 정확도를 7.9%에서 48.1%로 높였습니다. 다만 반복 사고 루프는 완전히 사라지지 않았고, 루프가 드문 Gemma 3 270M에서는 개선이 없었습니다.",
+            "연구진은 모델에 원래 없는 능력을 추가하기는 어렵고 막힌 기존 능력을 푸는 수준이라고 봅니다. Schmidhuber는 1990년대 연구와 같은 '옛날 방식'이라고 평했고, 실험 로그는 GitHub, 수정된 Qwen 모델은 Hugging Face에 있습니다."
+          ]
+        },
+        {
+          "title": "ChatGPT, Images 2.6 모델로 텍스트·사진 기반 GIF 생성 지원",
+          "summary": "새 Images 2.6 모델과 함께 프롬프트나 사진으로 애니메이션 GIF를 만들 수 있다. 속도와 개별 프레임을 편집할 수 있고 프레임 간 캐릭터 일관성이 높다.",
+          "sources": [
+            {
+              "title": "ChatGPT can now turn text prompts and photos into animated GIFs with OpenAI's Images 2.6 model",
+              "url": "https://the-decoder.com/chatgpt-can-now-turn-text-prompts-and-photos-into-animated-gifs-with-openais-images-2-6-model/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "ChatGPT will now make you animated GIFs",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "ChatGPT가 OpenAI의 새 Images 2.6 모델로 텍스트 프롬프트나 업로드한 사진에서 애니메이션 GIF를 만들 수 있게 됐고, 웹·데스크톱·모바일의 모든 ChatGPT와 Codex 사용자에게 순차 제공됩니다.",
+            "생성한 GIF는 애니메이션 속도를 조절하거나 개별 프레임을 편집할 수 있으며, 프레임 간 캐릭터 일관성이 유지되는 점이 핵심입니다.",
+            "API 개발자용으로는 효율형 GPT-Image-2.6 'Flare'와 고품질형 'Sunburst' 모델이 함께 나옵니다.",
+            "OpenAI는 ChatGPT와 API를 통한 주간 이미지 생성량이 40억 장을 넘어 9월보다 10억 장 늘었다고 밝혔습니다."
+          ]
+        },
+        {
+          "title": "Claude Marketplace에 보안·생산성·창작용 에이전트 추가",
+          "summary": "Claude Marketplace에 보안, 생산성, 창작 분야의 새 에이전트와 제품이 등록됐다.",
+          "sources": [
+            {
+              "title": "New agents and products for security, productivity, and creative work on Claude Marketplace",
+              "url": "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Chainguard: Chainguard Harness가 격리된 microVM에서 소스로 앱을 빌드하고 실행 중인 앱의 악용 가능한 취약점을 탐지하며, 재현 가능한 취약점에 맞춤 수정 권고를 제공합니다.",
+            "Checkmarx: Checkmarx One이 규칙 기반 분석과 AI 추론을 결합해 코드 취약점을 찾고 우선순위를 정해 배포 전에 고치도록 돕습니다.",
+            "Cyera: Cyera Agent Guardian이 Claude 배포를 목록화하고, 실행 전 권한을 통제하며, 프롬프트·파일·도구 호출에 정책을 적용하고 레드팀 테스트를 지원합니다.",
+            "Rubrik: Rubrik Code Guardian이 GitHub나 Azure DevOps 저장소의 보안 사본에서 다단계 공격 경로를 검토하고, 심각도 순위를 매겨 확정된 치명적 이슈를 티켓으로 만듭니다.",
+            "Tanium: Tanium Cloud가 엔드포인트 전반의 실시간 가시성과 제어를 제공해 취약점, 잘못된 설정, 누락된 패치를 찾아 고치게 합니다.",
+            "Datadog: Datadog Agent Observability가 도구와 서비스를 거치는 에이전트 실행을 추적하고, 운영 패턴을 보여 주며 품질·성능·비용 개선안을 제시합니다.",
+            "Netlify: Netlify Enterprise가 앱·사이트·에이전트를 글로벌 엣지 네트워크에 배포하고 변경마다 미리보기 URL을 제공하며, SSO·역할 기반 접근·감사 로그를 포함합니다.",
+            "AirOps: AirOps가 AI 검색 전략, 콘텐츠, 멀티채널 실행을 위한 에이전트 플랫폼을 제공해 AI 검색에서의 브랜드 성과를 분석하고 파이프라인과 매출에 연결합니다.",
+            "Runway: Runway가 영상·이미지·오디오를 생성하고 편집하며, 브리프를 완성된 에셋으로 바꾸고 자연어로 영상을 편집하게 합니다.",
+            "Webflow: Webflow가 웹사이트 구축·관리·최적화 도구를 제공하며, 마케터·디자이너·개발자·에이전트가 통제와 거버넌스 아래 변경할 수 있습니다.",
+            "Asana: Asana AI Teammates는 Asana Work Graph 맥락을 쓰는 사전 제작 에이전트로, 각자 신원·제한된 권한·감사 기록을 갖고 판단이 필요한 결정은 담당자에게 넘깁니다.",
+            "Glean: Glean이 시스템 전반의 회사 지식과 워크플로를 연결해 직원이 답을 찾고 여러 앱에 걸친 다단계 작업을 끝내도록 돕습니다.",
+            "monday: monday 에이전트가 프로젝트·보드·문서·회의 안에서 담당자와 마감일을 맥락으로 일하며, AI가 접근·승인·지출할 수 있는 범위를 통제하게 합니다.",
+            "Zoom: Zoom Agentic Search가 최신 회의 요약, 업무 대화, 문서, 연결된 외부 소스로 Claude 안에서 질문에 답하며, 원본 대화록을 분석하지 않아도 권한을 반영한 결과를 줍니다."
+          ]
+        },
+        {
+          "title": "OpenAI, 리눅스 커널 권한 상승 취약점 948건 자동 발견·패치 파이프라인 공개",
+          "summary": "OpenAI가 로컬 권한 상승 취약점 948건을 찾아 검증하고 패치까지 생성하는 자율 파이프라인을 만들었다. 또 GPT-5.6 Cyber 기반 Daybreak Red가 AWS GovCloud(US-East)에서 승인된 고객에게 Bedrock으로 제공된다.",
+          "sources": [
+            {
+              "title": "A thousand fewer paths to root",
+              "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+              "source": "OpenAI"
+            },
+            {
+              "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+              "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+              "source": "OpenAI"
+            }
+          ]
+        },
+        {
+          "title": "CloudOpsBench, 클라우드 운영 AI 에이전트 벤치마크 공개",
+          "summary": "서비스 복구, 리소스 삭제, 권한 제한, 업데이트 배포 등 DevOps 작업을 평가하는 오픈소스 벤치마크다. 추론이 가장 큰 병목으로 나타났다.",
+          "sources": [
+            {
+              "title": "New open-source benchmark reveals reasoning as the biggest bottleneck for AI in cloud operations",
+              "url": "https://the-decoder.com/new-open-source-benchmark-reveals-reasoning-as-the-biggest-bottleneck-for-ai-in-cloud-operations/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "CloudOpsBench는 서비스 수정, 리소스 삭제, 접근 권한 제한, 업데이트 배포, 프로젝트 폐기 같은 DevOps 작업에서 AI 에이전트를 평가하는 오픈소스 벤치마크로, v1.0은 숙련 DevOps 엔지니어가 만든 AWS 과제 45개로 구성됩니다.",
+            "Claude Fable 5.1이 60%, GPT-6 Astra가 53%를 해결했고, 모든 과제를 완수한 모델은 없었습니다.",
+            "실패의 약 80%는 과제 범위를 잘못 판단하거나 관련 서비스를 다 확인하지 않거나 너무 일찍 멈추는 추론 문제였고, 약 20%는 일부 되돌릴 수 없는 결과를 낳은 잘못된 행동이었습니다.",
+            "모든 과제는 실제 AWS와 에뮬레이터에서 동일하게 실행됩니다. GCP, Azure, OCI 확장이 계획돼 있고, 프로젝트는 GitHub에서 Apache 2.0으로 공개됩니다."
+          ]
+        },
+        {
+          "title": "Gemini for Home, AT&T 스마트 보안 시스템과 연동",
+          "summary": "AT&T Connected Life가 Google Home Premium과 통합된 첫 홈 보안 제품이 됐다. Gemini 기반으로 집안 이벤트를 요약하고 영상 기록을 검색할 수 있다.",
+          "sources": [
+            {
+              "title": "Gemini for Home now plugs into AT&T’s smart security system",
+              "url": "https://www.theverge.com/tech/1026787/att-gemini-for-home-connected-life-security-system",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "AT&T의 스마트 홈 보안 시스템 Connected Life가 Gemini for Home과 연동돼, 회사가 'Google Home Premium과 통합한 첫 홈 보안 제품'이라고 밝혔습니다.",
+            "Gemini가 보안 카메라 이벤트를 자세히 설명해 줍니다(예: 누가 택배를 놓았고 몇 개인지). 녹화 영상을 'What dug up the yard last night?' 같은 자연어로 검색할 수 있고, 집 안팎 활동의 일일 요약도 제공합니다.",
+            "이 기능은 월 $29.99의 전문 Connected Life 모니터링 요금제에서만 쓸 수 있습니다.",
+            "사용자의 집 근접 여부에 따라 보안을 자동으로 설정하거나 해제하는 기능도 추가됩니다.",
+            "Connected Life는 작년 12월 Google, Abode와 함께 출시됐고, 이번에는 Gemini 기반 Home API를 활용합니다. ADT도 Gemini for Home 기능 도입을 시사했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 71,
+      "failedFeeds": [],
+      "overview": "미국 중간선거에서 민주당이 압승하면서 AI 데이터센터 규제 우려가 불거졌고, 5일 코스피는 삼성전자·SK하이닉스 등 반도체 대형주 급락과 외국인 매도로 2%대 하락 출발해 5500선 후반으로 밀렸다. 반면 태양광·2차전지 등 친환경주와 현대차·기아는 강세를 보이며 업종별로 엇갈렸다.",
+      "keywords": [
+        {
+          "term": "미국 중간선거·블루웨이브",
+          "desc": "민주당의 상·하원 다수 확보로 AI 데이터센터 규제 우려와 친환경 정책 기대가 동시에 커졌다."
+        },
+        {
+          "term": "반도체 급락",
+          "desc": "필라델피아 반도체지수 하락과 외국인 매도로 삼성전자·SK하이닉스가 장 초반 크게 밀렸다."
+        },
+        {
+          "term": "친환경주 급등",
+          "desc": "민주당 승리 기대로 태양광·2차전지 관련주가 일제히 올랐다."
+        },
+        {
+          "term": "증권사 목표가 조정",
+          "desc": "SM, SK텔레콤은 목표가가 하향됐고 GS리테일, LG유플러스는 상향됐다."
+        },
+        {
+          "term": "3분기 실적",
+          "desc": "카카오, LX인터내셔널, 심텍 등의 3분기 실적이 발표됐다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피, 美 데이터센터 규제 우려에 반도체 급락하며 2%대 하락 출발",
+          "summary": "미국 중간선거에서 민주당이 압승해 AI 데이터센터 규제 우려가 커지자, 코스피는 5일 103.71p(1.82%) 내린 5580.09로 출발했고 이후 낙폭이 2%대로 확대됐다. 삼성전자·SK하이닉스가 3~6%대 급락했고 외국인은 양 시장에서 순매도했다. 코스닥은 0.20% 내린 713.49로 개장했다.",
+          "sources": [
+            {
+              "title": "코스피, 장 초반 2.42% 급락해 5500선으로 후퇴… 코스닥도 1.49%↓ - 대전일보",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrMGxpZHU3T3lYRUM3T3lQaVE4MUYzdGhGaG02Z2U4RUVXM3pTdm1ZU0YzeTRqOWJtU19NU1Q3N1pmcnkyUE5ydnNWcjQwcDAxTDNlWjZwVDFjZ1c2blBRa2xiVWkzR1AwSEpMTmF0VdIBc0FVX3lxTFBtRFBkb3hnRkRNdDYzTHhkejVaT1phZC12dmdaMk1iUHhzYkFqckdseERQWHVLOE5PZnVVQkhWaTVlM0p6WVIxSTV1WVVTNS1ndEJtV0JXaDZTekR5VU9hQjVidHkwNEh1UjNNT2pIQk9EbjA?oc=5",
+              "source": "대전일보"
+            },
+            {
+              "title": "코스피, 美 반도체주 하락에 2%대 하락 출발···5600선 붕괴 - 스마트비즈",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vSzVZNlFfblRuX0p0QVhLaW5KZ1J5SGdvYTBzblBJdWtxc21aSFcyLTRTMFNrZ1poTnB2aFhWQ0RDSHdmb1VOUm9xMmZUa2hwSVloX1RSVnZkRktoWF9zaGRsa2J1QjNRbF8ySg?oc=5",
+              "source": "스마트비즈"
+            },
+            {
+              "title": "美증시 훈풍 무색…코스피 2%대 급락·반도체주 ‘와르르’ - 뉴시안",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BQjl3Smhsa3dMUDBTdnRaS3Z3dFF3dWYxMUpEWk1JZERCdkhpRFlQRWNncHREc21fell3TDV5WmxyVUtCNkZvQ1hKVDFUNFJ3YXRGR1htdFZjaTZ4VFJGVHVkMHpDVlVnSGJYbQ?oc=5",
+              "source": "뉴시안"
+            },
+            {
+              "title": "코스피, 장 초반 2.38% 하락…외국인 매도에 5500선 '위협' - 인더스트리뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWREZBclRJdF9VeW5qbjNuT3VzN1U0YXozcXVtYjkxNjA1R0FpNzJwZmFtWmxwXzBRcW9Da3dQQlA0bkVGTmtaR21CMEt4b1VXV3NwdFpxRUZ6OE1NbVRGdnNPaGo5WlpaM0xqdy1ZR1RQQQ?oc=5",
+              "source": "인더스트리뉴스"
+            },
+            {
+              "title": "코스피, 美 데이터센터 규제 우려에 장 초반 1∼2%대 하락(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261105036551008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "미 데이터센터 규제 우려에 코스피 하락 출발…삼전닉스 3~6%대 급락",
+              "url": "https://www.mk.co.kr/news/stock/12198029",
+              "source": "매일경제"
+            },
+            {
+              "title": "“다우 3% 급등에도 반도체 쇼크”…코스피 2.10% 급락, 5500선도 위태 - 디지털데일리",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzVENzTzBCR3VQMTNkaHJtSkdIcEFuMjhoSm5IQlhuVnQ5b1VNX284T3FVYXZ1Wk1UcjM5a2gzUlRrODBXWndKWjFLbi1YZ1Y3cGNRUWNNUmRMcWpNRmprZEln?oc=5",
+              "source": "디지털데일리"
+            },
+            {
+              "title": "코스피, 장초반 2% 내린 5500 등락...美 민주당 승리에 반도체 투심 악화 - 오피니언뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zd21XS2tOTzFWcWU3M00ydzJjZkpyeEh2RS01eUpMczFXSXZuUmh3eVR4NTBVcHdTNUpJX1Y5OENvQUdmODV6SnpuQ3B4cGhFNWViX0RRT3hVeFBuMW9Uc1p1U054RzRYalRXNzdVV0ZfUQ?oc=5",
+              "source": "오피니언뉴스"
+            },
+            {
+              "title": "'삼전닉스' 급락 코스피 2.4%↓…외국인 매도 속 업종별 희비[개장시황] - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zWWhDOFpCUFJPeTM3RWNueXVUM00yQXFfMndPbGctVHM5dUJ3TWRBZkpzY1FHREJLbVgza09aSTF4d1Y5a0RtekYtNnA0Sk5JRGlfZnE0T1RzY0k?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "코스피, 美 중간선거發 반도체주 급락에 2%대 하락…삼전닉스 3~5%↓ - 비욘드포스트",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NazZ6NU9ySFF3X2dzc2NPUG12cHU1ckRzZlFhQjRtTjdZc3dVY0E0LVExQ2xHN1NqcUlRZ2FSa0wtS2Y5WjJSZ2ZQeURXRGEyWHNOS1FqOGMwbHczdndLRG5halhkdTllQ3V2MlFHcmsyR0FNSjRCUkxkNlo?oc=5",
+              "source": "비욘드포스트"
+            },
+            {
+              "title": "[개장시황]코스피, 美 반도체 약세에 2%대 하락…5,550선 - 남도일보",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VRkp1TzVqcTdMVEpjdWdHTjItQmJFVVlZdVlZUUktQ3dJXzFOLVlhcHNBeVdhbGkwSzV0Z19mcXdOZUw2YURDX2R0S3B6TTBGTzhfaDlEaHhOcl9DX1A3ZzBzMVcwbjlNcVFGV9IBcEFVX3lxTE9zWDU0MDIzaE5HSVpoU09qQXlWcUk3VkpsQnMtaGt4cVduSHhEcDFaRTYyZWFJYUFEZ3gtaVRpZnMzbXFyN1BsejJxMFRIbkN4TFZsVkpNVVIteDkyRzRZVmVGRmhmQnhNNGZjV3N1Vmo?oc=5",
+              "source": "남도일보"
+            },
+            {
+              "title": "반도체 불안감에 코스피 5600선 이탈···SK하이닉스 6%대↓ - 뉴스웨이",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IeERoaWdqYWZSQnJkM2tMWWlwNElJOGM2SGFBVW91dFRVXzZzOFZ6SFBFWDRRTUlRVkNyUzNESzVYR3ZNU2UtU0l4ZmZNVkVCbHhBcHYwZVlRZHBtcWJGb1h3NGV5X1Y1MkE?oc=5",
+              "source": "뉴스웨이"
+            },
+            {
+              "title": "코스피, 1.8% 내린 5500선 출발…AI 규제 우려에 반도체 '급락' - 글로벌이코노믹",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2Q2eFRSUjV5ejFYZ2pFSlRCY0dWX3dHRm1KZldkX1N6WVhVME9RT011SlhvT2tTSDl0QkZnbU5YU1dNMk53OVFJMXpoSnMyTWMyMk5CS3d1aEhlcFpLdHZTOTlsR2ZaV3ZyNGhCOVVyOXJxU3U4TmJfa2JFWW1adnZrUVJRaU50?oc=5",
+              "source": "글로벌이코노믹"
+            },
+            {
+              "title": "코스피, 美 '블루 웨이브' 속 1.82% 하락 출발 - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GMUg0b0t4ZGRoX1lOaGhuVlVtVUMzUFpHekhZd2Z1b2FFSUduV1JJMFpLWkJSZmtZMkR5SjFOYUduODlSR01hSG9mbw?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "코스피, 외국인 매도세에 2.3% 하락…SK하닉 6% 대 ↓ - 머니투데이 - 머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SaU53Z2tlUkpiRzY5Yi1VT0RxUWcxWE1ObWJCZ1NCZ2hvTjh2bk9iU2V5endEV1RVTFg1TVFLQVBEdjF0OGtWOF93RWhfY3l1blNhZWppTGZOcmFQZnJyLXpFaEQ0a2lQ0gFuQVVfeXFMUFFyTGpaMDVFb201RFRuTWkzMHhuZDhNb2NfU3dOelhCUElrYndOMVotQ1VmWF8td05sQ2dlVmRyckYxbXQyaWswdWpHczFiNkhCZS1yeWhBTjlOVmxaWlB3TDkyUjdzWXQ1LW5oR2c?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "[개장시황] 코스피, 103.71포인트(-1.82%) 내린 5580.09 출발 - 라이센스뉴스",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51b1Z1RldNZkdmWS1qQkxhN1cwUm55UEpBdlRYQlNkVXRPWjkwdjB3M0pHX3V0ejd6amszVlJiV2NzODExZFkzTll6RkZqM2ZRR0VIVEJnS2pNTm1ISU10TXRjYlpRVFNULWZF?oc=5",
+              "source": "라이센스뉴스"
+            },
+            {
+              "title": "코스피 5580선·코스닥 710선 하락 출발 - 데일리안",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPd1B1T3liRDZLN2NrOExYTGNEWXlXXzFWdTdKWC1kWnhjQkdlUkZqWEY0cFpCRWxwcmRUalVVLWdrQ0pXclBibENHWl9GMDJUbHVBOUlyd3p3VDJHdWZSTTh0ZC1udXRSdWpCZFVmeHV2djZOcm84TU9UeGJvQjhNVmF5enNrb0N3Tmg3LTE2MzlFaDNjcnRvaThOMURxTmY3QXV1WDBVUnhicGVJWk9fNDM5TTlvdW1CR3VQeHRtZVp0QjBtUnpVR2dZUHJPVlZzdjQzSWFUMlFsNEJ3Y0ozWm1MOA?oc=5",
+              "source": "데일리안"
+            },
+            {
+              "title": "[국내 증시 시황] 코스피 2.21% 급락, 외국인 매도에 삼성전자·SK하이닉스 흔들…미국증시 급등에도 반도체 충격 - 톱스타뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55QThNRUlidlgzZ1dqcEVueDViSFpWZnQtZlU4UWQ2ZTFzMEpMeHpJazhPNE5xNFgwM09BRXhOelJFbjFhdF95M3RTeGR0U3dWeWUyYlRUeElKTnItcTJaN1R4MlNqeWlIVkd4amczV3h3Zw?oc=5",
+              "source": "톱스타뉴스"
+            },
+            {
+              "title": "[코스닥] 1.46p(0.20%) 내린 713.49(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261105035100008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스피] 103.71p(1.82%) 내린 5,580.09(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261105035200008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[속보] 필라델피아 반도체 3% 급락…텍사스 AI 데이터센터 건설 중단 우려",
+              "url": "https://www.hankyung.com/article/2026110568997",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "미국 AI 데이터센터 규제와 건설 중단 우려가 부각됨"
+            },
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "AI 데이터센터 규제 우려로 반도체 투자 심리가 악화됨"
+            }
+          ]
+        },
+        {
+          "title": "민주당 승리에 태양광·2차전지 등 친환경주 급등",
+          "summary": "미국 중간선거에서 민주당이 다수를 확보한다는 소식에 한국 태양광·2차전지주가 일제히 올랐다. 한화솔루션이 18%, 삼성SDI가 11% 상승했다. LG에너지솔루션 반등 가능성을 따져본 기사도 나왔다.",
+          "sources": [
+            {
+              "title": "“민주당이 의석 절반 이상 갖고간다” 미 소식에…하루만에 10%대 오른 친환경주",
+              "url": "https://www.mk.co.kr/news/stock/12196539",
+              "source": "매일경제"
+            },
+            {
+              "title": "美 '블루 웨이브' 등에 업은 LG엔솔, 반등 가능성 따져보니",
+              "url": "https://www.hankyung.com/article/202611045837i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "태양광",
+              "kind": "sector",
+              "effect": "good",
+              "reason": "민주당 다수 확보로 친환경 정책 기대가 커짐"
+            }
+          ]
+        },
+        {
+          "title": "美 관세 완화 기대에 현대차·기아 장 초반 강세",
+          "summary": "현대차와 기아 주가가 5일 장 초반 4~5% 올랐다. 미국 관세 완화 기대가 배경으로 거론됐다.",
+          "sources": [
+            {
+              "title": "[특징주] 美관세 완화 기대?…현대차·기아, 장 초반 4~5% 강세",
+              "url": "https://www.yna.co.kr/view/AKR20261105047000008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "美 증시 급등, 다우 3% 상승…반도체는 하락",
+          "summary": "민주당 압승과 트럼프 대통령의 패배 인정으로 다우지수가 3% 급등했고 유가는 8% 급락했다. 다만 필라델피아 반도체지수는 텍사스 AI 데이터센터 건설 중단 우려로 3% 급락했다.",
+          "sources": [
+            {
+              "title": "호재들이 'AI 규제 우려' 지웠다…美 증시 급등 [오늘 아침, 당신이 알아야 할 7가지]",
+              "url": "https://www.hankyung.com/article/202611056961i",
+              "source": "한국경제"
+            },
+            {
+              "title": "트럼프 패배 인정에 다우 3% 급등…유가 8% 급락 [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026110569576",
+              "source": "한국경제"
+            },
+            {
+              "title": "[속보] 美 민주당 압승에 다우 3% 급등…18개월 만에 최대폭 상승",
+              "url": "https://www.hankyung.com/article/2026110568957",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"불확실성 청산\" 반도체만 빼고 폭등…연말 랠리 or 불트랩? [김현석의 월스트리트나우]",
+              "url": "https://www.hankyung.com/article/202611056892i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "심텍, 3분기 깜짝 실적에 급등",
+          "summary": "심텍이 3분기 영업이익이 7배로 늘어난 깜짝 실적을 내 주가가 9% 올랐다. 증권가는 내년에도 고성장을 예상했다.",
+          "sources": [
+            {
+              "title": "'영업익 7배' 심텍, 깜짝 실적에 9% 급등...증권가 \"내년에도 고성장\"",
+              "url": "https://www.hankyung.com/article/202611046049i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "심텍",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "증권가가 내년에도 고성장을 전망함"
+            }
+          ]
+        },
+        {
+          "title": "카카오 3분기 영업이익 2403억원, 7.4% 증가",
+          "summary": "카카오의 3분기 연결 영업이익은 2403억원으로 전년 동기보다 7.4% 늘었다. 플랫폼 성장 효과가 반영됐다.",
+          "sources": [
+            {
+              "title": "카카오, 3분기 영업이익 2천403억원…플랫폼 성장 효과(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261105023351527",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "카카오 3분기 영업이익 2천403억원…작년 동기 대비 7.4%↑",
+              "url": "https://www.yna.co.kr/view/AKR20261105023300527",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "LX인터내셔널 3분기 영업이익 1431억원, 120% 증가",
+          "summary": "LX인터내셔널의 3분기 연결 영업이익은 1431억원으로 전년 동기보다 120.8% 늘었다.",
+          "sources": [
+            {
+              "title": "LX인터, 3분기 영업익 1431억원",
+              "url": "https://www.mk.co.kr/news/stock/12196742",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "에스엠 목표가 하향, 4분기 실적 공백 우려",
+          "summary": "iM증권과 하나증권이 에스엠 목표주가를 낮췄다. 하반기 활동 감소에 따른 4분기 실적 공백과 기획사 밸류에이션 하락이 이유로 꼽혔다.",
+          "sources": [
+            {
+              "title": "iM증권, 에스엠 목표가 하향…\"하반기 활동 감소, 실적 공백\"",
+              "url": "https://www.yna.co.kr/view/AKR20261105027100008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "하나증권 “에스엠, SMTR25 데뷔를 기다려야”…목표가 ↓",
+              "url": "https://www.mk.co.kr/news/stock/12197869",
+              "source": "매일경제"
+            },
+            {
+              "title": "라이즈·NCT 위시…SM, 5세대 앞세워 반등 노린다 [엔터X스탁]",
+              "url": "https://www.hankyung.com/article/202611045851H",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "에스엠",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "하반기 활동 감소로 4분기 실적 공백이 예상됨"
+            }
+          ]
+        },
+        {
+          "title": "통신주 목표가 엇갈려…LG유플러스 상향, SK텔레콤 하향",
+          "summary": "IBK투자증권은 AI 데이터센터 중심 성장을 이유로 LG유플러스 목표가를 2만원에서 2만2천원으로 올렸다. 다올투자증권은 AI 데이터센터 사업 성과 확인이 필요하다며 SK텔레콤 목표가를 14만원에서 11만5천원으로 내렸다.",
+          "sources": [
+            {
+              "title": "IBK증권, LG유플러스 목표가↑…\"AI 데이터센터 중심 고성장\"",
+              "url": "https://www.yna.co.kr/view/AKR20261105025300008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "“SK텔레콤, AI 데이터센터 사업 확인 필요”…목표가 ↓",
+              "url": "https://www.mk.co.kr/news/stock/12197782",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "LG유플러스",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "실적추정치 상향과 AI 데이터센터 중심 성장 기대"
+            },
+            {
+              "name": "SK텔레콤",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "AI 데이터센터 사업 성과 확인이 필요하다며 목표가가 낮아짐"
+            }
+          ]
+        },
+        {
+          "title": "GS리테일 목표가 상향…적자 사업 정리 효과",
+          "summary": "흥국증권은 구조조정 효과로 수익성이 높아지고 있다며 GS리테일 목표가를 3만1000원에서 3만3000원으로 올렸다. 투자의견은 매수다.",
+          "sources": [
+            {
+              "title": "“GS리테일, 적자 사업 정리 효과”…목표가↑",
+              "url": "https://www.mk.co.kr/news/stock/12197885",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "GS리테일",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "적자 사업 정리와 주요 사업 개선으로 수익성이 높아짐"
+            }
+          ]
+        },
+        {
+          "title": "DL케미칼, 의료용 고무 자회사 카리플렉스 매각",
+          "summary": "DL케미칼이 세계 1위 의료용 합성고무 자회사 카리플렉스를 국내 사모펀드 글랜우드PE에 매각한다. 매각가는 1조7000억원 수준으로 알려졌다.",
+          "sources": [
+            {
+              "title": "DL케미칼, 의료용 고무 자회사 글랜우드PE에 매각",
+              "url": "https://www.mk.co.kr/news/stock/12196608",
+              "source": "매일경제"
+            },
+            {
+              "title": "[단독] DL그룹, 세계 1위 의료용 합성고무기업 판다",
+              "url": "https://www.hankyung.com/article/2026110463931",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "호반그룹, 한진칼 최대주주 등극",
+          "summary": "호반그룹이 조원태 회장보다 0.11%p 앞서며 한진칼 최대주주가 됐다.",
+          "sources": [
+            {
+              "title": "호반그룹, 한진칼 최대주주 됐다…조원태 회장에 0.11%p 앞서",
+              "url": "https://www.hankyung.com/article/2026110465197",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 41,
+      "failedFeeds": [],
+      "overview": "미국 중간선거에서 민주당이 의회를 장악하면서 분열된 정부에 대한 기대와 유가 하락이 겹쳐 다우가 3% 급등하는 등 증시가 크게 올랐습니다. 다만 데이터센터 관련 정책 불확실성으로 AI 인프라·전력·반도체 종목은 약세를 보였고, 실적 발표 종목들은 엇갈렸습니다.",
+      "keywords": [
+        {
+          "term": "중간선거·분열 정부",
+          "desc": "민주당의 의회 장악으로 정책 충격이 줄 것이라는 기대가 커지며 증시가 크게 올랐습니다."
+        },
+        {
+          "term": "데이터센터·AI 인프라",
+          "desc": "선거 결과가 AI 투자 확대 속도에 영향을 줄 수 있다는 우려로 전력·반도체 관련주가 흔들렸습니다."
+        },
+        {
+          "term": "유가 하락",
+          "desc": "선거 이후 유가가 떨어지며 증시 상승과 아시아 시장 기대감에 영향을 줬습니다."
+        },
+        {
+          "term": "빅테크 클라우드",
+          "desc": "클라우드 공급 부족이 가격 인상으로 이어질 수 있다는 관측에 마이크로소프트와 아마존이 주목받았습니다."
+        },
+        {
+          "term": "실적 시즌",
+          "desc": "앱러빈, 퀄컴, 스냅, 카바 등 개별 기업 실적에 따라 주가가 엇갈렸습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "민주당 의회 장악에 미 증시 급등, 다우 3% 상승",
+          "summary": "중간선거에서 민주당이 의회를 장악하면서 정치적 불확실성이 해소되고 분열된 워싱턴에서 정책 충격이 줄 것이라는 기대가 커졌습니다. 다우는 3% 올라 중간선거 이후 기준 44년 만의 최대 상승폭을 기록했고, 브렌트유는 배럴당 95달러 아래로 내려갔습니다. 10년물 국채금리는 큰 변동이 없었습니다.",
+          "sources": [
+            {
+              "title": "Wall Street ends higher after Democrats win Congress; data center stocks tumble - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbWpBY1VHMFd5a2tJXzM1RFFFQTl5Y09aVDgza095UkJKVzNnQ3F4VW1pMzBEazJKMGhlS21zUEdCLXJPOVhWdXRnZmlLRHliMDdqYmt2b2ZWYk5FeW85VnBSalpRd1E5b3BVSUZDU2VLMUNiQm41YWw1SUgxV2dWaUFZUkI2MllhY0Z5ZkZHcWNuQmdCaHBKbVRhck1meTRz?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Wall Street cheers the blue wave, but the economy still runs through Trump - The Boston Globe",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT3ZGZWUyVnFsTG9saUZqeThkclhLMDBLa3dKaE95MFJkNDhnOXFSX2xqaE1NWGxfamV1UmNtVElqVmVrZEgtRm5UeXRoUHZ2bWQ2U0ctRWRHRHprS2p0T0ZhVVhibmh2bVJaTjR6bXNWMGwwWUFGWm1JdGZFVEU4cURaNDhFUmNIdU00S0NlS3AtLW04VWRZS05hUjFWQ29hTkxLejRsUQ?oc=5",
+              "source": "The Boston Globe"
+            },
+            {
+              "title": "Asian Stocks to Rise as Oil Slides After US Vote: Markets Wrap - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHBnOEludEdwalhTMXRiLWFQbk9RRVVIVGYzY3cwZUk4TmxLY1hnZExZQTZBTExfR2l2TmpJNXUwRWUwc21Jd0EzZklqc2hCbnRta19OU1lQV2NTdjhuNUZxaGQwaHlBZG51eG44WXFxNTNuX1FRYVluOGdaTFptSWRFY3J1ZTdMTlFzY3VmYVhkbDJH?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "Wall Street surges after US midterms as oil prices tumble - CommBank",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRF9OT0JBamt0RXJVQ3hkejA0S3lpclo5ZWktZXU1dU5KQ1NDQ1NZMUNZbU41ekJuekUtbjN1ZjFRQjZ4c3FOU1RxVkppSlo3WFJPbTNVMVJnd0gwOXRXd0xHcnAyQVNfbWFWS3lDOWd6eWJSYTBGaUJvRUxjenpBSzRiS3dqQWUwNjc4OWNtLXhjSUZvMk1vclpWNmwyOFVPQnp1alhGZUQzWkkyRTAtaW1nX0EtNm8?oc=5",
+              "source": "CommBank"
+            },
+            {
+              "title": "Stock Market Today, Nov. 4: Dow Surges 3% in Biggest Post-Midterm Rally in 44 Years - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmpTTnRER1ZfU01zcWNFU2xFVjVMRjNUWHpmQ1FhbU5mc1JRc01JbnRBbW1uYmc2WmVNRDFMUTVmaHFES3VVMmpqcEVYYUd4Xzh0VEJ4UXRxMmZsZ3hCZFpOdnlBSXdaMVVqMTc0RWd6TUg1RUJVNGNVeWZBdTRDZzd3aHEtUzJxdkRVcVZfbVNPeE0?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Wall Street Trading Desks Bet on US Stock Rally After Midterms - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMzhCVzhUY1o3N1hNS3pfWXJmcmJXNFhYMnl2SzNKSzVOMF91ZFNBaG1qZ2o3VXNJaW1uSlBBdkJNTzZlRWF6UlJvRlNIME9jYnZhSWRmTVF2SDRKNkRMNmNRVV80MVdxdThLNjRkN1o2cWJoeS0yZXpRYmFNM3RaV2psRUR2Qi1LMlQyM2p1SWtka1kyeVF1UXB3UnpGcWJfWUplanlBWDFpdWd4N2FXeTlFTQ?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "U.S. Stocks Rally on Divided Government as AI Wobbles Continue - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWlNLV9lYnhkTnhjMlBRNEVoX0ZsM1lmV1NJc1puOVk5V21sNVhYdmF1Q19wbmJzNjBxMmFnbEhZejF4SHhIZFF6SFBhWm45amMtMUxndmZ2aDEtUUZJUEJmTGR2OUtOeTV0M1N3a1h6SGQyNUFMU2dXWndJUlJUVUNJYnFnX0diQnNNUDNLZlU3Uy0tdU1lMk90MEhVWER2cXdMM09zZW5JYWc0?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Wall Street Got Its Post Election Stock Market Rally - Mott Capital Management",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN1JYUWxFSEpidk1nLVI1MFo1cW9DMzlKS2hnZFJucmlZaklHOFREWTVvQ2l4Y3drWFNCRldiRkZBc2NnMXZSNzl0QjYyUUNPVHVXNVJqQkNZeHZwenpYU0ZkU2M5SE16ZGdETWltMElSQWN6UGZIMmMtaFFCaUtSaC1ETE5JM0JRTmN4TXJIdTY?oc=5",
+              "source": "Mott Capital Management"
+            },
+            {
+              "title": "What was really behind Wednesday's monster rally? Trump quickly making peace - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EbTZhVlkwbnI2bDlFanRld2xMV01KTDN1MVBEZXNQMmlzWmlyV04zRnB6Z0VheVlRSnhTNEoxV3QwV29KN2VrbUlLT3BTa2w3MmVzN3NsSHlST1R4TUhfZXdjbmRzUDdUTXNDUzhvd2U2cEY1Vl9Ja3l30gF_QVVfeXFMT3Q0aERpSDZxdGo4RUhDX0t6TXFlWlV5bkFGOGFKZk02aGxOSXJ3SktoUHduSk4xemZQeDZTZ1pGbTVFLVhMSHBFRFVVUm1CV3lSMllDWnpvX3JXb1NwM2F5SXhEODhydVFiR1c3TGc5OHFCamw4amJwbFAybC1EVQ?oc=5",
+              "source": "CNBC"
+            },
+            {
+              "title": "Blue wave sparks Wall Street rally after midterms - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLU00MS16TEkzUEZIeC04NHlwTzBwODVDb2tjTlowbzZ5bUFOQ3o5NlNIeGZodUFldFdmN0FnWVltbFJ4YnVQTmlGMGxKbThhZW9fd1Ffd3B5Z05yS2J2OWdydVFMZHlrRUpjWnR4YWwtTXZpQ1FWWjVVS1Y0dUpUYzNBMi1lMUJCWWlTVEdZaExBVFhLZjZzaExNNUE?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Stocks surge as ‘blue tsunami’ puts political uncertainty to rest - NBC News",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd3ZnZlRJQm9TTnFUd19yM3hZeDFieUkwLW1lVHpSV1R4MW8zbmlTcEQyODA4bzZVS2o5bjFIdGVJNDZjZ2h4S0RiaTgtSHBEX216Y0czWGtfeERWY2REODZNUEhyclhqc1pCUTNfeUkweVAxdVNteXZmVTBNc2x0ZEcxZjBFSTl5VmdrVjNzVQ?oc=5",
+              "source": "NBC News"
+            },
+            {
+              "title": "Trump appears to take credit for stock market rally day after multiple Democratic midterm wins - Upper Michigan's Source",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaEo3TW1Cck5XUkJudDhDMkdNOWpwX0xvLWFkSUQwMllmWDdfd25ISFEzUDF3Z2hueXhzN3Utc0VFdTVHOEROazliRk1hTmRaazhvNHkwamdUMk1rMGdGVC1rMUVmRktIWUMtSjVVUndZS2hKaVplLW5Lc25zdlZhbHdrcG9BNFdhdFJ5aWdMVWhES19NYXhGNHRLZ3IzdjhxS0lEQVItN3M4RElsTWNtWWJ2UGlCcXYzcnRfakptaDNjanNmc0hIU2p0bkh4eHdzZHc?oc=5",
+              "source": "Upper Michigan's Source"
+            },
+            {
+              "title": "The Blue Wave Sets Off a Potential Regime Change in Markets - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXFVcGN6aEJOUmczQnpPRFVoNlJTN1FCeENQZEJISklJZkZKYnhFZHBhb0ktS2lZbUpOdzF4cnhoMXcyai1PcFlLa2p0eXVXSWJhVTdtbHdUZ2tCbXFxYjlXS0E4a0RKNjJmaUxNMld0S2Q2bVpXblBVV1g0b1VMSUEzN25OeVJ4c2M0UnctWDVFMnpud2QzYUtlOXd6VmdwZkR1aklsb3VwZTRHQW1WUUNUYVo?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "10-year Treasury yield slides as traders mull over Democrats' midterm victories, oil prices drop",
+              "url": "https://www.cnbc.com/2026/11/03/treasury-yields-fall-as-democrats-win-big-in-us-midterm-elections.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "U.S. stocks surge, and the Dow soars 1,500 points as Brent oil's price drops below $95 per barrel - PBS",
+              "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWkpVS2U5RVFxaEtXOFd1Q2RQWEdZd0x6c1g5bTJtTnZBR3kya185cnZOTkFCTW83eDE4aUNvVk91NmV1ckltdVUxZXZkczY0R3hrRFZOSzJld1lHWEkxdDlQX0dwaWJiZE9pY0xod1pFUEJaTnkxdjY4bGp2Unk0YjJoMWNOTzlDS2RmeXhpaDRESWVrTnFTVGxsYmVPZGYwMkZnaWtUZ2I0MEVvVkRyWExNNDlXTTFIVUFuWEJwVm5mUXBaUFBjadIBzgFBVV95cUxNaDRuLTR0Q01OVG5fQTA0eG9waUVBQXVPN0NhSmdIVW1MdnpxaFowejV3dGRaamVmOWpvaVVlNEh5YlBUUTZsRjRZRzdHUnlsZThXeC1WelhvREEtOW5McGZOUE41RlhiQ2F2eVAxWmVONW9vTElYV2F5dHkteWJBeDR3NzRkVU5GSHY3Y3dsYmtzVi1jb1hCT3Y3VkU5bWl6MVA0OGY5ZEY2WTR2UDdVaHpua19uYkFIRWNRYjRFY3Qxc3QwSXhrZUd4WEcxUQ?oc=5",
+              "source": "PBS"
+            },
+            {
+              "title": "Markets cheer Democratic win, betting divided Washington means fewer policy shocks - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa19fZ0FrSFljZ2xPQlpBRmJ4NUFwcGZfME5lOGRNYnVKb2dtdldILTNDRHBwM3c1YzRiWVpXVUY1c3NzWVlINHAweEFjTUNaeTZwNjc3Q2swM2U4ZEk3SWJvdHJkVEQ4dUU4WEFnaEhoMDFONGhSd1I3TkthSkRmbWtQUzRBRjRuNGprcEEweUJTb3RXRktwaHZKMVlEM1RyaGZTVUluX3o5dXRlcElQVS1XVVVuTlE2?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "U.S. Stocks Jump After Democrats Sweep Congress - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONVFJRHRnbXFVZk1nWnFDSE1ZUjhaY20wY2dVRnpnUnZZYzQ2OXM4NE5CRFJsemNDcXZ1dkhUSl9BSnRaMTdzU2xNZExWdWNjZmNFNGd6Qllpcjk1eUVwMTZrc3pSdnlCV09uSlM2XzJ5d3ZMTnA5VHB3RWRVdE1fVFRkY2lVbXJfaXpCVW10OEtNZ2N6NWFUbjdfRXpCbUlaeThkTnozWl9oVXhSVGxNZ1RodUhWUQ?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "선거 결과에 데이터센터·전력·반도체주 약세",
+          "summary": "민주당 승리로 AI 데이터센터 확대에 대한 장기 의문이 제기되면서 비스트라 등 에너지주와 마이크론 등 반도체주가 내렸습니다. 일부 애널리스트는 과도한 반사적 반응이라고 지적했고, 이미 자금이 투입된 프로젝트까지 무산되는 것은 아니라는 시각도 나왔습니다.",
+          "sources": [
+            {
+              "title": "As Vistra and other energy stocks slide, some analysts warn of an ‘excessive knee-jerk’ reaction",
+              "url": "https://www.marketwatch.com/story/as-vistra-and-other-energy-stocks-slide-some-analysts-warn-of-an-excessive-knee-jerk-reaction-aece0737?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Micron and other chip stocks slip as election results strike at the core of data-center optimism",
+              "url": "https://www.marketwatch.com/story/micron-and-other-chip-stocks-slip-as-election-results-strike-at-the-core-of-data-center-optimism-b55d19b3?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "These stocks soared the most today after the Democrats trounced Trump",
+              "url": "https://www.marketwatch.com/story/these-stocks-have-soared-the-most-today-after-the-democrats-trounced-trump-9d785314?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Wall Street rises after Democrats win Congress; data center stocks tumble - Central Oregon Daily",
+              "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPU1Y2ZC0yTG1aNENCRXh6S3RQc2dqYk9TN3VDczRIQldyUTJZdk1xNHlKQVJUVHFOVUZJVEx3T2tIVENiR2pzVVRWaGZHTFBldUEwN3Vub3ZqYWstRDBCcWdoelVMWmlZbGtMTGxVOTFVVi1OdURUckVnZC1PU284RDhEcWU4QmF5OG1CcnFWa1prU2tlSXp5MVo4MDFGNHNVWllZbld6UmdTRmJuVmRhdjB6ZVhIT3pnTFozaVM3TUhFRUV2dmRUcEZ1RzBNMUItMm9RR29oUDE3cm9GaEdNV1ROcWkySEJoZWdsYUVGc3BtbWZPTDlySDJTQk1xc1N5?oc=5",
+              "source": "Central Oregon Daily"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "비스트라",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "선거 결과로 데이터센터 확대 속도에 대한 우려가 커짐"
+            },
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "데이터센터 투자 낙관론에 장기 의문이 제기됨"
+            }
+          ]
+        },
+        {
+          "title": "마이크로소프트·아마존 시총 4,240억 달러 증가",
+          "summary": "마이크로소프트와 아마존 주가가 수요일 크게 올라 시가총액이 합쳐서 4,240억 달러 늘었습니다. 한 포트폴리오 매니저는 클라우드 공급 부족이 두 회사의 가격 인상에 도움이 될 수 있다고 봤습니다.",
+          "sources": [
+            {
+              "title": "Microsoft and Amazon combined to see a $424 billion market-cap boost — and these factors show why",
+              "url": "https://www.marketwatch.com/story/microsoft-and-amazon-combine-for-a-400-billion-market-cap-boost-and-these-factors-show-why-6655d1a9?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "마이크로소프트",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "클라우드 공급 부족으로 가격 인상 여력이 생길 수 있음"
+            },
+            {
+              "name": "아마존",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "클라우드 공급 부족으로 가격 인상 여력이 생길 수 있음"
+            }
+          ]
+        },
+        {
+          "title": "퀄컴, 애플 이탈과 메모리 비용 부담에 하락",
+          "summary": "퀄컴은 애플 물량 상실과 높은 메모리 가격이 스마트폰 수요에 미치는 부정적 영향이라는 두 가지 압력에 직면해 있습니다. 4분기 실적 발표 후 주가가 약세를 보였습니다.",
+          "sources": [
+            {
+              "title": "Qualcomm’s stock falls as twin forces pressure sales",
+              "url": "https://www.marketwatch.com/story/qualcomms-stock-falls-as-twin-forces-pressure-sales-fa161159?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Qualcomm (QCOM) Q4 Earnings: How Key Metrics Compare to Wall Street Estimates - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3V5dWVoQ1F6MXhoU1QtLUg4eml0SGVOQ0JYWGtmVUstSF84RkFvQVFQVnE4TVMtRFh0NkZHUmMxY3FPc3lUcS1Qd05GZVBKdVRlVDZEQ0lzR1JnUU5JVjZaSVlPdkNxY2tIdkRNN3QybmJfd2laa1B1OTF5RDFTVnp3bElucGRVYmtuZ2RuNF9Ec0Y4WHNIZThR?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Stocks making the biggest moves after hours: Coherent, AppLovin, Expedia, Qualcomm and more",
+              "url": "https://www.cnbc.com/2026/11/04/stocks-making-the-biggest-moves-after-hours-cohr-app-expe-more.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "퀄컴",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "애플 물량 상실과 메모리 비용으로 스마트폰 수요 부담"
+            }
+          ]
+        },
+        {
+          "title": "앱러빈, 실적 호조에 올해 최악 S&P 500 종목서 반등",
+          "summary": "올해 S&P 500 최악의 성과를 낸 앱러빈이 '분명히 긍정적'이라는 평가를 받은 실적을 내놓은 뒤 시간외에서 올랐습니다.",
+          "sources": [
+            {
+              "title": "This year’s worst-performing S&P 500 stock is finally seeing some major relief",
+              "url": "https://www.marketwatch.com/story/this-years-worst-performing-s-p-500-stock-is-finally-seeing-some-major-relief-fff3fa85?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Stocks making the biggest moves after hours: Coherent, AppLovin, Expedia, Qualcomm and more",
+              "url": "https://www.cnbc.com/2026/11/04/stocks-making-the-biggest-moves-after-hours-cohr-app-expe-more.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "스냅, 일일 활성 이용자 증가세 부진에 하락",
+          "summary": "스냅은 일일 활성 이용자 증가세가 월가 예상에 못 미쳐 주가가 11% 내렸습니다.",
+          "sources": [
+            {
+              "title": "SNAP Stock Slides 11% After Daily Active User Growth Falls Short of Wall Street Projections - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd0kzQmE2ZWpWRV83R2ZUOURvS1hmYXVNYjdGLW43Q0RxT21sRmZsYmFLOXBRTmhONEFZMWpXdUJmYWJ1QUFxWXZHRHVBMXBybmhEOElYUmo0dDhranBvb0lReWpjUzJfaHVQU3JldHpuejVGVFJxTTJlcUtwZUZ5cnJXUGNuOTRqUUEwOUlHYURpYnhlb2c?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "카바, 사이클로스포라 사태로 매출 부진·이익 감소",
+          "summary": "카바는 사이클로스포라 감염 사태로 매출이 부진했고, 비용 상승으로 이익도 줄었습니다.",
+          "sources": [
+            {
+              "title": "Cava Group Sales Slump on Cyclospora Outbreak, Profit Down on Higher Costs - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdjdqc2t4VXJNMVl0cndaLWE1RUwzVU9INmlMcFUxZUJRRWlJZUY3b1dHSm0zVl9ELUFaOWR3UzJOWGpzRXloUFBfY281NC1TdGpnYWtuYU9yOFdDNThCcFNIMnZNY3U2ajJoX0E2NUhOZmZXMkRLcEdVSFhNRkhYdUdzRy1oWHZDdzZLaDZGaHZVY3VFY1BLd29SdU4tQW5PaE84YlpwUUhMckwzekE?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "카바",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "식중독 사태로 매출이 줄고 비용이 늘어남"
+            }
+          ]
+        },
+        {
+          "title": "피그마, AI 비용 부담 우려에 하락",
+          "summary": "피그마의 AI 모델·에이전트 투자가 이용을 늘리고 있지만 기능 제공 비용이 커 투자자들이 부담을 느끼고 있습니다.",
+          "sources": [
+            {
+              "title": "Figma’s stock falls as investors worry that AI momentum is coming at a high price",
+              "url": "https://www.marketwatch.com/story/figmas-stock-falls-as-investors-worry-that-ai-momentum-is-coming-at-a-high-price-1aa2134d?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "피그마",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "AI 기능 제공 비용이 커 수익성 부담이 우려됨"
+            }
+          ]
+        },
+        {
+          "title": "빅테크가 S&P 500의 역사적 양극화 주도",
+          "summary": "빅테크가 S&P 500 내 역사적인 격차를 만들고 있어 투자자들이 주목해야 한다는 분석이 나왔습니다.",
+          "sources": [
+            {
+              "title": "Big Tech is driving a historic divide in the S&P 500. Why investors need to take notice. - MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdW1lX2dtQ0lqeW1ZX2lUc3htSm5LVlQ0N3dxX01KUWJ2U25sZVE4RXdwMzBGaTM5ZkgwcmhOVmxqelByV1RHVE1JcWdVMURvZjd6eVkyTFhYajZuQUVzRUVxVTJzY0RhbkpTZkJuU1pSbXFNa1hiSlBCVEdZUUVGZmk0T0t2Q2xyZGdkc0dORFp5MFpwOXI3TjVUNFZKTXV2MlhPeDFvSXpySjRpdkZFY1RJSWFPWnFnOHpBbS1iSnpoTEF3VVdFQzJBUQ?oc=5",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "높은 모기지 금리에 주택시장 냉각, 질로 트래픽 감소",
+          "summary": "높은 모기지 금리로 주택시장이 얼어붙으면서 질로 트래픽이 줄었습니다.",
+          "sources": [
+            {
+              "title": "Zillow Traffic Slides as High Mortgage Rates Freeze Housing Market - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHpDNFVHMndpa1g0R1RmNE1kSnRJYXJ4VDkza2tIWjd1ZXNVSXFKMS1ZdmJNdWNyVFpvdk9oQ3F5QlVVcDBCSHZKR3RsaUNjQklTOHNYckRPSVI5N3pxZWVMSmQzWEE2Q3lad2czNkJmMWFuTEYtOFRWeEVkUGQtcWhCUjZBMklDdnIxejg1dEFXMVNfOW8tUlc5WjlXNkpNNkZLdWtaQjFGc3dwTlhqZEQ3QU5WTEsz?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "질로",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "높은 모기지 금리로 주택 거래 관심이 줄어듦"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
