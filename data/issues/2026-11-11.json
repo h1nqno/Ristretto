@@ -1,0 +1,1039 @@
+{
+  "date": "2026-11-11",
+  "generatedAt": "2026-11-11T00:26:54.160Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5228.04,
+      "change": 209.19,
+      "changePct": 4.17,
+      "time": "2026-11-11T00:05:20.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 680.05,
+      "change": 41.08,
+      "changePct": 6.43,
+      "time": "2026-11-11T00:05:20.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 25065.88,
+      "change": -187.27,
+      "changePct": -0.74,
+      "time": "2026-11-10T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7520.93,
+      "change": -29.01,
+      "changePct": -0.38,
+      "time": "2026-11-10T22:00:31.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 52231.89,
+      "change": -157.86,
+      "changePct": -0.3,
+      "time": "2026-11-10T22:00:40.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 86,
+      "failedFeeds": [],
+      "overview": "Google이 Gemini 4 Carbon을 일반 공개하고 Anthropic이 Claude를 시트·화이트보드·회의 기능을 갖춘 업무 공간으로 확장하는 등, 모델 경쟁과 에이전트형 업무 도구 확장이 함께 이어졌습니다. OpenAI는 ChatGPT에 비즈니스 프로필과 에이전트를 넣고, Adobe는 크리에이티브 앱에 에이전트를 도입했습니다.",
+      "keywords": [
+        {
+          "term": "에이전트 스웜(Agent Swarm)",
+          "desc": "여러 AI 에이전트가 공유 보드 등을 통해 역할을 나눠 함께 작업하는 방식입니다. Google이 Gemini 4 Carbon의 /swarm 기능과 Antigravity에서 시험 중입니다."
+        },
+        {
+          "term": "Business Agents",
+          "desc": "기업을 대표하는 인증된 AI 에이전트로, ChatGPT 안에서 소비자의 질문에 답하고 상품 비교를 돕습니다."
+        },
+        {
+          "term": "스킬(Skills)",
+          "desc": "코딩 에이전트의 컨텍스트에 전문가가 정리한 지침이나 가이드를 넣어 특정 작업을 더 잘하게 하는 모음입니다. 오래된 학습 데이터 때문에 생기는 낡은 코드 습관을 보완하는 데 쓰입니다."
+        },
+        {
+          "term": "Interactive Connectors",
+          "desc": "파트너 앱을 Claude 화면 안에 직접 열어, 탭을 옮기지 않고 Claude와 같은 도구에서 함께 작업하게 하는 연동 방식입니다."
+        },
+        {
+          "term": "교차 검증 오케스트레이션",
+          "desc": "코딩 에이전트가 스스로 작업을 끝났다고 판단하는 문제를 막으려고, 수정 권한과 검수 역할을 분리하고 작업 공간을 격리하는 방식입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Google, Gemini 4 Carbon 일반 공개…에이전트 '/swarm' 기능 미리보기",
+          "summary": "Google이 사이버 방어자 일부에게 먼저 공개했던 Gemini 4 Carbon을 2주 만에 일반에 공개했습니다. API 가격은 100만 토큰당 입력 2달러, 출력 10달러이며, CursorBench 4.0 등에서 1위를 기록했다고 밝혔습니다. 여러 에이전트를 조율하는 '/swarm' 기능도 미리 선보였습니다.",
+          "sources": [
+            {
+              "title": "llm-gemini 0.36",
+              "url": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
+              "source": "Simon Willison"
+            },
+            {
+              "title": "Gemini 4 Carbon arrives just in time to feel like yesterday's news in the fastest model cycle yet",
+              "url": "https://the-decoder.com/gemini-4-carbon-arrives-just-in-time-to-feel-like-yesterdays-news-in-the-fastest-model-cycle-yet/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Google, 복잡한 코딩과 연구를 위한 Gemini 4 Carbon 일반 공개",
+              "url": "https://news.hada.io/topic?id=36950&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Gemini 4 Carbon is now available",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "공개 시점: Gemini 4 Carbon은 2주 전 '일부 사이버 방어 담당자'에게 먼저 발표됐고, 11월 10일부터 모두에게 공개됐다.",
+            "가격: 출시 시점 가격은 입력 100만 토큰당 $2, 출력 $10이며, 12월 1일에 $4/$20으로 두 배가 될 예정이다.",
+            "사고(thinking) 강도: 낮음·중간·높음을 고를 수 있고 기본값은 중간이며, 저자는 세 단계로 각각 펠리컨 그림을 만들어 비교했다.",
+            "코딩 시험: Antigravity IDE에서 요원스(Yonkers)가 거대 메카로 일어나 뉴욕을 걷는 Three.js 애니메이션을 만들게 했고, 외부 의존성 없는 단일 HTML로 다시 빌드시켜 결과를 얻었다.",
+            "/swarm 기능: 업데이트로 소개된 유튜브 영상에서 Antigravity의 /swarm이 서브에이전트를 조율해 구글 마운틴뷰 캠퍼스를 탐험하는 3D 웹 게임을 만들었다."
+          ]
+        },
+        {
+          "title": "Anthropic, Claude에 Sheets·Whiteboards·Data와 Interactive Connectors 추가",
+          "summary": "Anthropic이 Claude Whiteboards와 Sheets를 베타로 내놓고, Claude Dashboards를 Claude Data로 정식 출시했습니다. 모두 유료 플랜에서 쓸 수 있습니다. Adobe, Atlassian 같은 파트너 앱을 Claude 안에서 직접 열어 함께 작업하는 연동도 도입됐습니다.",
+          "sources": [
+            {
+              "title": "Claude Whiteboards, Claude Sheets, Claude Data - 팀 협업 보드, 스프레드시트, 데이터 분석 도구",
+              "url": "https://news.hada.io/topic?id=36958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Anthropic turns Claude into a full workspace with Plugins, spreadsheets, whiteboards, and soon Meeting notes",
+              "url": "https://the-decoder.com/anthropic-turns-claude-into-a-full-workspace-with-plugins-spreadsheets-whiteboards-and-soon-meeting-notes/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Claude Whiteboards, Claude Sheets, and Claude Data",
+              "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic has its own AI-powered office suite now",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now",
+              "source": "The Verge"
+            },
+            {
+              "title": "More ways to work with Claude: Sheets, Whiteboards, and Interactive Connectors",
+              "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+              "source": "Claude"
+            },
+            {
+              "title": "Your apps can now open in Claude, and Claude can work in them",
+              "url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Claude Whiteboards(베타): Claude와 팀이 실시간으로 브레인스토밍하는 공유 보드로, 계획을 담당자·날짜가 있는 타임라인으로 만들고 회고 메모를 주제별로 묶어 실행 항목 초안을 작성하며, 문서·발표 자료 변환이나 Lucid·Miro·Vani by Zoho로 내보내기도 가능하다.",
+            "Claude Sheets(베타): 프롬프트로 탭·수식·서식·드롭다운이 있는 스프레드시트를 만들고 Claude가 셀을 직접 편집하며 변경 내용을 표시하는데, 기능은 기본 수준이라 .xlsx·CSV 내보내기나 Claude for Excel로 이어서 작업할 수 있다.",
+            "Claude Data(정식 출시): 10월 베타였던 Claude Dashboards의 새 이름으로, 인증 쿼리(certified 배지)와 실시간 공유는 베타이고 데이터 스토리·내레이션 영상 초안, 디자인 시스템, 캐싱과 갱신 주기 설정, 변경 이력과 버전 되돌리기를 지원한다.",
+            "대화형 커넥터: Adobe, Atlassian, Box, Notion 같은 앱을 대화 옆이나 전체 화면의 완전한 앱으로 열어 직접 작업하거나 Claude에게 수정을 맡길 수 있다.",
+            "이용 조건: 세 도구 모두 유료 플랜의 웹·데스크톱·모바일에서 쓸 수 있고 Claude Data는 데이터 웨어하우스나 CRM 같은 커넥터가 필요하며, Team 플랜은 모두 기본 활성화, Enterprise는 Whiteboards·Sheets가 기본 비활성이고 Claude Data는 2026년 11월 19일에 기본 활성화되어 관리자는 Organization settings > Artifacts에서 바꿀 수 있다."
+          ]
+        },
+        {
+          "title": "Anthropic, 회의에 참여해 계획과 할 일을 정리하는 Claude Meetings 공개",
+          "summary": "Claude Meetings는 대화를 들으며 논의 중인 계획 초안을 쓰고, 화이트보드에 타임라인을 그리고, 회의 채팅의 질문에 답합니다. 연결된 업무 앱에서 지난해 수치 같은 정보도 가져옵니다.",
+          "sources": [
+            {
+              "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
+              "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Claude Meetings: Claude가 화상 회의에 보이는 참가자로 들어와 대화를 따라가며 계획 초안 작성, 화이트보드 타임라인 구성, 회의 채팅 답변, 연결된 업무 앱에서 지난해 수치 같은 정보 조회를 실시간으로 하고, 회의 후 노트와 실행 항목은 claude.ai에서 볼 수 있다.",
+            "제한과 안전장치: Claude는 스스로 참가자임을 밝히고 채팅에 공지하며, 관리자가 허용하지 않으면 외부 게스트가 있는 회의에는 들어가지 않고 외부 게스트가 입장하면 자동으로 나간다.",
+            "제공 범위: Claude Meetings는 Team·Enterprise 플랜에서 베타로 출시됐고, 출시 시점에는 Google Meet에서만 작동하며 다른 서비스 지원은 추후 예정이다.",
+            "함께 공개된 기능: Whiteboards는 Meetings 안에서도 작동해 사람들이 말하는 동안 보드가 만들어지고, Sheets와 Whiteboards는 유료 플랜 베타, Claude Data는 정식 출시, 인터랙티브 커넥터는 Adobe·Atlassian·HubSpot 등의 앱을 Claude 안에서 연다.",
+            "경쟁 맥락: OpenAI가 몇 주 전 비슷한 업무 도구를 내놓았고 Meta도 Muse 에이전트로 경쟁에 합류해, 업체들이 Microsoft·Google에 맞서 제품을 오피스 스위트처럼 만들려 한다."
+          ]
+        },
+        {
+          "title": "OpenAI, ChatGPT에 비즈니스 프로필과 인증된 Business Agents 도입",
+          "summary": "기업이 ChatGPT에서 프로필을 등록하고 상품 정보를 추가하며 이용자 반응을 확인할 수 있는 Business Hub가 열렸습니다. 미국의 해당 전자상거래·온라인 서비스 업체는 Business Agents로 고객과 직접 대화할 수 있습니다.",
+          "sources": [
+            {
+              "title": "OpenAI turns ChatGPT into a business directory with AI agents that handle customer questions",
+              "url": "https://the-decoder.com/openai-turns-chatgpt-into-a-business-directory-with-ai-agents-that-handle-customer-questions/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google",
+              "url": "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "ChatGPT is getting verified AI ‘Business Agents’",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub",
+              "source": "The Verge"
+            },
+            {
+              "title": "Introducing Businesses in ChatGPT",
+              "url": "https://openai.com/index/introducing-businesses-chatgpt",
+              "source": "OpenAI"
+            }
+          ],
+          "points": [
+            "Businesses in ChatGPT(베타): Google My Business와 경쟁할 수 있는 기능으로, 기업 프로필을 대화형 AI 인터페이스 안에 직접 둔다.",
+            "Business Hub: 기업이 정보를 등록·수정하고 가격과 재고가 담긴 상품 피드를 추가하며, 대화에서 언급된 횟수와 웹사이트 클릭 수를 확인할 수 있다.",
+            "Business Agents: 자격이 되는 미국 이커머스·온라인 서비스 업체는 ChatGPT에서 고객 질문에 답하고 상품 비교를 돕는 에이전트를 만들 수 있으며, 이 에이전트는 ChatGPT 광고의 대상이 될 수 있고 Shopify 판매자는 스토어를 바로 연결할 수 있다.",
+            "개인정보와 확장: OpenAI는 사용자 대화를 기업과 공유하지 않는다고 밝혔고, 주간 사용자 12억 명을 내세우며 더 많은 시장과 업종으로 넓힐 계획이다."
+          ]
+        },
+        {
+          "title": "Adobe, Photoshop·Premiere·Firefly에 AI 에이전트와 객체 제거 기능 추가",
+          "summary": "Adobe Max에서 챗봇과 에이전트가 디자인 보조나 반복 작업 자동화를 맡도록 하는 기능이 공개됐습니다. Firefly에는 Figma에 맞서는 프로토타입 빌더가 들어갔고, Photoshop·Lightroom·Premiere에는 객체와 잡티를 자동으로 지우는 기능이 확대됐습니다.",
+          "sources": [
+            {
+              "title": "Adobe brings AI agents and new creative tools to Photoshop, Premiere, and Firefly",
+              "url": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Adobe is going all in on agentic AI",
+              "url": "https://www.theverge.com/tech/1030593/adobe-max-ai-agents-mcp-firefly-assistant-updates",
+              "source": "The Verge"
+            },
+            {
+              "title": "Photoshop, Lightroom, and Premiere are making it easier to remove things",
+              "url": "https://www.theverge.com/tech/1030653/adobe-max-2026-photoshop-premiere-removal-updates",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "Adobe MAX 발표: Photoshop, Premiere, Illustrator, InDesign에 AI 기능을 더하고 Firefly도 확장하며, 에이전트를 항상 켜져 맥락을 파악하는 능동형으로 만들고 배경 제거나 영상 썸네일 생성 같은 빠른 작업도 쉽게 했다.",
+            "Firefly 신기능: 비공개 베타의 프로토타이핑 도구 Builder, 브랜드에 맞는 그래프 생성 도구, 다른 객체는 그대로 두고 이미지 일부만 바꾸는 편집 도구, 클립·이미지·효과음으로 영상을 조립하는 AI 영상 도구가 포함된다.",
+            "앱별 기능: Photoshop은 재조명과 프롬프트 기반 생성 스타일 슬라이더, Premiere는 전문가용 컬러 그레이딩과 영상 객체 제거, Lightroom은 눈 깜빡임 보정과 잡티 제거를 추가한다.",
+            "Topaz Labs 모델: 최근 인수한 Topaz Labs가 업스케일·노이즈 제거용 Wonder 4와 일반 이미지를 HDR로 바꾸는 ImageHDR를 내놓는다.",
+            "로컬 MCP: Illustrator, Photoshop, After Effects, Premiere의 기능을 ChatGPT·Claude·Gemini 같은 챗봇이 쓸 수 있게 하며, Adobe는 어디까지 노출할지 사용자 반응을 보며 정하겠다고 밝혔다."
+          ]
+        },
+        {
+          "title": "Meta, 소형 모델 Muse Ember 공개…Muse 에이전트는 스마트워치로 확장",
+          "summary": "Meta AI는 도구 호출처럼 에이전트가 반복하는 작업을 겨냥한 가장 작고 효율적인 모델 Muse Ember를 내놓았습니다. Muse 에이전트는 Apple Watch와 Android Wear OS에서 음성 통화, 문자, 받아쓰기로 쓸 수 있게 됐습니다.",
+          "sources": [
+            {
+              "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
+              "url": "https://simonwillison.net/2026/Nov/10/muse-ember/",
+              "source": "Simon Willison"
+            },
+            {
+              "title": "Meta’s AI agent Muse lands on Apple Watch and Android Wear OS",
+              "url": "https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Muse Ember: Meta의 가장 작고 효율적인 모델로 도구 호출, 코딩 하위 작업, 라우팅, 추출, 긴 문서 파싱처럼 에이전트가 반복하는 일을 겨냥하며, Claude Haiku 5.5·GPT-6 Luna급이다.",
+            "가격: 짧은 프롬프트 기준 입력 $0.10, 출력 $0.50(100만 토큰당)으로 Luna·Haiku와 같고, 프롬프트가 200k를 넘으면 입력 $0.30, 출력 $1.50으로 오르는데 긴 프롬프트 구간에서는 Luna와 Haiku 사이에 놓인다.",
+            "효율: 추론 토큰 때문에 토큰당 가격 비교는 의미가 적어, Artificial Analysis의 지능 지수 대비 작업당 비용 차트를 보면 Ember는 파레토 선상에 있고 Meta는 더 싸면서 더 높은 점수를 얻는 모델이 없다고 주장한다.",
+            "추론 단계와 결과: 추론 수준은 minimal부터 max까지 여섯 가지이며, 저자의 펠리컨 테스트에서 high는 SVG를 끝까지 내지 못했고 수준과 그림 품질이 깔끔하게 비례하지 않았다.",
+            "비교: Ember의 펠리컨 품질은 가격이 40배인 Muse Wonder와 비슷했고, 같은 날 나온 Claude Fable 5.2는 $8/$40으로 Ember의 80배 가격이다."
+          ]
+        },
+        {
+          "title": "eBay, Meta Muse 등 외부 AI 에이전트 접근 차단한 것으로 보여",
+          "summary": "eBay가 Meta의 Muse를 포함한 AI 에이전트의 사이트 탐색을 막은 것으로 보인다고 The Verge가 전했습니다. 몇 주째 Muse로 시계 매물 요약을 받던 이용자의 제보에서 확인됐습니다.",
+          "sources": [
+            {
+              "title": "eBay appears to have shut the door on third-party AI agents",
+              "url": "https://www.theverge.com/tech/1030838/ebay-ai-agents-meta-muse-agentic-shopping",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "차단 정황: eBay가 Meta의 Muse를 포함한 외부 AI 에이전트의 사이트 탐색을 막은 것으로 보이며, 몇 주간 eBay 시계 매물 요약을 받던 독자의 Muse가 주말부터 eBay에서 링크와 정보를 가져오지 못했다.",
+            "eBay 입장: 이전에 이용약관으로 사람 검토 없이 주문하는 'buy-for-me 에이전트'와 LLM 봇을 금지했고, 대변인은 신규 제한 여부는 답하지 않은 채 무단 스크래핑과 데이터 학습 등 일부 경우에 에이전트 접근을 제한했으며 제휴 가능성을 논의 중이라고 밝혔다.",
+            "업계 편차: Amazon은 외부 에이전트를 전면 차단하고, Target은 일부만 허용하며, Shopify는 10억 개 상품 카탈로그를 열어 에이전트 구매를 허용한다.",
+            "사이트 취약점: 지난 10월 The Verge는 Muse가 에이전트로 상품을 장바구니에 계속 담아 The RealReal의 상품을 사실상 묶어둘 수 있음을 확인했고, 업체는 보도 후 봇 방어 시스템을 고쳤다.",
+            "실제 이용 규모: Uber는 3분기에 외부 에이전트로 처리한 승차가 4건, 핼러윈 주간 Uber Eats 주문이 약 500건이라고 했고, DoorDash도 '수백 건'이라고 했으며 DoorDash의 지난 분기 전체 주문은 9억 9,300만 건이었다."
+          ]
+        },
+        {
+          "title": "Modern Web Guidance, 코딩 에이전트를 최신 웹 기본 기능으로 유도하는 스킬 모음",
+          "summary": "LLM 학습 데이터에 많은 낡은 JS 패턴 대신 CSS.highlights, showModal(), field-sizing 같은 최신 웹 기능을 쓰게 하는 스킬 모음입니다. 로컬 의미 검색과 BM25로 가이드를 찾으며 네트워크 호출이나 API 키가 필요 없습니다.",
+          "sources": [
+            {
+              "title": "Show HN: 코딩 에이전트를 2019년 무렵의 JavaScript에서 최신 웹 기본 기능으로 이끌기",
+              "url": "https://news.hada.io/topic?id=36964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
+              "url": "https://github.com/GoogleChrome/modern-web-guidance",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "목적: Modern Web Guidance는 웹 플랫폼 전문 지식과 브라우저 호환성 데이터를 코딩 에이전트에 제공해, 학습 데이터 속 레거시 패턴 대신 최신 웹 기본 기능을 쓰도록 유도하는 스킬 모음이다.",
+            "사용법: `npx modern-web-guidance@latest install`로 설치하고, 설치 없이도 `search`로 가이드를 찾고 `retrieve`로 ID별 가이드를 조회하며 `legacy-scan`으로 코드베이스의 레거시 패턴을 스캔해 볼 수 있다.",
+            "동작 방식: 오프라인 임베딩 모델과 BM25로 가이드를 찾아 코드 패턴·주의점·대체 구현을 에이전트 컨텍스트에 넣으며, 검색에 네트워크 호출이나 API 키가 필요 없다.",
+            "호환성 처리: Baseline 데이터로 지원 상태에 맞춰 적용하고, 핵심 동작에는 50줄 미만의 대체 코드나 조건부 폴리필을 권하며, Origin Trial·불안정 기능 가이드는 `.mwgrc` 설정으로 허용해야 조회된다.",
+            "자체 평가: 11월 8일 README 스냅샷에서 가이드 사용 전후 통과율이 Antigravity+gemini-4-argon 58%→94%, Codex+gpt-6.1-sol 54%→82%, Claude Code+opus-5-5 57%→88%로 올랐다.",
+            "주의점: 텔레메트리는 `DISABLE_TELEMETRY=1`로 끌 수 있고, 코드는 Apache 2.0, 가이드 문서는 CC BY 4.0이며, 댓글에서는 안내하는 기능 중 Firefox·Safari 미지원이 많다는 지적이 나왔다."
+          ]
+        },
+        {
+          "title": "Herdr CKD, Git Worktree 격리와 3자 교차 검증을 쓰는 오픈소스 코딩 오케스트레이터",
+          "summary": "에이전트가 빌드 오류나 누락된 요구사항을 두고도 스스로 완료로 판정하는 문제를 프롬프트가 아닌 권한 분리와 Git Worktree 격리로 푸는 프로젝트입니다. Claude Code나 로컬 LLM에서 쓸 수 있고, 파일 수정과 셸 실행 권한은 중심 코어 하나에만 둡니다.",
+          "sources": [
+            {
+              "title": "Show GN: Herdr CKD - 격리된 Git Worktree와 3자 교차 검증(C·A·B) 기반 오픈소스 AI 코딩 오케스트레이터",
+              "url": "https://news.hada.io/topic?id=36946&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "문제의식: 코딩 에이전트는 빌드 오류나 누락이 있어도 스스로 완료로 판정하는 자기 합리화에 빠지기 쉽고, 여러 에이전트를 한 대화방에 두면 검수자가 작업자 설명에 설득당한다.",
+            "코어 C: 1개로 고정되며 파일 수정·셸 실행 권한이 물리적으로 막혀 있고, 작업을 분업(split)이나 경쟁(compete) 모드로 나누며 에이전트 출력을 요약 없이 원문 그대로 중개한 뒤 최종 PASS/FAIL만 판정한다.",
+            "A 스레드와 B 스레드: A1~An은 각자 독립된 Git Worktree 샌드박스에서 병렬 구현해 파일 충돌이 없고, B1~Bn은 읽기 전용 감사 스레드로 A의 보고서 대신 오케스트레이터가 추출한 실제 git status와 git diff --stat만 근거로 검수한다.",
+            "하이브리드 모델 라우팅: 코어 C에는 Claude 같은 클라우드 모델을, 반복 구현과 검수를 맡는 A/B에는 LM Studio·Ollama 같은 무료 로컬 LLM을 연결해 비용을 아낄 수 있다.",
+            "부가 기능: Herdr(OSC 7501) 상태 신호와 Claude Code용 MCP 도구 13개를 내장하고, 반려부터 통과까지의 과정이 SFT/DPO 학습용 JSONL로 자동 저장되며, 완료 기준은 A=DONE, B=DONE, C=PASS의 만장일치다."
+          ]
+        },
+        {
+          "title": "Fable 5.2, Remote Labor Index에서 실제 프리랜서 작업의 41.3% 완수",
+          "summary": "Anthropic의 Fable 5.2는 Remote Labor Index에서 실제 프리랜서 작업의 41.3%를 전문가 수준으로 해냈습니다. 차순위인 Opus 5.5와 GPT 6 Astra의 두 배가 넘고, 1년 전 최고 점수는 2.5%였습니다. 제품 디자인과 애니메이션은 약점으로 남았습니다. 프롬프트에 코드 소유 관계를 어떻게 쓰느냐에 모델 행동이 민감하게 반응한다는 Anthropic 안내와, 3D 애니메이션 제작 시험 사례도 나왔습니다.",
+          "sources": [
+            {
+              "title": "Anthropic's Fable 5.2 completes 41 percent of real freelance jobs, up from 2.5 percent a year ago",
+              "url": "https://the-decoder.com/anthropics-fable-5-2-completes-41-percent-of-real-freelance-jobs-up-from-2-5-percent-a-year-ago/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Quoting Prompting Claude Fable 5.2",
+              "url": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/",
+              "source": "Simon Willison"
+            },
+            {
+              "title": "Yonkers Rises",
+              "url": "https://simonwillison.net/2026/Nov/10/yonkers-rises/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "결과: Scale Labs·CAIS의 Remote Labor Index에서 Fable 5.2가 실제 프리랜서 작업의 41.3%를 고객이 받아들일 만한 품질로 완수해 1위에 올랐다.",
+            "추이: 약 1년 전 출시 때 1위 Manus는 2.5%였고, 7월 Fable 5는 약 16%, Fable 5.1은 18%가 안 됐으며, Fable 5.2는 Fable 5.1의 두 배 넘게 해냈다.",
+            "경쟁 모델: 2위 Opus 5.5가 21.25%, 3위 GPT 6 Astra가 20.83%, 5위 Gemini Argon 4가 17.08%이고 GPT-5.2·Gemini 3 Pro 같은 구형은 3% 미만이다.",
+            "강점과 약점: 오디오·음악 편집, 건축·인테리어 설계, 3D 모델링에서 가장 크게 올랐고 성공 사례 중 약 50건은 기존 AI가 풀지 못한 작업이지만, 산업 제품 디자인과 애니메이션은 여전히 거의 못 한다.",
+            "벤치마크 구성과 채점: Upwork 전문가 358명의 완료 프로젝트 240건(약 $144,000, 건당 평균 $632.60, 사람 기준 약 29시간)으로 구성되고, 훈련된 사람 전문가가 전문 소프트웨어로 직접 채점하는데 AI 채점은 겉만 그럴듯한 결과에 속아 너무 후하게 평가해 아직 대체하지 못했다."
+          ]
+        },
+        {
+          "title": "Nvidia GR00T 2와 Gemini Robotics 2.5, 로봇 제어 모델 공개",
+          "summary": "Nvidia의 GR00T 2는 약 40만 시간의 영상으로 학습해 사람 손동작을 로봇 팔로 옮깁니다. 성공률은 10~80%로 편차가 큽니다. Google DeepMind의 Gemini Robotics 2.5는 Mercedes-Benz 생산 라인 시험에서 금속 부품 분류 성공률 96%를 보고했습니다.",
+          "sources": [
+            {
+              "title": "Nvidia's model GR00T 2 watches humans on video, then imagines itself as the robot",
+              "url": "https://the-decoder.com/nvidias-model-gr00t-2-watches-humans-on-video-then-imagines-itself-as-the-robot/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Google DeepMind's Gemini Robotics 2.5 scores 96 percent sorting metal parts in a Mercedes-Benz assembly pilot",
+              "url": "https://the-decoder.com/google-deepminds-gemini-robotics-2-5-scores-96-percent-sorting-metal-parts-in-a-mercedes-benz-assembly-pilot/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "접근 방식: GR00T 2는 영상·언어를 곧바로 동작으로 바꾸는 VLA가 아니라, 다음 동작과 가까운 미래의 짧은 영상을 함께 계산하는 월드-액션 모델(WAM)이다.",
+            "학습: GB300 칩 1,000개 이상의 클러스터에서 머리 장착 카메라로 찍은 약 40만 시간의 사람 작업 영상으로 훈련했고, 새 작업은 데이터 글러브 등으로 시연하면 영상 예측에서 사람 팔 대신 로봇 팔을 생성해 제어 명령을 얻는다.",
+            "실험 결과: 다섯 손가락 로봇이 성냥 켜기, 바나나 썰기, 택배 던지기를 텔레오퍼레이션 없이 해냈지만 성공률은 작업에 따라 10~80%였고, 잘하던 50개 작업은 3분 미만 추가 훈련으로 성공률이 40%에서 95%로 올랐다.",
+            "상위 언어 모델 결합: GPT-6 Astra 같은 모델이 작업을 단계로 나누고 오류 시 보조 루틴을 띄우자 장난감 조립이 97% 이상 성공했는데, 보정 모델과 추가 미세조정이 없으면 장난감 자동차 조립은 100번 중 23번만 성공했다.",
+            "GR00T 2 Turbo와 한계: 이족 로봇용 경량판은 Jetson Thor에서 직접 돌아가 팝콘 뜨기와 식탁 치우기를 했고, 촉각 센서 데이터는 아직 처리하지 못하며 반쯤 돌아간 나사 같은 미세한 오류를 놓치고, 쓰레기 분류 때는 계획 모델을 평균 7초 넘게 기다려 전체 시간의 약 3분의 1을 멈춰 있었다."
+          ]
+        },
+        {
+          "title": "AI 코딩의 부작용 논쟁: 'AI 사용은 취약한 코드베이스를 만든다'",
+          "summary": "AI가 당장의 문제는 잘 풀어도 코드베이스 전체의 유지보수를 놓치기 쉽다는 글이 Hacker News에서 351점, 댓글 387개로 활발히 논의됐습니다. AI가 만든 테스트의 중복, 추상화 증가, 개발자의 코드 이해도 저하와 리뷰 부담이 기술 부채로 쌓일 수 있다고 지적합니다.",
+          "sources": [
+            {
+              "title": "AI 사용은 취약한 코드베이스를 만든다",
+              "url": "https://news.hada.io/topic?id=36955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "AI usage generates a fragile codebase",
+              "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "핵심 주장: AI는 컨텍스트 창에 들어오는 문제는 잘 풀지만 코드베이스 전체의 장기 유지보수 영향을 놓쳐, 대규모 SaaS 코드베이스를 취약하게 만든다는 것이 저자의 주장이다.",
+            "취약해지는 네 가지 방식: 단순 get/set 위주의 얕은 테스트로 라인 커버리지에 안 잡히는 공백이 생기고, DRY 등을 과하게 따라 필요 이상으로 복잡해지며, AI 의존이 길수록 코드를 이해하는 사람이 줄고, 생성 속도가 사람의 리뷰 능력을 앞질러 작은 품질 문제가 쌓인다.",
+            "취약한 코드베이스의 네 가지 징후: 고객에 영향을 주는 장애가 점점 늘고, 장애 완화·복구가 오래 걸리며, 실제 사용자에게만 보이고 시스템에서는 잡히지 않는 오류가 생기고, 사용자·개발자 경험이 함께 나빠진다.",
+            "저자 경험: Meta 마지막 몇 달 동안 코드의 최소 90%를 AI로 생성했지만 작성량은 2배도 안 늘었고, 5월 해고 이유가 AI 도입에 소극적이어서일 수 있다고 추측하나 실제 이유는 확인되지 않으며, 현재 다른 대형 기술 기업에서는 100%를 AI로 생성하고 있다.",
+            "결론: 가격만으로 경쟁하는 제품과 달리 고품질 소프트웨어는 사람 개발자가 실제 사용자에 맞게 다듬어야 하며, 취약성을 피하려면 AI 중심 개발에 의존하지 않아야 한다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 81,
+      "failedFeeds": [],
+      "overview": "코스피는 전날 4%대 급등으로 5,239선을 회복했으나 11일 미국 물가 쇼크와 국채금리 상승, 엔비디아 약세 여파로 5,209선에서 약보합 출발했고 코스닥은 소폭 상승했다. 모건스탠리와 노무라의 엇갈린 삼성전자·SK하이닉스 목표가로 반도체 사이클 논쟁이 이어졌고, 게임주는 실적 부진과 목표가 하향으로 약세를 보였다.",
+      "keywords": [
+        {
+          "term": "반도체 사이클 논쟁",
+          "desc": "모건스탠리는 2028년 공급 확대를 경고해 목표가를 낮췄고 노무라는 공급 부족 지속을 전망해 시각차가 크다. 신한투자증권은 2027년 출하 유지를 코스피 핵심 변수로 꼽았다."
+        },
+        {
+          "term": "미국 물가·금리 부담",
+          "desc": "예상을 웃돈 10월 미국 물가로 10년물 금리가 장중 5%를 넘고 12월 빅스텝 우려가 커졌다. 나스닥이 하락해 국내 증시에도 부담이다."
+        },
+        {
+          "term": "게임주 실적 부진",
+          "desc": "시프트업과 네오위즈의 3분기 영업이익이 급감했고 크래프톤 목표가는 하향됐다."
+        },
+        {
+          "term": "앤트로픽 IPO·AI 투자",
+          "desc": "앤트로픽이 19일 상장 예정이고 엔비디아와 구글이 각각 100억달러를 투자한다. KB증권은 AI 투자 방향성이 2028년까지 유지될 것으로 봤다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 5,209.71 약보합 개장, 코스닥 668.48 소폭 상승",
+          "summary": "11일 코스피는 전일보다 29.42포인트(0.56%) 내린 5,209.71에 출발했고 코스닥은 0.87포인트(0.13%) 오른 668.48에 개장했다. 장초반 코스피 낙폭은 0.22%로 줄었고 코스닥은 1.52% 올랐다. 전날 코스피는 4거래일 만에 4.39% 반등해 5,239.13에 마감했다.",
+          "sources": [
+            {
+              "title": "코스피, 5240선 강보합 출발...코스닥 2%대 강세 - 오피니언뉴스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42MVNXRThRS3cxWXp4NExsUl9aNDBXcTgyYnpyOWM1NGxlOEVpOGl4dURCd1VoazM1SG03NlYxb2tsWjRZb1V6eEp3QnV5RWl5NTBpWUJfR25FN1JQSVVLTkRuNEpOdnZrdmRGTzhIYkw?oc=5",
+              "source": "오피니언뉴스"
+            },
+            {
+              "title": "코스피, 0.56% 내린 5,209.71 출발…코스닥은 소폭 상승 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBydXMyR3V0Y3JYWmtOTGdWeWpPUnV0MFZyWVM2M0Y1UG5KaGlraFZuenlYN1pkQkY4NVcyOGJHYXpYU243YndILVp6M2lZNkRwWUtvRFlSeXZOWnAwX0dOWGVuWWRlR3c?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "코스피, 약보합 출발…5209.71 개장 - 포인트데일리",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93WVBheF9wRWlXQnk1UmtKQ1FtVUFxVThmT1J6RXRxNHUxUVJ5cktMazVOaXlyT042bVh5dnpwU1Q0NjQyVHl0UEowQTlNakM1RmY4cVRnTU9IRG1OTjNQVkl1TS1MQUVlUmQ3MmFXX2nSAXRBVV95cUxPT3EyVjViTzNlcnl4eFl3YTd6RnhDQ0F3WnVFc3ZQOVJxVlQxcHpTcGphRndYUHVSWTQ0YTh2TXRvMkNva0o5N2hEOE90Vkg5TmFGNnFUMlFEaWJQTlFBU2J3Rm9waFN6QXhoLUtFVXBLUVpScg?oc=5",
+              "source": "포인트데일리"
+            },
+            {
+              "title": "코스피, 0.56% 하락한 5209에 출발…코스닥은 0.13% 상승한 668 - 블루밍비트",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0RXFDZFRyOEx3ZDBqQ3VuT3lUczNPOG1NRV9wa2JTMmVDUE1RMjJhMUhNcTBITkZsRy0wVmFVMzJPWVVXNlQ2MTBhcUw0M2Zn?oc=5",
+              "source": "블루밍비트"
+            },
+            {
+              "title": "[속보]코스닥, 0.87포인트(0.13%) 오른 668.48 개장 - 뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBUGlsOWlxeHFXN2xUdm5mTTE3OGI2UWR4XzF5eS1IUEJ0WG1GcjVGY2dIQVA2Rm9YeVMxT2lpNl9lVUhwMVdhcUo3SXpMbTRWREgwS1RmQXgyN2p0STVoQdIBeEFVX3lxTE1PanF1Q1hyb3VtcTQ4MklqbkZwQmpnZ0FEVXotbTRSaWJZdXFva3FDVW5LYndQRGlKS1FpSUJ0S1lQdjlIcGdWRmhqTzQ1RHZ5TUpVVHd2RHpJaTh5TnhqT2R0eTJNc0VFQlVNNkg3RUd2dFNtekxWZg?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "[속보]코스피, 29.42포인트(0.56%) 내린 5209.71 개장 - 뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aS0YzNjJ4YzFFSTEyMTFnQURYdnc1RDNPQ0pLWlpaRU5tZ092bzlvRS11N1BOdXQyN3NmVXM0THNuazIwcWo2bDZvWTRPVGk1SlpabW1TUXYwVnBmSzJld9IBeEFVX3lxTFBWZmJ2aUtzVGsweGY1WUhmSWxUXzFSaVFJNktrRFEyb2ZSYjVvZXl4TEZiMTU2TkpsWVU3c3UyQmtnTk91WmdfcEhqRlBjNWpGa2hxbEZ4RG5FRExzdEh6RTcxWWhLaFpGTXd5MkJhZWpMMThVaTloRA?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "코스피, 0.56% 내린 5200선 출발 - 서울경제TV",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82NVZ0V2xZSGh2dWhRZmFrSlBVMEcxWXhIRHFEMjIwa1E0OTNPbVRVY3pTTFNtVEpoRUxCTUV2T195RkF3a1c3YVlhRzlaaUJTYjhqTzFGSDUzUmViRTNUbUVTcWc?oc=5",
+              "source": "서울경제TV"
+            },
+            {
+              "title": "[속보] 코스피 0.5%하락···5,200선 출발 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Eb014WjRDN1F1clNMVWFMak45NkdBelY0eXc5Y3A2RFJvcm1VV1YzTzBST0FFaDVwOVFHcjE5RnkybGJaanRtWDdfa09NT1MxRXFvaldaMGgxaXotWXJlcXBiRlVGTWM?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "코스피, 장초반 0.22% 하락한 5227.51…코스닥 1.52%↑(2보) - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02Z08zc1JKWjlaSEZ4VHdVMlBZVW82WEF1bFRZWlJwVEp3OXBUNVNlT0hiLUNWWUs2ZWRlNmZOZXY3S00wTXJuUGVkRkZ0TjY5M0pvM0wyckdEc0k?oc=5",
+              "source": "뉴스1"
+            },
+            {
+              "title": "코스피 5200선 하락·코스닥 660선 상승 출발 - 데일리안",
+              "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWmtrZ0kxSk9YVnFvMjFDRjk4aDlHN0pWdVpBdmp4YW1vc28xZ3YwSjdPT1NpYUpvajZxZFF2Qzk4RW1CV0gtQWxGZlplQkItRlpZdWY4em9CZGRLaDhkaGxYclRSaHNrSUxmLUtxS3hpMVp3MzlXV0plandlOTFMOUlwdXBoaVY4WWV4QTJIcklmdE9sVTRjbDRybkZRWVBPZzk0UlpWajN2UmhnUWFVeU5WS3BkSndDV2FGR1VsSVFZaWo1Um5WV2RDZzlXakxkU3pUNGE1dFJLYUt4V0tiYXhMRQ?oc=5",
+              "source": "데일리안"
+            },
+            {
+              "title": "코스닥, 0.87P 오른 668.48 출발(0.13%↑) - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MMWJfWnVZNXowc0xEb0xNM2ozN3N6dXJ3bUlBdjBuXzd6dXcxd0MydWN1U0EzSFVzaFc3VW9FSllUZkNFVEx5WXhYMmtScndreVdLa0FEaEctTlZyc0s0dQ?oc=5",
+              "source": "아시아경제"
+            },
+            {
+              "title": "[속보] 코스피 0.56% 내린 5209.71 개장...코스닥 668.48 - 파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13R1p5Qk9uTWlPelg4Szg2UXZsZ0VlRTdhN3JTQXNfQnNSRkNPdUR5UF8xbmxMVXk4QlU3dHFib1hIVlpsREEtMWxtNzJvT0xSdEZsc19fSG5GZw?oc=5",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "[코스닥] 0.87p(0.13%) 오른 668.48(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261111036200008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스피] 29.42p(0.56%) 내린 5,209.71(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261111036300008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[속보] 코스피, 0.5% 내린 5209.71 개장…코스닥 0.1%↑ - MTN 머니투데이방송",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RZk5OeGhXSmM2TG9tQVAzYzJrZUFFR1UxSnR3dVN2S2c1a0FHU3drTDJydlVZUGpLM200cEdzNk9rZXlvQWRsZjZXcXZCZERRSEZ4c1otRklCMVFoQWh3?oc=5",
+              "source": "MTN 머니투데이방송"
+            },
+            {
+              "title": "[속보] 코스피·코스닥, 4%대 급등 마감…4거래일만 반등",
+              "url": "https://www.mk.co.kr/news/stock/12203976",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미국 물가 쇼크에 국채금리 5% 돌파, 나스닥 0.7% 하락",
+          "summary": "10월 미국 물가가 예상을 웃돌고 연준 고위 인사 발언이 나오면서 10년물 국채금리가 장중 연 5%를 넘었다. 12월 빅스텝 가능성이 부상했고 나스닥은 0.7%대 하락했다. 국제유가는 8월 31일 이후 최저로 내려갔다.",
+          "sources": [
+            {
+              "title": "미 10년물 국채금리 장중 5% 돌파, 12월 빅스텝 가능성 14%",
+              "url": "https://www.yna.co.kr/view/AKR20261111028600009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "美 물가 부담에 금리 인상 가능성 커져…나스닥 0.74%↓ [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026111189066",
+              "source": "한국경제"
+            },
+            {
+              "title": "물가·연준 '빅스텝' 우려에 뉴욕증시 하락…나스닥 0.7%↓(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261111010551072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "국제유가 하락세 지속…8월 31일 이후 최저",
+              "url": "https://www.yna.co.kr/view/AKR20261111008700072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "美 물가 예상 웃돌자 국채금리 급등…12월 '빅스텝' 부상 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202611118709i",
+              "source": "한국경제"
+            },
+            {
+              "title": "美 물가 쇼크·엔비디아 악재…반도체주 바닥론 시험대 [오늘 아침 당신이 알아야 할 7가지]",
+              "url": "https://www.hankyung.com/article/202611118858i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "모건스탠리 목표가 대폭 하향 vs 노무라 강세 전망, 삼성전자·SK하이닉스 시각차",
+          "summary": "모건스탠리는 2028년 이후 메모리 공급 확대를 이유로 SK하이닉스 목표가를 38%, 삼성전자는 19% 낮췄다. 노무라는 공급 부족이 이어진다고 보고 SK하이닉스 470만원, 삼성전자 67만원을 제시해 격차가 크다. 신한투자증권은 2027년 출하 유지가 코스피 향방의 관건이라고 분석했다.",
+          "sources": [
+            {
+              "title": "“삼전 31만원 vs 67만원·닉스 160만원 vs 470만원”…누구 말 믿어야 하나",
+              "url": "https://www.mk.co.kr/news/stock/12204964",
+              "source": "매일경제"
+            },
+            {
+              "title": "“개미는 둘 다 안 믿어요”...모건스탠리 160만닉스 vs 노무라 470만닉스",
+              "url": "https://www.mk.co.kr/news/stock/12204249",
+              "source": "매일경제"
+            },
+            {
+              "title": "노무라 470만원 vs 모건스탠리 160만원",
+              "url": "https://www.mk.co.kr/news/stock/12204218",
+              "source": "매일경제"
+            },
+            {
+              "title": "122조? 939조?…삼전닉스 '2028년 실적 절벽론'에 역대급 전망",
+              "url": "https://www.hankyung.com/article/202611108681i",
+              "source": "한국경제"
+            },
+            {
+              "title": "“9천피 좋은 꿈을 꾸었습니다”…반도체 슈퍼사이클 계속돼야 7천피 간다는데 [오늘 나온 보고서]",
+              "url": "https://www.mk.co.kr/news/stock/12204973",
+              "source": "매일경제"
+            },
+            {
+              "title": "‘5천피’ 회복 키워드는…‘2027년 반도체 출하’ [오늘 나온 보고서] - 매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hRWwxR0l0bkdxc3I4N01ucklwRDl4dmhzekQwYTBtcDBISmxLWklRMnZWTU0wVHQzMWlHVXdfbEhEQWNRUTlPSWU0SHBOSDkxX1E?oc=5",
+              "source": "매일경제 마켓"
+            },
+            {
+              "title": "삼전닉스 차익실현 나서…증시 하락 베팅한 초고수들",
+              "url": "https://www.hankyung.com/article/202611119105i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[포토] 엔비디아 시총 260조 증발…삼전닉스는 반등",
+              "url": "https://www.hankyung.com/article/2026111084431",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "모건스탠리가 2028년 메모리 공급 확대로 수익성 하락을 전망해 목표가를 낮춤"
+            },
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "모건스탠리가 2028년 메모리 공급 확대를 이유로 목표가를 낮춤"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아 '젠슨황 스캔들'에 이틀새 10% 하락, 시총 260조 증발",
+          "summary": "엔비디아 주가가 한 달 전 228달러대에서 168달러 선까지 밀리며 약세를 보였다. 미국 물가 부담과 CEO 관련 논란이 겹쳤으나 일부 월가 분석은 강세론을 유지했다.",
+          "sources": [
+            {
+              "title": "‘젠슨황 스캔들’ 엔비디아 이틀새 주가 -10%… 앤트로픽은 상장 강행?",
+              "url": "https://www.mk.co.kr/news/stock/12205004",
+              "source": "매일경제"
+            },
+            {
+              "title": "'젠슨황 불륜' 미리 알았다?…6개월 전 나온 보고서 '재조명'",
+              "url": "https://www.hankyung.com/article/2026111086527",
+              "source": "한국경제"
+            },
+            {
+              "title": "스페이스X·테슬라 합병 어려워졌다…엔비디아 강세론 유지 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202611108647i",
+              "source": "한국경제"
+            },
+            {
+              "title": "물가, Fed, 엔비디아 '3연타' 맞은 뉴욕 증시…코어위브는 '기대 이상' 실적 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202611118780i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "앤트로픽 19일 상장, 기업가치 최대 1.4조달러",
+          "summary": "앤트로픽이 IPO 공모가 범위를 제시했고 외신은 완전 희석 기준 가치를 1조3천억~1조4천억달러로 추산했다. 엔비디아와 구글이 각각 100억달러를 투자하며 골드만삭스는 매출이 5년 내 150배 늘 것으로 전망했다. 오픈AI 3분기 매출은 100억달러로 전분기 대비 약 50% 늘었다.",
+          "sources": [
+            {
+              "title": "앤트로픽 창립자 7명, IPO 공모서 1인당 500억원 지분매각",
+              "url": "https://www.yna.co.kr/view/AKR20261111026500009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"앤트로픽 몸값 1.3조∼1.4조달러\"…투자자 심리 시금석",
+              "url": "https://www.yna.co.kr/view/AKR20261111024700009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "앤트로픽 가치 최대 1.4조달러…엔비디아·구글도 13조원씩 투자",
+              "url": "https://www.yna.co.kr/view/AKR20261111018100009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "앤트로픽 19일 상장…골드만삭스 \"매출 5년 내 150배 증가\"",
+              "url": "https://www.yna.co.kr/view/AKR20261111010700009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "앤트로픽 몸값 1조달러 목표…최대 904억달러 조달",
+              "url": "https://www.hankyung.com/article/2026111086287",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"오픈AI, 3분기 매출 50% 증가한 100억달러\"",
+              "url": "https://www.yna.co.kr/view/AKR20261111033000009",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "시프트업·네오위즈 3분기 영업이익 급감",
+          "summary": "시프트업은 3분기 부진한 실적으로 11일 장초반 8% 넘게 하락했다. 네오위즈는 신작 공백으로 영업이익이 96억원, 63.7% 감소했다.",
+          "sources": [
+            {
+              "title": "[특징주] 시프트업, 3분기 영업이익 급감에 장초반 8%대↓",
+              "url": "https://www.yna.co.kr/view/AKR20261111041000008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "네오위즈, 신작 공백에 3분기 영업이익 63.7%↓(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261111033251527",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "네오위즈 3분기 영업이익 96억원…63.7%↓",
+              "url": "https://www.yna.co.kr/view/AKR20261111033200527",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "네오위즈",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "신작 공백으로 3분기 영업이익이 63.7% 감소함"
+            }
+          ]
+        },
+        {
+          "title": "IBK증권, 크래프톤 목표가 42만→30만원 하향",
+          "summary": "IBK투자증권은 PC 부문 부진을 반영해 내년 주당순이익 추정치를 낮추고 목표가를 하향했다. 투자의견은 '매수'를 유지했다.",
+          "sources": [
+            {
+              "title": "IBK증권, 크래프톤 목표가↓…\"내년도 주당순익 하향조정 반영\"",
+              "url": "https://www.yna.co.kr/view/AKR20261111025800008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "IBK증권, 크래프톤 목표가 42만→30만원…“내년 이익 전망치 내려”",
+              "url": "https://www.mk.co.kr/news/stock/12204944",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"크래프톤, PC 부문 부진에 '어닝 쇼크'…목표가↓\"-IBK",
+              "url": "https://www.hankyung.com/article/2026111188576",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "크래프톤",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "PC 부문 부진으로 내년 이익 전망치가 하향됨"
+            }
+          ]
+        },
+        {
+          "title": "증권가, NHN 목표가 상향…AIDC 사업 성장 기대",
+          "summary": "한국투자증권은 클라우드 사업부 가치 상승을 반영해 NHN 투자의견 '매수'를 제시했고 NH투자증권도 2028년까지 실적 성장을 전망했다. 목표가가 잇달아 상향됐다.",
+          "sources": [
+            {
+              "title": "증권가 \"NHN, AIDC 사업 성장 기대\"…목표가 잇단 상향",
+              "url": "https://www.yna.co.kr/view/AKR20261111030300008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"NHN, 2028년까지 실적 성장 전망…목표가↑\"-NH",
+              "url": "https://www.hankyung.com/article/2026111188706",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "NHN",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "AIDC·클라우드 사업 성장으로 2028년까지 실적 증가가 전망됨"
+            }
+          ]
+        },
+        {
+          "title": "하나증권, 신세계 목표가 43만→36.5만원 하향",
+          "summary": "하나증권은 3분기 실적이 크게 개선됐지만 4분기 들어 백화점 매출 성장 둔화가 뚜렷하다며 목표가를 15.1% 낮췄다.",
+          "sources": [
+            {
+              "title": "\"신세계, 4분기 들어 백화점 부문 실적 둔화 조짐 뚜렷…목표가↓\"-하나",
+              "url": "https://www.hankyung.com/article/2026111188816",
+              "source": "한국경제"
+            },
+            {
+              "title": "“백화점 성장 둔화 부담”…하나증권, 신세계 목표가 43만원→36만5000원 하향",
+              "url": "https://www.mk.co.kr/news/stock/12204912",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "신세계",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "4분기 백화점 매출 성장세 둔화가 부담으로 지적됨"
+            }
+          ]
+        },
+        {
+          "title": "LIG D&A·DB하이텍·지역난방공사 목표가 하향",
+          "summary": "LS증권은 LIG D&A에 대해 방사청 제재 정지와 수주 증가 확인이 필요하다며 목표가를 낮췄다. KB증권은 환율 하락으로 DB하이텍 실적이 기대에 못 미칠 것으로 봤고, iM증권은 LNG 가격 상승분이 SMP에 충분히 반영되지 않아 지역난방공사 수익성이 감소할 것으로 전망했다.",
+          "sources": [
+            {
+              "title": "LS증권 \"LIG D&A, 방사청 제재 정지·수주 증가 확인 필요\"…목표가↓",
+              "url": "https://www.yna.co.kr/view/AKR20261111029300008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"DB하이텍, 환율 하락에 실적 기대 밑돌 듯…목표가↓\"-KB",
+              "url": "https://www.hankyung.com/article/2026111189006",
+              "source": "한국경제"
+            },
+            {
+              "title": "iM증권, 지역난방공사 목표가↓…\"수익성 감소 전망\"",
+              "url": "https://www.yna.co.kr/view/AKR20261111026400008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "DB하이텍",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "환율 하락으로 실적이 기대를 밑돌 전망"
+            },
+            {
+              "name": "지역난방공사",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "LNG 가격 상승분이 SMP에 충분히 반영되지 않아 수익성 감소 전망"
+            }
+          ]
+        },
+        {
+          "title": "신한증권 \"KT, 내년 통신3사 중 주주환원수익률 최고\"",
+          "summary": "신한투자증권은 KT가 내년 통신 3사 중 가장 높은 주주환원수익률을 보일 것으로 전망했다.",
+          "sources": [
+            {
+              "title": "신한증권 \"KT, 내년 통신3사 중 가장 높은 주주환원수익률 전망\"",
+              "url": "https://www.yna.co.kr/view/AKR20261111026900008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "KT",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "내년 통신3사 중 가장 높은 주주환원수익률이 전망됨"
+            }
+          ]
+        },
+        {
+          "title": "바로팜 코스닥 상장 첫날 20%대 급락",
+          "summary": "바로팜이 코스닥 상장 첫날 장초반 26%대까지 급락했다가 24% 하락으로 보도됐다.",
+          "sources": [
+            {
+              "title": "[특징주] 코스닥 입성 첫날…바로팜 24% 급락 - Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTXRJRnFrS1J0UGptMTNaOGtLNldJZVAwSzJUMlhDanF5QnpERzlPamVocWQ1eUU4UG9tdGFLb2Q0Y3ZNTm04bWNRSnNnVHpUUXpPMTBwWktPZnd0UzlSNWZPMzBXSHF6RFpodHNRdUh5bFFzX0p1VE1WX0NINTJsWklWd1FCdFpt0gGcAUFVX3lxTFBCQmFuY2NCZmx0eEdTRkEwRjdGeWltTFdGR3NBQm5NdGhIZ2stNlU0R1QwbThsMGViV0NsVGh3NFF2TmJaUm5Zak5CSHpkSHBnVFVUNXN4RUU2WVRsUjAxNGV3SlhnbHlIVGRVM1lzbEwwTmNlNU55dFJRd1BGazBxZ09DXzBRNUxMNi1RSmkzTFNXdEtydWg2OVIwOQ?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "바로팜, 코스닥 상장 첫날 장 초반 26%대 '급락' - 한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4cUFzQloyUkZrYTVuVUdZanRubGl3Mm5lbFJMRzhtQUhFSFhQcS0zWGFLdnRrZ0lDZHVfSjZXX2hyT3hpMWlFd3Z0SHlQb3NPU1NGOUM2aVlzUQ?oc=5",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 41,
+      "failedFeeds": [],
+      "overview": "뜨거운 물가 지표와 연준 인사의 12월 인상 시사 발언으로 금리 부담이 커지며 미국 증시가 하락했고, 10년물 국채금리는 5% 부근까지 올랐습니다. 엔비디아 스파이 스캔들과 앤트로픽 IPO 소식이 AI·반도체 업종의 변동성과 관심을 키웠습니다.",
+      "keywords": [
+        {
+          "term": "인플레이션·연준 금리 인상",
+          "desc": "예상보다 뜨거운 물가 지표와 연준 인사의 12월 인상 시사 발언으로 금리 우려가 증시 하락의 주된 배경이 됐습니다."
+        },
+        {
+          "term": "국채금리 5%",
+          "desc": "10년물 국채금리가 5% 부근까지 오르며 주식 밸류에이션 부담이 커졌습니다."
+        },
+        {
+          "term": "엔비디아 스파이 스캔들",
+          "desc": "CEO 관련 스파이 의혹으로 독립 조사가 시작되고 목표가 하향이 나오며 반도체 업종 변동성이 커졌습니다."
+        },
+        {
+          "term": "앤트로픽 IPO",
+          "desc": "최대 1.4조 달러 수준의 기업가치를 목표로 한다는 보도가 나와 AI 열기에 대한 시험대로 주목받습니다."
+        },
+        {
+          "term": "AI 인프라 투자",
+          "desc": "AMD의 앤트로픽 투자 계획과 코어위브 실적 등 AI 인프라 관련 소식이 이어졌습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "예상보다 뜨거운 인플레이션에 미국 증시 하락, 금리 우려 확산",
+          "summary": "물가 지표가 예상보다 높게 나오고 연준 인사들의 발언이 더해지며 월가는 하락 마감했습니다. 10년물 국채금리는 5% 부근까지 접근했고, 한 포트폴리오 매니저는 추가 25bp 인상은 안 된다고 말했습니다.",
+          "sources": [
+            {
+              "title": "Stock Market Today, Nov. 10: Wall Street's Rally Hits a Roadblock as Hot Inflation Raises the Stakes for the Fed - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSHlmQlFUSlpKcTRIbXJkT1FpaFhQdmNOeHd6UlB1TThxS1VXRXhqbmg1QmhkUGhySjhxREZBT1M1NVpHVzZNV1EyMkswWERCaTZxcElTRXNrVUdpY3RtREc1TExIRkdGYnpBV2dYcnAtTk9qSW9jSXFLRHNlUWRfWXEwbXZOXzQxUXlRUXBBT2hZRWpSQUM4YjJMSVZyR3QtQnlIb0FqalJZZHlZTmt2alRzMDhpa2FVYmJnbmdKOS1ncXI4enFoQXJIdlZCaUszUDdQZHRPMUdWZVgtTk9BRE5Uem5mT1JwVVJCZ1RYcm9UT1J1Mm5QX0xOcFVxTlE?oc=5",
+              "source": "The Motley Fool"
+            },
+            {
+              "title": "The Stock Market Just Got Bad News on Inflation. - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQlhmTHRkcTd5OUd4OUJKalJKd0hqSW1USE13VkZtQTU5b040N3BOYWxhQ0FQc182aFVoWHNSdzkySTdEOHJkS2FULVdTMEQ4OWZFU2tzajFubnhQZnJya3lxeHc4NmpQcVM1c3JkZjM2dm9aZkF6YjdlcDBWeGFTYUVKakhya3phajNsZ0NsLUhYMXVs?oc=5",
+              "source": "The Motley Fool"
+            },
+            {
+              "title": "U.S. Stocks Slip on Inflation, AI Worries - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZXg5OElsSk43aE5LclhWNmdybnZ4TXNaSzdRM2NKUnpGVVh5Y2FpdFlvejhrYklGa3VmM3hFYlFsWnBzSFZtVVBtMjFYeVRFRDFiU1U4dXRIYmF2aTZDWU1vWUlJUDM3Zk9VdEtKWnNsb2lDYzRUaFpLWU03YmN1cGdYMFktcmtCb3cw?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "US stocks: Wall Street ends lower as hot inflation data, Fed comments heighten rate worries - The Business Times",
+              "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONVFKRVdYRmQ5MkhYX0xjWWhYbHFPenlORUpOa2ZsNUp2Q0s5VzRnS0JaaENfTWxPaC1rSWl1aElVYUY3UUE2bVNxaWNBZXdkQWQyOGVoeEZON0RxSGZaTi1GUEIzcDBXa1FGUzZTTmRmS1dfWlRHZ0N4RzcyS1BiTDlzblAwRHdOVkhVRHVZOXM2NmNvUmhsRDBXWGg4dW5yVVpONVNPUkdkNkhUTlliNXo5T0NqeXNHS1NRaDRQa0JnaGg2V3dZeE42WTQtSmFXRWJab09QNjlIcUZGMmFvWUJGZ3Z5WUo2bEQyeUxTTEdJN1FiVGVj?oc=5",
+              "source": "The Business Times"
+            },
+            {
+              "title": "Stocks fall as the 10-year Treasury yield nears 5% mark",
+              "url": "https://www.marketwatch.com/story/why-stocks-are-falling-and-10-year-yields-are-climbing-back-near-5-after-tuesdays-inflation-report-389b8392?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "US stocks slip following a discouraging update on inflation - AP News",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON3JURzdxSWtQNVp6X3phSmh4WmNLbUF4VzYtaDVLdEZ4QUlwbTMwTERYS2ZLWkhqbHIxWk14UlV5M1NKUWtfNEFFdGp2Rks4WURWV0Q5LV9uQW1UVjQyUFE0aVQyOXh5TDh3bkJ6aUlIS2ZHd3F5czRRTV9tZjRBaWJLb3pKN0pkb20weXlUMlhET1E?oc=5",
+              "source": "AP News"
+            },
+            {
+              "title": "Wall St ends lower as hot inflation data, Fed comments heighten rate worries - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEE5eGJXT1lYRVFJMUpWb2VCTENjZ2hBNWk0QWl5QVZBNmJ4TFBodVUtRVRzV0JubVE0NFJYRFlmYkpuc0tlbTBValFhV0ppcGdYNEZERXV4ZnhLZUJKTF9fUzZEeHM3cDRwdmlMdUVIUWlERHprb3lKakQ1S1gzSmI5LVZYWWx2cTBjVC1sVEc1OG8tOS0ta0k5VQ?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Stocks Fall as Inflation Comes in Hotter Than Expected - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNenIxdW5Pb0VWNEJqczZCWGd6SU5rbjdqbkt1Mk1VSjRNNElrektwekFNQUN4T01xZGIzd3BWTDMxOFowNzQzcHUyWWNORWNwMWNsdnVVbDJ2cHQxX0h4b0hnZ1p1N1JOLXNNR1YxSFo0ZHFsQ2RpcWdWdjFuSDN3RHNUUUE4eGFPdjBKZVF3ZlRzazhtT1l3RkRSWFVuSXM?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "월러 연준 이사, 12월 인상 가능성 시사하며 50bp 인상 여지도 열어둬",
+          "summary": "월러 이사는 12월 금리 인상 쪽으로 기울어 있다고 밝혔습니다. 인플레이션 데이터에 따라 0.5%포인트 인상도 지지할 수 있다고 했습니다.",
+          "sources": [
+            {
+              "title": "Fed Governor Waller sees December hike likely, opens door to possible half-point increase",
+              "url": "https://www.cnbc.com/2026/11/10/fed-governor-waller-sees-december-hike-likely.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "엔비디아, CEO 관련 스파이 의혹 독립 조사 착수·목표가 하향",
+          "summary": "엔비디아는 젠슨 황 CEO가 중국 스파이 작전의 표적이었는지 조사하기 위해 월 전직 검사 출신의 독립 조사를 맡겼습니다. 이 스캔들 속에 투자은행들의 목표가 하향이 나왔습니다.",
+          "sources": [
+            {
+              "title": "Meet the former prosecutor Nvidia hired to investigate the Jensen Huang spy scandal",
+              "url": "https://www.marketwatch.com/story/meet-the-former-prosecutor-nvidia-hired-to-investigate-the-jensen-huang-spy-scandal-e8078f67?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Nvidia Stock Hit With Price-Target Cuts Amid Spy Scandal - Investor's Business Daily",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1NvSFlxa1ZOLUZRQ1FCYzd3SmRQSllfVkkwMGQxOG1USUlESFNHX2VpcjF6bFZRdm5pMDl3d2VwUC1tYUgxRnRVaWRCRXJNMnU3R3JOZlFXbVRHbzdnalV4alBtLTZSUk1WSzNUYmo2ZlZjN3JpTkE3b3FweUhVbFk1a21IR0pMY0l1YzVxMW5GNkgwc2hUa3pZZ0k5LUtP?oc=5",
+              "source": "Investor's Business Daily"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "스파이 스캔들 여파로 애널리스트들이 목표가를 낮춤"
+            }
+          ]
+        },
+        {
+          "title": "AMD, 앤트로픽에 25억 달러 투자 계획… 엔비디아 혼란 수혜 여부엔 의문",
+          "summary": "AMD가 앤트로픽에 25억 달러를 투자할 계획이라고 전해졌습니다. 다만 엔비디아 혼란이 고객의 공급사 전환으로 이어질지는 불투명하다는 평가가 나왔고, 반도체지수 반등 시점에 신중해야 한다는 조언도 있었습니다.",
+          "sources": [
+            {
+              "title": "Stock Market Today, Nov. 10: AMD Rises on Plan to Invest $2.5 Billion in Anthropic - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHZwZW9WRGFWLW9uWFNtd1luU19aVmdCOWpXaXVXSzlXTFkzWndzd2N0SDZnSVhabjRUVXZSVnVxVkN1UjQ2NExzN1lWUWJ1S1A2LWNnc0FqQV9xNm5RZEhLejlNM2tXZ29OcV96OEMxb055N2t0QmxRY2pXZmhRNE5aU1Vxc2ZJd190eU5lSmlPX0VQ?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "AMD’s stock fades as investors weigh whether Nvidia’s turmoil will mean lasting wins",
+              "url": "https://www.marketwatch.com/story/amds-stock-fades-as-investors-weigh-whether-nvidias-turmoil-will-mean-lasting-wins-1ecfbc5e?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Looking to buy the dip in chip stocks? Here’s how to avoid buying too soon.",
+              "url": "https://www.marketwatch.com/story/ignore-the-wild-swings-in-chip-stocks-until-they-reach-these-lines-in-the-sand-feb6e00f?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "앤트로픽, 최대 1.4조 달러 가치로 IPO 추진",
+          "summary": "로이터와 가디언은 앤트로픽이 최대 1.4조 달러, WSJ는 1.3조 달러 기업가치로 상장을 추진한다고 전했습니다. 월가의 AI 열기를 가늠할 시험대로 평가됩니다.",
+          "sources": [
+            {
+              "title": "Anthropic targets valuation of up to $1.4tn in stock market flotation - The Guardian",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRWZNcUt6ZldxUnNyTXZySGZacWZueTYtS0JOUVZ2S3JUWENYcThEMm9CSnVXX25QTGJYZGc3UVhKNXloQ0pPdUJpbkxZQ3Q1NEdSMzJEWjB5M3UwVDJ5UjhxdllTMEhjQm41UDg1QndqbE5KWkNBZ3RoMlhHSjM5SDkyN2tmQjZjcEpyNGMxVjF1MV9vRmpJb3d4X1NibmRYd3V5TUNxMGtacGJjXzNqRURn?oc=5",
+              "source": "The Guardian"
+            },
+            {
+              "title": "EXCLUSIVE: Anthropic eyes $1.4 trillion IPO valuation in test of Wall Street's AI fervor - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaUtnS210c1pKNVpEZXJ1V1JpdUdyZ0h5OGh2SzVCXzJaVGRwaDZnb0NQZUxFS0ZFWmxwbU53ZlJtdlBkOWplZHdaNkloU0xwV3hvdlpjNnh0R1FISXdMOExfc09JckJqTWxjSWlZSjZpN0RWR1kyRUF6YUlXN0dqSm5XQU5TUmFmbWpFbGlzT3FZRllaMGU4cld0cDlsaFVYY0IzV2ZNYmwxYW0yd1FDaw?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Anthropic to Seek $1.3 Trillion Valuation in IPO - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWWWhzNWttUWJZVjlpX2xCcnhyRVhRVGNBVnlXWGZBWnNVbE55bm1SQVVfR2xuekhqbVJCZkVmRlZFS0xZMmZvdXVkVF9pX0g4V3cwSzZDV1hEMHBVazNRSVlPejM0ZXpWeERaWVpyZ0lDdHF3aGc?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "코어위브, 시장 기대에 부합하는 실적 발표",
+          "summary": "코어위브는 월가 예상에 부합하는 실적을 발표했습니다. 실적 전에는 수십억 달러 규모의 의문이 제기돼 있었습니다.",
+          "sources": [
+            {
+              "title": "CoreWeave Meets Wall Street Expectations, Shares Rise - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORXZHb0p5N004NFVNNVA1OU9JSDVseExtMURtc3plQk9pU3o3ZGd1enh3UEtLSHhQMndCQTR5aE4wREd3WUV2am81c1FuMDh1bnl6S0pCYmVPRlVMYWxWRk8zM2x5T2ZWWWktT1ZuV1FzUTZLeHJKaU9adlBVakliRUt4TWRwajJIc2cyV0hfR0F5TG9ucmc?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Stock Market Today, Nov. 10: CoreWeave Stock Edges Lower as a Multibillion-Dollar Question Looms Over Earnings - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNenZ3VnBYZjZiTXd0WUU1ZTAzZzhsSHJodnpYcUEwbjZYQi1YbjVJNmItS090OTNPWXpXbGxKaTVGMjFtcXNQUHd5ZkR1Z05MVHEwN0VjeDA4dFlIdXF4R3FDQ2t5M1RFVDV6Z1pQUEhjZ1JIZklFNVBDUWJyZDVNcVJXVTh1NktOeldYUmpEVkhJUEJk?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "헬스케어 종목 급락: 힘스앤허스·진DX",
+          "summary": "힘스앤허스는 월가가 인내심을 잃으며 18% 하락했고, 진DX 홀딩스는 16.6% 하락했습니다.",
+          "sources": [
+            {
+              "title": "Why GeneDx Holdings Stock Just Dropped 16.6% - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUFkxblJ0bEpxeDBxWkg2cVotTVU2X01GaDU4Vnd3Y3FOcm1nUXBJWXF3VTNua1duMEY2cXZJbTUwTHJ5Nk1KQkFVQWNNRDVYZ1lZM1pYSnFOWWY0TzdyeGFRczlMMUNMMVN6R0c1WlZTbW1kRnhnN0tUalpLb1ZhWmhEVU5Rdkpubk5uX0FNZGlhSlhPRkNJUjRSOA?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Hims & Hers Drops 18% as Wall Street Loses Patience - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXhLT1dYdm5EU3JIZ2VGU2l4ZGdwdmZoeWFJVWwzZy1tV1hSeGUtbmYtOFNDdDFxZEtmM0xWWmVQYnlqdG5GckRxQ1VjMkNicEdadnhMSFQzRnplQUh1U3RWTV9wcWpETkNvLWFKbE8yNXU4WGc5NEI2bEhUeG83YlBBbW9nLVA0TlBGVUs5U1J5dw?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
