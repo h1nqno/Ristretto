@@ -1,0 +1,1047 @@
+{
+  "date": "2026-11-13",
+  "generatedAt": "2026-11-13T00:54:43.530Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5471.06,
+      "change": 95.7,
+      "changePct": 1.78,
+      "time": "2026-11-13T00:33:30.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 721.94,
+      "change": 16.84,
+      "changePct": 2.39,
+      "time": "2026-11-13T00:33:30.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 25366.09,
+      "change": -100.1,
+      "changePct": -0.39,
+      "time": "2026-11-12T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7592.4,
+      "change": -26.98,
+      "changePct": -0.35,
+      "time": "2026-11-12T21:58:23.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 52297.09,
+      "change": -189.4,
+      "changePct": -0.36,
+      "time": "2026-11-12T21:58:18.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 83,
+      "failedFeeds": [],
+      "overview": "오늘은 Google의 Gemini 4 Hydrogen 공개와 Antigravity Orchestrator가 중심이었고, Anthropic은 Claude Meetings·자체 호스팅 Managed Agents·Claude Code Code Mode 등 에이전트 도구를 잇달아 내놓았습니다. 커뮤니티에서는 긴 작업용 에이전트 하네스와 낡은 기기에서 LLM을 돌리는 프로젝트가 관심을 받았습니다.",
+      "keywords": [
+        {
+          "term": "오케스트레이터(Orchestrator)",
+          "desc": "작업 단계에 따라 여러 모델이나 에이전트에게 일을 나눠 맡기고 전체 흐름을 조율하는 역할입니다. 계획은 큰 모델이, 실행은 빠른 모델이 맡는 식으로 쓰입니다."
+        },
+        {
+          "term": "Code Mode",
+          "desc": "AI가 도구를 하나씩 호출하는 대신 JavaScript 코드를 써서 여러 도구를 한꺼번에 다루는 방식입니다. Claude Code에 실험 기능으로 들어왔습니다."
+        },
+        {
+          "term": "에이전트 하네스",
+          "desc": "AI 에이전트가 오래 일할 수 있도록 작업 계획, 실행, 기록을 관리해 주는 틀입니다. 목표를 잃지 않고 이어가게 하는 것이 핵심입니다."
+        },
+        {
+          "term": "에이전트 스킬",
+          "desc": "에이전트에게 특정 업무 방법을 알려 주는 재사용 가능한 지침 묶음입니다. 채용 공고 검색처럼 작업별로 불러 쓸 수 있습니다."
+        },
+        {
+          "term": "온디바이스 소형 LLM",
+          "desc": "클라우드가 아니라 TV 박스나 오래된 태블릿 같은 작은 기기에서 직접 언어 모델을 돌리는 시도입니다. 메모리 최적화와 가중치 스트리밍 같은 기법이 쓰입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Google, Gemini 4 Hydrogen 공개… 일상 코딩·에이전트용 빠른 모델",
+          "summary": "Google이 Carbon·Argon을 보완하는 Gemini 4 Hydrogen을 공개했습니다. 100만 토큰 컨텍스트 전체에 입력 100만 토큰당 1.50달러, 출력 7.50달러의 동일 요금을 적용하며, Artificial Analysis 지수 51점으로 Argon(50점)을 넘었습니다. 복잡한 질문 이해가 나아져 Search AI Mode에도 적용됩니다.",
+          "sources": [
+            {
+              "title": "llm-gemini 0.37",
+              "url": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
+              "source": "Simon Willison"
+            },
+            {
+              "title": "Google launches Gemini 4 Hydrogen for Pro and Ultra users",
+              "url": "https://www.testingcatalog.com/google-launches-gemini-4-hydrogen-for-pro-and-ultra-users/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Google’s new Gemini model is better at understanding complicated questions",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
+              "source": "The Verge"
+            },
+            {
+              "title": "Google's Gemini 4 Hydrogen outscores the bigger Argon just four weeks after its launch",
+              "url": "https://the-decoder.com/googles-gemini-4-hydrogen-outscores-the-bigger-argon-just-four-weeks-after-its-launch/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Gemini 4 Hydrogen - 일상적인 코딩과 에이전트 작업을 위한 빠른 실행 모델",
+              "url": "https://news.hada.io/topic?id=37068&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Google’s latest Search upgrade promises better answers to your most complicated questions",
+              "url": "https://techcrunch.com/2026/11/12/googles-latest-search-upgrade-promises-better-answers-to-your-most-complicated-questions/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Introducing Gemini 4 Hydrogen",
+              "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+              "source": "Google DeepMind"
+            }
+          ],
+          "points": [
+            "Gemini 4 Hydrogen 출시: Google이 Gemini 4 계열의 최저가 모델로 공개했고, 무료 티어 모델이자 Google 검색 AI 기능을 구동하는 모델이다.",
+            "가격 구조: Hydrogen은 입력 $1.50, 캐시 입력 $0.075, 출력 $7.50(100만 토큰당)이고, Carbon과 Argon은 11월 30일까지 $2/$10이다가 12월 1일부터 $4/$20으로 두 배가 된다.",
+            "가격 혼란: 지금은 Hydrogen의 할인이 25%에 그치지만 12월 1일 이후에는 75%로 커지며, Carbon과 Argon은 가격이 같고 Argon은 턴당 토큰 사용이 적다는 점이 다르다.",
+            "경쟁 모델 비교: Claude Haiku 5.5와 GPT-6 Luna는 $0.10/$0.50이라 Hydrogen은 그 15배다.",
+            "용도: Google은 Carbon·Argon이 설계와 까다로운 버그에 쓰이고, Hydrogen은 코드 작성·테스트·검증을 맡는 빠른 실행 모델이라고 설명한다. 필자가 만든 펠리컨 그림은 Hydrogen의 품질 차이가 뚜렷했다."
+          ]
+        },
+        {
+          "title": "Google Antigravity에 Orchestrator 추가, Carbon·Hydrogen 자동 전환",
+          "summary": "Antigravity의 모델 메뉴에 Hydrogen과 Orchestrator가 추가됐습니다. Carbon이 계획을 세우고 Hydrogen이 수정·테스트를 맡는 식으로 세션 안에서 자동 전환합니다. 팀 평가에서 할당량은 24% 덜 쓰고 작업은 19% 빨라졌다고 합니다.",
+          "sources": [
+            {
+              "title": "Google Antigravity에 Orchestrator 추가, 코딩 중 Carbon과 Hydrogen 자동 전환",
+              "url": "https://news.hada.io/topic?id=37077&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Gemini 4 Hydrogen and Orchestrator",
+              "url": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Orchestrator: Antigravity 모델 선택 메뉴에 추가된 옵션으로, 한 세션 안에서 Carbon과 Hydrogen을 단계별로 양방향 전환한다. Carbon이 읽기 전용 단계에서 계획을 세우면 Hydrogen이 수정·패키지 업데이트·테스트를 맡고, 막히면 Carbon이 다시 넘겨받아 계획을 고친다.",
+            "성능: Terminal-Bench 4.1에서 Carbon에 가까운 성공률을 내면서 평균 할당량은 24% 적게 쓰고 작업은 19% 빨리 끝냈다.",
+            "Hydrogen 단독 사용: Artificial Analysis Intelligence Index 51점(Argon 50점, 최고 설정 54점), Terminal-Bench 4.1 57%(3.8 Flash는 18.2%)이며, 추론 수준은 low·medium·high(기본)·xhigh 중 고른다.",
+            "SDK: Antigravity SDK로 역할별 모델을 코드로 지정할 수 있다. 데모에서는 Hydrogen이 이슈 분류·코딩·검색을, Carbon이 대규모 리팩터링·새 기능·보안 검사를 맡았다.",
+            "제공 범위: Hydrogen은 Google AI Pro·Ultra 구독자에게, Orchestrator는 Ultra 구독자에게 순차 제공된다. 기업은 Gemini for business에서 둘 다 쓸 수 있다. 원문 블로그에는 Pro 구독자용 Orchestrator (Argon)도 언급된다.",
+            "커뮤니티 반응: HN 댓글에는 Anthropic advisor 모드와 비슷하다는 평, 모델 선택 권한까지 위임하기는 불안하다는 의견, Antigravity는 가성비가 나쁘다는 의견이 있다."
+          ]
+        },
+        {
+          "title": "Anthropic, 화상회의에 참여하는 Claude Meetings 베타 출시",
+          "summary": "Claude가 Google Meet 회의에 들어가 문서, 화이트보드, 회의록을 실시간으로 만듭니다. Team·Enterprise 요금제에서 베타로 제공되며 다른 플랫폼은 추후 지원됩니다.",
+          "sources": [
+            {
+              "title": "Claude Meetings lets Anthropic's AI join your video calls",
+              "url": "https://the-decoder.com/claude-meetings-lets-anthropics-ai-join-your-video-calls/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Introducing Claude Meetings",
+              "url": "https://claude.com/resources/articles/claude-meetings",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Claude Meetings: Claude가 화상회의에 눈에 보이는 참가자로 들어와 질문에 답하고, 문서와 화이트보드를 만들고, 노트와 액션 아이템을 기록한다.",
+            "기본 응답은 텍스트이며, 권한을 주면 연결된 도구에도 접근한다. 회의가 끝나면 노트·녹취록·문서를 claude.ai의 전용 페이지에서 볼 수 있다.",
+            "프라이버시: 외부 참가자가 있는 회의에는 기본적으로 Claude가 들어오지 못한다.",
+            "제공 범위: Team·Enterprise 플랜 베타이고 지원 플랫폼은 Google Meet뿐이며, 다른 플랫폼은 추후 추가된다. HIPAA나 고객 관리형 암호화 구성 조직은 아직 쓸 수 없다."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.323, 실험적 Code Mode 추가",
+          "summary": "Claude가 JavaScript를 작성해 도구를 호출하는 Code Mode가 옵트인 실험 기능으로 들어왔습니다. 조직 단위로 끌 수도 있습니다. plugin.json에 engines[\"claude-code\"] 항목도 추가돼 플러그인의 지원 버전을 지정할 수 있습니다.",
+          "sources": [
+            {
+              "title": "v2.1.323",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "Code Mode: Claude가 JavaScript를 써서 도구를 호출하는 실험적 옵트인 기능이 추가됐다. 켜는 방법과 조직 단위로 끄는 방법은 공식 문서에 있다.",
+            "플러그인: plugin.json의 engines[\"claude-code\"]로 버전 범위를 벗어난 플러그인은 설치·업데이트·로드되지 않는다. claude plugin validate는 TypeScript 훅 모듈의 타입 검사도 한다.",
+            "사용성 추가: 모델에 사용량 크레딧이 필요할 때 옵션 메뉴(중지, 크레딧 전환, 업그레이드)가 뜨고, 훅이 오래 걸리면 claude -p와 SDK 세션에 30초마다 진행 신호를 보낸다. Artifact 도구는 .docx 업로드를 지원하고, Bash 허용 규칙에 변수 값 안의 *가 있으면 시작 시 경고한다.",
+            "환경변수 추가: CLAUDE_CODE_DISABLE_AGENT_PROGRESS_SUMMARIES와 CLAUDE_CODE_RESUME_HINT_COMMAND가 추가됐다.",
+            "수정: /compact가 아직 답하지 않은 메시지를 요약해 버리던 문제, 대용량 파일 변경 후 메모리 급증, /proc 파일·장치·named pipe에서의 Edit·Bash 메모리 문제를 고쳤다. 로그인·프로필 관련 버그(백그라운드 세션이 다른 계정으로 넘어가던 문제, 만료된 로그인에서 \"Credit balance too low\"가 뜨던 문제 등)도 다수 고쳤다."
+          ]
+        },
+        {
+          "title": "Claude Managed Agents 자체 호스팅 지원",
+          "summary": "에이전트, 자격 증명, 세션 기록을 자사 클라우드나 온프레미스에서 직접 운영할 수 있게 됐습니다. Claude로 가는 요청의 경로도 선택할 수 있습니다.",
+          "sources": [
+            {
+              "title": "Operate Claude Managed Agents inside your security perimeter",
+              "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "자체 호스팅 Managed Agents(비공개 베타): 하네스, 샌드박스, 자격 증명, 세션 기록까지 서비스 전체를 자신의 클라우드나 온프레미스에서 운영한다. 서버·DB·워커는 직접 운영하고, 개발자는 호스팅 버전과 같은 핵심 API를 쓴다.",
+            "모델 요청 경로는 Anthropic 직접, Amazon Bedrock·Google Agent Platform·Microsoft Foundry, 자체 게이트웨이 중에서 고를 수 있다. 세션 기록은 자체 DB에 저장되고, ZDR이 적용된 조직은 Messages API 호출과 똑같이 적용받는다.",
+            "설계 원칙 1 — 두뇌와 손의 분리: 에이전트 루프·세션 기록·금고 비밀은 샌드박스 밖에 두고 코드 실행만 샌드박스에서 한다.",
+            "설계 원칙 2·3 — 자격 증명은 샌드박스 밖(MCP·지원 API 호출은 외부 프록시가 자격 증명을 추가, 자체 시크릿 매니저도 가능), 네트워크는 허용 호스트 목록으로 제한(직접 호스팅하면 자체 방화벽으로 설정)한다.",
+            "설계 원칙 4 — 모든 세션 기록: 도구 호출과 결과를 포함한 모든 단계를 기록하고 OpenTelemetry로 내보낸다. 사용하려면 Anthropic 계정팀에 접근을 요청하면 된다."
+          ]
+        },
+        {
+          "title": "Claude for Manufacturing 플러그인 공개",
+          "summary": "17개 스킬과 4개 커넥터로 구성된 플러그인입니다. 제조사가 쓰던 시스템에서 견적서, 품질 보고서, 공급업체 요청서 초안을 작성하도록 돕습니다.",
+          "sources": [
+            {
+              "title": "Introducing Claude for Manufacturing",
+              "url": "https://claude.com/resources/articles/claude-for-manufacturing",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Claude for Manufacturing: 가격 산정부터 정지한 설비 진단까지 다루는 17개 스킬(영업·품질·운영·공급망·설계·설정)의 플러그인이다. 제조사 자체 기록을 Autodesk Fusion, Infor, Microsoft 365, Oracle NetSuite 커넥터로 읽는다.",
+            "대표 업무: 신규 작업 견적 초안, 검사 불합격 조사와 시정조치 보고서 초안, 고장 원인 순위화, 대체 공급사 견적 요청 준비와 입찰 비교, Fusion 설계 변형 생성과 결정 메모, 생산 보고서 작성.",
+            "사람의 검토: 스킬은 담당자의 검토·승인으로 끝나도록 만들어졌고, Claude는 수치와 주장을 원본 데이터와 문서에 연결해 준다. 설비 자체는 조작하지 않는다.",
+            "Infor: 커넥터는 조회만 가능하다. Infor가 내놓는 별도 플러그인을 쓰면 Claude에서 발주 처리나 일정 변경도 할 수 있으며, 접근은 사용자의 Infor 권한을 따른다. 커넥터가 없는 시스템은 내보낸 파일을 Microsoft 365에 저장해 쓴다.",
+            "시작 방법: Team·Enterprise 플랜에서 플러그인을 설치하고 \"Set us up\"이라고 말하면 Claude가 사용 시스템을 묻고 커넥터를 테스트한다. 11월 17일 오전 11시(ET)에 기술 웨비나가 열린다."
+          ]
+        },
+        {
+          "title": "Claude Opus 5.5, Claude 유료 플랜의 기본 모델로",
+          "summary": "Opus 5.5가 Pro, Max, Ultra, Team 플랜의 기본 모델이 됐습니다. Anthropic은 다른 모델과의 비교와 지식 업무 활용법을 안내했습니다.",
+          "sources": [
+            {
+              "title": "Using Claude Opus 5.5 as your daily driver for knowledge work",
+              "url": "https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Opus 5.5는 Pro·Max·Ultra·Team 플랜의 Claude 기본 모델이 됐고, Anthropic은 조사·분석·문서·스프레드시트·슬라이드 같은 일상 지식 업무용으로 권장한다.",
+            "모델별 용도와 가격(100만 토큰당 입력/출력): Haiku 5.5는 빠른 조회와 대량 작업($0.10/$0.50), Sonnet 5.5는 범위가 분명한 작업($2/$10), Opus 5.5는 판단이 필요한 대부분의 업무($4/$20), Fable 5.2는 가장 야심찬 장기 기술 작업($8/$40)이다.",
+            "더 유능한 모델은 일을 덜 하고 끝내므로 토큰당 비싼 가격이 상쇄될 수 있다. Sonnet을 Extra high나 Max 노력 수준으로 쓰고 있다면 Opus 5.5로 바꾸는 편이 낫다.",
+            "기대에 못 미치면 모델을 올리기 전에 먼저 노력 수준을 높여 보고, 맥락을 주고 제대로 시도했는데도 틀리면 모델을 올린다. Fable 5.2는 Pro와 일반 Team 좌석 한도에 포함되지 않고 사용량 크레딧으로 돌아간다.",
+            "Opus 5.5는 지시를 정확히 따르고 수치·출처에 신중하다. 내부 테스트에서 보고서 18건 중 16건이 통과했고, 합병 분석 과제는 63분(Opus 5는 93분)에 절반 비용으로 끝냈다. 비전 성능도 가장 좋다."
+          ]
+        },
+        {
+          "title": "nac: 긴 작업에서 원래 목표를 유지하는 오픈소스 에이전트 하네스",
+          "summary": "중앙 오케스트레이터가 계획을 세우고 명령 실행과 파일 수정은 개별 Thread에 맡깁니다. Thread가 작업을 마칠 때마다 핵심 결과를 Episode로 남겨 다음 단계의 맥락으로 씁니다. 프로젝트의 AGENTS.md와 에이전트 스킬도 불러옵니다.",
+          "sources": [
+            {
+              "title": "nac - 긴 작업에서 원래 목표를 잃지 않게 하는 에이전트 하네스",
+              "url": "https://news.hada.io/topic?id=37085&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "nac: 실험·모델 학습·인프라·프로토타이핑 같은 긴 작업이 처음 의도에서 벗어나지 않도록 설계한 오픈소스 에이전트 하네스(Rust 기반, Apache-2.0)다.",
+            "구조: 중앙 오케스트레이터는 계획만 세우고 명령 실행이나 파일 수정은 하지 못한다. 개별 Thread가 실행을 맡고, 작업을 마칠 때마다 핵심 결과를 Episode로 남긴다. 오케스트레이터는 이를 보고 다음 단계를 정하거나 후속 Thread의 맥락으로 넘긴다.",
+            "연동: 프로젝트의 AGENTS.md와 에이전트 스킬을 불러오고, MCP로 기존 에이전트 클라이언트와 연결한다. Podman 샌드박스에서 실행할 수 있다.",
+            "Git 저장소에서는 HEAD 기준 세션별 worktree를 만들어 미커밋 변경과 분리하고, 세션을 삭제해도 커밋한 브랜치는 보존한다.",
+            "사용법: 설치 스크립트로 nac-web을 설치하고 프로젝트 디렉터리에서 실행하면 127.0.0.1:3210 대시보드에서 세션과 모델을 설정한다. Arcee 계정과 ChatGPT Codex OAuth 로그인을 지원하고, OpenAI·Anthropic·DeepSeek 등은 API 키로 연결한다."
+          ]
+        },
+        {
+          "title": "smolmaxxing: TV 박스와 낡은 iPad에서 LLM 실행",
+          "summary": "맞춤 커널, 메모리 최적화, 가중치 스트리밍으로 작고 오래된 기기에서 돌릴 수 있는 최대 규모의 모델을 찾는 프로젝트입니다. 실사용 RAM이 약 1GB인 Xiaomi TV Box S에서 Qwen3.5-2B가 7.7 tok/s로 동작했고, 2013년형 iPad Air에서는 Bonsai-1.7B가 CPU만으로 23.7~25.8 tok/s를 냈습니다.",
+          "sources": [
+            {
+              "title": "작고 오래된 기기에서도 LLM이 돌아가게 만들고 있습니다",
+              "url": "https://news.hada.io/topic?id=37071&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "I'm making LLMs work on small and old devices",
+              "url": "https://github.com/hyperionaidev/smolmaxxing/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "smolmaxxing: TV 박스와 오래된 iPad 같은 낡고 작은 기기에서 돌릴 수 있는 최대 규모의 LLM을 찾고, llama.cpp 패치(맞춤 커널, 메모리 절감, 플래시 가중치 스트리밍)로 속도를 높인 프로젝트다. 모든 수치는 실제 기기에서 쟀다.",
+            "결과: Xiaomi TV Box S 3세대(실사용 RAM 약 1GB)에서 Qwen3.5-2B가 실제 채팅 7.7 tok/s, 8B MoE가 7.2 tok/s, 16B MoE(Ling-mini-2.0)가 5.1 tok/s이다. 2013년형 iPad Air에서는 Bonsai-1.7B가 약 24~26 tok/s이며 iOS 12.5.7 탈옥이 필요하다.",
+            "핵심 기법: 1비트 룩업 테이블 커널과 Cortex-A55용 재배치 커널, 출력 헤드 가지치기와 헤드리스 모드로 RAM 확보, MoE 전문가를 플래시에서 필요할 때만 읽는 페이징과 프리페치, RAM보다 큰 밀집 모델의 가중치 스트리밍을 쓴다.",
+            "한계: RAM보다 큰 모델은 플래시 읽기 상한(278MB/s)에 묶이고, Qwen3.5-9B는 품질이 가장 좋지만 0.27 tok/s에 그친다. 모델이 크다고 낫지 않으며, 2비트 MoE에서는 장문 반복 붕괴가 있었다.",
+            "재현 시 주의: 패치된 llama.cpp가 필요해 일반 llama.cpp로는 모델 파일을 못 읽는다. 향상 배율은 기준 조건에 따라 달라지고 TV 박스 성능은 하루 동안 약 10% 변동한다."
+          ]
+        },
+        {
+          "title": "ElevenLabs, 음성 인식 모델 Scribe v3·v3 Live 출시",
+          "summary": "배경 소음과 겹치는 말소리에서도 정확하게 받아 적도록 설계한 음성 인식 모델입니다. Live 버전은 대화 맥락을 활용해 음성 에이전트가 말하는 도중에 끼어드는 일을 줄입니다. Artificial Analysis 벤치마크에서 OpenAI, Google, Microsoft 모델보다 근소하게 정확하다고 합니다.",
+          "sources": [
+            {
+              "title": "ElevenLabs Scribe v3 Live uses conversational context to stop voice agents from cutting off callers mid-sentence",
+              "url": "https://the-decoder.com/elevenlabs-scribe-v3-live-uses-conversational-context-to-stop-voice-agents-from-cutting-off-callers-mid-sentence/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "ElevenLabs가 음성 인식 모델 Scribe v3(녹음 파일용)와 Scribe v3 Live(실시간용)를 출시했다. 겹치는 말소리와 소음이 있는 환경을 겨냥했고 ElevenAPI와 ElevenAgents에서 쓸 수 있다.",
+            "회사 주장으로 102개 언어에서 단어 오류가 이전 모델보다 약 25% 줄었고, 대화자 구분(diarization)이 대규모 그룹에서 더 안정적이며 실시간으로도 처음 제공된다.",
+            "Artificial Analysis 벤치마크에서 Scribe v3는 Alibaba의 프리뷰 모델 다음으로 정확하지만, Microsoft와 xAI 모델은 오류율이 조금 높은 대신 훨씬 빠르고 가격이 약 절반이다. 이 벤치마크는 녹음 파일의 단어 오류만 측정한다.",
+            "Scribe v3 Live는 고정된 침묵 타이머 대신 대화 맥락과 음성 신호로 화자가 말을 끝냈는지 판단해, 생각하느라 잠깐 멈춘 발신자의 말을 끊지 않게 한다.",
+            "개발자 기능: 수천 개의 전문 용어를 미리 입력하고, 숫자·날짜 형식을 자연어로 지정하며, 다국어 전환 모드를 쓸 수 있다. 기업용으로는 EU 격리 서버와 제로 리텐션 모드가 있다. 함께 Nvidia·McKinsey와의 제휴 확대도 발표했다."
+          ]
+        },
+        {
+          "title": "ZigZag와 kr-career-skill: 에이전트와 함께 쓰는 개인 프로젝트",
+          "summary": "ZigZag는 SVG를 자수 바늘땀으로 바꾸는 Rust 앱으로, MCP를 내장해 Claude Code나 Codex가 편집기에서 디자인을 만드는 과정을 볼 수 있습니다. kr-career-skill은 채용 사이트 270여 곳의 공고 검색, 기업 분석, 자소서 초안 작성을 맡기는 에이전트 스킬입니다.",
+          "sources": [
+            {
+              "title": "Show HN: 300달러짜리 자수기에 구독이 필요해서 직접 앱을 만들었다",
+              "url": "https://news.hada.io/topic?id=37076&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
+              "url": "https://github.com/simpsoka/zigzag",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Show GN: kr-career-skill - 채용 사이트 270 여곳의 공고 검색과 기업분석 및 자소서 초안 작성을 하는 한국 취...",
+              "url": "https://news.hada.io/topic?id=37079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "ZigZag: SVG를 자수 바늘땀으로 바꿔 편집하는 Rust 기반 시각 편집기다. PES·DST·EXP·JEF·VP3로 내보내거나 Brother Skitch(PP1)에 Bluetooth로 바로 전송하며, Mac과 Windows 배포판을 제공한다.",
+            "MCP 내장: AI 에이전트(Claude Code, Codex 등)가 사용자가 보는 문서를 같이 편집하며, 에이전트가 디자인을 만드는 과정을 편집기에서 볼 수 있다. zigzag CLI로 편집기 없이도 같은 흐름을 실행한다.",
+            "편집 기능: Illustrator식 벡터 도구, 이미지 자동 추적, 글자 배치, 실 팔레트 관리, Fill·Satin·Run·Appliqué 등 다양한 자수 기법, 중첩 제거와 이동 경로 계획으로 실 절단을 줄이는 기능을 제공한다.",
+            "검토 기능: 원단 프리셋 4종, 디자인 문제 검사, 시험 견본, 밀도 지도, 봉제 미리보기를 제공하고 HTML 작업 지시서로 내보낼 수 있다.",
+            "주의: Skitch 프로토콜은 역공학한 것이라 펌웨어 업데이트를 피하라고 안내한다. 실제 Skitch에서 테스트했지만 VP3는 쓰기만 되고 다중 후프 작업과 내장 자수 글꼴은 아직 지원하지 않는다."
+          ]
+        },
+        {
+          "title": "DeepMind, AlphaGenome 2 공개… 세포 유형별 변이 분석",
+          "summary": "전체 조직 단위가 아니라 개별 세포 유형 해상도로 유전 변이를 분석하는 모델입니다. 1억 700만 개 이상의 세포 프로필로 학습했고, 이전 모델보다 질병 관련 유전자 변화를 약 두 배 찾아냅니다.",
+          "sources": [
+            {
+              "title": "Google Deepmind shifts genomics AI from bulk tissue predictions to single cell type resolution with AlphaGenome 2",
+              "url": "https://the-decoder.com/google-deepmind-shifts-genomics-ai-from-bulk-tissue-predictions-to-single-cell-type-resolution-with-alphagenome-2/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "AlphaGenome 2: DeepMind의 유전체 AI로, DNA 서열과 함께 특정 세포 상태를 추가 입력으로 받아 그 세포 유형에서의 변이 효과를 예측한다. 여러 조직을 한꺼번에 예측하던 전작과 달리 세포 유형별 해상도를 목표로 한다.",
+            "학습 데이터는 인간과 쥐 68개 조직의 개별 세포 프로파일 1억 700만 개 이상이다. 유전자 발현뿐 아니라 DNA 접근성(패키징)과 DNA 메틸화도 예측하고, 하나의 측정값만으로 빠진 속성을 추정한다.",
+            "성능: TenK10K 벤치마크(면역세포 28종)에서 인과 변이의 약 30%를 찾았고 43%에서 상향/하향 조절 방향을 맞혔다. 미세조정한 전작은 16%와 23%였다. 염증성 장질환 메커니즘(대식세포의 ETS2 과활성)도 계산만으로 재현했다.",
+            "새 실험 적응: 수십 개 세포의 유전자 활성 데이터만 넣으면 재학습 없이 처음 보는 세포 상태의 효과를 계산한다. COVID-19 mRNA 백신 데이터에서는 활성화된 T세포와 휴지 상태를 구분했다.",
+            "제공: 비상업 연구용 API로 공개됐고 상업 사용자는 비공개 프리뷰로 접근한다. 임상 진단용으로 승인되지 않았으며, 수백 개 세포·조직 조건의 예측값을 미리 계산해 두었다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 80,
+      "failedFeeds": [],
+      "overview": "젠슨 황 엔비디아 CEO 사임 충격으로 미국 기술주가 급락했지만, 코스피는 13일 외국인 순매수와 삼성전자·SK하이닉스 반등에 힘입어 2%대 상승 출발하며 5450~5500선을 회복했다. 한편 한국전력 3분기 실적 쇼크, 증권사 순이익 급감, 거래대금·예탁금 감소 등 시장 체력 약화 신호도 이어졌다.",
+      "keywords": [
+        {
+          "term": "젠슨 황 사임",
+          "desc": "엔비디아 CEO 사임으로 AI 반도체 생태계 전반의 불확실성이 커졌고, 월가는 엔비디아 목표가를 낮추고 있다."
+        },
+        {
+          "term": "삼성전자·SK하이닉스",
+          "desc": "사임 악재에도 외국인 매수로 장 초반 3~4%대 급등하며 코스피 반등을 이끌었다."
+        },
+        {
+          "term": "증시 유동성 위축",
+          "desc": "거래대금과 투자자예탁금, 신용융자가 줄고 증권사 3분기 순이익도 급감해 시장 활력 저하가 부각된다."
+        },
+        {
+          "term": "3분기 실적·목표가 조정",
+          "desc": "한국전력은 어닝 쇼크, HMM·JYP는 호실적을 냈고 LG·클래시스 등은 목표가가 하향됐다."
+        },
+        {
+          "term": "코스닥 IR 의무화",
+          "desc": "코스닥 우량기업에 연 2회 IR을 의무화하는 방안과 자본시장 체질개선 논의가 나왔다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "젠슨 황 사임 속에서도 코스피 2%대 상승 출발, 장중 5500선 탈환",
+          "summary": "13일 코스피는 엔비디아 CEO 사임과 미국 증시 약세에도 외국인 순매수에 힘입어 2%대 오른 5450선에서 출발했고 장중 5500선을 회복했다. 코스닥도 1%대 상승 출발했다. 삼성전자와 SK하이닉스가 장 초반 3~4%대 동반 강세를 보였다. 전날 코스피는 0.61% 내린 5342.73에 마감했다.",
+          "sources": [
+            {
+              "title": "[포토] 코스피 5400선 상승 출발 - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtV3hEY0VQajU1a1NFaWRCcXlHVzFBU1JrLTNfblB4c21GUWtFak9lelc3Rk04Q2xoYWQ3bTZwczJ3SmJQcnZNQ0JPRVlVN1pFajJkSGk0R3dtWGJiWVNxNHdHTF9iZTRmZUMtdVJuNnNjWWdaSGJ3?oc=5",
+              "source": "아시아경제"
+            },
+            {
+              "title": "[개장시황] 젠슨 황 사임에도 코스피 5480선 회복 - 자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWTlMbkZ3c0JsX3pWU18tZTdnRzRuYkIzYzNmX0tudkVDNmZTRFI4UHQ1eGthYXNvSWNJeXc5V0JhYzUwXzRXY0I0dmUyZ0ExUkM2R3NKaDBCdXlVUkdzZk5oWl8zZU0?oc=5",
+              "source": "자본시장뉴스"
+            },
+            {
+              "title": "[위클리오늘] 코스피 5400선 상승 출발···환율 1330원대 - 위클리오늘",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ybVY2a0Q3ZmtTVjJBcHo1Qjg1djFxMTJudDBnSTE4TGhoSjUxMWs5VHozbDBWVDhRSHpVWlNXYXBwcVhGbXJyeTRoeEstc0x5RjRHUjFJMXRmX0lUekR3NzcwYURVSWtGMFJHQXBB?oc=5",
+              "source": "위클리오늘"
+            },
+            {
+              "title": "코스피, 美 증시 약세에도 장 초반 외국인 ’사자’에 2%대 상승 By EBN - Investing.com 한국어",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iVGloN0p1TEdlWHN4aHBqSUdOVmVxc3RtRFVsZnZIZEFiNzFNZk1udVJRUXRhaHNENGhrNzVJR2gyay0ydC1YWER0dktMeFFobkFCV25SODAzcWhOWnJudXBMYkRaWDB5eFVyd2pkZjU?oc=5",
+              "source": "Investing.com 한국어"
+            },
+            {
+              "title": "삼전·닉스 동반 급등에 코스피 2.6% 상승, 5480선 돌파 [개장시황] - www.2news.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1bWJXYkp1dnVuSmt4WFlob25TWTRYQXFfaUl0QWpwcDNFTEg2OUlwR3lwU1gxMVVHSDdITEdZU3l4NVRtUHM5QjlSaldwSk5XSFRxU3VoVWJQMmdQZTNoeG0zaVpuTnNp?oc=5",
+              "source": "www.2news.co.kr"
+            },
+            {
+              "title": "코스피, 2%대 상승 출발···5450선 회복 - 이뉴스투데이",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ob1FfUTFDVGRRUTcwODFyRkpzSTQ3WlYxdXJsRlJaT3ZrcXUzTzd4dEp0UTBhcl96NXFnOEt6M0c0clhRekExLVFQNDVDWE1Db3ZaZzZzRVNRS2ZMVDFqWDNpdXhLbFFINFQyYkwzaTnSAXRBVV95cUxOcnZFbGQtRVZ1V1NFMnBFSUtIUTVZcFd3REg3R1RGbDh4VEFuaGtlclNEeGY5aHNRN3lFdkI3bV9fZXV1OEJWQVlrSllncmJHUkhscTVLckZaUHRjejVTaGFhQjZnODgyTUFMVlRZX0hYakNnMw?oc=5",
+              "source": "이뉴스투데이"
+            },
+            {
+              "title": "‘젠슨 황 퇴임’에 불확실성 해소 기대…코스피 2% 올라 장 초반 5470선 - Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSFVJa25KMmhrVEx5MFVteUQwQTlPdmJ5Yi1mTFM2ZXVmR2g1b1RHbjF4NjdLa3RRa3JRckxueGoyRUgtZmZod3FVRDNkV2ZTUHlRdGhKUWRsZmtyVl93aFBZalFZOGM1VWl5QXkwSWRWem5Ia1B5X1l2NHNZZzJnRUpsLUlCUGdS0gGcAUFVX3lxTE5XeW1fQ0RiVzBIMkkwbTF3TE0xdnhCZS1RNXpyVWNvanJvdmdTWnJXdjhkSG1BaUNVTGhRMnIwSU1jdldOLXF4OXI0UnZ5MDdJUTAxVDA0b3plQklZSFA1akRBeFdCUzVXYjNEZFp4THBndUpjcHE3Z0l4NTBkLUNpZHFyLVFFMnp5NFh1VFJwRnZvZ3lSZHpYM05RLQ?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "코스피, 엔비디아발 뉴욕증시 하락 딛고 2%대 강세…5500 넘본다 - 인더스트리뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Mc3llbEY0aEREeE1iVWIzSUpTM3Bud1ZRSXlfWktNQVF3c0g3Wng5ZVJiLWRqczJUeGp2bmI3bzJGSGRIdG5ZcWNzUWRTdGViek5uaDJQc3p1UGwzTjZfTkNMbVcxNkV1Y2hjMjZ3bFNYQQ?oc=5",
+              "source": "인더스트리뉴스"
+            },
+            {
+              "title": "[속보]‘외국인 순매수세’…코스피 장중 5500선 탈환, 삼전·닉스 동반 강세 - 문화일보",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QeWVtcXhvQlBMeXdvT0ZJYmt2d0x0N0x0dTFJLXAtQTVSUHVSaHh4TzlXck90QkFkd2VfTE4zOE1TV0Z2RTluOHlOOEgyYkVE?oc=5",
+              "source": "문화일보"
+            },
+            {
+              "title": "[개장시황] 코스피 5450선 회복…반도체株 반등에 2%대 상승 출발 - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CZjhGTUs3UW42Z3RCdkljS2ZzWENqUTVRdHJuUHQ1MzQ3dTFYUnFQc3o1SWo2NDV1THJNbm1kbDRvMzNpcEdfd19lQ2dCcWR1ekstc1EtTzZpSGNV?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "코스피, 젠슨 황 사임·美증시 약세에도 2%대 상승 출발···5480선 회복 - 서울파이낸스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rVmljMnQ5UkFkTUpRSFJOY3BLcWhtckF2MUotMEQydTBsUHBtQ25yVmlqdmhqY2RXb0VQWDNVWHRNLVVhQmxDRGs4blgwNFpaa290TVFuazFySWN5TTVza01XZS05azA5N3c?oc=5",
+              "source": "서울파이낸스"
+            },
+            {
+              "title": "'젠슨황 퇴임'에도 증시 선방…코스피·코스닥, 2%대 상승세(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261113036451008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[특징주] '젠슨 황 사임' 악재 털었나…삼전·닉스, 장초반 3∼4%대 급등",
+              "url": "https://www.yna.co.kr/view/AKR20261113040100008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, '젠슨황 쇼크'에도 장 초반 2% 상승…코스닥도 1%대↑",
+              "url": "https://www.hankyung.com/article/2026111343836",
+              "source": "한국경제"
+            },
+            {
+              "title": "[코스닥] 9.43p(1.35%) 오른 705.96(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261113035400008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스피] 109.68p(2.05%) 오른 5,452.41(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261113035500008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "‘오락가락’ 코스피, 결국 0.6% 하락 마감…코스닥도 1.2%내려",
+              "url": "https://www.mk.co.kr/news/stock/12206455",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "젠슨 황 사임에 엔비디아 급락, 월가 목표가 하향과 AI 생태계 충격",
+          "summary": "젠슨 황 CEO가 스캔들로 사임하면서 엔비디아 주가는 큰 폭으로 하락했고 시가총액이 장중 크게 증발했다. 엔비디아 투자·공급에 의존하는 AI 인프라 기업들도 급락했고, 월가는 엔비디아 목표가를 최대 60% 하향했다. 한국 반도체주의 향방과 서학개미 평가액 감소가 함께 거론된다.",
+          "sources": [
+            {
+              "title": "'젠슨 황 프리미엄' 걷어내는 월가…엔비디아 목표가 최대 60% 하향",
+              "url": "https://www.hankyung.com/article/202611134321i",
+              "source": "한국경제"
+            },
+            {
+              "title": "“땡큐 젠슨 황, 저가매수 가즈아~”…美 개미, 엔비디아 1억1100만달러 매수",
+              "url": "https://www.mk.co.kr/news/stock/12207635",
+              "source": "매일경제"
+            },
+            {
+              "title": "젠슨 황 퇴진에 엔비디아 시총 장중 801조원 증발(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261113014051009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "'젠슨 황 쇼크' 엔비디아 4.34%↓…기술주 전반 하락 마감 [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026111341036",
+              "source": "한국경제"
+            },
+            {
+              "title": "'엔비디아 사단' 주가 급락…네비우스 17%↓",
+              "url": "https://www.yna.co.kr/view/AKR20261113018300009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "잰슨황이 촉발한 'AI 반도체 시장 재편'... 한국 반도체주 향방은 [오늘 아침 당신이 알아야 할 7가지]",
+              "url": "https://www.hankyung.com/article/202611134078i",
+              "source": "한국경제"
+            },
+            {
+              "title": "하루 만에 240조 증발…젠슨 황 쇼크에 개미들도 '날벼락'",
+              "url": "https://www.hankyung.com/article/2026111340507",
+              "source": "한국경제"
+            },
+            {
+              "title": "[속보] 엔비디아, 젠슨황 사임에 뉴욕증시서 13% 급락 출발",
+              "url": "https://www.mk.co.kr/news/stock/12207212",
+              "source": "매일경제"
+            },
+            {
+              "title": "월가, AMD '매수' 의견…엔비디아 일부 대체 기대[월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202611123926i",
+              "source": "한국경제"
+            },
+            {
+              "title": "월가선 엔비디아 목표가 '반토막' … 서학개미 평가액 한달새 7조 증발",
+              "url": "https://www.mk.co.kr/news/stock/12206648",
+              "source": "매일경제"
+            },
+            {
+              "title": "젠슨 황 쇼크에 흔들리는 AI밸류체인…희비 엇갈린 삼전닉스",
+              "url": "https://www.hankyung.com/article/202611123011i",
+              "source": "한국경제"
+            },
+            {
+              "title": "“젠슨 황 해임, 애플의 잡스 해고처럼 어리석어”…엔비디아 CEO 교체 논란",
+              "url": "https://www.mk.co.kr/news/world/12206389",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "CEO 사임으로 경영 불확실성이 커지고 월가가 목표가를 낮춤"
+            },
+            {
+              "name": "AMD",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "월가가 매수 의견을 내며 엔비디아 일부 대체를 기대함"
+            }
+          ]
+        },
+        {
+          "title": "한국전력 3분기 어닝 쇼크…DS증권 목표가 하향",
+          "summary": "한국전력이 3분기 부진한 실적을 내 장 초반 9%대 하락했다. DS투자증권은 올해와 내년 영업이익 전망치를 낮추며 목표주가를 3만3천원에서 3만1천원으로 하향했다.",
+          "sources": [
+            {
+              "title": "[특징주] 한국전력, 3분기 어닝 쇼크에 장초반 9%대 하락",
+              "url": "https://www.yna.co.kr/view/AKR20261113038700008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "DS증권, 한국전력 목표가↓…\"올해·내년 영업익 전망치 하향\"",
+              "url": "https://www.yna.co.kr/view/AKR20261113027800008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "한국전력",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "영업이익 전망치 하향으로 증권사가 목표가를 낮춤"
+            }
+          ]
+        },
+        {
+          "title": "증권사 3분기 순이익 급감…미래에셋 적자 전환",
+          "summary": "증시 하락 여파로 10대 증권사의 3분기 순이익이 크게 줄어 실적 쇼크가 현실화됐다. 키움증권은 미래에셋증권이 스페이스X 투자 손실로 적자 전환했다며 목표가를 낮췄다. 삼성증권은 순익 3528억원으로 전년 대비 14.1% 증가했다.",
+          "sources": [
+            {
+              "title": "증시 하락 직격탄…증권사 3분기 '순이익 쇼크'",
+              "url": "https://www.hankyung.com/article/2026111236131",
+              "source": "한국경제"
+            },
+            {
+              "title": "삼성증권, 3분기 순익 3528억원…전년비 14.1% 증가",
+              "url": "https://www.hankyung.com/article/2026111234306",
+              "source": "한국경제"
+            },
+            {
+              "title": "순이익 4분의 1 토막 난 10대 증권사…실적쇼크 현실화",
+              "url": "https://www.hankyung.com/article/202611122799i",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"미래에셋증권, 스페이스X 투자 손실로 적자 전환…목표가↓\"-키움",
+              "url": "https://www.hankyung.com/article/2026111342376",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "미래에셋증권",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "스페이스X 투자 손실로 적자 전환해 목표가가 하향됨"
+            }
+          ]
+        },
+        {
+          "title": "거래대금·예탁금 급감…증시 유동성 위축",
+          "summary": "코스피 거래대금이 6개월 새 60% 넘게 줄고 주식 회전율은 16년 만에 최저로 떨어졌다. 투자자예탁금과 신용융자도 한 달 새 23조원 넘게 감소했다. 개인투자자 3명 중 2명은 손실 종목을 보유하거나 물타기 중이라는 보고서도 나왔다.",
+          "sources": [
+            {
+              "title": "1400조 벌고도 폭락…개미들 울린 코스피의 '씁쓸한 이면' [분석+]",
+              "url": "https://www.hankyung.com/article/2026111227706",
+              "source": "한국경제"
+            },
+            {
+              "title": "주식 손실 나도 못 파는 개인투자자…3명 중 2명 ‘보유·물타기’",
+              "url": "https://www.mk.co.kr/news/stock/12207149",
+              "source": "매일경제"
+            },
+            {
+              "title": "“물려있는데 뭘 할 수 있죠?”...코스피 거래대금, 6개월새 60% 증발",
+              "url": "https://www.mk.co.kr/news/stock/12206924",
+              "source": "매일경제"
+            },
+            {
+              "title": "주식 거래대금 62% 줄었다 … K증시 '썰물'",
+              "url": "https://www.mk.co.kr/news/stock/12206702",
+              "source": "매일경제"
+            },
+            {
+              "title": "개미들 지갑 닫았나…예탁금·빚투 한 달 새 23조원 넘게 증발",
+              "url": "https://www.hankyung.com/article/202611122806i",
+              "source": "한국경제"
+            },
+            {
+              "title": "“물탈 돈도 없어요” 급락장에 개미 실탄 5조 증발…반등장에도 매도 행렬",
+              "url": "https://www.mk.co.kr/news/stock/12206183",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "이재명 대통령 주재 자본시장 정책 간담회, 코스닥 IR 의무화 추진",
+          "summary": "이재명 대통령이 13일 100분간 자본시장 정책 체질개선 방안을 논의하는 간담회를 주재했다. 코스닥 우량기업에 연 2회 IR을 의무화하는 방안도 보도됐고, 셀렉트 기준 86% 기업이 기준에 미달한다. 코스닥은 상장 1년 뒤 주가가 평균 17% 하락한다는 분석도 나왔다.",
+          "sources": [
+            {
+              "title": "李대통령 주재로 100분간 자본시장 정책 간담회…체질개선 논의",
+              "url": "https://www.yna.co.kr/view/AKR20261113034900002",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "상장 1년 뒤 주가 17% 하락…'IPO 회수처' 전락한 코스닥 - KB Think",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXaVRBLVVLV1hIUURvcmJlVU5nTk1aelo4ZE1DVFRSLW1ESXNGTk1DcnhVMjB2aDNoUVJzeHcwdjJabktaT1hXSUNRckpKckhvd2dYRjV6aGVKdFN4Q3VBWGc2NFBqbnFPUkhFaEtRZWpjZw?oc=5",
+              "source": "KB Think"
+            },
+            {
+              "title": "[단독] 나스닥은 분기마다 IR…코스닥 상장사는 투자만 받고 설명 뒷전",
+              "url": "https://www.hankyung.com/article/2026111236381",
+              "source": "한국경제"
+            },
+            {
+              "title": "[단독] 코스닥 우량기업 '年 2회 IR' 의무화",
+              "url": "https://www.hankyung.com/article/2026111236641",
+              "source": "한국경제"
+            },
+            {
+              "title": "[단독] 셀렉트 '연 2회 IR' 의무화 된다…86% 기업이 기준미달",
+              "url": "https://www.hankyung.com/article/202611123042i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[데스크 칼럼] 李 임기내 돌고 돌아 5000피... 코스피의 허와 실 - 오늘경제",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1PWUhFODJPZnhjWnJvSG0zNHFZT2dobnFUTWRZQkUwX0Fma29FaEhDUzVWZnpOc01qNDBPOTFoRHJoendDTl9sdTAwbVRkTE8yeFRFWDZrdnRKY1drWkpPalhUZkR2N1hubzBMdGNvY2w3U3M?oc=5",
+              "source": "오늘경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "HMM 3분기 운임 강세로 실적 급증…당분간 호실적 전망",
+          "summary": "삼성증권은 HMM의 3분기 실적이 운임 강세 효과로 급증했다고 분석했다. 당분간 호실적이 이어질 것으로 내다봤다.",
+          "sources": [
+            {
+              "title": "삼성증권 \"HMM, 3분기 실적 운임 강세로 급증…당분간 호실적\"",
+              "url": "https://www.yna.co.kr/view/AKR20261113030100008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "HMM",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "운임 강세가 이어져 당분간 호실적이 전망됨"
+            }
+          ]
+        },
+        {
+          "title": "JYP 3분기 깜짝 실적에 엔터주 동반 상승",
+          "summary": "JYP엔터테인먼트가 스트레이키즈의 글로벌 인기로 음반, 공연, MD 매출이 늘어 시장 전망치를 웃도는 3분기 실적을 냈다. 이에 K엔터주가 동반 상승했다.",
+          "sources": [
+            {
+              "title": "스트레이키즈가 다했네, JYP",
+              "url": "https://www.mk.co.kr/news/stock/12206704",
+              "source": "매일경제"
+            },
+            {
+              "title": "JYP '깜짝 실적'에 K엔터주 동반 상승",
+              "url": "https://www.hankyung.com/article/2026111236111",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "JYP엔터테인먼트",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "스트레이키즈 인기로 음반·공연·MD 매출이 늘어남"
+            }
+          ]
+        },
+        {
+          "title": "LG·클래시스·달바글로벌 등 증권가 목표가 하향 잇따라",
+          "summary": "대신증권은 자회사 지분가치 감소를 반영해 LG 목표가를 13만원에서 12만원으로 낮췄다. 신한은 국내 판매 부진과 남미 회복 지연으로 클래시스 목표가를 43.5% 내렸고, KB증권은 환율 변동성을 반영해 달바글로벌 목표가를 낮췄다. 삼성증권은 DB하이텍의 8인치 파운드리 업황은 견조하나 목표가를 하향했다.",
+          "sources": [
+            {
+              "title": "\"LG, 자회사 지분가치 감소\"…증권가, 목표가 하향 줄이어",
+              "url": "https://www.yna.co.kr/view/AKR20261113029200008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "대신증권 “LG, 추가 자사주 매입 여부 주목”…목표가 13만→12만원",
+              "url": "https://www.mk.co.kr/news/stock/12207613",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"클래시스, 국내 판매 부진·남미 회복 지연…목표가 43.5%↓\"-신한",
+              "url": "https://www.hankyung.com/article/2026111341266",
+              "source": "한국경제"
+            },
+            {
+              "title": "KB증권, 목표가↓…\"환율 변동성 따른 불확실성 반영\"",
+              "url": "https://www.yna.co.kr/view/AKR20261113029000008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"DB하이텍, 8인치 파운드리 업황 견조…목표가는 하향\"-삼성",
+              "url": "https://www.hankyung.com/article/2026111341306",
+              "source": "한국경제"
+            },
+            {
+              "title": "[오늘의 증권가 콜] 한국가스공사, 제주항공, 삼성화재, HMM, 클래시스, 한국전력, 달바글로벌 등",
+              "url": "https://www.hankyung.com/article/202611134120i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "클래시스",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "국내 판매 부진과 남미 회복 지연으로 목표가가 하향됨"
+            },
+            {
+              "name": "LG",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "자회사 지분가치가 줄어 목표가가 하향됨"
+            },
+            {
+              "name": "달바글로벌",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "환율 변동성에 따른 불확실성이 반영돼 목표가가 하향됨"
+            }
+          ]
+        },
+        {
+          "title": "삼성전자 목표주가 69만원 제시",
+          "summary": "한 반도체 애널리스트가 삼성전자 목표주가를 69만원으로 더 높였다는 보도가 나왔다. 발췌에는 구체적인 근거가 나와 있지 않다.",
+          "sources": [
+            {
+              "title": "\"삼성전자 69만원\"…목표주가 더 높인 반도체 애널리스트의 근거는?",
+              "url": "https://www.hankyung.com/article/202611122804i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "코스맥스 영업익 95% 급증, HJ중공업·옵트론텍 등 3분기 실적 개선",
+          "summary": "코스맥스는 영업이익이 95% 급증했다. HJ중공업은 조선 부문 개선으로 3분기 누적 영업이익이 1천554억원으로 작년의 8배에 달했다. 옵트론텍은 자율주행 카메라 렌즈 매출 확대로 누적 영업이익 100억원을 넘겼고, 우진플라임은 흑자전환했다.",
+          "sources": [
+            {
+              "title": "'K뷰티 승자독식' 코스맥스, 영업익 95% 급증…\"원화 강세엔 브랜드보다 ODM\"",
+              "url": "https://www.hankyung.com/article/202611122805i",
+              "source": "한국경제"
+            },
+            {
+              "title": "HJ중공업, 3분기 누적 영업이익 1천554억…작년 대비 8배 증가",
+              "url": "https://www.yna.co.kr/view/AKR20261113031800051",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "옵트론텍, 3분기 누적 영업이익 100억원 돌파…전년比 4.3배 급증",
+              "url": "https://www.mk.co.kr/news/stock/12206418",
+              "source": "매일경제"
+            },
+            {
+              "title": "우진플라임, 3분기 매출 602억원·영업이익 37억원… 전년比 흑자전환",
+              "url": "https://www.mk.co.kr/news/stock/12206432",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "HJ중공업",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "조선 부문 실적 개선으로 누적 영업이익이 크게 늘어남"
+            },
+            {
+              "name": "옵트론텍",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "자율주행 카메라 렌즈 매출 확대로 이익이 늘어남"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 39,
+      "failedFeeds": [],
+      "overview": "엔비디아 젠슨 황 CEO의 퇴진 소식이 AI 관련주를 흔들며 미국 증시가 장중 크게 출렁였지만, 지수는 초반 낙폭의 대부분을 만회했습니다. 유가 변동과 연준 금리 인상 기대로 채권금리가 급등한 점도 증시의 부담 요인으로 부각됐습니다.",
+      "keywords": [
+        {
+          "term": "엔비디아 CEO 퇴진",
+          "desc": "젠슨 황 CEO의 퇴진과 관련 스캔들이 AI 대표주 엔비디아의 주가와 AI 트레이드 전반에 불확실성을 키웠습니다."
+        },
+        {
+          "term": "AI 트레이드",
+          "desc": "엔비디아 급락 속에서도 S&P 500은 비교적 견조했고, 월가는 AI 관련주 흐름을 다시 점검하고 있습니다."
+        },
+        {
+          "term": "채권금리·연준",
+          "desc": "추가 금리 인상 기대로 국채 금리가 2022년 이후 가장 크게 올랐고, 연준은 2027년 10월 회의에서 표결을 하지 않기로 했습니다."
+        },
+        {
+          "term": "유가·미-이란 전쟁",
+          "desc": "트럼프 대통령의 발언으로 미-이란 전쟁 종식이 멀어졌다는 우려가 커지며 유가가 등락했습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "젠슨 황 엔비디아 CEO 퇴진에 엔비디아 급락, 월가 하락 출발 후 낙폭 만회",
+          "summary": "젠슨 황 CEO의 퇴진 소식에 엔비디아가 4.3% 하락하며 증시가 약세를 보였고, 유가 급등도 부담이 됐습니다. 다만 지수는 장중 초반 손실의 대부분을 회복했고, S&P 500은 엔비디아 약세 속에서도 버티는 모습이었습니다. 이사회는 후임 CEO를 물색 중이며, 중국 국가안전부 연루 의혹 보도도 나왔습니다.",
+          "sources": [
+            {
+              "title": "Huang’s Ouster Sends Nvidia Stock Tumbling - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNjZud2VvbjhHWjlsOFFna1JjWExjOVU5WndwcUw1aTlmNDktQVRSTUFLV0VrUjhYTDBBUGQxZXRiWjR2ZE0yNXZmdElmNVlYUEtZQ2h2eVE5UnY4aUV2TkhMYU1RWnRwcEJnbHlHaURxU2h4UXVYWEhqdmZWRTFvbXJZZzNQU3JtVlhZWXlyQXVDOXYxdkJzREV5ajR4WjlkcVBDZXhWYlBtZHVOYmhLdlRGdEw?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "U.S. stock futures rise after Nvidia CEO exit spooks Wall St By Investing.com - Investing.com South Africa",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTHoyc2xnNWZiOVo0UmlELUE3ck8wSkdkM3pTcnVMTlFMbmgzb1RGa3BweTRISjZhc1psbTl0RElvSk1uaElwZEZRbTYtZlVQWm5IVGo5NmlOQ2NuNlo3Z2RPSXA4R0pCblVLNEZSNzRYZERqNVJOdnFsYTJaQW84QTctQnFuU05TMEhDbkFWX3o4N3gzOWl1U0pWYUc4MUJRVnprbXJ1c1dNVjZtR090cEFZVmg?oc=5",
+              "source": "Investing.com South Africa"
+            },
+            {
+              "title": "Wall Street Drops Amid Jensen Huang's Step Down and Oil Surge; Nvidia Falls 4.3% - news.sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50bzFuanpPVkJwTGp2SVhnRVVmZzU3QXo5ckl3RTNuaVFEeXNXbHk1SmEyQ29tSm5NSkc2cThlR1N6OFpHUTQ4Q0ZqM2hhbmx1azZuLWM0blpZQzJvYWRTcDBpMFlsczZHN0NZZ2ZB?oc=5",
+              "source": "news.sbs.co.kr"
+            },
+            {
+              "title": "Nvidia stock plunges as CEO Jensen Huang resigns: How low it might go - Mashable",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaTZUVEo5RE5qQ3Y5Ry1UOEk5NlNmaUhSUGE2SUFhbFBnSmFOeTAwTzFSTEpaVnEyZkFvbGxOdVMxMmlEQW44Z1dJRTNEQm9faFJXR3FpVC1vZXJZSTZJWUN4YTRaTGxiRlAyenlKOEJBa1U1Yi1KZWxjdW1kbDl0eVRWZGtETldGMjJQN1MzZkJQYXM?oc=5",
+              "source": "Mashable"
+            },
+            {
+              "title": "NVIDIA’s Jensen Huang’s affair scandal ‘weighs on’ Wall Street’s AI stocks - News24",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdFgwQjdNZ0tGVWNFV1ZhN0JaVmxORy1QWUJ6eVN4NW1mUENveWg3bmpjc1JBNEdTWFYwQlJ5YWpETHJoRkgxUFVfOXc5NWw0Nk8zWG5NY1JlRGVmRlhySlJQc1dhSklvaWlLWFJ1RGU1dnp5cGt5Tzdvc2Q2UEdvTkg1cnN2UXNqamFkbzVSZDAtMGhjYVg0N0Yya3BJVUJwX0U5Z2NCbDY4MHBTc1l4TmtjVzRGQVdaYnZGX0Q0MDQyU0RxWUhjUnZiOHAxQ3g3MUZhdG51VUp2V3lHX0l2ekVTeDZvd9IB6wFBVV95cUxNR1RoYmNqQ2xUR1c5QWxwVWRIamh2a3BfZ1RSdElQSEtXdzhzRzROY3JFWFlkWVc5QTM1VVJBSDlnYnVVOS02SGRYb2x1VHU0bTV0cFNwVFc5YkZ5RURTTFAxLU1GeEZnQ0Y2MVFvVGo2aG9YQnZhS2Z4RnlTbEFzb0E4LTFoSDVSSUNYSnN6WnlOeFNiVVBMZzJJYzZYOFdjdHBTYTFJQ1hVMEl4Y3J4ZGtpdzBvZWtKVldqXzl0aVdTYlJ6Q1ZRdDZRblIySEIzOHdfOGRBa21iY0JIVlRoSTBEQXpsRzhQVnR3?oc=5",
+              "source": "News24"
+            },
+            {
+              "title": "Who can replace Jensen Huang as Nvidia CEO? These four names are buzzing in AI circles.",
+              "url": "https://www.marketwatch.com/story/who-can-replace-jensen-huang-as-nvidia-ceo-these-four-names-are-buzzing-in-ai-circles-66c31ec2?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Stock Market Today, Nov. 12: Nvidia CEO's Stunning Exit Sends Wall Street Lower as Rivals Surge - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWkpfcFVLcldhSU9fWS1VTHB2NGJqTFZ1am9kTzlnRldXaHlwRXhmaGxoYjNiMlJSZEEzUlNPSGRXMlJtd1lBeXZJc1ZHN1BTcVlVR0hERGhnN0x5dkNwcGYxT0Rwa194MEZMZHdDWmdkdTRvdGZqM3dUV1JSX1V5YjBqTEJlVmlhMElFSTRGSllTd2E0?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Nvidia Chief’s Exit Drags Wall Street Lower - AskTraders.com",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnVZV2NadnZpMVFodWVYMkc4OXFFR1JZazRGcE9GZlZodFF5ZUFWOVVQUHlQZk8xUGIwVEEwVTJHMzIxbW9nS056U24xTmZ5ZzZPT2kwUlBmMkk3UmRieU1oTldENnBOYlk4YS04TjQ0NVZ4NXRBSHFTd1M0NTFTMzJZejVEZw?oc=5",
+              "source": "AskTraders.com"
+            },
+            {
+              "title": "U.S. Stocks Down as Huang Ouster Sends Shockwaves Through Tech - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPajM4SHFELTVtampCSm04Mnk4dHJHOU9OUlc3TjV5SllHb0lRc3VDemVWSkpXVzhqVXhBZ19fdGNaN3JscjdTZEQzcnFLeTVzdlJ6T1hkcU1jZmhUNmg0QmpxZFVOd1VBalRiSlhXNkFteG5tREVMbmtVeHp0WkU5R3RkLWNZS3J5SG9CMEVPWHNDMWlmYThqX1BFX2VtbjR6dXVfOFlTclE?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Wall Street shakes with swings for Nvidia and oil prices but recovers most of its early losses - AP News",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVFFiZmRWVmxZNDlVRnR1NHVQNkprRUhWMnNLMHFLWC1qdGljTm9ON2Z3U2FuXzNUcjRwRmNqMFZVemE4TVA1RVhRdl9paUtyMXJoYWhHbVl5d1FfNWZIZTVVU0IwcDQ0eHlnWGxxWEFhZjdkVko1a1hwY25XWE9uc3Q0MkIyaHpCWkNuZk05SGs1ck5DTFV4ZktQNWo?oc=5",
+              "source": "AP News"
+            },
+            {
+              "title": "Stocks Slide on Nvidia Troubles, Oil Edges Lower: Markets Wrap - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYmF2Z05ObnRwSVdvWGJrWC1XZlIzVXlYMTV3eVRwQWlScGY3TGpuamVOTEpremJZQnhJU3hkOWl2ck4xNFdzQWM1VTh2OEVBQ3FCTzNiYThfOTlzSHpqX0hHeWQ3dzZTcnRsVzYtMzFWeElmZVdVWUdQcnhIbEp1SS1lejVoM2Y1OGdScGpLbzJPVWhk?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "Jensen Huang’s Exit Will Test AI’s Stocks, and Great-Man Theory - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHNlYkI5QzVzNy1MVFlBTWRGVHluZTVaLThCRXMwVFVoN2daVURyNFZpSVJHb3VwNEJlcVFWdHgtY2o0a3V5YXE3UGZfVTEtZHpFU3FXMGtYd3BhLV9odEhLSFpOdkN0bXJCakw1dzVaem9TUy0tblo0M3dkdHYtOXRqNWpKejhnNUU3SlBESTI1RGhPVTJiR29FZWJPbFVNSWJIcGRfOA?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Wall Street Shakes Off Swings for Nvidia, Oil - Newser",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMWdsQ0lkcmExTlBaZk84OEtsNmhsekptRTdKWDFnMGRRQjhMRjJMSjZSUlBjUnI4MjRYbjNSZGZXSzNiaUI2R1NjUUxPR3dRSEhJWnBZbnpEUW9zSVVYWjJvT0d3VEdzQ0swRWVYQVlIM1JSWG5QSFc0R0FPT3BUa0dzeXJZT2pEdGp1eU5B?oc=5",
+              "source": "Newser"
+            },
+            {
+              "title": "Equities close lower as Nvidia drop outweighs energy gains - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY01YWkJBY3Roa2hlWkVsbHhpcHplMm5NX09pWEJlMC1rWTY1ZDJoTUh0elc0WTZvdmpDOXJhS04tN2J5Y0N4NmZPdGk0aUhKdVZLT2RMSTk4S2EyZEJMYzY3WnpMMklfRjF3ZEJXZzU3d1VBTmlWS3Y1cllaYURseVQ4Nl93RFVLOXB4M1J6bnM1YVQ5QXBaSDZCOXEwUQ?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Stocks Slip as Wall Street Weighs Nvidia's CEO Crisis: Stock Market Today - Kiplinger",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS1FJbUNVNTUyZzVzYzhfLW1yRV9CSzc4ZThINm1PSVNOSnJJQ01CZl9DTERhb0Z6ZGlYQ2w0T08tVGtLc2dIQ2szY3JXNGRYXzc2TXhDSzhrMUhPMUYzbHBwN0FrbHBPSHlEUW5ab1dKSmFxVjhTeHFydk5ZZ09LeVFwMUp4cjFOSUdiRkhMbmVLSGZLdENNZUE5VDVINkNjSUNoM0Jha0NQaXlIbExjSjVfemg?oc=5",
+              "source": "Kiplinger"
+            },
+            {
+              "title": "The S&P 500 is shrugging off Nvidia’s selloff this week. Here’s what’s keeping the rest of the market afloat.",
+              "url": "https://www.marketwatch.com/story/the-s-p-500-is-shrugging-off-nvidias-selloff-heres-whats-keeping-the-rest-of-the-market-afloat-7cdf2f05?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Wall Street shakes following swings for Nvidia and oil prices but recovers most of its early losses - Ottumwa Courier",
+              "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZWplbW40UE92QkQ4YlNWc2lHQjVCWUItQnd3a3RjNzNZVy1NMWlqYVRpS1pLQVJkNXdEa3E0T3QwZGRCbmtERWRiVy1RRTlSQkh6cEwyekExQlYyZ1R3cnhGV0hPbWxrV0NnVzk4SmFwa2c1MzVna09FbnFuU2hwQ19qbWFsajIyNXNKTloyWjBINlNTN1dzclFoM0JSN2ZBRlFNVDNWS2hUYzVuVGxDX2gwUXFfbG5oME8taEhwdkNRQjRtSllWUnR4U0RPMFJIV0NXVGgyMkFIM1Z6UEVpaHB6MkpOTWhBUl9seU9KcmdnZDFDdlBUOGc5XzV2UTZNZnVZZ1JVYXdTMjJMMmVSVw?oc=5",
+              "source": "Ottumwa Courier"
+            },
+            {
+              "title": "China's Ministry of State Security thrust into the spotlight by Nvidia CEO affair",
+              "url": "https://www.cnbc.com/2026/11/12/china-ministry-state-security-nvidia-ceo.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "CEO 퇴진으로 경영 공백과 후임 선정 불확실성이 커짐"
+            }
+          ]
+        },
+        {
+          "title": "월가 은행들, 엔비디아 목표주가 대폭 하향… 일부는 저평가 주장",
+          "summary": "한 은행이 엔비디아 목표가를 465달러에서 186달러로 낮추는 등 목표주가 하향이 이어졌습니다. 반면 주가수익비율이 11배 수준이라며 저평가라는 낙관론도 나오고 있습니다. 개인투자자들은 급락 구간에서 엔비디아를 사상 유례없이 매수하고 있습니다.",
+          "sources": [
+            {
+              "title": "Nvidia at 11X Earnings? One Wall Street Bull Says Investors Are Getting a Rare Bargain - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORTdfX0xFWjJqNzJwQVNUaU5xV3NFcUhPWXhnVzlVU1JJbFQ4LUdOWDd1al9RSjl0T3hBYkRxSUxFaDlCMlI0Mm9mLUdCNDRNNHBaaVUwbDlTc1ZwZ04tdXVqbzE2QVlJUF91YVdCNnNwSjZtRUVwcTNmSUQwVFdKZDlQd05GUDRISEdaTHBXRHJGeEFSbG81T04yZGNLQTg?oc=5",
+              "source": "Benzinga"
+            },
+            {
+              "title": "By one of Wall Street’s favourite metrics, Nvidia shares look ​like a bargain - The Globe and Mail",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEtqbjZoSktsVHNTQ3hLQjhGY3JnQl9vX1V1V1lFYmdFUDBRakc4QmZoWktjaFBITlZEMTg1RHJwUDBhc0JaaEJHaUpUbzdJcnBfQ2FVWkJFQ0lfeVRoYThFMXRyR3JIbEVlLTBjTk5CY2g5clFKbWxCdmNSa293UTNEZW1ISmloT3NweUZFa2ltdDQyeUNuUGV6bGdNR2VGeGVqSWFFNFZ6SGJnQVlGeFlCUGliSGJt?oc=5",
+              "source": "The Globe and Mail"
+            },
+            {
+              "title": "Wall Street Takes the Chainsaw to Nvidia Targets: One Bank Slashes $465 to $186 - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeDAwNlhwbEJTM3dNVHJlS0pDNXdtVzNOV3VTY2QwN05qcTJnYXd1V20wYkMyTmxlaVJPX0FMNTlhT3hHTHp4ZjFOelBMS2FvRFJ5ZDlNNW5JQVVFb0ZtT1RRc1hEYk9PYTBTa1F1b2pheFRNbFp0MDhqZElqNTZmYktsOUxvQnplMVFmRDYtcUxmQm4taTBDSHFzaWZoQnd5YmNHN2dsRkt5NG1LMS03bm1wclNKcGY0YlRzeDdRdTNQLWx1cmc?oc=5",
+              "source": "Benzinga"
+            },
+            {
+              "title": "Retail investors are buying Nvidia’s stock crash like never before — history urges patience - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdlRYZU5hQlFBOFpaU25UaEN4NGg5aGVNcXE2SkdhN0JZajBfd25paFhOcGExckxEYzR5MmkxMmVhWjdqLTVHQTd5bnZqb20ybzhoNE1KWFUteXJIQnRPd2d1X2Vpc1pWLWFOMmJEcVFuTnIxTGtOQ1Y3X1ZXTkZiempmbHpwSDdORzl2TjVuTGFQZWdSZ2NjZVRJQVR6cDJhUjVYMUtLQjd2ZjBXZ0c2ckFXRWlrS2ZTRmUtRWk1WUhZbkZhUVlNTHBJcWNya1hUVXRpNmJFNHBvbjM5Wkl3?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Wall Street Whistles Past Nvidia Risk to Bet on Wobbly AI Trade - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1NTVmFaaGxYUlRucGtIRzJRYlJrMGN6Y3E0TVF0bmhuOFRKTE0wSGc3alFkUnpCQkZDaUhPVFR2NnJ0T0tUVHdTazlYRHVfVFhHU0xxaFJwYV94X003QjZaQmNwdFRadmJEeDNrdmpwZ3gwWWRMdGNiOFFJR0gxOXVIMUVPQmljOWpJRlFfSGM1cnFRLTFwSjNfRkxYeDJqYllKOTl5Qzg0MGFFUzlvMU50RVE?oc=5",
+              "source": "Bloomberg.com"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "은행들이 목표주가를 크게 낮춰 눈높이가 하향됨"
+            }
+          ]
+        },
+        {
+          "title": "채권금리 2022년 이후 최대 급등… 연준 추가 인상 기대 확산",
+          "summary": "추가 금리 인상 기대가 커지며 채권금리가 2022년 이후 가장 크게 올랐습니다. 워시 연준 의장의 절제된 소통 방식이 시장 변동성을 키웠다는 평가가 나옵니다. 채권시장은 AI 충격보다 연준 인상을 더 큰 위험으로 보고 있습니다.",
+          "sources": [
+            {
+              "title": "Bond yields just saw their biggest surge since 2022 as expectations grow for more Fed rate hikes",
+              "url": "https://www.marketwatch.com/story/bond-yields-just-saw-their-biggest-surge-since-2022-as-expectations-grow-for-more-fed-rate-hikes-d0a4f195?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "The bond market now has an even bigger fear than AI fallout",
+              "url": "https://www.marketwatch.com/story/the-bond-market-now-has-an-even-bigger-fear-than-the-ai-fallout-b6401b54?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "연준, 2027년 10월 회의에서 금리 표결 안 하기로 정책 변경",
+          "summary": "연준은 내년 금리 표결 회의를 7차례로 하고, 10월 회의는 표결과 회의 후 성명 없이 정책 논의 시간으로 쓰기로 했습니다.",
+          "sources": [
+            {
+              "title": "In a policy switch, the Fed says its October 2027 meeting will not see a vote on interest rates",
+              "url": "https://www.cnbc.com/2026/11/12/in-policy-switch-fed-says-its-october-2027-meeting-will-not-see-a-vote-on-interest-rates.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "트럼프 \"이란과 합의 필요 없다\"… 미-이란 전쟁 장기화 우려에 유가 등락",
+          "summary": "트럼프 대통령이 이란과의 합의가 필요 없다고 말하면서 전쟁 종식이 멀지 않았다는 기대가 약해졌습니다. 유가는 혼조 흐름을 보였고 에너지주는 상승해 증시 낙폭을 일부 상쇄했습니다.",
+          "sources": [
+            {
+              "title": "Oil prices rise after Trump says no Iran deal needed: 'We've got their Strait'",
+              "url": "https://www.cnbc.com/2026/11/12/oil-prices-jump-after-trump-says-no-iran-deal-needed-weve-got-their-strait.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
