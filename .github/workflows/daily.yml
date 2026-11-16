@@ -55,5 +55,8 @@ jobs:
           git config user.email "ekdm023@naver.com"
           git add data/issues
           git diff --cached --quiet && exit 0
-          git commit -m "Publish: $(TZ=Asia/Seoul date +%F)"
+          # 커밋 시각을 KST(+0900)로 남긴다. GitHub 잔디는 커밋에 적힌 시간대로 날짜를 세서,
+          # UTC로 남기면 아침 9시 전 발행이 전날 칸에 찍힌다.
+          export TZ=Asia/Seoul
+          git commit -m "Publish: $(date +%F)"
           git push
