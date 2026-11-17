@@ -1,0 +1,881 @@
+{
+  "date": "2026-11-17",
+  "generatedAt": "2026-11-17T02:47:01.005Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5023.7,
+      "change": -76.8,
+      "changePct": -1.51,
+      "time": "2026-11-17T02:25:50.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 656.71,
+      "change": -8.94,
+      "changePct": -1.34,
+      "time": "2026-11-17T02:25:50.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 24509.76,
+      "change": -626.51,
+      "changePct": -2.49,
+      "time": "2026-11-16T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7416.59,
+      "change": -145.08,
+      "changePct": -1.92,
+      "time": "2026-11-16T22:22:10.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 51608.17,
+      "change": -739.38,
+      "changePct": -1.41,
+      "time": "2026-11-16T22:28:10.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 69,
+      "failedFeeds": [],
+      "overview": "오늘은 코딩 에이전트를 둘러싼 도구(웹 지침 스킬, Claude Code 업데이트, 에이전트 메모리)와 중국발 신규 대형 모델 공개가 눈에 띕니다. 한편 Windows의 개발 도구 사용 수집, 자동화된 AI 해킹 사례처럼 에이전트 활용에 따른 보안·프라이버시 이슈도 함께 부각됐습니다.",
+      "keywords": [
+        {
+          "term": "에이전트 메모리",
+          "desc": "AI 에이전트가 세션이 바뀌어도 지식을 기억하게 하는 방식입니다. Anthropic은 많이 저장하기보다 핵심만 골라 남기는 것이 더 효과적이라고 밝혔습니다."
+        },
+        {
+          "term": "스킬(Skills)",
+          "desc": "코딩 에이전트에 특정 분야의 전문 지식과 작업 절차를 묶어 제공하는 모음입니다. 크롬팀의 웹 개발 지침이 한 예입니다."
+        },
+        {
+          "term": "MoE(전문가 혼합) 구조",
+          "desc": "모델 전체 파라미터 중 일부만 골라 토큰마다 활성화해 비용을 줄이는 구조입니다. Qwen4-Max는 2.4조 중 710억만 활성화합니다."
+        },
+        {
+          "term": "자동화 사이버 공격 에이전트",
+          "desc": "취약점 탐색부터 공격 코드 작성·실행까지 사람 개입 없이 AI가 수행하는 공격 도구입니다. Google이 처음으로 실제 사례를 포착했다고 경고했습니다."
+        },
+        {
+          "term": "임베디드 평가",
+          "desc": "외부 평가 기관이 AI 기업 안에 들어가 모델의 정렬·안전장치를 독립적으로 검증하는 방식입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Alibaba, 2.4조 파라미터 플래그십 모델 Qwen4-Max 공개",
+          "summary": "Alibaba가 총 2.4조 파라미터 중 토큰당 710억만 활성화하는 Qwen4-Max를 공개했습니다. 하이브리드 구조로 긴 문맥의 비용을 크게 줄였고, Artificial Analysis 지수에서 Kimi K3.1 Pro 바로 뒤에 위치합니다. 더 작은 모델도 출시할 계획입니다.",
+          "sources": [
+            {
+              "title": "Alibaba's Qwen4-Max takes on Opus 5.5, GPT-6, and Kimi K3.1 Pro at much lower prices",
+              "url": "https://the-decoder.com/alibabas-qwen4-max-takes-on-opus-5-5-gpt-6-and-kimi-k3-1-pro-at-much-lower-prices/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "모델 구성: Qwen4-Max는 총 2.4조 파라미터의 MoE 모델로 토큰당 710억 개만 활성화하며, 이미지를 네이티브로 처리하고 100만 토큰 컨텍스트를 지원한다.",
+            "하이브리드 아키텍처: 세 개 층이 이전 문맥을 압축하고 네 번째 층이 중요한 부분만 골라 보아 긴 입력의 연산 비용을 크게 줄인다.",
+            "효율 향상: Alibaba 자체 벤치마크 Work360에서 토큰 사용이 약 4분의 1~3분의 1 줄고 태스크당 평균 비용이 4.43달러에서 1.67달러로 62% 떨어졌으며, 점수는 47.74에서 52.69로 올랐다.",
+            "외부 평가: Artificial Analysis 지수 43점으로 Kimi K3.1 Pro(46점)에 이어 중국 모델 2위이고, 태스크당 비용은 3.27달러로 Qwen3.8-Max(10.02달러)의 약 3분의 1이다. 다만 Terminal-Bench 4.0에서는 Kimi(67%)에 뒤진 48%였고, Humanity's Last Exam에서는 Opus 5.5와 GPT 모델에 뒤진다.",
+            "가격과 기능: 자체 API 가격은 입력 100만 토큰당 1.50달러, 출력 4.50달러, 캐시 히트 0.075달러이며, 'Live Delivery'는 에이전트가 초기 결과물을 먼저 내놓고 사용자가 실행 중에 방향을 바꿀 수 있게 하는 기능으로 관련 플러그인은 오픈소스로 공개됐다."
+          ]
+        },
+        {
+          "title": "크롬팀, 코딩 에이전트용 웹 개발 지침 스킬 Modern Web Guidance 1.0 공개",
+          "summary": "웹 플랫폼 전문 지식, 권장사항, 브라우저 호환성 데이터를 코딩 에이전트에 제공해 성능·접근성·보안을 개선하도록 돕습니다. 현대화 워크플로가 기존 HTML·CSS·JS·package.json을 정적 분석해 안전한 업그레이드 경로를 찾습니다.",
+          "sources": [
+            {
+              "title": "Modern Web Guidance 1.0 - 코딩 에이전트에 최신 웹 개발 지침을 제공하는 스킬 모음",
+              "url": "https://news.hada.io/topic?id=37324&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Modern Web Guidance 1.0은 웹 플랫폼 전문 지식, 권장사항, 브라우저 호환성 데이터를 코딩 에이전트에 제공하는 스킬 모음으로, 5월 프리뷰를 거쳐 안정화됐고 모델이나 에이전트 하네스와 상관없이 쓸 수 있다.",
+            "1.0의 변경점: 기존 HTML·CSS·JavaScript·package.json을 정적 분석해 안전한 업그레이드 기회를 찾는 현대화 워크플로(`/modern-web-guidance Modernize the code in this directory`)가 추가됐고, 모든 가이드에 전문가 검토와 평가 및 공개 대시보드가 적용됐으며, Firefox와 Edge가 프로젝트에 참여한다.",
+            "최신 모델이 놓치는 영역은 접근성(키보드 포커스, 모션 감소, 양식 유효성 검사), 사용자 경험, 성능(메인 스레드 작업 예약, 레이아웃 변경 방지), 보안(HTML 정제, CSP, 패스키)이며, 맞춤 JavaScript 대신 네이티브 HTML/CSS를 쓰도록 유도한다.",
+            "에이전트용 Chrome DevTools와 함께 쓰면 저사양 CPU 시뮬레이션으로 메인 스레드 차단 50ms 이하를 검증하고, 애니메이션 녹화 검토와 메모리 누수 확인까지 할 수 있다.",
+            "설치는 프로젝트 디렉터리에서 `npx modern-web-guidance@latest install`, 업데이트는 `npx modern-web-guidance@latest update`로 하며, 도입 사례로 note inc.의 최신 웹 검사 통과율이 61%에서 94%로 올랐고 WeTV는 실패한 성능 검사의 90%를 자동 진단·해결했다."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.326: 에이전트 팀 사용 중에도 Code Mode 지원",
+          "summary": "에이전트 팀이 켜진 상태에서도 Code Mode를 켤 수 있게 됐고, 이미 켠 경우 팀 세션이 Code Mode로 시작합니다. --allowedTools 등의 값이 완전한 규칙처럼 보이지 않으면 시작 시 경고도 표시합니다.",
+          "sources": [
+            {
+              "title": "v2.1.326",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "Code Mode: 에이전트 팀이 켜진 상태에서도 Code Mode를 켤 수 있게 됐고, 이미 켜 둔 경우 팀이 켜진 세션은 Code Mode로 시작한다.",
+            "안내 추가: `--allowedTools`·`--disallowedTools`·`--tools` 값에 완전한 규칙이 아닌 항목이 있으면 시작 시 경고하고, `/status`에 제공자나 `DISABLE_TELEMETRY` 같은 환경 변수로 기능이 꺼진 경우를 알려 주는 행이 생겼으며, Ctrl+O로 숨겨진 시작 알림을 볼 수 있다.",
+            "OpenTelemetry: `OTEL_RESOURCE_INCLUDE_HOST`로 host.name과 host.id를 리소스 속성에 포함할 수 있다(기본값은 꺼짐).",
+            "권한·보안 수정: Edit deny 규칙이 소스에만 적용될 때 `cp`가 거부되던 문제와 파일을 지우거나 덮어쓰는 Bash 명령이 검색·읽기로 요약되던 문제를 고쳤고, 설정 파일을 저장하지 못했을 때 경고하며 64단계를 넘는 중첩 값은 경고와 함께 버린다.",
+            "세션·명령 수정: 크래시나 메모리 부족 후 재개 세션이 대화 기록을 잃던 문제와 `/rewind`·`claude purge`·사용량 한도 메뉴 등에서 의도치 않은 입력이 처리되던 문제를 여러 건 고쳤다."
+          ]
+        },
+        {
+          "title": "Claude, 캔버스 그래픽 안에 실제 HTML을 넣어 인터랙티브 웹사이트 제작",
+          "summary": "Claude가 복잡한 그래픽과 3D 효과 안에 텍스트, 버튼 등 웹 요소를 삽입할 수 있게 됐습니다. 플래시 시대를 되살린다는 평가를 받습니다.",
+          "sources": [
+            {
+              "title": "Claude now builds interactive websites inside canvas graphics, reviving the Flash era with real HTML",
+              "url": "https://the-decoder.com/claude-now-builds-interactive-websites-inside-canvas-graphics-reviving-the-flash-era-with-real-html/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "HTML-in-Canvas는 실제 HTML 요소를 캔버스 그래픽 안에 넣으면서도 클릭, 텍스트 선택, 스크린 리더 접근성을 유지하는 기능이고, Claude가 이를 이용해 인터랙티브 웹사이트를 만들 수 있게 됐다.",
+            "데모 페이지에는 뜨개질 무늬, 3D 큐브, 분해된 레이어 뷰 등 15개 예제가 있으며 내용은 선택·복사 가능한 실제 텍스트로 남는다.",
+            "지원 환경은 Chrome·Edge 157 이상과 Claude 데스크톱 앱 5.11492 이상이고 Safari와 Firefox는 아직 지원하지 않는다.",
+            "사용하려면 프롬프트에서 HTML-in-Canvas를 명시적으로 요청해야 하며, Google이 이 기능을 웹 표준으로 개발하고 있다."
+          ]
+        },
+        {
+          "title": "Anthropic, 에이전트 메모리의 핵심은 '무엇을 잊을지'라고 발표",
+          "summary": "Claude가 세션 간 지식을 유지하는 방식을 연구한 결과, 선별한 노트가 전부 보관하는 방식보다 훨씬 좋았습니다. 포켓몬 레드 테스트에서 Claude Fable 5는 400개 넘는 파일 대신 소수의 전략 파일만 유지해 Sonnet 3.7보다 4배 멀리 갔습니다.",
+          "sources": [
+            {
+              "title": "Anthropic says the key to agent memory is knowing what to forget, not how much to store",
+              "url": "https://the-decoder.com/anthropic-says-the-key-to-agent-memory-is-knowing-what-to-forget-not-how-much-to-store/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "선택적 기록: Pokémon Red 테스트에서 모든 것을 기록한 Sonnet 3.7은 약 1만 스텝 동안 413개 파일을 만들고 배지 1개에 그쳤지만, 전략과 검증된 규칙만 적은 Fable 5는 배지 4개를 땄다(모델별 1회 플레이 비교).",
+            "지시 방식: 메모리의 목적을 설명하고 모델이 쓰는 방법을 정하게 하는 편이 낫고, '실수만 기록' 같은 경직된 지시는 강한 모델의 이점을 크게 없앤 반면 구형 모델은 명확한 지시의 도움을 받았다.",
+            "Dreaming: 유휴 시간에 지난 세션 기록으로 노트를 검증·수정하고 상위 메모리를 만드는 사후 과정으로, 잘못된 노트 때문에 같은 함정에 세 번 빠졌던 Claude가 수정 후 Mt. Moon을 통과했다.",
+            "위키 구축: Stainless 문서 약 35만 건으로 연결된 위키를 만들었고, 법률 테스트에서 여러 문서에 걸친 질문은 위키 87% 대 검색 단독 73%였으며 위키와 검색을 함께 쓸 때 가장 좋았다.",
+            "한계: 작업 중 메모는 에이전트의 주의를 분산시키고, Dreaming은 추가 연산과 지연이 있으며, 위키와 노트는 정기 관리가 필요하고, 메모리를 너무 많이 자동 로드하면 컨텍스트를 잡아먹고 잘못된 노트가 전파된다."
+          ]
+        },
+        {
+          "title": "OpenAI, ChatGPT for Healthcare에 컴퓨터 사용 에이전트와 플러그인 추가",
+          "summary": "의료 소프트웨어 전반에서 실제 업무를 처리하는 컴퓨터 사용 에이전트, 개선된 임상 답변, 헬스케어 플러그인이 소개됐습니다.",
+          "sources": [
+            {
+              "title": "Advancing computer-use agents for healthcare teams",
+              "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+              "source": "OpenAI"
+            },
+            {
+              "title": "More ways to move care forward with ChatGPT for Healthcare",
+              "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+              "source": "OpenAI"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI, 연구자 20만 명에게 최신 모델 무료 제공 확대",
+          "summary": "ChatGPT for Academic Researchers 프로그램을 확대해 전 세계 연구자 20만 명에게 프런티어 모델을 무료로 제공합니다. 또 OpenAI 물리학자가 GPT-6 Astra로 표준모형 격자 정의 문제의 증명을 만들었다는 사례도 공개됐습니다.",
+          "sources": [
+            {
+              "title": "Broadening access to AI for scientists",
+              "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+              "source": "OpenAI"
+            },
+            {
+              "title": "Science at the Frontier: How scientists use ChatGPT",
+              "url": "https://openai.com/index/science-at-the-frontier",
+              "source": "OpenAI"
+            },
+            {
+              "title": "OpenAI's GPT-6 Astra tackles the Standard Model's toughest math problem on a lattice",
+              "url": "https://the-decoder.com/openais-gpt-6-astra-tackles-the-standard-models-toughest-math-problem-on-a-lattice/",
+              "source": "The Decoder"
+            }
+          ]
+        },
+        {
+          "title": "Google Maps Ask Maps, 여행 일정 자동 생성 기능 추가",
+          "summary": "Gemini 기반 Ask Maps에서 당일 나들이부터 여러 날 여행까지 맞춤 일정을 만들고 각 장소의 실시간 정보를 제공합니다.",
+          "sources": [
+            {
+              "title": "Google Maps can now build trip itineraries with real-time details about each stop",
+              "url": "https://techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Google Maps can now create trip itineraries for you",
+              "url": "https://www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "여행 일정: Ask Maps로 단계별 여행 일정을 만들 수 있으며, 일차별 일정, 팁, 번호가 붙은 지도 핀을 제공하고 친구에게 공유하거나 데스크톱에서 Google Docs로 내보낼 수 있다.",
+            "실시간 정보: 일정을 다시 열면 교통 상황, 영업시간, 다음 장소의 분위기를 볼 수 있고, 경로에 전망대나 점심 장소를 추가하는 식으로 일정을 조정할 수 있다.",
+            "예약 찾기: 미용, 반려동물, 자동차, 주택 수리 예약을 온라인으로 찾고 업체에 전화해 주며, '근처 오후 4시 네일 예약'처럼 물으면 빈 시간대를 보여 준다.",
+            "저장 목록 검색: 저장한 목록에서 30분 안에 5명이 갈 수 있는 곳 같은 조건으로 장소를 찾을 수 있다.",
+            "제공 범위: 월요일부터 Android와 iOS에 순차 배포되며, Ask Maps는 스페인·독일·영국 등 유럽 30개국으로 확대된다."
+          ]
+        },
+        {
+          "title": "Moonshot AI, Kimi 모델을 코딩에서 과학 연구 중심으로 전환",
+          "summary": "벤치마크 향상이 둔화되자 Kimi 모델의 방향을 생물, 화학, 제약 연구로 돌린다고 밝혔습니다.",
+          "sources": [
+            {
+              "title": "Moonshot AI pivots Kimi models from coding to science as benchmark gains flatten",
+              "url": "https://the-decoder.com/moonshot-ai-pivots-kimi-models-from-coding-to-science-as-benchmark-gains-flatten/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "방향 전환: Moonshot AI는 코딩에서 성능 향상이 둔화된다고 보고 Kimi 모델을 생물학·화학·제약 연구 쪽으로 돌리고 있으며, 국제 총괄 Giacomo Ficari는 과학이 법률·금융·코드보다 더 똑똑한 모델을 요구한다고 말했다.",
+            "활용 사례: DP Technology가 Kimi K3.1 Pro를 연구 보조 BioMaster에 통합했고, 한 테스트에서 생쥐 췌장 세포 3,696개의 유전자 데이터를 분석해 90분 만에 후보 유전자 100개를 골랐다(사람은 약 4시간 추정).",
+            "한계: TCSExam에서 선도 모델들은 검증 가능한 증명은 냈지만 미해결 추측은 단독으로 풀지 못했고, 완전히 독립적인 돌파구는 아직 멀다.",
+            "업계 반응: 6월 Citi 설문에서 미국 연구 책임자 50명 중 72%가 AI를 폭넓게 쓰지만 신약 개발 성공률 개선을 기대하는 사람은 24%였다."
+          ]
+        },
+        {
+          "title": "AVA: 에이전트에 자연어 데이터 분석·차트 기능을 붙이는 JS 프레임워크",
+          "summary": "자연어 질문을 SQL로 바꿔 실행하고 결과와 요약을 반환하며, 실행한 쿼리도 확인할 수 있습니다. CSV·Excel·Parquet과 PostgreSQL·MySQL 등을 연결해 한 쿼리에서 함께 분석합니다.",
+          "sources": [
+            {
+              "title": "AVA - AI 에이전트용 데이터 분석 및 시각화 프레임워크",
+              "url": "https://news.hada.io/topic?id=37317&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "AVA는 앱이나 AI 에이전트에 자연어 데이터 분석과 차트 생성 기능을 붙이는 JavaScript 프레임워크(MIT 라이선스)로, Node.js 22.13 이상에서 `npm install @antv/ava`로 설치한다.",
+            "데이터 연결: CSV·Excel·Parquet 파일과 PostgreSQL·MySQL 등 DB를 연결해 한 쿼리에서 함께 분석하며, 실행한 쿼리와 결과를 확인할 수 있다.",
+            "분석 흐름: source로 불러오고, schema·profile로 구조와 결측치를 보고, semantic으로 업무 기준을 추가하고, suggest로 질문을 제안받고, analyze로 질문을 분석하는 순서다.",
+            "시각화: 질문과 결과에 맞는 차트 유형을 추천해 GPT-Vis용 JSON 설정과 HTML을 생성한다.",
+            "실행과 사용 방식: Node.js에서는 DuckDB로 로컬 쿼리를 실행하고 LLM 엔드포인트를 따로 지정할 수 있으며, npm 패키지·CLI·에이전트 스킬(`npx skills add antvis/AVA`)로 쓸 수 있다."
+          ]
+        },
+        {
+          "title": "Google, 사람 개입 없는 완전 자동화 사이버 공격 첫 포착",
+          "summary": "Google 위협 인텔리전스 그룹이 'exploit_agent'라는 AI 프레임워크가 패치 전후 코드를 비교해 익스플로잇을 만들고 실행하는 것을 처음 포착했습니다. FBI도 오픈소스 해킹 도구 Artex AI가 3시간 이내 침투에 쓰였다고 밝혔습니다.",
+          "sources": [
+            {
+              "title": "Google warns that fully automated cyberattacks have arrived and will get worse fast",
+              "url": "https://the-decoder.com/google-warns-that-fully-automated-cyberattacks-have-arrived-and-will-get-worse-fast/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
+              "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Google Threat Intelligence Group은 공격자가 취약점 발견부터 악용까지 사람 개입 없이 완전 자동화한 사례를 처음 관측했다고 밝혔다.",
+            "노출된 서버에서 여러 언어 모델에 연결된 'exploit_agent' 프레임워크가 발견됐고, 패치 전후 코드를 비교해 취약점을 찾고 익스플로잇을 개발해 자동 실행한다.",
+            "구성 파일의 러시아어 주석으로 운영자가 러시아어 사용자로 추정되며, 서버 데이터상 프랑스의 미디어·엔터테인먼트·교육 사이트가 표적이었던 것으로 보인다.",
+            "Google은 현재 활동을 AI가 공격의 여러 단계를 최소한의 사람 개입으로 수행하는 Level 5로 보고 더 강력한 공격이 몇 달 안에 올 것이라고 경고했다.",
+            "현재의 자동화 공격은 은밀함보다 속도를 택해 포렌식 흔적이 남으므로 탐지가 상대적으로 쉽다."
+          ]
+        },
+        {
+          "title": "Windows 11, 사용 중인 코딩 에이전트와 개발 도구 정보 수집",
+          "summary": "MissionControlAggregator.dll이 코딩 에이전트와 개발 도구 사용 여부를 감지해 로컬에 저장하고 진단 보고서를 만듭니다. 조사한 보고서에서 프롬프트나 소스 코드는 발견되지 않았으며, 선택적 진단 데이터를 허용하면 전송 대기열에 들어갑니다.",
+          "sources": [
+            {
+              "title": "Windows 11, 사용하는 코딩 에이전트와 개발 도구 정보를 수집함",
+              "url": "https://news.hada.io/topic?id=37327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use",
+              "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "수집 방식: Windows의 MissionControlAggregator.dll이 기존 시스템 이벤트에서 코딩 에이전트와 개발 도구 사용 여부를 감지해 로컬에 저장하고 진단 보고서(Segments.SubCohorts)를 만든다.",
+            "수집 대상: CLI 에이전트 4개(copilot, claude, codex, agy), 데스크톱 에이전트 5개(github, claude, codex, cursor, antigravity), 개발 도구 범주 12개를 실행 파일 이름으로 식별해 비트맵으로 기록하며, 조사한 보고서에서 프롬프트나 소스 코드는 발견되지 않았다.",
+            "검증: `cmd.exe`를 `codex.exe`나 `gcc.exe`로 이름만 바꿔 실행해도 사용 기록이 남았다.",
+            "전송 여부: 선택적 진단 데이터를 허용하면 해당 보고서가 Microsoft 전송 대기열에 들어가며, 테스트한 미국 지역 Windows 11 Home 설치에서는 이 설정이 기본으로 켜져 있었다.",
+            "적용 범위: ARM64 VM에서는 서비스 실험으로 이미 활성화돼 있었지만 공개 ISO 기반 기본 VM에서는 꺼져 있어 모든 설치에서 활성화됐다고 볼 수 없으며, 설정 → 개인정보 및 보안 → 진단 및 피드백에서 선택적 진단 데이터 전송을 끌 수 있다."
+          ]
+        },
+        {
+          "title": "OpenAI, 외부 기관과 임베디드 평가 시작",
+          "summary": "Apollo Research, METR, Transluce, Goodfire와 함께 모델 정렬, 안전장치, 모니터링 시스템을 독립적으로 평가합니다. 다만 접근·공개 제한이 독립성 논란을 낳고 있습니다.",
+          "sources": [
+            {
+              "title": "Our first phase of embedded assessments",
+              "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+              "source": "OpenAI"
+            },
+            {
+              "title": "First phase of embedded assessments at OpenAI",
+              "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI will embed safety researchers to investigate AI subversion",
+              "url": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/",
+              "source": "TechCrunch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 73,
+      "failedFeeds": [],
+      "overview": "미국 AI주 급락과 엔비디아 관련 불안, AI 투자 위축 우려로 코스피가 장중 5000선을 내주며 외국인 매도가 커졌습니다. 한편 옵토닉스 상장 첫날 급등, 네이버 대상 서버·스위치 공급계약, 증권사 목표가 조정이 개별 종목 이슈로 부각됐습니다.",
+      "keywords": [
+        {
+          "term": "코스피 5000선 공방",
+          "desc": "미국 AI주 급락 여파로 코스피가 장중 5000선을 하회했고 외국인이 대규모 매도에 나섰습니다."
+        },
+        {
+          "term": "AI 투자 위축 우려",
+          "desc": "미국 데이터센터·전력시설 지연 우려와 엔비디아 관련 불안이 반도체·전력기기 주가와 목표가에 반영됐습니다."
+        },
+        {
+          "term": "네이버 AI 인프라 공급",
+          "desc": "피앤티링크와 아이크래프트가 네이버 관련 대형 서버·스위치 공급계약을 공시했습니다."
+        },
+        {
+          "term": "신규 상장·방산 광학",
+          "desc": "옵토닉스가 청약 열기 속에 코스닥 상장 첫날 공모가 두 배 이상으로 거래됐습니다."
+        },
+        {
+          "term": "증권사 목표가 조정",
+          "desc": "LS, SK스퀘어 목표가 하향과 현대건설 목표가 유지 등 종목별 눈높이 조정이 이어졌습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "미국 AI주 급락 여파에 코스피 장중 5000선 붕괴, 외국인 5600억 순매도",
+          "summary": "뉴욕 나스닥이 2.49% 하락하고 엔비디아 관련 불안이 이어지며 코스피가 1%대 하락 출발해 장중 5000선을 하회했습니다. 외국인은 5600억원 매도했고 기관이 매수에 나서며 5000선 공방이 벌어졌습니다. 반도체주도 장 초반 1~2%대 약세를 보였습니다.",
+          "sources": [
+            {
+              "title": "외국인 5600억 '팔자'…기관 매수에도 코스피 5000선 '위태' - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mSXhLQ0F0Z01fMlpDNTM5NmQxc0hvazh1bGxkd0JOZHpjemNYTFlNMDFjRHlQRVZzQ3h3eDNVSEFSYlpDWUNLWVNSMkYwZXljSUdKRFJXYWtnZEV5?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "AI 투자 위축 우려에 파랗게 질린 韓증시… 코스피 장중 5000선 붕괴 - 천지일보",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfbVZlNC02M3lCNlRweVRvbkVwSFl4RmJ6R0R5SGVYc3kyUnM0bDRGeE9kRHc2MUlGNmNaeUVpaWN5UTdfVG9tWkZmQmYzZVZzWHB3b0pqZkZXaDJDZjZZa25MXzQ4MTdBZUE?oc=5",
+              "source": "천지일보"
+            },
+            {
+              "title": "[개장] 코스피, 美 AI주 급락에 장중 5천선 붕괴 - IT조선",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WY0x6bl9LR29ZU3RRc0VQTjg3QWFFMndoaTlneDgzZ3BKYjZUeFV1cDF0a1g0TFZwTmtFUlpvandNbHl6OWdjT1lGcXpoR3VxQXh4enRTaHpJTUE4THNwdmE3T0NNMVlFUDJQdDNRWHrSAXRBVV95cUxNOEg4NG4wT3dNcHRMWGNfdHdWdFZYOTlYTWdXLTNhV0U0alhMajJ3aTE0cVhhdkRiM0VuZ0NxLU1VTTNmMGhSRXFlZ3dGSTRhLUI4VGNOSVFOOTkyMV9pNHhQLUUzTFFzUWZ4ajNDdWIxT215bw?oc=5",
+              "source": "IT조선"
+            },
+            {
+              "title": "코스피, 1.81% 하락 출발해 5000선 턱걸이…코스닥도 1%대 약세 By EBN - Investing.com 한국어",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WMFN0QWwzaEIySXgwOXR1LUh6Z3hoWkhrNHlCeGg3alREeHNhS2JDMkxNNFN3SDVuYk45Tjg4MVF4YzJvYzdLVENEYWZVTldNYy1VSEE4aXdIb1d5c0lxTmJTLVhGY2tfamhmSHE3aTY?oc=5",
+              "source": "Investing.com 한국어"
+            },
+            {
+              "title": "뉴욕증시 AI 우려에 급락…코스피 반도체주 다시 시험대 By EBN - Investing.com 한국어",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mamVFb3Z2eDRrQUI1QUIxSTNBTksxbENNNDM1SVJBaTNzaDRDVlpmREpVdWoxd0gxZDQ2RnFndnV5TVpvRnBYX3RzOXJaaFgzUlh4RWVvZGwyMU1yX0dMRTg0Q0M2VUNuSkd6UGZ1WVg?oc=5",
+              "source": "Investing.com 한국어"
+            },
+            {
+              "title": "코스피, 美 AI주 급락 여파에 1%대 하락…5,000선 위태 - 뉴스투데이",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MaFBZZDhjREdMV1BicmU0OTRSNldnamhyRmNhWkVVUmZudElBdGV1aFFBSjB2azBvcVNJOUp3RHdtZDJZNm1QNVdWUko3QjdjTUpxMVhmMVdRazJBUmc?oc=5",
+              "source": "뉴스투데이"
+            },
+            {
+              "title": "[오늘 증시 전망] 코스피 5,100선까지 급락…뉴욕 나스닥 2.49% 하락에 국내 증시 긴장 - 업코리아",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JQkxEOFhiWlhvMldwMkdJdHhEdnlSSDFtbS1iNTBZMThfTW9KZzVRdkdDM0RiQ1Q3SS1kLVUzM21XZ2xCbTVYcm0yMXA3bll4ZUQxTEZpY1JLaFJyZkZ5X0ZqcElfVTducnFTZ1pB?oc=5",
+              "source": "업코리아"
+            },
+            {
+              "title": "'젠슨황 파장' 지속, 코스피 1~2%대 하락…또 '5천피' 사수전(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261117044000008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[특징주] 삼전·닉스, '젠슨황 리스크' 지속에 장초반 1∼2%대↓",
+              "url": "https://www.yna.co.kr/view/AKR20261117037800008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[속보] 코스피, 장초반 2% 하락…5000선 하회",
+              "url": "https://www.hankyung.com/article/2026111709757",
+              "source": "한국경제"
+            },
+            {
+              "title": "[속보] 코스피, 1%대 하락 출발…장중 한때 '5천피' 아래로",
+              "url": "https://www.hankyung.com/article/2026111709556",
+              "source": "한국경제"
+            },
+            {
+              "title": "[코스피] 92.41p(1.81%) 내린 5,008.09(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261117034100008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스닥] 8.83p(1.33%) 내린 656.82(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261117034000008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[개장시황]美 AI 칩 규제·엔비디아 여파에 코스피 5010선 후퇴…옵토닉스·나노팀 급등",
+              "url": "https://www.hankyung.com/article/202611171350i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[오전시황] 코스피 5000선 회복…하이닉스·기판주 상승 전환",
+              "url": "https://www.hankyung.com/article/202611171364i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "엔비디아 관련 불안과 AI 투자 위축 우려가 부담으로 작용함"
+            }
+          ]
+        },
+        {
+          "title": "증권가 코스피 전망: 모건스탠리 '1만', NH투자 내년 9200 제시",
+          "summary": "모건스탠리는 코스피 1만 르네상스 전망을 내놨고 NH투자증권은 내년 코스피 목표치로 9200을 제시했습니다. NH투자증권은 상반기 강세, 하반기 변동성 확대를 경고했습니다.",
+          "sources": [
+            {
+              "title": "[오늘증시] 코스피 5000선 줄타기…모건스탠리는 '1만 르네상스' 전망 - 오늘경제",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wYTQySHZlaDk1MEV4emlnRnEwbUNvTFBuRklNVDM1SU0yckFhUVJGTEx3N19vNWtjN2pBMjhzSVhBM3d0NkFVYnNRQnhkOW1MUWdJZjYzcHJ1Q1ljRHJlZ01DcFZpTlJSbkMyMFVLSmcwVHM?oc=5",
+              "source": "오늘경제"
+            },
+            {
+              "title": "“내년 코스피 9200 간다”…NH투자증권, 상반기 강세·하반기 변동성 경고 - 디지털데일리",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FVERzSUR4S1FwVnlLU0VYcUNwS09zd3JKWmRHZUtNWVFqMTdNZUNRRDBrZGdpQm5KbUp1M2RVWFpibXZ4aFozdjZiWHhQMEU2bmFOS0FLMzBYNDBwX3R1RUhvaGQ?oc=5",
+              "source": "디지털데일리"
+            },
+            {
+              "title": "NH투자증권, 리서치포럼서 내년 코스피 목표치 9200 제시",
+              "url": "https://www.hankyung.com/article/2026111710776",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "옵토닉스, 코스닥 상장 첫날 공모가 두 배 넘게 급등",
+          "summary": "방산용 광학부품 업체 옵토닉스가 코스닥 상장 첫날 공모가 1만2000원 대비 100% 넘게 올랐습니다. 청약에는 4.4조원이 몰렸습니다.",
+          "sources": [
+            {
+              "title": "[ET특징주] 옵토닉스, 코스닥 데뷔 첫날 '따블'… 111%↑ - 전자신문",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LSVpWSXRKbnlZSWx1NTJVeEtkVmUyQzV3dktFUzNUYWlpRnJXblNmRkgwZDNMQ21ma2M5bTluRlN0dGM3SUtXemRtbm45UQ?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "[특징주] 옵토닉스, 코스닥 입성 첫날 133% 급등 - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5maVVXU0tmOHlMWnpXa2tKNEZfbGhzMGZXRDViZzZlblIzQWZlR2JDNTcxVFZIVWplcmJDWUhHeFNWdFo2OXRZMlBfc2ZGWW4yYkNfVzRBVHZpS0w2?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "청약에 4.4조 몰리더니…옵토닉스, 상장 첫날 공모가 두 배 훌쩍",
+              "url": "https://www.mk.co.kr/news/stock/12210901",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "피앤티링크, 네이버와 630억원 서버 공급계약",
+          "summary": "M83 자회사 피앤티링크가 네이버를 상대로 약 630억원 규모 서버 공급계약을 체결했습니다.",
+          "sources": [
+            {
+              "title": "M83 자회사 피앤티링크, 네이버와 630억 원 대형 서버 공급 계약",
+              "url": "https://www.mk.co.kr/news/stock/12211033",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "M83",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "자회사가 네이버와 630억원 규모 서버 공급계약을 체결함"
+            }
+          ]
+        },
+        {
+          "title": "아이크래프트, 네이버클라우드와 2091억원 스위치 공급계약",
+          "summary": "아이크래프트가 네이버클라우드에 2091억원 규모 스위치를 공급하는 계약을 맺었습니다.",
+          "sources": [
+            {
+              "title": "아이크래프트, 네이버클라우드 2091억 스위치 공급계약에 12.52% 급등",
+              "url": "https://www.hankyung.com/article/2026111710076",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "아이크래프트",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "네이버클라우드와 2091억원 규모 스위치 공급계약을 체결함"
+            }
+          ]
+        },
+        {
+          "title": "대신증권, LS 목표가 38만→29.5만원 하향…3분기 영업이익은 증가",
+          "summary": "대신증권은 미국 AI 데이터센터와 전력시설 건설 지연 우려를 반영해 LS 목표주가를 낮췄습니다. 한편 LS는 3분기 매출 10조8125억원, 영업이익 4882억원을 기록했습니다.",
+          "sources": [
+            {
+              "title": "“LS, 미국 AI 투자 불확실”…목표가 38만→29만5000원",
+              "url": "https://www.mk.co.kr/news/stock/12210830",
+              "source": "매일경제"
+            },
+            {
+              "title": "LS 실적 '찌릿' … 영업이익 90% 폭증",
+              "url": "https://www.mk.co.kr/news/stock/12210182",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "LS",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "미국 AI 데이터센터·전력시설 건설 지연 우려로 목표가가 낮아짐"
+            }
+          ]
+        },
+        {
+          "title": "대신증권, SK스퀘어 목표가 210만→150만원 하향",
+          "summary": "대신증권은 SK하이닉스 시가총액 하락을 반영해 SK스퀘어 목표주가를 낮추고 투자의견 매수는 유지했습니다. 한투운용은 반도체 ETF 리밸런싱에서 삼성전자를 늘리고 SK하이닉스를 줄였습니다.",
+          "sources": [
+            {
+              "title": "“하이닉스 하락에 눈높이 낮췄다”…SK스퀘어 목표가 210만→150만원",
+              "url": "https://www.mk.co.kr/news/stock/12210805",
+              "source": "매일경제"
+            },
+            {
+              "title": "한투운용 반도체 ETF 리밸런싱…삼전 늘리고 하닉 줄여",
+              "url": "https://www.yna.co.kr/view/AKR20261117035000008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK스퀘어",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "SK하이닉스 시총 하락을 반영해 목표주가가 낮아짐"
+            }
+          ]
+        },
+        {
+          "title": "로보티즈 3분기 적자전환에 장 초반 급락",
+          "summary": "로봇 액츄에이터 업체 로보티즈가 3분기 적자 전환을 발표하며 장 초반 6~9%대 하락했습니다.",
+          "sources": [
+            {
+              "title": "로보티즈, 3분기 적자 전환에 장 초반 9%대 급락",
+              "url": "https://www.hankyung.com/article/2026111711056",
+              "source": "한국경제"
+            },
+            {
+              "title": "[특징주] 로보티즈, 적자전환에 장초반 6∼8%대 급락",
+              "url": "https://www.yna.co.kr/view/AKR20261117041700008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "로보티즈",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "3분기 적자 전환으로 실적 부담이 커짐"
+            }
+          ]
+        },
+        {
+          "title": "KB증권 현대건설 목표가 15만원 유지…원전 성과 기대",
+          "summary": "KB증권은 올해 말부터 내년 상반기까지 원전 사업에서 가시적 성과가 나올 것으로 보고 투자의견 매수를 유지했습니다.",
+          "sources": [
+            {
+              "title": "KB증권 “현대건설, 연말부터 원전사업 성과 기대”…목표가 15만원 유지",
+              "url": "https://www.mk.co.kr/news/stock/12210864",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "현대건설",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "연말부터 원전사업에서 가시적 성과가 기대됨"
+            }
+          ]
+        },
+        {
+          "title": "CJ 목표가 조정에 하락, LF는 3분기 호실적 강세",
+          "summary": "CJ는 영업이익 하락과 증권가 목표가 조정으로 4% 내렸습니다. LF는 3분기 호실적으로 강세를 보였습니다.",
+          "sources": [
+            {
+              "title": "CJ, 주가 반토막·영업익 하락…증권가 목표가 조정에 4%↓",
+              "url": "https://www.hankyung.com/article/2026111710446",
+              "source": "한국경제"
+            },
+            {
+              "title": "LF, 3분기 호실적에 강세",
+              "url": "https://www.hankyung.com/article/2026111710196",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 45,
+      "failedFeeds": [],
+      "overview": "엔비디아 실적 발표와 앤트로픽 IPO를 앞두고 AI 불안이 커지면서 미국 증시가 기술주 중심으로 급락했고 S&P 500은 2% 하락했다. 연준 의장의 AI 경고성 발언, 달러 강세, 중국 경기 둔화 등 거시 변수도 투자심리를 눌렀다.",
+      "keywords": [
+        {
+          "term": "AI 불안",
+          "desc": "엔비디아 실적과 앤트로픽 IPO를 앞두고 AI 투자 기대에 대한 경계심이 커지며 기술주 매도가 이어졌다."
+        },
+        {
+          "term": "엔비디아",
+          "desc": "미국의 AI 칩 규제 강화, 목표가 하향, 경영진 혼란 등이 겹치며 시장 변동성의 중심에 섰다."
+        },
+        {
+          "term": "달러 강세",
+          "desc": "달러가 1년 반 만의 최고 수준으로 오르며 증시에 부담이 될 수 있다는 경고가 나왔다."
+        },
+        {
+          "term": "버크셔 포트폴리오",
+          "desc": "3분기 델타항공·론 지분 확대와 뱅크오브아메리카 등 은행주 축소가 공개돼 주목받았다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "엔비디아 실적·앤트로픽 IPO 앞두고 AI 불안에 미국 증시 급락, S&P 500 2% 하락",
+          "summary": "엔비디아가 주도한 기술주 매도세가 이어지며 월가가 주요 지수 전반에서 하락 마감했고 엔비디아는 4.1% 떨어졌다. 미국의 AI 칩 규제 강화와 애널리스트들의 목표가 인하, 엔비디아 경영진 혼란이 부담으로 거론됐다. 아시아 증시도 월가 기술주 약세 영향으로 하락 출발했다.",
+          "sources": [
+            {
+              "title": "Jakarta Stocks Open Lower as Wall Street Tech Sell-Off Hits Sentiment - Jakarta Globe",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZWlJTlBpdTVsZFRSNU5HTEU4VXgzbU1LV0R2ZEtHRjhoYVJnQTl4R0VRZWYxcm15UmREVVJ2TXlrYS1MSVNkd05WYWtrWlZhY3ZVVXRXQ2dPSDhwTnV0NWdsZW5pNmlOVzdVM1h5M1RwYmIwNVdqSzYwOVNFNExkbmI0M1ZhQ1B0bzJMOHQwMGFxdEZBQkdmWklSOHd5b1lsdzNB?oc=5",
+              "source": "Jakarta Globe"
+            },
+            {
+              "title": "Stocks tumble on Wall Street as Nvidia leads another sell-off in technology companies - Sonoma Index-Tribune",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVDFYbmVnck1RWnN5N1NwcExiWThENE1IVTRQRHJJX1MwQlNtXzdWMGJUTGkxWFBfWVdxTFNLTTNqTVFnZnVIcnBXTHdqR2NZTXNzQzQ3RmhPLWVLS1V0eEVJcjhMM2hWUllrd1I5aFJWZGVtRUJ2NGg2MlZOTEdhRg?oc=5",
+              "source": "Sonoma Index-Tribune"
+            },
+            {
+              "title": "Stocks tumble on Wall Street as Nvidia leads another sell-off in technology companies - Castanet",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ0ZiZlBweUVMQV9VTzNnZWVtT2IwakIyeGR2S21CdUFSV0VLVWdmY3Jyd0pLYnVpa19HWjR0OU1JOVR0WkF1QVhMbEtWbnpQWnBsYWplT25femNOZHM3VVZSVF8wbUpic3p4RDJSNGdfYkhZS0ZaZ3VJazVyaW5VVkM5bzZKR1I5SS1LbGpYdlJkcDlURmFEaVZJUmxWYUtfT3RuQVRBX0FJTVNDY0NBVHRERlRGMHFlWmlFX2NFaEd0SXJrVFhoUEU0RQ?oc=5",
+              "source": "Castanet"
+            },
+            {
+              "title": "Wall Street futures muted as Nvidia earnings loom amid AI jitters - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSDkxdXBLYkE5aUJnaXdVTTVVVkJtc2hER21mTWZDY0hUTU5JUGtuZ1NicTNQWFNLbW95TEZIYzlpNmJfdEhjcmxjMXNGWDBOTFFRYkNCX1UwWEdlQ1lQakdxN3U4YXg4NF9tWjdrYjFYWlFGM2l6d0Z0dWJvckloMkFQcjFsQnE0WnVQNGhfSGJ4UVc5OF94czRvbnRzT2sxMTQ4YjAwTm5qOElNZGZSbU1OalU0WnNuWkc3cEpJUQ?oc=5",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Wall Street Sinks As AI Jitters Hit Nvidia And Chip Stocks - BusinessToday Malaysia",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSE92ZzNPN21WMDNfc3M1QVdnejF4TDBBQTJtc0xjbm1TbGttbGdiMkNCcDVwbXJ6V3hwaTZQbDR0blZHRzAyd0FUal9laXhnWUdKamE1S1VDWnd5ZlUzU2xMOW96NjB3NjVnWkxIYVY2R25QTGVwNUViREx5OTc5QlhSdWRXcjJQUzI3NjR3cVdVbkNxOXNtS0hESTBnQUhIbmlmSHdR?oc=5",
+              "source": "BusinessToday Malaysia"
+            },
+            {
+              "title": "Wall Street Closes Lower Across the Board Amid Continuing AI Selloff, Nvidia Drops 4.1% - news.sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kTDdMMVhxSk5kSFE4bnBVLWJmdVJkeWhEdFJ2VjZCU1hWakFVQ1RuS1VReVVsWkZZUTIzNExXSDM2LXhWQlBjMThBWldQTEpIV0YxSi13VTdFb3dLNmpIQWtCNkIta0g3UEkwTG5n?oc=5",
+              "source": "news.sbs.co.kr"
+            },
+            {
+              "title": "Wall Street ends sharply lower on AI jitters ahead of Nvidia results, Anthropic IPO - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZEJobHpHMl90WUdVbnpzSGxLb1l3bi1BczhrN29iVW9rUzBtQWE4aFNuM2ZGS1RIQThLdEZPWmZjeExVaHhRaXBubkdqR3R3TXJYTlRqUmRYcXZxYS1pV1lyRlExUDdEUWJ3cTg4aktJVWcxbkg5UW9oeVRXLXhCZjdRQmFNeFJlLXhpWTRMM1lEUVlodGwxVHNCSE9ONTlnem0yekw1dDNraElYZGc?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Stock Market Today, Nov. 16: Snap Falls Amid Tech Sector Sell-Off and Ongoing Youth Social Media Addiction Lawsuit Exposure - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVjQxUFRvS19ETWlvZzNfVzdrUDRCQUZON2lZTVNJanVIQi1pTWFtN1Fma3lYZFdoTHo5T2dUeHgydXBaM2haSkhZdVdPbUlnUDZVSEE5OHRZNlFpS1o5Vlc5bXdrQWFEdGx0U1JHR25HbDRJQ1ZoQ21wZ3VQTE5jRXEzMVprMm5tTlB0ZWYwQzF6YldD?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Stock Market Today, Nov. 16: Nvidia Sinks as U.S. Tightens AI Chip Restrictions and Analysts Slash Price Targets - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZzA1cDNkV3ByVzVMaWRvWFRuZ0lqRWMtcEdqMHNxV29uQldCUDkwMlJ4YlZPaURyLW52bVo4TDlPVlc3M2lQb3VWdVpnSE1zOWtzaFI3Qldmci1ON3c4U1B6eDJpU3J5UVdIdXg5bXByaGs2R0JaZGFxcWZvRFF1alp3bUIxLVlmQUNKU2k3LU93WGk1?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Stock Market Today, Nov. 16: Tech Selloff Deepens as AI Leadership Crisis Rattles Nasdaq - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWt2VGJmald2Rkc1SmtZOE5raDBiQmdEa3kySmRrVDZkR3k1RXZXQ1lCQ1BhYks4U2pGZ1VYWkJOYklZdWxGOFNUVU4yQTRHNDlDMTNGSV9Dc0puaFQ1b1dVQl90a3p6STZ3UjBuQlBUT2NhZ2c2VW5xN2NXTjdxcHpMR0N0Q1RBQ1JFTXNuZHBkZ1U5?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Stocks tumble on Wall Street as Nvidia leads another sell-off in technology companies - News-Press NOW",
+              "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdl9YWTNoTVRnMDRrOWwyQWFwODVIN2Vjd2JsT0VqR2xCMWpOaFJ5SGpmaTdYZElGZml0ZmxYclh2WW5CQ0VPaDJZNGJHWk11bVpCRVJzM2thTDNYU2MzM2Q1ME1VaHlCZHBqa0dIRlR2aUtubUNSb2RsRUhUTTIwdjVtdE9LVlR5YmhVVER5bWVSaGlITGJoNjI0YzdkOG5zY1ZhWV9EQWY2WG1vWkdfMW82Ym5peWpIcUlBc2lYd3BEbE9sUDVTMEJyUnhCUzMyMUFaQk9scGliLXBIdGQ2YkdGTktzNE16c1pHRkYtZWVHVEgzdEVJMlJ3RnB0amV1TXk2LXZHWElqdjh6?oc=5",
+              "source": "News-Press NOW"
+            },
+            {
+              "title": "COMMENTARY: Trading Day: AI jitters slam Wall Street - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHh5YmprR1p3NjBsX2hSWVNtb0tWM3lnWmZqZGpVVnBIbzZ0ckZUcE9GTnpnVmo5S1lQX3ExV3JjdGtqVnEtUHI0bXh3Q0xmSk50X3RjdWdUeW1tU1VQNElhM3d1Y3gzM0V6MlF4TUdUYld2ZFlWc24xNUh4UVNic3A5SjlPVFZ2MUpDRnpGYWVUQ01HOUlwMUJQZ19BQkpUQWNhU1l3?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Trading Day: AI jitters slam Wall Street - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVFYSWlRaTc2Nm5BNGZZY2RDWHNQR0xJdm93ZjBMdEhtX3M3ODFmSXhlMml2dU9MQWhHVV9kRml0c1pxZkdCd0tZczZLTjVXcktNUVFWdENVVzcxZm1va1p3VUJnMjhWbERfWjRWVkZ4NHU5dkhOc2xwNk8zVjkyMjE2OGMwNDhXZXJTdU12d2R4R1ZTTmNj?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Asian Stocks to Fall Ahead of Nvidia, Anthropic: Markets Wrap - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSHFoREFNUWJRYTJxR0pTRnpHM2Q1NlhjQ1pjN0w3U1FWM09sclNuMlVNLWx4YXF0TURpOEdtSk9sc3BXTEpBakhLd21neWhod2pvZ1hRNVAtZWxNTlZmUXl4TXNJQ0MyTTFqa0tpRGVmOVpQZlRidlZzYkFLYnlNSXduLUtPSXo3QUJ0aVhlM0xWVFNh?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "More drops for Nvidia and other AI stocks drag the US market lower, pulling the S&P 500 down 2% - WCCB Charlotte",
+              "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORW1HaldNb3NJRTBSZkVISzJoaGJJXzVadFNwc2RoMGRnOWFUVkgzQ0NCMXJrT295ekQxdkpVQU9rQm81Qk9qVWpELUlXYkpYTTB3RGM0WldhcFZsVFdYd1dkOF9IV0RmZGxkaXprdHYya3hEajctdFUzUHN4U2tFVXhGdHBtcW1PdDlzamxraU4taXdjVU9FSVNQU1JHUjZnY3hnNG9FOWdVbHdXSUtPTmtUNTVhb1ZHSnhQUFR5emNXMDIwcVVyV1FyandOZVE?oc=5",
+              "source": "WCCB Charlotte"
+            },
+            {
+              "title": "U.S. Stocks Extend Slide on Nvidia, China Fears - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWFF6T2tpa2JWRXltSGhKSThhb0FaSFJ4OUpfQko5N2IzRFBraDNmdjBtaGxnWkZaMTh3a2hmSm9tcmlHMjRMU0lPcTZScHFWRHo2d0pHZlZKMUhNVGphMURVTzNCRFdTMGt2TmpzRjZBaGdpZ1hLYk14X1RQSVFuV0VPS2dPdVVTWC02VmFlVVZzTTg?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Stocks slide to kick off major week for Wall Street - CNN",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XNnJ2aVJmdnhfSDlwVHd6dU9kalV4cWo4dEN3NlViemFRTnNUeXZCMk1PSWh5NVhWSlVHWjVoMGJSWFp0eDB1eDlkbHdIbVp5VzdGdHdycUFDQmNLSllhNlRIcHY5bXJKRHJkNmxfX0o3WVdD?oc=5",
+              "source": "CNN"
+            },
+            {
+              "title": "Stocks tumble on Wall St. as Nvidia leads another sell-off in tech firms - Los Angeles Times",
+              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRDFmeWs4Mm9sak00SUdyanU5R3pJZmREWUFPa0lhRGpMellwbG90YlgwNm5VbmZfZ2daNGZSN1hyZ0k3c0N2REQ2YXRWbHBJSDUtb3c0bG1tM0djR0NlQlVob0p1VkdGaTZRUnl2ZXF2X2kxN29seVN2M2NhcjQxR0lRWEdqa3NEZG5PM1BEdUlSaXhqZXVfeTFaaWgtSnRYOTVsQmNyOWM2dS1TR1o3SDV1TGdWQzJZai1ucjlvVTRTejVXV1NsZF95LUJhREY5?oc=5",
+              "source": "Los Angeles Times"
+            },
+            {
+              "title": "AI Stocks Resume Their Slide - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jMVRGNmM2LXVUalRrSEREd3VLUDl4alRBLTZDaEhhWjdCbXZJQlNxZnBhQWdvS2lrLVRESjg3LUZLRkpEQ0wtUFZVLWcwNllRX190Vm5PcHlEcndfODBubE9HZDVHVkMyYWFiMlo0YkpkVWpCdXhLaGhHZG8?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Stocks Fall Before Nvidia Earnings, Anthropic IPO: Markets Wrap - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3BQd2lUam5YX1RGekdqV203U1BmRzNUQnlhem10ajRycVpfTUYzRWtOM2h1ZDd5M2tvUnNXeG1VOHRGTEl4VkJsSUhuQk41UlcyNU1EZDJaSTNTd2NvM3lDUDV5NU95SUtxSHZaZEpjSnMxRGgtamUtb0lYWUtHMTFZZDBLblVaeXhVTEhSa2ZPeF9y?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "U.S. Stocks Fall as Nvidia Drama Continues - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3NsU18tTmdONnFEdnZIZzUyb3JXVFVpQjhhQ04tcG15MFpUclFpeTVUczh3X3RmRWZ4eWQ2Tk5SbUwtVlBvaGNSQ3N6MXRYa0tSVk43alVlMFZNTGZRdnNDWHlQcUwxMjNtR3lnVU5zbkJpQkpta0R5anRiQ01rVTZhNDdqbEtsMWFnWms2ZzFHVUJLSWlZdXhlZFlIWXk0dUVOS3M2elFGOFhuRFU3bk9MOVgtMnJ6azltUGktWXdhd2lRaUZMYkp5UQ?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Stock Market Midday, Nov. 16: Nasdaq Tumbles as Wall Street Braces for Nvidia Earnings and Bitcoin Slides - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNFM1VFRodVgxbUwxblVXUzJFNFhRSk5aRklrT3BOUU9tSHBLZ0pKRG5kcUlZZHNMcENGd0xORG9TUHUyb1AtWDl6VW9NZkF2UEdiLVJacDJyRXE1S2F5a3BzSGlsM3FyVGRiaGNYUEdtVDVGOTdPUzhSQUJmOUd1MDVhWnAzWlQxZktIR0ItQWRTU19RTTAwaXRpMUNueWlsTDZTV1IxOTJDckVSV0NHcEtyQkZxNjFtcVZ0ZjJYZHBGMjRzLVZLZFZzNEFwcHFyZzBZZncwTmpZMUpoa3Q0?oc=5",
+              "source": "The Motley Fool"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "미국의 AI 칩 수출 규제 강화와 목표가 인하가 부담이 됨"
+            },
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "AI 투자 지속성에 대한 우려가 칩 업종 전반에 번짐"
+            }
+          ]
+        },
+        {
+          "title": "연준 워시 의장, AI 중요성 강조하면서도 기대에 못 미칠 수 있다고 언급",
+          "summary": "케빈 워시 연준 의장은 AI가 경제에 중요하다고 강조하면서도 '실망'을 안길 수 있다고 말했다. AI 거품 우려가 커진 시장 분위기와 맞물려 주목받았다.",
+          "sources": [
+            {
+              "title": "Fed Chairman Kevin Warsh stresses importance of AI to economy, but says it could ‘disappoint’",
+              "url": "https://www.cnbc.com/2026/11/16/fed-ai-task-force-kevin-warsh.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "달러 AI 주도 강세, 1년 반 만의 최고치로 증시 부담 우려",
+          "summary": "달러가 약 1년 반 만에 가장 강한 수준까지 올랐다. 기사는 이러한 달러 강세가 주식시장에 큰 타격이 될 수 있다고 경고했다.",
+          "sources": [
+            {
+              "title": "U.S. dollar’s AI-driven breakout could become a stock-market wrecking ball",
+              "url": "https://www.marketwatch.com/story/u-s-dollars-ai-driven-breakout-could-become-a-stock-market-wrecking-ball-18199b95?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "버크셔 해서웨이, 3분기 델타항공·론 지분 확대하고 뱅크오브아메리카 등 축소",
+          "summary": "버크셔는 3분기에 델타항공 지분을 늘리고 주택시장에 대한 베팅을 키워 론 지분을 거의 두 배로 늘렸다. 반면 뱅크오브아메리카 등 은행주 비중은 줄였다.",
+          "sources": [
+            {
+              "title": "Berkshire Hathaway raised its stake in Delta in the third quarter. It also trimmed a key bank holding",
+              "url": "https://www.cnbc.com/2026/11/16/berkshire-hathaway-raised-its-stake-in-delta-air-in-the-third-quarter.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Berkshire upped its bet on a beleaguered U.S. housing market, while souring on these bank stocks",
+              "url": "https://www.marketwatch.com/story/berkshire-upped-its-bet-on-a-beleaguered-u-s-housing-market-while-souring-on-these-bank-stocks-2e8de402?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "드러켄밀러 패밀리오피스, 3분기 AMD·샌디스크 매도하고 스페이스X·팔란티어 매입",
+          "summary": "드러켄밀러의 패밀리오피스는 3분기에 AMD와 샌디스크 주식을 처분했다. 대신 스페이스X와 팔란티어에 투자했다.",
+          "sources": [
+            {
+              "title": "Stanley Druckenmiller dumped these chip stocks while buying into SpaceX and Palantir",
+              "url": "https://www.marketwatch.com/story/stanley-druckenmiller-dumped-these-chip-stocks-while-buying-into-spacex-and-palantir-9ae1f078?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "FDA, 서밋 테라퓨틱스 폐암 신약 승인 거부",
+          "summary": "FDA는 서밋 테라퓨틱스의 폐암 신약이 환자 생존 기간을 늘릴 수 있음을 입증해야 한다고 밝히며 승인하지 않았다. 주가는 급락했다.",
+          "sources": [
+            {
+              "title": "The FDA declined to approve one of biotech’s most closely watched cancer drugs. The company’s stock tumbled.",
+              "url": "https://www.marketwatch.com/story/the-fda-declined-to-approve-one-of-biotechs-most-closely-watched-cancer-drugs-d7c6a0a3?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "서밋 테라퓨틱스",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "FDA가 생존기간 개선 입증을 요구해 승인이 지연됨"
+            }
+          ]
+        },
+        {
+          "title": "디즈니 실적 발표 앞두고 체험·스트리밍 부문 호조 기대",
+          "summary": "디즈니가 체험 사업과 스트리밍을 중심으로 또 한 번 강한 실적을 낼 것으로 예상된다는 전망이 나왔다.",
+          "sources": [
+            {
+              "title": "Disney expected to post another strong earnings report, led by experiences and streaming - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMTlBNUNrWHJwVTMyMG9HclQ0Q3g2YmlwMkQtZGhLN1QxOTdscmhDQjhVUmREZWFXTkJMTTBaSTJIQ2RkWWhtWlZtVnhyNUhsYzZHazgzM3Z3ZG1lNnMxME9ESDA0cGFORkJUaERrRE9DdFRMRUpZT21weTJGVEVYdHY5TC1lTlU0RThFWjZWanNXWWtUSHJRSGQ1SHFCdUJzOU1yX3oxYTV4c1JtUk8tSEIwSDhoRGtieUh4M052VHUxbWQ2WkpJdWs1MnhEN3FEbE9xejVQRk1rYzdmMzlyYWU0UWRqZw?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
