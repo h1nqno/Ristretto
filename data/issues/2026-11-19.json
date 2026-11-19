@@ -1,0 +1,990 @@
+{
+  "date": "2026-11-19",
+  "generatedAt": "2026-11-19T01:43:45.818Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5002.79,
+      "change": 34.31,
+      "changePct": 0.69,
+      "time": "2026-11-19T01:22:30.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 655.58,
+      "change": 5.52,
+      "changePct": 0.85,
+      "time": "2026-11-19T01:22:30.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 24429.89,
+      "change": 101.5,
+      "changePct": 0.42,
+      "time": "2026-11-18T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7323.63,
+      "change": -16.9,
+      "changePct": -0.23,
+      "time": "2026-11-18T21:57:25.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 50198.17,
+      "change": -561.25,
+      "changePct": -1.11,
+      "time": "2026-11-18T21:57:27.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 95,
+      "failedFeeds": [],
+      "overview": "구글이 Gemini 4 Neon을 공개하고 Tasks 무료화, Genie 4, Stitch Loop 등 제품을 연달아 내놓았고, 마이크로소프트도 자체 MAI 모델 7종으로 맞섰다. 코딩 에이전트는 앱을 직접 조작해 검증하는 도구와 데스크톱 앱, AI 어시스턴트 연동으로 활용 범위를 넓히고 있다.",
+      "keywords": [
+        {
+          "term": "에이전트형 코딩",
+          "desc": "AI가 코드를 제안하는 데서 나아가 도구를 써 가며 오랜 시간 스스로 작업을 수행하는 방식입니다. Gemini 4 Neon, MAI Code 2 같은 모델이 이를 겨냥합니다."
+        },
+        {
+          "term": "에이전트 결제(AP2)",
+          "desc": "AI 에이전트가 사용자를 대신해 물건을 살 수 있게 하는 결제 규약입니다. 지출 한도를 미리 정하고 카드 토큰으로 결제를 보호합니다."
+        },
+        {
+          "term": "월드 모델",
+          "desc": "텍스트 명령만으로 돌아다닐 수 있는 가상 세계를 실시간으로 만들어 내는 AI입니다. Genie 4가 대표 사례입니다."
+        },
+        {
+          "term": "모델 라우팅",
+          "desc": "요청마다 가장 싸거나 빠른 모델·제공업체를 자동으로 골라 보내는 방식입니다. Hugging Face가 OpenRouter와 도입했습니다."
+        },
+        {
+          "term": "에이전트 자동 검증",
+          "desc": "코딩 에이전트가 수정한 기능을 실제 앱에서 클릭하고 요청·오류를 확인해 통과 여부를 판정하는 방식입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "구글, Gemini 4 Neon 공개… Gemini·AI Studio·Antigravity·API에서 제공",
+          "summary": "Neon은 코딩·지식 업무·과학용 모델로, 텍스트·이미지·영상·오디오·PDF를 처리하고 100만 토큰 컨텍스트를 지원한다. 가격은 입력 100만 토큰당 3달러, 출력 15달러다. Artificial Analysis 지수 3위, 코딩 에이전트 지수 1위라고 구글은 밝혔다.",
+          "sources": [
+            {
+              "title": "Google launches Gemini 4 Neon on Gemini, Antigravity, and APIs",
+              "url": "https://www.testingcatalog.com/google-launches-gemini-4-neon-on-gemini-antigravity-and-apis/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Gemini 4 Neon - 복잡한 코딩과 분석에 추론 성능과 효율을 갖춘 AI 모델",
+              "url": "https://news.hada.io/topic?id=37432&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Introducing Gemini 4 Neon",
+              "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+              "source": "Google DeepMind"
+            },
+            {
+              "title": "Google ships Gemini 4 Neon, its fourth new Gemini model in a month",
+              "url": "https://the-decoder.com/google-ships-gemini-4-neon-its-fourth-new-gemini-model-in-a-month/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Google prepares to release Gemini 4 Neon model on APIs",
+              "url": "https://www.testingcatalog.com/google-prepares-to-release-gemini-4-neon-model-on-apis/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Gemini 4 Neon looks like an Opus 5.5 competitor",
+              "url": "https://micjm.com/blog/gemini-4-neon-looks-like-a-top-model/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Gemini 4 Neon: Gemini 4 계열의 새 모델로, 소프트웨어 엔지니어링·지식 업무·과학용 프런티어급 지능과 빠른 작업 완료를 내세우며 Carbon(장기 프로젝트용)과 Hydrogen(빠른 일상 작업용) 사이에 놓인다.",
+            "제공처: Gemini API 유료 티어(AI Studio·Android Studio), 비즈니스용 Gemini, Antigravity(AI Pro·Ultra), Gemini 앱(Pro·Ultra)이며, Fairwind Program 자격 회원은 사이버 방어 버전을 받는다.",
+            "가격·사양: 입력 100만 토큰당 3달러, 출력 15달러, 캐시 입력 0.15달러이고 100만 토큰 컨텍스트에 사고 수준 4단계를 지원하며, 기본 high에서는 작업당 비용이 Carbon보다 32% 낮다고 Google은 밝힌다.",
+            "성능: Artificial Analysis Intelligence Index 61점(xhigh, 3위), Coding Agent Index 1위, Vals Index 70.9%로 2위, Agent Arena Index 2위(1,336점, 작업당 중간 비용 2.82달러)이고 CursorBench 4.1에서 Opus 5.5(58.1%)보다 높은 65.4%를 기록했다.",
+            "Antigravity에서는 Neon이 Hydrogen 하위 에이전트를 병렬로 지휘할 수 있고, Gemini 앱에서는 Tasks와 심층 분석을 구동하며, Google은 Carbon 수준의 오용·프롬프트 인젝션 방어와 역대 최저 수준의 허위 생성률을 주장한다."
+          ]
+        },
+        {
+          "title": "Gemini ‘Tasks’ 개인 비서 기능 무료 배포, 한국 포함",
+          "summary": "Tasks가 미국·일본·한국 등에서 무료로 배포되기 시작했다. 새 Gemini 4 Hydrogen 모델을 쓰며 이메일·캘린더와 연결해 전화 예약, 청구서 분석, 쇼핑을 수행한다. 구매에는 AP2를 쓰고 지출 한도를 설정할 수 있다.",
+          "sources": [
+            {
+              "title": "Google Gemini의 개인 비서 기능 ‘Tasks’, 이제 무료로 제공",
+              "url": "https://news.hada.io/topic?id=37433&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Google Gemini's \"Tasks\" Personal Assistant Is Now Free",
+              "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Gemini 'Tasks' 개인 비서 기능이 미국·일본·한국·캐나다·호주·인도에서 무료로 순차 배포되며, 새 Gemini 4 Hydrogen 모델을 쓰고 일부 고급 기능은 미국부터 제공된다.",
+            "Gemini 홈 화면에서 Chat을 Task로 전환해 쓰며, 미국에서는 gemini@google.com으로 이메일을 전달하거나 문자로도 요청할 수 있다.",
+            "이메일·캘린더·비밀번호 관리자·결제 수단과 연결해 전화 예약(통화 시작 시 AI임을 밝힘), 전기요금 청구서 분석, 상품 비교와 결제, 문자로 장보기 목록 수정, 가족 일정 정리를 처리한다.",
+            "결제는 Agent Payments Protocol(AP2)과 카드 디지털 토큰을 쓰고 사전 지출 한도를 설정할 수 있으며, 구매 같은 중요 단계에서는 확인을 요청하고 반복 작업은 '항상 허용'으로 둘 수 있다.",
+            "작업은 계정별 전용 하드웨어 격리 VM에서 실행되고 프롬프트 인젝션 필터가 적용되지만, 오류가 완전히 없지는 않고 일부 사이트에서는 마지막 버튼을 사용자가 직접 눌러야 한다."
+          ]
+        },
+        {
+          "title": "Genie 4, Project Genie에 도입… 실시간 세계 수정과 오디오 생성",
+          "summary": "AI Ultra 구독자 대상으로 Genie 4가 제공된다. 탐색 중 프롬프트로 날씨·캐릭터를 바꿀 수 있고 네이티브 오디오도 생성한다. 탐색 시간은 최대 3분으로 늘었고, 세계 연결과 커뮤니티 갤러리도 추가됐다.",
+          "sources": [
+            {
+              "title": "Genie 4, Project Genie에서 이용 가능 - 실시간 세계 수정과 오디오 생성 지원",
+              "url": "https://news.hada.io/topic?id=37431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Google Deepmind's Project Genie update brings Genie 4, chainable worlds, and a community gallery for remixing",
+              "url": "https://the-decoder.com/google-deepminds-project-genie-update-brings-genie-4-chainable-worlds-and-a-community-gallery-for-remixing/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Genie 4 is now available",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Genie 4는 자격을 갖춘 Google AI Ultra 구독자에게 Project Genie에서 제공되며, AI Pro 회원은 대기 명단에 등록할 수 있다.",
+            "탐색 도중 프롬프트로 날씨를 바꾸거나 캐릭터를 추가하는 식으로 세계를 실시간 수정할 수 있고, 환경음부터 캐릭터 대사까지 장면에 맞춰 변하는 네이티브 오디오를 처음 결합했다.",
+            "Genie 3도 모델 선택기에 남아 탐색 시간이 60초에서 최대 3분으로 늘었고, 여러 세계 연결, 360도 파노라마 기반 생성, 실시간 환경 변경을 지원한다.",
+            "Project Genie 에이전트가 대화로 초기 시각 요소와 배경 음악을 만들고, 새 커뮤니티 갤러리에서 세계를 탐색·리믹스·공개할 수 있다.",
+            "아직 연구용 프로토타입으로 카메라 지연, 복잡한 물리 상호작용, 오디오 정확도, 장면의 장기 지속성을 개선 중이며, 생성물에는 SynthID 워터마크가 적용된다."
+          ]
+        },
+        {
+          "title": "마이크로소프트 MAI, 자체 모델 7종 공개",
+          "summary": "코드·보안·이미지·음성·라우팅 등 7종으로, 에이전트를 24시간 운영할 수 있는 가격대를 목표로 한다. MAI Code 2는 GPT-6.1 Sol 성능의 98%를 약 40% 가격에 제공한다고 한다. 자사 제품의 외부 모델을 대체하는 흐름이다.",
+          "sources": [
+            {
+              "title": "Microsoft is replacing outside AI models in its own products with cheaper in-house alternatives",
+              "url": "https://the-decoder.com/microsoft-is-replacing-outside-ai-models-in-its-own-products-with-cheaper-in-house-alternatives/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Microsoft AI, 가격 대비 성능을 앞세운 새 모델 7종 공개",
+              "url": "https://news.hada.io/topic?id=37419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Seven new models at scalable price-performance",
+              "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Microsoft AI(MAI)가 Ignite에서 코드·보안·이미지·음성·워크플로 판단용 모델 7종을 한꺼번에 공개했으며, 상시 가동 AI 에이전트의 운영 비용을 줄이는 가격 대비 성능이 핵심이다.",
+            "MAI Code 2는 네 벤치마크 평균에서 GPT-6.1 Sol의 98%를 비용 40%로, Claude Opus 5.5의 96%를 비용 5%로 달성한다고 Microsoft는 밝혔으며, 이는 50% 프로모션 가격 기준이다.",
+            "GitHub Copilot에서 MAI Code 2는 프로모션 가격(2027년 5월 17일까지) 입력 0.50달러·출력 2.50달러(이후 1달러·5달러), MAI Code 2 Flash는 0.05달러·0.25달러(이후 0.10달러·0.50달러)이다.",
+            "MAI Cyber 2 Flash는 CyberGym-E2E에서 92.3%로 GPT-6 Astra(91.5%)를 근소하게 앞서고 작업당 비용은 0.45달러 대 34.38달러이며, 선별된 고객에게만 제공된다.",
+            "Decision 1.1은 Google Gemma 4 26B A4B 기반의 라우팅·분류 모델로 확신도 점수를 반환하고 정보가 불완전하면 답을 보류하며, 기업 고객은 Azure에서 일부 모델 가중치를 자기 데이터로 파인튜닝할 수 있다."
+          ]
+        },
+        {
+          "title": "Reticle, 코딩 에이전트가 앱을 직접 조작해 검증하는 도구",
+          "summary": "에이전트가 수정 후 실제 앱에서 클릭·입력하고 API 요청, 콘솔 오류, 화면 변화를 확인한다. 항목마다 통과/실패/판단 불가를 근거와 함께 반환하며, 검증 흐름을 저장해 AI 없이 CI에서 재실행할 수 있다.",
+          "sources": [
+            {
+              "title": "Reticle - AI 코딩 에이전트가 웹/데스크톱 앱을 직접 조작해 검증하는 도구",
+              "url": "https://news.hada.io/topic?id=37440&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Reticle은 코딩 에이전트가 수정한 뒤 실제 실행 중인 앱에서 버튼을 누르고 값을 입력해 로그인이나 결제 같은 흐름이 의도대로 동작하는지 검증하는 도구다.",
+            "클릭 뒤의 API 요청·응답, 콘솔 오류, 화면 변화, 등록한 앱 상태를 함께 보므로 결제 버튼 한 번에 주문 요청이 두 번 나가는 문제도 잡을 수 있다.",
+            "각 항목에 통과/실패/판단 불가 판정을 내고 근거를 남기며, 소스가 연결되면 파일과 줄 번호까지 알려 준다.",
+            "웹 프로젝트 폴더에서 npx @reticlehq/server를 실행하면 설정 변경 없이 페이지 로딩, 콘솔 오류, 실패한 요청, 내부 링크를 점검하고, npx @reticlehq/server init으로 코딩 에이전트와 연결한다.",
+            "검증한 흐름은 저장해 AI 모델 없이 CI에서 재실행할 수 있고, Claude Code·Cursor·Codex에 MCP로 연결되며 React/Vite·Next.js·Electron/Tauri를 지원한다(npm Apache-2.0, Rust 크레이트 MIT)."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.328, Bedrock·Foundry 등에서 auto mode 지원",
+          "summary": "Opus 4.6과 Sonnet 4.6용 auto mode가 Bedrock, Google Cloud, Microsoft Foundry 등으로 확대됐다. mcp_tool 훅에 \"onFailure\": \"block\" 옵션도 추가됐다.",
+          "sources": [
+            {
+              "title": "v2.1.328",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry, Claude apps gateway에서 Claude Opus 4.6과 Sonnet 4.6용 auto mode를 추가했고, 권한 모드가 없는 대화형 세션은 이 모드로 시작한다.",
+            "mcp_tool 훅에 \"onFailure\": \"block\"을 추가해 호출이 실패하면 해당 작업을 막을 수 있고, CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME으로 훅이 보류한 도구 호출의 재실행을 막을 수 있다.",
+            "셀프 호스트 러너에 --repository-folder, --hook-label, --metadata 옵션과 대기 시간·포기 횟수 관련 오케스트레이터 지표를 추가했다.",
+            "zsh에서 =로 시작하는 단어 때문에 Bash 명령이 멈추던 문제, 자동 압축이 이전 시스템 프롬프트를 재사용하던 문제, 예약 작업 저장 시 다른 작업이 지워지던 문제를 고쳤다.",
+            "Code Mode의 다수 오류(스크립트 중단, MCP 서버 호출 실패, 재개 시 정보 유실 등)와 서드파티 제공자에서의 MCP 도구 스키마 문제를 수정했다."
+          ]
+        },
+        {
+          "title": "Mistral, Vibe 데스크톱 앱 출시",
+          "summary": "macOS와 Windows용으로 코딩 에이전트를 로컬이나 클라우드에서 실행할 수 있고, 유럽에선 Vibe Pro가 무료다. The Decoder는 경쟁사가 이미 운영체제 전체를 다룬다며 뒤늦은 추격이라고 평했다.",
+          "sources": [
+            {
+              "title": "ICYMI: Mistral launches Vibe desktop for macOS and Windows",
+              "url": "https://www.testingcatalog.com/icymi-mistral-launches-vibe-desktop-for-macos-and-windows/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Mistral plays catch-up with Vibe Desktop as rivals already command full operating systems",
+              "url": "https://the-decoder.com/mistral-plays-catch-up-with-vibe-desktop-as-rivals-already-command-full-operating-systems/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Mistral이 macOS·Windows용 Vibe 데스크톱 앱을 출시했으며(Linux는 예정), 여러 작업을 동시에 맡기고 에이전트들을 나란히 지켜보며 diff 검토와 PR 추적을 한 창에서 할 수 있다.",
+            "에이전트는 로컬 또는 클라우드에서 실행할 수 있고, Vibe는 Le Chat이 합쳐진 Mistral의 업무·코드 단일 제품이며 기존 대화·설정·요금제가 이어진다.",
+            "CLI, VS Code·JetBrains·Zed(ACP)에서 시작할 수 있고, 이메일·Slack·GitHub·Jira 등 100개 이상 도구와 MCP로 연결되며 Voxtral 음성 입력을 지원한다.",
+            "함께 공개된 Mistral Large 4('Le Chonk')는 1조 파라미터 오픈웨이트 모델이며, Mistral은 FrontierCode와 Terminal-Bench에서 오픈 모델 중 최고라고 주장한다.",
+            "유럽 개발자는 프로모션 코드 LECHONK로 Vibe Pro를 3개월 무료로 쓸 수 있고(선착순), Pro 정가는 월 14.99달러(세금 별도)다."
+          ]
+        },
+        {
+          "title": "구글 Labs, 자율 에이전트 Stitch Loop 공개",
+          "summary": "실시간 데이터를 모니터링하며 보안·지연시간·접근성 개선용 PR을 자동으로 여는 자율 제품 에이전트다.",
+          "sources": [
+            {
+              "title": "Early look at Loop, new autonomous AI agent from Google",
+              "url": "https://www.testingcatalog.com/early-look-at-loop-new-autonomous-ai-agent-from-google/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Stitch Loop는 Google Labs의 실험으로, 출시 이후에도 제품 발굴부터 구현·모니터링까지 스스로 개선을 이어 가는 자율 장기 실행 에이전트다.",
+            "GitHub와 로그·사용자 행동·피드백 같은 제품 맥락을 180개 이상 연동, 커스텀 MCP 서버, CLI 업로드로 연결하면 근거 기반 제안을 내고 트레이드오프가 있는 해법을 제시한다.",
+            "선택한 수정은 격리된 클라우드 샌드박스에서 구현해 GitHub PR을 열고, 목표 달성 후에도 실시간 데이터를 계속 감시하며, 사람이 PR을 검토하기 전에는 아무것도 병합되지 않는다.",
+            "기본 제공 루프는 보안(Gemini 4 Carbon과 CodeMender), 지연 시간, WCAG 접근성이며 결제 전환율 같은 목표용 커스텀 루프도 만들 수 있다.",
+            "대기자 명단은 전 세계에 열려 있고 Google AI Ultra 구독자가 우선이며, Antigravity 등 코딩 에이전트는 Stitch CLI·MCP로 맥락을 가져오고 Slack @stitch 봇이 일일 인사이트 요약을 보낸다."
+          ]
+        },
+        {
+          "title": "Snapchat, Claude Code·Cursor로 AR 렌즈 제작 지원",
+          "summary": "제작자가 원하는 렌즈를 평이한 말로 설명하면 AI 어시스턴트가 제작 전 과정을 처리한다.",
+          "sources": [
+            {
+              "title": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
+              "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Snapchat이 Lens 제작자가 Claude Code, Cursor, Codex 같은 AI 코딩 어시스턴트로 Lens를 만들 수 있게 하는 Easy Lens CLI를 공개했다.",
+            "제작자가 만들고 싶은 Lens를 평이한 말로 설명하면 어시스턴트가 100개 이상의 AR 빌딩 블록과 50개의 AI 에셋 생성기로 제작하고, 미리보기와 게시, 성과 추적까지 처리한다.",
+            "Web Lens 게임, 카메라 효과, 뷰티 필터를 만들 수 있고 어시스턴트가 오류를 고쳐 업데이트를 제작자의 폰으로 바로 보내며, 코드를 직접 쓰지 않고 하루 만에 게임을 게시할 수 있다고 한다.",
+            "Lens+ Payouts에 가입한 개발자는 수익을 얻을 수 있고(Snapchat은 지난달 커뮤니티 제작자에게 180만 달러를 지급), Mac·Windows·Linux에서 실행된다."
+          ]
+        },
+        {
+          "title": "Hugging Face, 언어 모델 요청을 OpenRouter로 라우팅",
+          "summary": "OpenRouter가 가장 싸거나 빠른 제공업체를 자동 선택하며, 언어 모델의 자체 API 키 연결은 사라진다. OpenRouter는 용량 오류가 46% 줄었다고 밝혔다.",
+          "sources": [
+            {
+              "title": "Hugging Face now routes model requests through OpenRouter for the best price or speed",
+              "url": "https://the-decoder.com/hugging-face-now-routes-model-requests-through-openrouter-for-the-best-price-or-speed/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Hugging Face Inference Providers가 언어 모델 요청을 OpenRouter로 라우팅해 가격·속도·안정성 기준으로 제공자를 고르고, 장애 시 다른 제공자로 자동 전환하며 기존 코드는 그대로 작동한다.",
+            "\":fastest\"는 처리량이 가장 높은 제공자, \":cheapest\"는 가장 싼 제공자를 고르고, 제공자 이름을 직접 지정할 수 있으며 \"X-HF-Session-Id\" 헤더로 제공자 캐시를 고려하게 할 수 있다.",
+            "Hugging Face는 마진 없이 제공자 가격을 그대로 청구하고(Pro는 월 소액 크레딧), 언어 모델용 자체 API 키 사용은 중단되지만 이미지·비디오 제공자에는 계속 쓸 수 있다.",
+            "OpenRouter 측정 기준 용량 오류는 46% 줄고 첫 토큰 시간은 16.9%, 처리량은 16.3% 개선되었으며, 챗 모델은 OpenAI Chat Completions·Responses API와 Anthropic Messages API로 접근할 수 있다.",
+            "OpenRouter 상위 50개 모델의 주간 토큰 중 오픈 모델 비중은 2025년 10월 26.8%에서 2026년 9월 말 71.7%로 늘었고, 오픈 모델은 평균 비용이 폐쇄형의 약 4분의 1이다."
+          ]
+        },
+        {
+          "title": "Tencent Hy4 Flash 공개… 100만 토큰 저비용 멀티모달",
+          "summary": "약 2,200억 파라미터 중 토큰당 120억 개를 활성화하며 KV 캐시를 Hy4의 1/6로 줄였다. API 요금은 100만 토큰당 입력 0.070달러, 출력 0.281달러다.",
+          "sources": [
+            {
+              "title": "Tencent Hy4 Flash - 100만 토큰 컨텍스트를 지원하는 저비용 멀티모달 모델",
+              "url": "https://news.hada.io/topic?id=37434&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Tencent Hy4 Flash는 총 약 2,240억 파라미터(Engram 640억 포함)에 토큰당 활성 120억 개이며, 네이티브 멀티모달과 100만 토큰 컨텍스트를 지원하는 Hy 계열 중 비용 효율이 가장 높은 모델이다.",
+            "API 요금은 100만 토큰당 입력 0.070달러, 출력 0.281달러(Hy4는 0.834달러, 2.501달러)이고, KV 캐시는 Hy4의 1/6이며 강화학습으로 평균 출력 토큰 수를 50% 줄였다.",
+            "내부 WorkIndex에서 작업당 비용은 Hy4의 1/20이면서 성능은 Hy4 preview를 소폭 웃돌았고, WorkBuddy 사용자 85명의 블라인드 평가에서 만족도는 Claude Haiku 5.5에 근접했다.",
+            "딥 서치, 문서 처리, 슬라이드 제작, 간단한 프런트엔드 데모, 컴퓨터 사용 같은 일상 생산성 작업에 권장되며, 장기 소프트웨어 엔지니어링 같은 복잡한 작업에는 Hy4를 권한다.",
+            "가중치는 GitHub·Hugging Face·ModelScope·AtomGit에 공개됐고 OpenRouter에도 출시됐으며, 11월 30일까지 WorkBuddy에서 무료이고 TokenHub API는 50% 할인된다."
+          ]
+        },
+        {
+          "title": "OpenAI 모델로 칩 설계 개선, AMD GPU에서 최대 14% PPA 향상",
+          "summary": "자체 추론 칩 Jalapeño와 AMD 칩 회로를 개선했다. AMD 설계에서 최대 14% 개선을 얻었고 일부는 이미 제조용 설계에 반영됐다.",
+          "sources": [
+            {
+              "title": "OpenAI 모델로 칩 설계 발전시키기",
+              "url": "https://news.hada.io/topic?id=37441&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "OpenAI says its models delivered a year's worth of chip optimization on top of AMD's own engineering",
+              "url": "https://the-decoder.com/openai-says-its-models-delivered-a-years-worth-of-chip-optimization-on-top-of-amds-own-engineering/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Advancing chip design with OpenAI models",
+              "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "OpenAI가 AI 모델로 자체 추론 칩 Jalapeño와 AMD 칩의 회로를 개선해 실제 제품 설계에서 전력·성능·면적(PPA) 개선을 확인했다.",
+            "Jalapeño에서는 모델이 제안한 변경으로 표준 셀 면적이 벡터 유닛 약 13%, 행렬 유닛 약 10% 줄었다고 추산하며 일부 최적화는 실제 실리콘 초기 구동에서 검증했다.",
+            "AMD 주력 GPU IP에서는 고도로 최적화된 기준 설계 대비 최대 14% PPA 개선을 얻었고 일부 변경은 이미 제조에 넘긴 설계에 반영됐으며, 차세대 CPU 주요 블록에서도 한 자릿수 퍼센트 개선을 검증했다.",
+            "오픈소스 RISC-V 코어 PicoRV32와 Ibex 평가에서 GPT‑6.2 Astra가 가장 높은 평균 점수를 냈으나, 요구사항에서 새로 설계할 때 원래 코어의 일부 기능을 생략할 수 있어 점수가 높아진 면이 있다.",
+            "OpenAI는 Synopsys와 함께 EDA 도구를 전문가처럼 쓰도록 GPT‑Synopsys를 훈련하고 있으며, 모델의 RTL 변경은 Synopsys 도구로 동작 보존 여부를 검증했다."
+          ]
+        },
+        {
+          "title": "Claude 최신 모델이 대규모 단백질 서열로 학습된 정황",
+          "summary": "한 블로그 실험에서 Fable 5.2의 서열 예측 정답률은 실제 단백질 54%, 섞은 대조군 9%였다. 비교한 다른 LLM은 두 값의 차이가 거의 없었다.",
+          "sources": [
+            {
+              "title": "Claude는 대규모 단백질 서열로 학습됐다",
+              "url": "https://news.hada.io/topic?id=37436&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Claude was trained on protein sequences at scale",
+              "url": "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "다음 아미노산 예측 실험에서 연구가 거의 없는 단백질에 대해 최신 Claude 모델(Fable 5.2, Opus 5.5)만 뚜렷한 서열 예측 능력을 보였고, 이는 대규모 단백질 서열 학습을 뒷받침하는 근거라는 것이 글의 주장이다.",
+            "Fable 5.2의 정답률은 실제 단백질 54%, 순서를 섞은 대조군 9%이며, GPT·Gemini와 오픈웨이트 7종은 두 조건의 차이가 거의 없었다.",
+            "Fable 5.2는 시험한 모든 공개 단백질 언어 모델(ProGen3-3B, ProtGPT3-10B 등)을 앞섰고, Opus 5.5는 순서 정보에 따른 정답률 차이 기준으로 ProtGPT3-10B와 비슷했다.",
+            "단백질 계열 규모가 클수록 성능이 올랐고, 논문이 전혀 없는 계열과 추론 토큰을 쓰지 않은 응답에서도 유지돼 문헌 지식이나 응답 시 추론만으로는 설명하기 어렵다.",
+            "가정한 학습 마감일 이후 공개된 단백질 56개에서도 능력이 이어졌지만 마감일은 확인된 사실이 아니고 표본이 작으며, 구조 예측이나 변이 효과 평가로 확장되는지는 확인하지 않았다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 64,
+      "failedFeeds": [],
+      "overview": "코스피는 수능으로 10시에 개장해 5090선에서 출발했으나 장중 5000선 부근에서 등락하며 삼성전자·SK하이닉스가 엇갈렸다. 엔비디아 호실적에도 미국 증시가 혼조였고 연준 긴축 우려가 부담인 가운데, 한중 FTA 후속협상 타결에 따른 중국 소비·여행 관련주가 부각됐다.",
+      "keywords": [
+        {
+          "term": "코스피 5000선 공방",
+          "desc": "수능 개장 지연 속에 코스피가 5090선 출발 후 장중 5000선을 오르내리며 지지 여부가 시험대에 올랐다."
+        },
+        {
+          "term": "한중 FTA·한한령 해제",
+          "desc": "서비스·투자 후속협상이 실질 타결되면서 뷰티·항공·엔터·레저 업종이 수혜주로 거론됐다."
+        },
+        {
+          "term": "엔비디아 실적 이후 AI 투심",
+          "desc": "엔비디아가 호실적에도 5거래일 연속 하락해 AI 투자 부담이 부각되고 AMD·브로드컴이 강세를 보였다."
+        },
+        {
+          "term": "앤트로픽 IPO",
+          "desc": "앤트로픽이 공모가 83달러로 역대 최대 규모 IPO를 확정해 AI 시장 관심이 커졌다."
+        },
+        {
+          "term": "연준 매파 발언",
+          "desc": "월러 이사의 50bp 인상 주장 등 매파적 기조가 증시 투자심리에 부담으로 거론됐다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 수능 개장 후 5090선 출발, 장중 5000선 등락",
+          "summary": "코스피는 수능으로 오전 10시에 개장해 0.45% 오른 5090.04에 출발했고 코스닥도 0.83% 오른 668.31로 시작했다. 이후 삼성전자·SK하이닉스가 엇갈리며 장중 5000선 아래로 내려가는 등 등락을 반복했다.",
+          "sources": [
+            {
+              "title": "[포토] 장중 5000선 아래로 떨어진 코스피 - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55czB1aDNaS1NORmZ1RnZCOVl2T05QTW5hM3J3MzI1cDgwV3p2ZW9kdFBfSG9jUTNhQlNCcVlXYVFKTU5uaFJqMTkybjloNWUyRWhRQW5DbWVwY3RuNUhWRA?oc=5",
+              "source": "아시아경제"
+            },
+            {
+              "title": "[속보]코스피 5000선 또 깨져…장중 1%대 하락세 - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GZHdrRFdKcjU0SC1tUWlQaEZtQ3diWEgxSGo0clg2TkVvOFNRQlNnb2trcUlpSDRIQlAzOFFGX0lIbDJhaU4tRHBtTmZ3LXA5blY5U09VUVVHWUNwMkNzZw?oc=5",
+              "source": "아시아경제"
+            },
+            {
+              "title": "코스피, 5070선 출발 후 등락 반복…코스닥도 상승세 - 강원도민일보",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00cVQwZ3dUUWlzVVhlRHlfNEk1VUNOTXdzdjFKbzZLQlRfTnpIR3BYQUp3djFfblE4Mm1LM2xSV2RWRUt0b1VPQ3N2am5USjdqWm92T3gtRFNUcHMySGVOdEpkakNGM28?oc=5",
+              "source": "강원도민일보"
+            },
+            {
+              "title": "코스피, 美 증시 혼조 속 장 초반 5060선 등락···삼전·닉스 엇갈려 - 서울파이낸스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JSmw0Wm1zV0FfUFJDbVBiOGtDcE5BM1dBSFVvZ2hvNFdwWGt6Z2VKY3E0RTlaOXd1QUxFcFJ2SWdhSkRIVkQtcjVTYXRyWHdDXzhZeHhpc25jM2s2dlJkQWxJX3NLd1Zxbmc?oc=5",
+              "source": "서울파이낸스"
+            },
+            {
+              "title": "[속보]수능 한파가 코스피에도…1% 이상 내리며 5000선 깨져 - 뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BSGZWWmJOZVNIckRLb29HQ3B0VWJoNW5XN0JMSWRyRUR0N2xYMENyWUVWTUszT0FJOVJmVGRHZXhnZmhGWkFOMVgyRlo4V2U4aDlIb2xLRGxoZmN0RXlFbzl3?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "코스피 0.45% 오른 5090선에 출발…수능으로 오전 10시 개장 - 전자신문",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qLVBJVm5PZUctdUQ0XzdPNTh6MUxLNXZHWmpTQ1ZlNWVnWEEybm9OQ0N3MEpYUWVlRXdOZERwUUdQb3R3QXJXSnU5UXphQQ?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "코스피 상승에 제동…삼성전자·SK하이닉스 동반 흔들 > 뉴스 - 지데일리",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DT0ZSbzJDc3pKNkJHMnNRaXR3WUhkU29kQm9rYTlzMnVTRHM3MUtuS1lOVFlVMmVQMkNhREVVRklldW1sOVVfZWZ3d3FvNFI3ZzRSRUZKRVlBVDQwSTFEaWdpN3dXYWtDNlpqeQ?oc=5",
+              "source": "지데일리"
+            },
+            {
+              "title": "코스피, 5090선 회복···AI 투심 반등 기대 - 이뉴스투데이",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55LUZjdzU3UUk5NjYtNEZVSHhVY3I3ZURzTVRISlljdlgzdEtzdVBZajc1VWt1dmRncXV3ZG9IOUVpSHhiTDdGc3NPVjNpZkNuQzc2NG1JbVEwUE1UeTZMa0NNWGZhY2tpd3YxSC1aUlpMZ9IBdEFVX3lxTE1XbnJ0UEFnOGZxSHBGdXdGVVZpQzF3ZlNHMjhpa3ctTVYwemlCT1lGQ2pCWW9ZTjlzWnpQRXo3NlIxLWFBaFdkSFZxM0FhUVBlSW5QZHUtZEtGejZYUnRiUUlSeUYtSUhYNnZmX3lVZHA5M1Yy?oc=5",
+              "source": "이뉴스투데이"
+            },
+            {
+              "title": "코스피 2%대 반등…엔비디아 호실적에 5000선 탈환 - 센머니",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QSFhOS0NqSGRWZE45RHd4OG41c2F2ZlhPTWp5d0lhMG55N09NWWJxbFNtS0FOZkkyWGNrRWFyNW1VdnVDeVh4ekctdEcwUHI1Y1NqcTlaRHVWVkNLa00wZjF1R1VjTDc4OUYzWA?oc=5",
+              "source": "센머니"
+            },
+            {
+              "title": "수능날 찬바람에도 증시는 빨간불…코스피 5100선 코앞 - 더팩트",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qcElqX2hqRUhYeU1jVG9DS0dSbEJsZ2x5czVPelBjUmtCRmdSbmQ2NDhtN1Q5cFVRZGpwanRJM1NnMmtybjNIUTRyOW45bllFVVN2QXg0NUNxZ9IBVEFVX3lxTE55YUVRRXFhcThyd000UmNuTWt3am5fVUVNQl9CX2JlMzRQYkVIcjhNRGZHRUpBRDZlS1Z2U3k5b2Zqb05aS0tBbV9nMnVMNzFQR2FJVg?oc=5",
+              "source": "더팩트"
+            },
+            {
+              "title": "[코스닥] 5.50p(0.83%) 오른 668.31(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261119053400008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스피] 22.60p(0.45%) 오른 5,090.04(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261119053300008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "수능날엔 주가 떨어진다?…10년치 코스피 성적표 살펴보니",
+              "url": "https://www.hankyung.com/article/202611196398i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[마켓라이브]11월 19일 증시",
+              "url": "https://www.hankyung.com/article/202611196160i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "엔비디아 호실적에도 뉴욕증시 혼조…매파 연준 우려",
+          "summary": "18일 뉴욕증시는 엔비디아가 예상을 웃돈 실적을 내놓고도 5거래일 연속 하락하며 S&P500이 5일 연속 내렸고 나스닥만 0.4% 올랐다. AMD·브로드컴 등 대안주는 강세였고, AI 투자 부담과 연준 매파 기조가 코스피 부담으로 거론됐다.",
+          "sources": [
+            {
+              "title": "엔비디아 호실적도 못 막은 투심…매파 연준에 코스피 고전 예상 By EBN - Investing.com 한국어",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1Ylk2V3Q2eUhIWmNyazFtUGVOWnNUWVRiLUxIUUtqSXdTNV9ZZkFLb3NaMFdNN0ZmZ3l2ZXN0MDVYMEYwSVZRSlEwMDZRdXFRZmxGOWRVblo2Ym1CRHNSdXI5TXh0VnBTemdoUEtZN3o?oc=5",
+              "source": "Investing.com 한국어"
+            },
+            {
+              "title": "한달 만에 27% ‘폭락의 눈물’…CEO 리스크까지 겹친 엔비디아 앞날은",
+              "url": "https://www.mk.co.kr/news/stock/12213292",
+              "source": "매일경제"
+            },
+            {
+              "title": "“한번에 50bp 올리자” 월러 연준 이사 발언이 미친 역설적 효과",
+              "url": "https://www.mk.co.kr/news/business/12213215",
+              "source": "매일경제"
+            },
+            {
+              "title": "엔비디아 호실적에도 S&P500 5일연속 하락…나스닥만 0.4%↑(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261119010551072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "엔비디아 5일 연속 하락 속 AMD·브로드컴 대안주 강세",
+              "url": "https://www.yna.co.kr/view/AKR20261119017100009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "엔비디아 '깜짝 실적'도 소용 없었다…S&P500, 5일 연속 하락 [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026111961206",
+              "source": "한국경제"
+            },
+            {
+              "title": "엔비디아 실적보다 AI 투자 부담…힘 못 쓰는 뉴욕증시 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202611196100i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "한중 FTA 후속협상 타결…한한령 해제 기대 수혜주 부각",
+          "summary": "한중 FTA 서비스·투자 후속협상이 실질 타결되며 증권가는 레저·미디어·엔터와 뷰티, 항공주를 수혜주로 꼽았다. 다만 게임·엔터는 실제 실적 확인이 필요하다는 신중론도 나왔다.",
+          "sources": [
+            {
+              "title": "한한령 해제에 '들석'…증권가 꼽은 수혜주는?",
+              "url": "https://www.hankyung.com/article/202611196544i",
+              "source": "한국경제"
+            },
+            {
+              "title": "“300억짜리 드라마, 210억 더 번다”…한한령 해제 수혜주라는데 [오늘 나온 보고서]",
+              "url": "https://www.mk.co.kr/news/stock/12213253",
+              "source": "매일경제"
+            },
+            {
+              "title": "한국에 푹 빠진 중국 MZ 여성들…FTA 타결에 뷰티株 '들썩' [분석+]",
+              "url": "https://www.hankyung.com/article/2026111961546",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"제주항공, 한중 FTA 타결 수혜 기대…목표가↑\"-하나",
+              "url": "https://www.hankyung.com/article/2026111961146",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"중국 문 열리나\"…'30% 폭등' 하루 만에 분위기 뒤집힌 종목 [분석+]",
+              "url": "https://www.hankyung.com/article/2026111852206",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "제주항공",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "한중 FTA 타결로 중국 노선 수요 확대가 기대됨"
+            },
+            {
+              "name": "화장품",
+              "kind": "sector",
+              "effect": "good",
+              "reason": "중국 소비자 수요 확대와 FTA 타결 기대"
+            }
+          ]
+        },
+        {
+          "title": "앤트로픽, 공모가 83달러로 역대 최대 IPO 확정",
+          "summary": "앤트로픽이 공모가를 83달러로 정해 940억달러 규모로 스페이스X를 제치고 역대 최대 IPO를 기록하게 됐다. 국내에서는 코스피 5000선 시험대와 함께 주목받았다.",
+          "sources": [
+            {
+              "title": "앤트로픽 공모가 83달러…스페이스X 제치고 역대 최대 IPO(종합2보)",
+              "url": "https://www.yna.co.kr/view/AKR20261119010052091",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "미중러 정상회담, 앤트로픽 상장…코스피 5000선 시험대 [오늘 아침 당신이 알아야 할 7가지]",
+              "url": "https://www.hankyung.com/article/202611196104i",
+              "source": "한국경제"
+            },
+            {
+              "title": "앤트로픽 공모가 83달러로 결정…940억달러 역대 최대 IPO",
+              "url": "https://www.hankyung.com/article/202611196053i",
+              "source": "한국경제"
+            },
+            {
+              "title": "골치 아픈 엑셀도 한마디로 ‘뚝딱’ … GPT 꺾고 ‘세기의 상장’하는 앤트로픽",
+              "url": "https://www.mk.co.kr/news/stock/12212672",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "KB증권 \"중국 AI 인프라 투자가 미국 수요 둔화 상쇄\"",
+          "summary": "KB증권은 중국의 독자적 AI 인프라 투자가 미국 반도체 수요 둔화를 상쇄할 완충판이 될 것이라고 분석했다.",
+          "sources": [
+            {
+              "title": "KB증권 \"중국 AI인프라 투자가 미국 수요 둔화 상쇄할 것\"",
+              "url": "https://www.yna.co.kr/view/AKR20261119025700008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"중국 독자적 AI 인프라 투자, 미국 수요 둔화 상쇄할 완충판\"-KB",
+              "url": "https://www.hankyung.com/article/2026111961996",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "good",
+              "reason": "중국 AI 인프라 투자가 미국 수요 둔화를 보완할 전망"
+            }
+          ]
+        },
+        {
+          "title": "NH증권 \"K뷰티 내년 수출 178억달러, 역대 최대 전망\"",
+          "summary": "NH투자증권은 내년 K뷰티 수출액이 178억 달러로 역대 최대치를 경신할 것으로 내다봤다.",
+          "sources": [
+            {
+              "title": "NH증권 \"K-뷰티, 내년 수출 178억달러…역대 최대치 경신 전망\"",
+              "url": "https://www.yna.co.kr/view/AKR20261119027100008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "화장품",
+              "kind": "sector",
+              "effect": "good",
+              "reason": "내년 K뷰티 수출이 역대 최대로 전망됨"
+            }
+          ]
+        },
+        {
+          "title": "DS증권, 해성디에스 목표가 12만원→7만5천원 하향",
+          "summary": "DS투자증권은 해성디에스 목표주가를 12만원에서 7만5천원으로 낮췄다. 동종기업 주가 하락을 반영한 조정이다.",
+          "sources": [
+            {
+              "title": "DS증권, 해성디에스 목표가↓…\"동종기업 주가 하락 반영\"",
+              "url": "https://www.yna.co.kr/view/AKR20261119026900008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "씨어스, 코스닥150 신규 편입",
+          "summary": "씨어스가 코스닥150 지수에 신규 편입 종목으로 선정됐다.",
+          "sources": [
+            {
+              "title": "씨어스, 코스닥150 신규 편입 선정 - MEDI:GATE NEWS",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zaTlPVDRCY0xNQzYyQ0RrSXM2cmhibEkyS2tsQ2dzbkpFSmFIRF9Kd2l0MWV5Z3ROQXdCV1pVN2JPeXlXUHVaMVNzcnBfMWZHSU5qbmJXUQ?oc=5",
+              "source": "MEDI:GATE NEWS"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 42,
+      "failedFeeds": [],
+      "overview": "S&P 500이 5거래일 연속 하락해 6월 이후 가장 긴 약세 흐름을 보였고, 엔비디아 실적 이후 AI 투자 피로감과 연준의 추가 금리 인상 우려가 시장을 눌렀다. 한편 앤트로픽이 공모가를 $83로 확정해 기업가치 1조 5천억 달러 규모의 대형 IPO를 앞두고 있고, 사이버보안주는 강세를 보였다.",
+      "keywords": [
+        {
+          "term": "연준 금리 인상 우려",
+          "desc": "10월 FOMC 의사록에서 추가 인상 기조가 확인됐고 월러 이사가 0.5%p 인상 가능성까지 언급해 증시 부담이 커졌다."
+        },
+        {
+          "term": "엔비디아·AI 거품 논쟁",
+          "desc": "엔비디아가 견조한 실적을 내놨지만 CEO 승계, 수출 통제, 중국 문제 등 불확실성이 부각되며 AI 투자 지속성 논쟁이 이어졌다."
+        },
+        {
+          "term": "앤트로픽 IPO",
+          "desc": "공모가가 예상 범위를 웃도는 $83로 정해져 대형 IPO의 시장 영향에 관심이 쏠린다."
+        },
+        {
+          "term": "시장 breadth 악화",
+          "desc": "러셀2000 데스크로스와 소수 종목 쏠림이 지적되며 상승장의 균열 신호로 거론된다."
+        },
+        {
+          "term": "사이버보안",
+          "desc": "팔로알토 네트웍스가 전망을 상향하며 기술주 내에서 보안 업종이 반등을 이끌었다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "S&P 500 5거래일 연속 하락, 6월 이후 최장 약세",
+          "summary": "S&P 500이 5거래일 연속 하락해 6월 이후 가장 긴 연속 하락세를 기록했다. 엔비디아와 중국 관련 우려가 지수를 눌렀고, 엔비디아 실적과 연준 의사록 발표 후 일부 보도에서는 혼조 마감으로 전해졌다. 소형주 데스크로스와 시장 폭 악화도 약세 신호로 지적됐다.",
+          "sources": [
+            {
+              "title": "A fifth straight drop for the S&P 500 drags Wall Street to its longest losing streak since June - Castanet",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONHo5M3QxZElLdmNieXprTHNGNWV3Y3ZXWXFPM0tldm1ENlA0UzFveGpPbXZHYUV1TnV6RW01QnltVzc0U2pqQ0FZbUZhOG14TE9CVVp3aUNiRlhmUV9ZOElXUkxZSlVxR2lnTVY2aTFnTHlnVC1UU2NWa2dBLUNPZHpjNUZ2cWhIMUNRMEU4WG5JbEpIWHpJVDRuZ3ZMVEQzT3BnN2Rrcm9RdDlCaEFNOWo5ci02SlRDOEFpSTFTWEp2QlRSSXZzUWxDRzFlVFpVUGZSQXhvT2c?oc=5",
+              "source": "Castanet"
+            },
+            {
+              "title": "A fifth straight loss for the S&P 500 drags Wall Street to its longest losing streak since June - hngnews.com",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMWdnaTJCMzVGWWJIUDcwTjNOcFp1Vl9LeVlFMk14NkU5VmtBazIxOWJBSEhzTGhncVFYaTBjSFhfb2VER2UwV25pT0NvbFNwa05JcFg0Tm15RTNrcXRQNUJEOGtabGFlLVlPSzMwTE5RM0l3cTQ2UjEwaGJYSlQzM0ExQUh0YV91YzMzaXdWZGZNOVZtMUZLWnhfbXR2cHh1M0ZkaTFqRWhRZGtPckRTV2F6aEltZ3RUNGNPaUNfRlBzRGliX3VVcWQwdXFIZFEyMkFwMkhnOWs3bjY1cERuRl9zWGlQcFBHRm42M2pB?oc=5",
+              "source": "hngnews.com"
+            },
+            {
+              "title": "U.S. Stocks Extend Slide on Nvidia, China Fears - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWFF6T2tpa2JWRXltSGhKSThhb0FaSFJ4OUpfQko5N2IzRFBraDNmdjBtaGxnWkZaMTh3a2hmSm9tcmlHMjRMU0lPcTZScHFWRHo2d0pHZlZKMUhNVGphMURVTzNCRFdTMGt2TmpzRjZBaGdpZ1hLYk14X1RQSVFuV0VPS2dPdVVTWC02VmFlVVZzTTg?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "U.S. Stocks Mixed, Nvidia Down Again Ahead of Anthropic IPO - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXo2WlZpcTltVUpERGFLMVFlbzk3NkhYcVJsSGFCRk1ZeEV3eTBTa2ZhbEx5dHVpZTAxTFFXc1o1Mzc2WHJ1cHFFZWFGVS1GUGxyaGJfOU9KdHF3ZWxaQmZHTWh6bDB0N0JUOVNpbzdpTDZRWGZnY2p0d3lEcXVJcERPZEVwM01QdUdLRWkwN0M2YnNzMk1QbjdlckU?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "US stocks: Wall Street ends mixed after Nvidia earnings, Fed minutes - The Business Times",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ0pvc1E1c2JJMzRLM2ZzaFRoRjAtR2c5RHYyekZUeTZuNzdMVUdyQnExeGVleGtMQ3llenM3LUFIOVZIeFE4UXh5clF0dXFSYktfYldVYXk2cTB0clFhQUllQVpPNXo2dUZ1MDROeWZKemVnNS1LZzVmMzQtM2hYd3FINXpaX25nQzg3UHRsX0hmd3AwR1E5a1h3UnlaQ2dDeHlOcVg4cEVmUU1rZHA0TVZnTnFCNFpMRHlyeG5NdUlmcl9YN3FXbHdPaVVfVUp0bXNxM1Z6ZXFfRS1v?oc=5",
+              "source": "The Business Times"
+            },
+            {
+              "title": "Wall Street ends mixed after Nvidia earnings, Fed minutes - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWW5jUWw3eWpMVDFtWWJvWUxCOWVfblVVMmt1Vk45aW82c0M3dkswaHVNalpCM3dDWHdBM0lwVUhLMGhVUldUT0lYVmNNek4xNlJmVkJVdzBQYVM1Ni1IbklGTjVZUElxYy12dG1uWUJyb2NQbHE5bUlMdXpwdkhqZTJGb0lCWlBha3ZqUHpkb3ZCdmtEYlAzLWRhVjFtZ0tlWHc?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "What the ‘death cross’ in small-cap stocks means for the rest of the market",
+              "url": "https://www.marketwatch.com/story/what-the-death-cross-in-small-cap-stocks-means-for-the-rest-of-the-stock-market-edd8e86e?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Wall Street's Four-Year Bull Run Shows Cracks as Mega IPOs and Narrow Breadth Flash Warnings - BigGo Finance",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xeTRIN1NVNjZvT25BekQtaGZ4aWc3Z1BhSWhWbC1JeU5lTGRuVDcycC1hX3hpOWhuNV9xYW5EMUdGT05PQkRjQ01xVzM2YnpCV19lQWJRNkY0ZjFQNGg5RlhMekJFRmxCeFB3SnlEQnEzaUdEY3c?oc=5",
+              "source": "BigGo Finance"
+            },
+            {
+              "title": "Has the stock market’s slump hit bottom yet? Here’s what these contrarian indicators say.",
+              "url": "https://www.marketwatch.com/story/has-the-stock-markets-correction-hit-bottom-yet-heres-what-these-contrarian-indicators-say-f9104879?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "The stock market is being rocked by the biggest shake-up in a generation as tech falls behind",
+              "url": "https://www.marketwatch.com/story/the-stock-market-is-being-rocked-by-the-biggest-shake-up-in-a-generation-as-tech-falls-behind-66c1f281?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "3pm Markets Update - RTE.ie",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zaklLbmI2OC1vTWl0OFlaZkdjWGdLbm1kNjJIYWVrWDJ1SGJ4ZUMzV2NSYnUzaDBGZDVaemhaU0tsTGhNTi02VDQxVlZUcldV?oc=5",
+              "source": "RTE.ie"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "연준 의사록 \"추가 금리 인상 예상\"…월러 \"0.5%p 인상 가능\"",
+          "summary": "10월 FOMC 의사록에서 연준 위원들은 추가 금리 인상을 예상했고 AI가 물가에 미칠 영향을 우려했다. 당시 금리는 3.75~4%로 동결됐다. 월러 이사는 인플레이션이 목표를 웃돌아 시장에 충격을 줄 수 있는 0.5%p 인상이 필요할 수 있다고 말했다.",
+          "sources": [
+            {
+              "title": "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show",
+              "url": "https://www.cnbc.com/2026/11/18/fed-minutes-october-2026.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Fed’s Waller says central bank may need to ‘shock people’ with half-point rate hike",
+              "url": "https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Stock Market Today, Nov. 18: S&P 500 Breaks Key Support as Fed Minutes Signal More Rate Hikes Ahead - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOG1iSHJLMkVaUFBRdnpDYmFaMk8tNnFlTTdjNjd1VUdpVW9tOE9paklOR1dIQzlNZFpCVGJwMWpXWGE0YndfV3lXY19UOHlmT2YxUXlHNlAyOWVOcVp0d0NiLURTMmtZTXc5MkpPei01cmNVdy0ycTdEQ0hNaTRVTEJiTDVWVk11Nl9pbld3Sk1lTktUaEEtN05HLWNGOHFJNmROT3NranFtbXdsMEVmdUhrWnhaLTRrQXNSaXhQWkVKVUNGWllRV2hzVVhVRHp1UGo1RXd5SWhuRzZjN3hKREpfM1hHX1k0MWpKM0g2REQ4cG8?oc=5",
+              "source": "The Motley Fool"
+            },
+            {
+              "title": "Wall Street Mixed as Rate Hike Anxieties Dampen Sentiment - SBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpV2EzeHFpSm9aU3Q2MnU4Rk80d0ZOZU03d2g1WFJWS1VXVlByR1RjSk1qUi1mX0g4WmRkQlVJaFk2WDk3UkdlRjZmaWhfVDVMaUlfM25YTUp4dVZrXzhHR2ZLMUlLY0t5RXhjZkxn0gFmQVVfeXFMUHhzN0tVTHFNVkVWZ0h0S1lMSXhsVXhPV3U3QmtVX1Z5OU55ZVY5YjNlUndteXE0UHJNSEx1N0hacVFmdmdOZDA3bnpacVlHRHl2SFJpM0FvQ1hYTDJmVDhqaGxURU5B?oc=5",
+              "source": "SBS 뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "엔비디아 실적 양호했지만 시장 반응은 엇갈려",
+          "summary": "엔비디아는 안심시키는 실적과 전망을 내놨으나 월가 평가는 갈렸다. CEO 승계, AI 생태계, 수출 통제, 중국 문제 등 네 가지 불확실성이 부각됐다. 시가총액 감소와 AI 거품 논란도 이어지고 있다.",
+          "sources": [
+            {
+              "title": "Nvidia Delivers Reassuring Results, Outlook. But Wall Street Split. - Investor's Business Daily",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObHpoYzVnOGhBdFcwdk92al85TVZqYW41YTh0dzM5VmpPR3B2N1o3UURqN2E5MWkwcFRGaVJQQlRBTTZHNDZZc1hHZ2V0Z0loblRUUTFlaFJzZXNPU0tINHRVSFNHY2E0M2hlTl95T3ltVkZ6WXNhd1hJMlN2YzBGaW8tYlQ2NzB3WFhUMkplTQ?oc=5",
+              "source": "Investor's Business Daily"
+            },
+            {
+              "title": "What’s next for the AI trade after Nvidia’s blowout results are met with a shrug",
+              "url": "https://www.marketwatch.com/story/whats-next-for-the-ai-trade-after-nvidias-blowout-results-are-met-with-a-shrug-853c7abe?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Nvidia’s booming demand is ‘hard to ignore,’ but these four questions loom over the stock",
+              "url": "https://www.marketwatch.com/story/what-wall-street-analysts-are-now-saying-after-nvidias-beat-and-raise-quarter-9311c85d?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Nvidia lost $750B, its CEO, and Wall Street's patience. The AI bubble question is now. - Latin Times",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU0dRWnhDZFhLQ3lBVUpOelhhMm5wNWdIaVV6VFQxRDRuMUw2ZUZ6OGM1c3J0WGh0NzByVE5rcGdzRW9fQ0FHaUFaTW5UdERIMy1yMGMtTlROc1JFT1BIc0Vva1dKS2V4b3A1eDNiVElPNldvWGpiY1ZNdFloTjZ6Zk9QYzZmdFhmUXF6UXhPM2U3UVVqUG9BdHQxb2pOdWZSRjV2SHFvYm42U2U0WDFEckwzdU82UTQ?oc=5",
+              "source": "Latin Times"
+            },
+            {
+              "title": "‘Nvidia’s turmoil has me spooked’: Should I sell my stocks and buy real estate — or ride out the storm?",
+              "url": "https://www.marketwatch.com/story/nvidia-spooked-me-should-i-sell-my-stocks-or-ride-out-the-market-turmoil-560583c6?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "CEO 승계와 수출 통제, 중국 관련 불확실성이 부각됨"
+            }
+          ]
+        },
+        {
+          "title": "앤트로픽, 공모가 $83 확정…기업가치 1조 5천억 달러",
+          "summary": "앤트로픽이 강한 수요를 바탕으로 예상 범위를 웃도는 $83에 공모가를 확정했다. 기업가치는 약 1조 5천억 달러로 평가되며 기록적인 데뷔가 예상된다. 선물은 IPO를 앞두고 상승했다.",
+          "sources": [
+            {
+              "title": "Wall Street futures climb ahead of Anthropic’s $1.5 trillion mega IPO - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSWVHX0Z2QmJsRmlmMmNYaDE2bUtucnlURUJrSjVPQ0FrTC0wSm1iUU5yYWtVNGlpTjlvNGwwTnBQRVdITTdEbDB2OEQ1SU1qN1F1eW9GQ1dXUEZmQWN1X21zQlkwaWV2TDJVLWxtQmp2VHVZYmd3OWx5bE96SE93cENMNVQ5NXB0c2xqNE8yd0lIYUVKQmVseXZ4SnQwNks4em9QUUY3eDF2VHBZMEJxLWRCcUJvZGJ6M0ltcG5RR2I?oc=5",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Anthropic sets share price at $83 for stock market debut, above expected range - The Guardian",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeFBzdE04UURGVW9hMHJRNm1JLTI4NS01eGczYnhHRy1Fam5Na2RaajdaS1lwcnRhVHNfTWRZelRWSHNSVFJYM05CbmV5ZTViWG9laHFaNDFZQTlQbmJSNFFvY0M5SWFBQklMWVN1Mi14LWR6QVV2LXE5UEtJYkFicHU3cVUzVmlOSU1TMTF5MFhSRkk?oc=5",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Anthropic’s $83 IPO price puts it on track for a record-breaking debut on Wall Street. Here’s what it means - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQmEtRzVlbGY4bUNlRDJ2UWZTdE9GRm1ZOFpZTGs4ek1jaFRkRDl5X29ZUUNYdmVWYWJPX2Y0OU5jRDZfSlNJel9tMUJkNUdyb3FZb2ozcW93Z2J4OV94VXNQVFpZNlVNdWJiSnlnV1VfMjg1Wmw5T0wzSHRsTnVVZ2gxdHUycXp5eWhFMm9pRU50dFhPVG9j?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Anthropic Prices IPO at $83 a Share on Strong Demand - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1dQS0xwaGdEa3NFS3B0NzlPZnJyUC01VjFHU0s1TkJnZkEycHpwUm1uQTBfYUYzRE1zUjJsQ05xelp2SGlYbWl3aklQdWdlOXFXbF9aRTc4Sk50dW5MQWZsRnVULUVaaFBMTmpmai1Fb3RsenBWWHBOTEt5MmNrZTlwSFY?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Anthropic reportedly prices its IPO at $83 per share, valuing the AI giant at $1.5 trillion - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNklqMVdMV1diTGxyS2QtOVlIZWtVZk9TcXEtVFk5Y0hvMW9NR3hXMzlIWDc0d1hBWjQzVUV4Vnk5Z1VWNlpVdjcxcFZUam42OFF2Wl96a0VYbG9iSnRpeExKYU4ySWNKekVfMW52aDMzcUdJZVRIM3JTV2ZPRERieExJMDg3cmo0dzRHX0J0SHVmb1lQZ2ZV?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "팔로알토, 전망 상향에 사이버보안 랠리",
+          "summary": "팔로알토 네트웍스가 현재의 위협 환경과 향후 수요를 이유로 전망을 상향했다. 이에 사이버보안주가 기술주 반등을 이끌었다.",
+          "sources": [
+            {
+              "title": "Palo Alto Networks’ stock gets a fresh AI-fueled boost from earnings",
+              "url": "https://www.marketwatch.com/story/palo-alto-networks-stock-soars-as-earnings-show-ai-has-upped-the-stakes-for-cybersecurity-308e34b8?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Tech Stocks Boosted by Cybersecurity Rally - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLTRtOGhqWkZmcVhtaUlHYW1INGxOOE1zOC14aU9ja2lUajZ4c2lnNXRybk5Vb0NjSzNHM2drMjk5WVJfWnVpRUVsS24yNE90RUpZY09BalZZZG1hOXBiUURQNGY2eFlwR0tCdy1hRGRVVXRVMXAyeXN3ZDFlVHhfd29FYkJZMHI5eHI3bDNWTQ?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "팔로알토 네트웍스",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "위협 환경과 수요 증가를 이유로 전망을 상향함"
+            }
+          ]
+        },
+        {
+          "title": "구리 가격 급락이 AI 인프라 구축에 부담 될 수 있다는 지적",
+          "summary": "향후 수년간 AI 수요를 충족할 만큼 구리를 채굴하기 어려울 수 있다는 분석이 나왔다. 구리 공급 제약이 AI 인프라 확장의 변수로 거론된다.",
+          "sources": [
+            {
+              "title": "How copper’s plunge could hurt the AI buildout",
+              "url": "https://www.marketwatch.com/story/coppers-plunge-could-make-the-ai-data-center-buildout-more-painful-7057f41c?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "기술 소외 속 업종 지형 재편…방어주는 고평가",
+          "summary": "기술주가 상대적으로 저렴해진 반면 필수소비재 등 방어 업종은 비싸게 평가되고 있다는 분석이 나왔다. 업종 간 밸류에이션 격차가 커졌다.",
+          "sources": [
+            {
+              "title": "The stock market is being rocked by the biggest shake-up in a generation as tech falls behind",
+              "url": "https://www.marketwatch.com/story/the-stock-market-is-being-rocked-by-the-biggest-shake-up-in-a-generation-as-tech-falls-behind-66c1f281?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "코스트코, 기술 장애에 따른 비상물품 수요 수혜 전망",
+          "summary": "미즈호는 기술 장애로 소비자들이 비상용품을 사재기하면서 코스트코 지출이 늘고 있다고 밝혔다.",
+          "sources": [
+            {
+              "title": "Tech outages are causing people to panic-buy. Costco is benefiting, Mizuho says",
+              "url": "https://www.cnbc.com/2026/11/18/tech-outage-costco-panic-buying.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "코스트코",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "기술 장애로 비상용품 수요가 늘어 고객 지출이 증가함"
+            }
+          ]
+        },
+        {
+          "title": "방산·항공우주 종목에 월가 긍정 평가",
+          "summary": "록히드마틴과 보잉은 수주잔고 증가를 근거로 긍정적 평가를 받았다. 보잉 수주잔고는 7,450억 달러로 전해졌다. 에어로바이런먼트 등 드론주와 스페이스X도 월가의 낙관적 시각이 보도됐다.",
+          "sources": [
+            {
+              "title": "Wall Street Betting on Lockheed Martin Corporation (LMT)’s Business Fundamentals, Growing Backlog - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzVmbzVCX2NvZ05qcU9XOUt6ZllSc1BiblVQVXJsRjJYMEZxX1hNY3ZBWUQyTlFQcjREdUNiM1p0b2dQSFR1OWV0VG42SjV6MmJPYWFITlRBejI3NzdlbHV6X1hFTjN6RmVjdGtwdnBPRXF4aU1RTGJQV2JvNUxVY0VuVi1PbHlMazBJUGVuYTJPbTd1TEk4WmthMkg4S1ZqdEE?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Wall Street Bullish on The Boeing Company (BA) as Backlog Grows to $745B - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS0h3X3ZkelhGUWJ2QlhSa0VDQXB6cW9VSjdsQktMTXA5Yk45aThWVXFGdkgtSy1lYXQtaVhXem56ZGFSTHZFQnlZblZJamg3NzR0OWt4SGJDWElJVHpPa0dEZXRKTDlVZzFoczVRc092NENQYVAwbElCVEJIZjRBUzd2djZiYkEwTWtLNWpPYnJoV3ZTRDd4NTV0T0lPS19L?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "5 Best Drone Stocks to Buy According to Wall Street Analysts - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVU5pa0pwa3FxOWhLajNuSUtIUGF6bnR5ZHh3eXZzOFVzN2tUYmVuMi1mZmlfV2dZTGVEQjFpaTlxTFdnM0stVHNSY0xjbGdkYjhacXVHZzQ5UnMyNFdwaUthbVpCeEVMM3VMaGlFVDBXRkl3WlFLU1pvMEtsckJZQnVrTm92N2dUQ1JOY2U2aVUwUQ?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "SpaceX Stock Price Outlook as Four Wall Street Giants Reiterate Bullish Bets After Starship Milestone - Cryptonews.net",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43X19zeW9Vc0Ytek1Rc3RZWS02OFBsV2h6MS15TlViWUhzUjRTWTBHRExxX20tRXNiLXVNMEFCSmdnUHZKWjZ5OWxKY19md0FtT1E3cEVUWks?oc=5",
+              "source": "Cryptonews.net"
+            },
+            {
+              "title": "AeroVironment, Inc. (AVAV): Why is Wall Street Bullish on this Drone Stock? - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTHFTVl9IVnFRSkFEekhHOTJSZTBidmVDalJDeWpER2Jhb0NhZ3YzY1ZRX1B6aHgtcjBLbG9Vc2NsS0JxeHRFOHQ3V1JJYmVaXzE0SUhGSEpVdGdWYkNMdElxRXpTUDVvUVM2cHdRMkxJOUI4SklPM0M5UE55cTV6WWgwRUxWNXlHVXZDMmZDeDVaQXhhS1V5TWh2dTQ?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "보잉",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "수주잔고가 7,450억 달러로 늘어남"
+            }
+          ]
+        },
+        {
+          "title": "트럼프·시진핑·푸틴 중국서 3자 회동 예정",
+          "summary": "APEC 정상회의 계기에 선전에서 트럼프, 시진핑, 푸틴이 드문 3자 회동을 가질 예정이다.",
+          "sources": [
+            {
+              "title": "I watched Trump, Xi and Putin gather in China. Here are my top takeaways",
+              "url": "https://www.cnbc.com/2026/11/18/trump-xi-putin-apec-shenzhen-china.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Three things to watch as Trump, Xi and Putin meet in China",
+              "url": "https://www.cnbc.com/2026/11/18/apec-trump-xi-putin-shenzhen.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Putin says EU is losing industry, falling behind competition, ahead of meeting with Trump and Xi",
+              "url": "https://www.cnbc.com/2026/11/18/putin-apec-eu-trump-xi-meeting.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
