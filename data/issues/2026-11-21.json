@@ -1,0 +1,1059 @@
+{
+  "date": "2026-11-21",
+  "generatedAt": "2026-11-21T01:06:32.584Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 4869.96,
+      "change": -267.93,
+      "changePct": -5.21,
+      "time": "2026-11-20T11:05:30.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 645.68,
+      "change": -39.13,
+      "changePct": -5.71,
+      "time": "2026-11-20T11:05:30.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 22617.73,
+      "change": -1261.47,
+      "changePct": -5.28,
+      "time": "2026-11-20T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 6910.39,
+      "change": -265.44,
+      "changePct": -3.7,
+      "time": "2026-11-20T21:35:54.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 48147.33,
+      "change": -949.73,
+      "changePct": -1.93,
+      "time": "2026-11-20T21:35:59.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 54,
+      "failedFeeds": [
+        "Hacker News"
+      ],
+      "overview": "오늘은 Claude로 일반화 리만 가설 증명을 주장한 발표와 AI가 만든 수학·하드웨어 결과물이 큰 화제였고, Codex·Gemini·Apple 등 에이전트가 실제 기기와 업무 도구를 직접 다루는 흐름이 이어졌습니다. 노트북에서 도는 오픈 웨이트 모델과 팀 단위 에이전트 기능도 새로 나왔습니다.",
+      "keywords": [
+        {
+          "term": "Lean 형식화",
+          "desc": "수학 증명을 컴퓨터가 한 단계씩 검증할 수 있는 코드로 옮기는 작업입니다. AI가 만든 긴 증명이 맞는지 기계로 확인하는 데 쓰입니다."
+        },
+        {
+          "term": "반복형 트랜스포머(looped)",
+          "desc": "모델의 중간 층을 토큰마다 여러 번 되풀이해 계산하는 구조입니다. 생각을 글로 길게 쓰지 않고 내부 연산을 늘려 추론하는 방식입니다."
+        },
+        {
+          "term": "컴퓨터 사용 에이전트",
+          "desc": "AI가 사람처럼 데스크톱 앱, 파일, 웹사이트를 직접 조작해 일을 처리하는 기능입니다."
+        },
+        {
+          "term": "적대적 증류",
+          "desc": "다른 회사의 AI 모델 출력이나 추론 과정을 대량으로 뽑아내 비슷한 성능의 모델을 만드는 행위입니다. 이를 막기 위한 방어책이 나오고 있습니다."
+        },
+        {
+          "term": "스킬 공유",
+          "desc": "한 사람이 에이전트에 가르친 요령을 팀 전체가 함께 쓰도록 공유하는 방식입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Anthropic 연구자, Claude로 일반화 리만 가설 증명 주장…1,740만 줄 Lean 코드",
+          "summary": "Levent Alpöge가 Claude와 함께 리만 가설과 일반화 리만 가설을 증명했다고 발표했고, 결과물은 1,740만 줄의 Lean 코드입니다. Scott Aaronson은 유효성을 확신하지는 않지만 Lean 인증을 갖춘 AI 결과가 철회된 사례는 보지 못했다고 평가했습니다. 별개로 사람이 AI 없이 쓴 Masullo의 GRH 증명안도 공개됐으며 아직 검증된 단계는 아닙니다.",
+          "sources": [
+            {
+              "title": "‘확률적 앵무새’가 리만 가설을 증명한 모양이다",
+              "url": "https://news.hada.io/topic?id=37554&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "The stochastic parrots have apparently proved the Riemann Hypothesis",
+              "url": "https://scottaaronson.blog/?p=10344",
+              "source": "Hacker News"
+            },
+            {
+              "title": "긴급 공지: Alessandro Masullo, 일반화 리만 가설(GRH) 증명안 공개",
+              "url": "https://news.hada.io/topic?id=37541&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
+              "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Quoting Ravi Vakil",
+              "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
+              "source": "Simon Willison"
+            },
+            {
+              "title": "Hurried Announcement: Alessandro Masullo GRH",
+              "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
+              "source": "The Verge"
+            },
+            {
+              "title": "Quoting Levent Alpöge",
+              "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
+              "source": "Simon Willison"
+            },
+            {
+              "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
+              "url": "https://alpo.ge/remark.pdf",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "발표 내용: Levent Alpöge가 Anthropic 모델로 일반화 리만 가설을 증명했다고 밝혔고, 결과물은 1,740만 줄의 Lean 코드입니다.",
+            "Scott Aaronson의 판단: 확신하지는 않지만, Lean 인증이 있는 AI 결과가 철회된 적은 아직 없다는 점(인증 없는 결과는 여러 건 철회됨)을 근거로 증명이 유지될 쪽에 걸고 있습니다.",
+            "남은 쟁점: Lean 커널 버그(과거 0=1이 증명된 사례)와 기반 타입 이론의 건전성 문제가 있으나, 이번 증명이 이를 악용했다는 징후는 보지 못했다고 합니다.",
+            "인간의 이해: 수학자들은 아이디어를 직접 설명·압축·재구성할 수 있어야 만족하며, 이 과정에 수년이 걸릴 수 있다고 봅니다.",
+            "전망: P 대 NP가 '최종 보스' 난제로 남았지만, 지금 당연하게 여기는 것들이 얼마나 오래 갈지는 열린 질문이라고 말합니다."
+          ]
+        },
+        {
+          "title": "AI 활용 Euler·Navier-Stokes 유한 시간 발산 증명 자료 공개",
+          "summary": "외력이 없는 Euler와 Navier-Stokes 방정식의 유한 시간 발산에 대한 증명과 Lean 형식화 자료가 공개됐습니다. Navier-Stokes 저장소는 약 60만 줄의 Lean 라이브러리를 담고 있지만, 논문에 쓰인 인증서 검증 계산은 형식화에 포함되지 않았습니다. 전문 수학 문서로 다듬는 작업은 더 필요합니다.",
+          "sources": [
+            {
+              "title": "외력이 없는 Euler와 Navier-Stokes 방정식의 특이점과 일반화 리만 가설",
+              "url": "https://news.hada.io/topic?id=37546&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Navier–Stokes 방정식의 유한 시간 발산",
+              "url": "https://news.hada.io/topic?id=37543&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
+              "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Finite-time blow-up for the Navier–Stokes equations",
+              "url": "https://github.com/tristanbuckmaster/navier-stokes/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Euler 방정식: Alpöge, Buckmaster, Coiculescu가 AI를 적극 활용해 외력 없는 3차원 비압축성 Euler 방정식의 유한 시간 발산에 대한 사람이 읽을 수 있는 증명과 Lean 형식화를 작성했으며, 세 결과 중 소화가 가장 많이 진행됐습니다.",
+            "Navier-Stokes 방정식: Alpöge와 Buckmaster가 유한 시간 발산 증명과 Lean 형식화를 생성했고, 근사 이산 자기유사 해를 수치로 만들어 엄밀한 섭동 이론으로 정확한 해로 바꾸는 전략을 따르지만 전문적인 증명 문서로 다듬는 작업이 더 필요합니다.",
+            "일반화 리만 가설: Alpöge가 내부 AI 모델로 방대한 Lean 전용 증명을 생성했으며, 검증과 증명 전략 파악이 Lean Zulip 스레드에서 진행 중입니다.",
+            "초기 분석으로는 일반화 리만 가설 증명이 Langlands 프로그램과 산술기하학의 최신 발전을 폭넓게 활용하는 것으로 보이며, 소화에는 시간이 걸리겠지만 소통할 수 있는 인간 저자가 있습니다."
+          ]
+        },
+        {
+          "title": "Thinking Machines, 노트북에서 도는 264억 파라미터 Inkling 2 Mini 오픈 웨이트 공개",
+          "summary": "중간 레이어를 토큰마다 3회 반복하는 구조의 모델로, 약 20GB 메모리로 로컬 실행이 가능합니다. 공개한 평가에서 1,000억 파라미터 미만 오픈 웨이트 모델 중 DeepSWE v1.1 48.2%, Vals Index v2.2 46.5%로 선두라고 밝혔습니다.",
+          "sources": [
+            {
+              "title": "Thinking Machines releases Inkling 2 Mini open-weight model",
+              "url": "https://www.testingcatalog.com/thinking-machines-releases-inkling-2-mini-looped-open-model/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Inkling 2 Mini - 노트북에서 실행하는 반복형 트랜스포머 모델",
+              "url": "https://news.hada.io/topic?id=37545&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "모델 구조: Inkling 2 Mini는 24개 층 중 가운데 12개 층을 토큰마다 3번 돌리는 루프형 트랜스포머이며, 총 26.4B·활성 3.4B 파라미터의 MoE입니다(루프를 센 가중치 활성은 5.4B).",
+            "실행 환경: 대부분 NVFP4로 학습·배포되어 양자화 손실이 없고 용량은 약 20GB라 노트북에서 돌아가며, 가중치는 Hugging Face에 있고 SGLang, vLLM, Ollama, Unsloth 등에서 바로 쓸 수 있습니다.",
+            "성능: 100B 미만 오픈 웨이트 모델 중 DeepSWE v1.1 48.2%, Vals Index v2.2 46.5%로 1위이고, Artificial Analysis Index는 Qwen3.8-27B와 같은 20.1입니다. 다중 턴 대화와 제약이 많은 지시에서는 Qwen3.8-27B에 뒤집니다.",
+            "비용·속도: Artificial Analysis 기준 Intelligence Index 과제당 $0.59, 9.0분으로 Qwen3.8 27B($3.53, 38.2분)보다 약 6배 저렴하고 약 4배 빠릅니다.",
+            "모니터링 연구: 가변 루프 모델에서 CoT 없는 시간 지평은 1회 16초에서 3회 37초로 늘었지만 CoT는 짧아져도 읽을 수 있었고 sabotage 테스트 점수도 오르지 않았으나, 이 규모에서만 그럴 수 있다고 밝혔습니다."
+          ]
+        },
+        {
+          "title": "Codex 하네스, CLI·앱·Slack·Agents API로 확장되며 업무 도구 연결 기반으로",
+          "summary": "Codex 하네스가 CLI, 데스크톱 앱, ChatGPT, Slack, Agents API 등으로 확장되고 있습니다. 플러그인과 컨텍스트 수집으로 저장소 밖의 메시지·문서·디자인 시스템까지 활용해 배포와 결과 확인까지 맡기는 방식입니다.",
+          "sources": [
+            {
+              "title": "Codex로 일하는 새로운 방식 [영상]",
+              "url": "https://news.hada.io/topic?id=37556&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Codex 하네스: 오픈소스 Codex 하네스가 CLI, 데스크톱 앱, ChatGPT 업무 기능, Slack의 @ChatGPT, Dots, Agents API의 공통 기반으로 쓰입니다.",
+            "컨텍스트: 세부 지시보다 목표를 전달하고, 플러그인(MCP 서버·스킬 묶음)과 컨텍스트 수집으로 Slack·문서·디자인 시스템 정보를 에이전트가 직접 찾게 하며, 코딩 규칙은 agents.md와 린터로 저장소 안에 둡니다.",
+            "출시 위임 사례: 문서 사이트의 자정 출시에서 승인 확보, 막판 변경 확인, 배포, 공개 확인까지 Codex에 맡겼고 추가 개입 없이 자정 4분 뒤 공개됐습니다.",
+            "빠른 반복: UI 작업에는 Fast/UltraFast 모델과 핫 리로드 서버, 추론 수준 light, 주석(annotations) 기능을 쓰고, 복잡한 조건에서는 high로 올릴 수 있습니다.",
+            "장기 실행과 원격: Codex Cloud V2는 여러 저장소를 골라 VM 환경을 자동 구성하고 스냅샷·비밀 정보·Tailscale 접근을 지원하지만 Linux VM이라 iOS 빌드는 안 되며, 휴대전화에서 다른 기기의 Codex를 원격 제어할 수도 있습니다.",
+            "컴퓨터 기록: 앱 사용 패턴을 학습하는 기능으로 발표 시점에는 macOS 전용이며, 기록 일시 중지·직전 기록 삭제·앱/사이트 제외·비공개 브라우징 기본 제외로 개인정보를 제어합니다."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.330, 엔터프라이즈 관리 콘솔 로그인과 차트 그리는 easel 추가",
+          "summary": "claude auth login 후 Anthropic Enterprise Admin Console이 관리하는 조직 설정과 클라우드 제공자·게이트웨이를 적용할 수 있습니다. 요청하면 차트를 그려 주는 내장 모드 easel도 추가됐습니다.",
+          "sources": [
+            {
+              "title": "v2.1.330",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "추가: Anthropic Enterprise Admin Console이 관리하는 조직에 claude auth login 후 로그인할 수 있고, 조직 설정과 클라우드 제공자·게이트웨이가 적용됩니다.",
+            "추가: 요청 시와 MCP 지표 결과에서 차트를 그리는 내장 모드 easel이 Pro, Max, 가능한 경우 Team·Enterprise의 macOS·Linux에 들어갔으며 /config에서 자동 차트를 끌 수 있습니다.",
+            "추가: CLAUDE_CODE_FULL_SIGN_IN_LINK=1로 전체 로그인 링크를 출력할 수 있습니다.",
+            "추가: 자체 호스팅 러너에 --start-dir / SELF_HOSTED_RUNNER_START_DIR 옵션이 생겨 저장소의 특정 폴더에서 작업을 시작할 수 있습니다.",
+            "추가: 클라우드·자체 호스팅 러너 세션에서 플러그인 마켓플레이스를 가져오지 못할 때 알림을 표시합니다.",
+            "추가: 자체 호스팅 러너에서 Anthropic 관리 git이 플러그인 저장소를 거부하면 플러그인 이름과 조치 방법을 알려줍니다.",
+            "추가: claude plugin install --json 결과에 commandPrinted(stderr 출력 시 true)와 commandFailed 필드가 들어갑니다.",
+            "추가: 러너 /metrics에 claude_code_self_hosted_runner_order_to_registered_seconds 지표가 생겼습니다.",
+            "추가: 러너 /metrics에 claude_code_self_hosted_runner_order_to_first_session_seconds 지표가 생겼습니다.",
+            "수정: 아주 긴 대화를 압축한 직후 최대 몇 분간 멈추던 문제를 고쳤습니다.",
+            "수정: WebFetch가 일부 페이지에서 몇 분간 멈추거나 빈 결과를 반환하던 문제를 고쳤습니다.",
+            "수정: ExitWorktree와 종료 대화상자가 다른 실행 중인 세션이 쓰던 워크트리를 삭제하던 문제를 고쳤습니다.",
+            "수정: 여러 프로세스가 동시에 저장할 때 사용자 설정 변경이 유실되던 문제를 고쳤습니다.",
+            "수정: 마지막 메시지의 타임스탬프가 없거나 잘못되면 --continue와 --resume이 빈 세션을 열거나 실패하던 문제를 고쳤습니다.",
+            "수정: Linux·WSL에서 2분 이상 절전 후 첫 프롬프트가 끊긴 연결 때문에 3분 대기하던 문제를 고쳤습니다.",
+            "수정: API가 거부하는 입력 스키마의 MCP 도구가 많을 때 'JSON schema is invalid' 오류와 세션 파일 비대화가 생기던 문제를 고쳤습니다.",
+            "수정: Linux에서 node_modules 같은 큰 무시 폴더가 있는 느린 저장소에서 Bash 명령이 수 초 대기하고 파일 diff가 안 나오던 문제를 고쳤습니다.",
+            "수정: Windows에서 Git Bash 시작에 10~60초 걸린 뒤 세션 내내 Bash 명령이 느려지던 문제를 고쳤습니다.",
+            "수정: 대기 중인 프롬프트 둘 또는 쌓인 스킬이 함께 실행될 때 /rewind가 파일의 이전 버전을 복원하던 문제를 고쳤습니다.",
+            "수정: 권한 승인 때 추가한 텍스트와 이미지가 승인된 명령·도구 실패 시 버려지던 문제를 고쳤습니다."
+          ]
+        },
+        {
+          "title": "Google Gemini for Mac, 백그라운드에서 앱을 조작하는 Computer Use 도입",
+          "summary": "Gemini가 격리된 백그라운드 창에서 데스크톱 앱, 로컬 파일, 웹사이트를 조작하며 실시간 미리보기를 제공합니다. 사용자는 그동안 다른 작업을 계속할 수 있습니다.",
+          "sources": [
+            {
+              "title": "Google's Gemini can now run Mac apps and finish desktop chores in the background while you keep working",
+              "url": "https://the-decoder.com/googles-gemini-can-now-run-mac-apps-and-finish-desktop-chores-in-the-background-while-you-keep-working/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "기능: Gemini Mac 앱의 'Computer Use'는 로컬 파일, 데스크톱 앱, 웹사이트를 넘나드는 여러 단계 작업을 목표만 설명하면 클릭·입력·메뉴·폼 탐색으로 처리합니다.",
+            "방식: 격리된 백그라운드 창에서 실행되며 채팅에 실시간 미리보기가 나와 화면과 커서를 방해하지 않습니다.",
+            "통제: 접근할 앱을 사용자가 고르고, 모든 단계를 실시간으로 보며 언제든 멈추고 주요 동작은 사전에 승인할 수 있습니다.",
+            "예시: 사진·3D 장면 일괄 편집, 로컬 PDF로 배송 양식 작성, 프레젠테이션 제작이 제시됐습니다.",
+            "제공 범위: 오늘부터 미국에서 영어로 출시됩니다."
+          ]
+        },
+        {
+          "title": "Apple도 기기 제어 AI 에이전트 개발…경쟁사 접근은 더 제한",
+          "summary": "Meta, OpenAI, Anthropic, Google에 이어 Apple도 기기를 제어하는 AI 에이전트를 만들고 있습니다. 동시에 경쟁사가 기기에 접근하기 어렵게 하는 장벽도 높이고 있습니다.",
+          "sources": [
+            {
+              "title": "Apple joins the race for AI agents that control your device while raising new barriers for competitors",
+              "url": "https://the-decoder.com/apple-joins-the-race-for-ai-agents-that-control-your-device-while-raising-new-barriers-for-competitors/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Apple이 기기를 제어하는 AI 에이전트를 개발 중이며, 채용 공고에 따르면 프로젝트를 이끌 시니어 엔지니어를 구하고 있습니다.",
+            "프라이버시가 핵심이 될 전망으로 권한 모델과 샌드박싱이 예상되며, Bloomberg에 따르면 이르면 내년 말 출시될 수 있으나 초기 단계입니다.",
+            "Bloomberg 보도로는 새 CEO John Ternus가 소프트웨어 책임자 Craig Federighi에게 더 과감한 AI 전략을 요구하고 있습니다.",
+            "macOS 27.3에서는 ChatGPT 같은 서드파티 에이전트가 Mac을 제어하도록 허용하는 데 4단계 대신 14단계가 필요하며, Apple은 사용자 보호라고 설명하지만 일부 AI 기업과 사용자는 경쟁사 견제로 봅니다."
+          ]
+        },
+        {
+          "title": "Signal, AI 에이전트의 화면 읽기를 막으려 iOS·Android 스크린샷 차단",
+          "summary": "Signal은 Siri AI, Gemini 등 OS 내장 에이전트가 비공개 대화를 읽지 못하도록 스크린샷을 제한했습니다. 이를 프라이버시에 대한 존재적 위협이라 부르면서도 macOS 등에서는 보호가 불완전하다고 인정했습니다.",
+          "sources": [
+            {
+              "title": "Signal blocks screenshots on iOS 27 and Android to stop AI agents from reading private chats",
+              "url": "https://the-decoder.com/signal-blocks-screenshots-on-ios-27-and-android-to-stop-ai-agents-from-reading-private-chats/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Signal is blocking Gemini and Siri AI from reading your screen",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
+              "source": "The Verge"
+            },
+            {
+              "title": "Signal Is Serious About Protecting Your Privacy",
+              "url": "https://signal.org/blog/protecting-your-privacy/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Signal이 iOS 27에서 스크린샷을 막고, 지원되는 Android 버전에서는 AI 어시스턴트가 화면에 접근하려 하면 보호 기능이 작동합니다.",
+            "이유: Siri AI, Gemini Intelligence 같은 OS 수준 AI가 화면에서 복호화된 메시지를 읽어 외부에서 처리할 수 있어 종단간 암호화가 무력화되며, Signal은 이를 Reuters에 '존재적 위협'이라고 했습니다.",
+            "Meta의 AI 에이전트 Muse가 설정 시 받은 광범위한 권한(접근성 도구, macOS 스크린샷)으로 Android와 macOS에서 Signal 내용을 캡처했고, Meta는 명시적 사용자 허가 아래였다고 말합니다.",
+            "한계: Windows의 Microsoft Recall은 이미 막았지만 macOS 스크린샷은 안정적으로 막을 수 없고 AI의 파일 시스템·알림 접근 위험은 남아 있습니다.",
+            "요구: Apple, Google, Microsoft가 앱에서 AI 에이전트를 아예 차단하기 쉽게 만들어야 한다고 주장합니다."
+          ]
+        },
+        {
+          "title": "Hermes Agent, Microsoft Teams 연동과 팀 공유 'Collective Wisdom' 기능",
+          "summary": "Nous Research의 오픈소스 Hermes Agent를 Microsoft Teams 안에서 돌릴 수 있게 됩니다. Collective Wisdom은 한 직원의 AI 활용 요령을 팀 전체의 스킬로 만들어 줍니다.",
+          "sources": [
+            {
+              "title": "Hermes Agent's Collective Wisdom feature turns one employee's AI trick into the whole team's skill",
+              "url": "https://the-decoder.com/hermes-agents-collective-wisdom-feature-turns-one-employees-ai-trick-into-the-whole-teams-skill/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Nous Research의 오픈소스 Hermes Agent를 Microsoft Teams 안에서 실행할 수 있게 되며, 직원이 재무 분석, 문서 초안, 받은편지함 정리를 맡기고 같은 채팅에서 결과를 검토합니다. 데스크톱 앱은 Microsoft Store에서도 받을 수 있습니다.",
+            "에이전트는 Azure Container Apps Sandboxes의 격리된 microVM에서 실행됩니다.",
+            "Hermes는 성공한 워크플로를 설명과 코드로 된 재사용 스킬로 자동 변환하고, 'Collective Wisdom'으로 검토 후 팀에 공유할 수 있으며 이 지식은 회사 안에 머물러 AI 제공사 학습에 쓰이지 않습니다.",
+            "Nous에 따르면 Hermes Agent는 OpenRouter에서 가장 많이 쓰이는 오픈 에이전트로 하루 약 2조 토큰을 처리하며, Nous는 Microsoft 벤처 펀드 M12의 투자 포트폴리오에 속합니다."
+          ]
+        },
+        {
+          "title": "Google Stitch Loop, GitHub 연동·스킬 자작·KPI 추적 루프 지원(대기자 명단)",
+          "summary": "대기자 명단 방식의 Stitch Loop는 GitHub와 연결되고 스스로 스킬을 작성합니다. 목표를 KPI로 추적하는 루프로 바꿔 작업, 근거, 수정까지 처리합니다.",
+          "sources": [
+            {
+              "title": "How Google Stitch Loop works from Workspace to KPIs",
+              "url": "https://www.testingcatalog.com/how-google-stitch-loop-works-from-workspace-to-kpis/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Stitch Loop는 출시 후 제품을 계속 개선하는 자기개선형 Stitch 에이전트로 아직 대기자 명단 방식이며, 내부 이름은 Jules v2와 같은 Jitro입니다.",
+            "사용법: GitHub 프로젝트용 Workspace를 만들고 'Harden Application Security' 같은 사전 정의 루프를 고르거나 프롬프트·제목·아이콘·목표로 Custom Loop를 만듭니다.",
+            "컨텍스트: 파일, 링크, 저장소와 Jira, Linear, Datadog, Sentry, Notion, Slack, Figma 등 100개 이상의 통합 및 커스텀 MCP에서 가져옵니다.",
+            "동작: Loop가 프로젝트를 분석해 제품과 지표에 대한 스킬(Markdown 편집 가능)을 스스로 쓰고, 지표와 목표를 제안해 곧바로 실행 중인 루프로 만듭니다.",
+            "필자 테스트: 텔레그램 커뮤니티 기여 확대 목표가 멤버·등록 기여자·활성 멤버 KPI로 나뉘었고, 작업별로 근거와 해결안(봇 기반 접수·검토 웹훅)이 붙어 Gemini로 개발을 시작하며 출시 후 KPI를 추적했습니다."
+          ]
+        },
+        {
+          "title": "AI가 발견·설계·검증한 CPU 아키텍처 Frostbite와 모델의 자기 가중치 재작성 논문 화제",
+          "summary": "Frostbite는 AI가 발견하고 설계하고 검증했다는 새 CPU 아키텍처로 Hacker News에서 주목받았습니다. 언어 모델이 자기 가중치를 다시 쓸 수 있다는 arXiv 논문도 함께 화제였습니다.",
+          "sources": [
+            {
+              "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
+              "url": "https://architectlabs.com/blog/frostbite",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Language Models Can Rewrite Their Own Weights",
+              "url": "https://arxiv.org/abs/2611.21885",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Frostbite는 AI 시스템이 컴파일러, ISA, 아키텍처, 마이크로아키텍처, RTL, 검증, 최종 GDS까지 자율적으로 반복해 설계한 범용 CPU이며, 새 명령어 집합을 처음부터 만들었습니다.",
+            "성능: 25개 워크로드(최종 평가 전까지 비공개로 둔 15개 포함)에서 실리콘 검증된 듀얼 이슈 인오더 슈퍼스칼라 CPU 코어 대비 와트당 성능 4.59배를 달성했다고 합니다.",
+            "핵심 아이디어: 프로그램을 노드 그래프로 보고 연결된 노드 쌍을 재작성하는 interaction nets를 이용하며, 모든 단계가 국소적이고 의존성이 명시적이며 값의 소유자가 하나라 락·스레드 없이 병렬성을 얻고 대형 캐시·일관성 하드웨어를 줄일 수 있다는 논리입니다.",
+            "예시: 5×5 보드의 5 queens 문제에서 interaction net은 3,183번의 상호작용, 임계 경로 262단계로, 매 단계 평균 약 12개 상호작용이 실행 가능했습니다.",
+            "과정: 병렬 작업, 순차 체인, 데이터 의존 분기, 재귀 등 프로그램이 일을 드러내는 방식별로 탐색용 세트와 비공개 평가 세트를 만들었고, 이후 Kalman 필터, PCA, 유한요소해석, LU solve, LZ4 해제 5개 워크로드를 비공개 세트에 추가했습니다."
+          ]
+        },
+        {
+          "title": "Google 검색 홈, 접이식 사이드바와 AI Mode 스레드·노트북 확대",
+          "summary": "데스크톱 검색 홈에 접이식 사이드바가 전 세계로 배포됩니다. AI Mode에서 최근 검색과 스레드를 다시 열고 노트북을 만들 수 있으며, 기록에 남지 않는 임시 스레드도 출시됩니다.",
+          "sources": [
+            {
+              "title": "Google's latest homepage update pushes its search engine further toward an AI answer engine",
+              "url": "https://the-decoder.com/googles-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-answer-engine/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Google 데스크톱 검색 홈에 접이식 사이드바가 전 세계로 출시되며, AI Mode 화면 왼쪽에서 새 스레드 시작, 기존 스레드 검색, 노트북 생성, 최근 쿼리와 설정 열기를 할 수 있습니다.",
+            "Google Search VP Robby Stein은 한 번의 쿼리로 답하기 어려운 질문이 늘고 있고, 테스트에서 사이드바가 중단한 지점에서 이어 조사하는 데 도움이 됐다고 말했습니다.",
+            "AI Mode의 임시 스레드도 전 세계에 출시되며, 이전 맥락을 쓰지 않고 기록에 저장되지 않으며 이후 추천에도 영향을 주지 않고 닫으면 사라집니다."
+          ]
+        },
+        {
+          "title": "OpenAI, GPT-6.2 추론 과정 추출 방어 강화…적대적 증류 대응",
+          "summary": "적응형 레드팀 테스트에서 보호된 추론 추출 성공률이 54%에서 0.2%로 떨어졌다고 밝혔습니다. 모델 훈련, 안전장치, 탐지, 집행을 결합한 접근입니다.",
+          "sources": [
+            {
+              "title": "OpenAI makes it much harder for attackers to extract how its latest AI models think",
+              "url": "https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Combatting adversarial distillation",
+              "url": "https://openai.com/index/combatting-adversarial-distillation",
+              "source": "OpenAI"
+            }
+          ],
+          "points": [
+            "OpenAI가 GPT-6.2 Astra와 GPT-6.2 Sol의 내부 추론 추출 방어를 크게 강화했습니다.",
+            "내부 자동 테스트에서 이전 요청의 보호된 추론을 빼내는 공격 성공률이 GPT-6 Astra 54.0%에서 GPT-6.2 Astra 0.2%로, 현재 요청 대상 공격은 22.9%에서 0.9%로 떨어졌습니다.",
+            "개별 요청 수준 방어는 표적 학습, 메시지·도구 호출 입출력 필터, 구형 모델이 보호된 추론을 읽지 못하게 하는 API 차단으로 구성됩니다.",
+            "조직적 공격에는 매주 수천~수만 개 계정을 차단하며, 선별한 개선 사항을 GPT-6 Astra에도 적용하는 중입니다.",
+            "Anthropic도 체계적 증류 공격에 맞서 수만 개 계정을 차단하고 있으며, 업계와 정책 당국의 공동 대응을 촉구했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 80,
+      "failedFeeds": [],
+      "overview": "20일 코스피와 코스닥이 미국 기술주 급락과 AI 거품론 여파로 5%대 급락해 코스피가 4,869.96으로 마감하며 10개월 만의 최저 수준으로 내려앉았습니다. 외국인 순매도와 매도 사이드카 발동, 환율 상승 등 위험회피 분위기가 커졌고, 삼성전자·SK하이닉스 보유 개인의 손실 부담도 부각됐습니다.",
+      "keywords": [
+        {
+          "term": "AI 거품론",
+          "desc": "엔비디아 호실적과 앤트로픽 상장 흥행에도 미국 기술주 매도가 이어지며 국내 반도체 대형주까지 약세로 번졌습니다."
+        },
+        {
+          "term": "검은 금요일",
+          "desc": "코스피·코스닥이 5%대 급락했고 매도 사이드카가 발동됐으며 시가총액이 크게 줄었습니다."
+        },
+        {
+          "term": "외국인 순매도",
+          "desc": "외국인의 대규모 순매도와 공매도 잔고 증가가 지수 하방 압력으로 거론됩니다."
+        },
+        {
+          "term": "삼전닉스·레버리지 개인 손실",
+          "desc": "삼성전자·SK하이닉스 주주 다수와 하이닉스 레버리지 ETF 투자자가 손실을 보고 있습니다."
+        },
+        {
+          "term": "환율·금리",
+          "desc": "달러 강세와 증시 급락 속에 원/달러 환율이 올랐고 국고채 금리는 하락했습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피·코스닥 5%대 급락, 코스피 4,869.96 마감…매도 사이드카 발동",
+          "summary": "20일 코스피와 코스닥이 5% 넘게 급락해 코스피는 3거래일 만에 5,000선을 내주고 10개월 만의 최저 수준인 4,869.96에 마감했습니다. 장중 매도 사이드카가 발동됐고 외국인과 기관의 순매도 속에 삼성전자·SK하이닉스 등 반도체 대형주가 약세였습니다. 고점 대비 시가총액이 3,400조원 안팎 줄었다는 보도가 나왔습니다.",
+          "sources": [
+            {
+              "title": "5%대 급락 '검은 금요일'…사흘만에 '5천피' 밑으로 - 연합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8teHJ3YU4wRHJ4c3YyR1BXZnlXTUc5a3ZnSGR6LWR5NTRBYXpNTUdKcENoeGtyZWdhVWpOb3FrS1FkWGJfNlNwZ2JIUWQ1NFdRc011cU5LU1VGQUFZclVabGFlNkVabU1iRkdnNmlEbllOLWFLMHY2Xw?oc=5",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "\"대체 바닥이 어디야\"…코스피 4900선 붕괴, 반등 열쇠는? - 머니투데이 - 머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ock1qR2c4alhTbGR5MGVtbWJKY0tDVTdIcV8xekdsTnhVVUlCNEVQQjdOdEl2Uk9xUGxkd3V6U25pelJpZGoyemdaaUJOb2dXZExRQ2F0TVdZWVFjaGNOeXJzQXdvZENS0gFuQVVfeXFMT3k2UlZ5STRtMHZjZ01LQm4wcGRFc0NybzVHV2d1eThMNndqQkd5bDMyM1NvVFVKd3ZFNGRLSUt0WTBVeHhZWHRkeXlqMlNVZWR2a0xxc0x4bVMxY3pBVGxmOWpQb3FfNEZHNHJja1E?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "코스피, 20일 장 초반 3.58% 하락…다시 5000선 아래로 - 유스연합",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zQzJSZEloRlZzR3Q4UFdPVkxGWXhnVE1IOTJxWGpBSE5jaEY0THNTTnA4VkVQdUJVMWhWZmJXU0ltWVJ3czZtWW5kWHhxejZRRWdV?oc=5",
+              "source": "유스연합"
+            },
+            {
+              "title": "코스피 5.21% 급락…4800선으로 후퇴 - 경북신문",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84aGVqZXN5M0FSV1JFbEo0THc2RnRjZmVfOGtoUlBFTUQzY2xPRHppWWN6bFh1NEE0cnNndEswSGlHNGtHX3RSdDNBWVdhbnI3M2NBSjBfRHE?oc=5",
+              "source": "경북신문"
+            },
+            {
+              "title": "누가 코스피를 '추풍낙엽'으로 만들었나?... 3460조 원 증발 - 최보식의언론",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSV2hYSGFMZnBPa1JYQUQyNlhWcVhheS1WVUxVTnlhUVFyZ3FXcFN3RVJHaFN6eUQyVktLeFR5UDhFSlg3R0hmeFZrcDNNUmdGQjU5bDVkT25PWnNJcTdtWS0zUEXSAWhBVV95cUxPZ21wWmxWQnpfNDVFeTBuRGpoUTNjSkRiRDBsUlgxMHAzUkttTlU3TkR2UE1pSlAwWFN2VjZLN0h0QTRPTi1SSjdaMFYxb3RpdHJLdFlvc0F6Mk1xZjA5UEJtNXZqeXZtQg?oc=5",
+              "source": "최보식의언론"
+            },
+            {
+              "title": "‘4869.96’ 올해 1월 수준 돌아간 코스피…고점 대비 3400조 증발 - 한겨레",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GR2d1M1dqY1JuV0I3OEpDcldiOVJKOEx2cUNnRzZzZjBHcDMyX2t3MnNpa2tTdk1WRUx1ZmQydS1Rd0lORVM5emtWT2tBSzM5Wk5GMHE2MGh4aXdqODdxWl9IQXoxVms?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "[오늘의 뉴스 종합] 美증시 급락에 코스피 5%대 하락…4900선 무너진 검은 금요일 - 아주경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jamI5UFYzODJody10RFVDakZ2X1JjTFZfUlkyb2ZvVUt5T1VhM3pDaHR2YlE5bmdJdm1KTUFaZndmcHZIZUUyb2NlbDRkRU5mdUJMRkNCam1BZ9IBWEFVX3lxTE9TTGJjNWZyaXRLUnBMcDF3Q194c0VEYUJtbktNLTlvdHhSNmlzeFBOSDdrcmVoN3VueFBwLXV6NEVOS1ZMVlRxXzE5MlhKVjAwT256R3NDa2o?oc=5",
+              "source": "아주경제"
+            },
+            {
+              "title": "[마감시황] 코스피 5%대 ‘폭락’…美 반도체 규제 악재에 4800선 추락 - 한양경제",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83TVczNTVMNS1TMllvcHItazdzMDRwX1k3Y3BRNzFFd2sxRDNkc1Rrak9WTzVyb2Fkei1PRGxNZVdxNk5kbDRpUG9SOUhOUDh2UVR4STZBREFsRmEtOEtrdDRDeWd2WFhxblVZYjl6c2hhUQ?oc=5",
+              "source": "한양경제"
+            },
+            {
+              "title": "5%대 급락 '검은 금요일'…코스피 4,800대로 후퇴, 10개월만 최저(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261120137600008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "‘검은 금요일’ 코스피·코스닥 나란히 5%대 급락…3거래일 만 ‘5천피’ 붕괴",
+              "url": "https://www.mk.co.kr/news/stock/12214679",
+              "source": "매일경제"
+            },
+            {
+              "title": "[마감시황]코스피 4869 마감…외국인 1조2682억원 순매도, 양 시장 매도 사이드카",
+              "url": "https://www.hankyung.com/article/202611200429i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[속보] 코스피, 4%대 급락에 매도 사이드카 발동",
+              "url": "https://www.mk.co.kr/news/stock/12214460",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피, 앤트로픽 IPO·AMD 악재에 4800 미끌...10개월만 - 머니투데이 - 머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BNkVNWl9aTHB2c2ZFWDMwUjZieU52UENhRi1naWNjR1F4VkFERXNxcDdLMWRrQlJVSkNRR3VVWk5hOXp4VGFobmNMRXgtaG1vTWIwTzRJX1NkUnU5V2VmX3NYdTRXM1It0gFuQVVfeXFMTmxQcDZDVDJGeHJnZDNvYjIxZWpGeHhiM2xtVlZfOUdOZmQxWUsxbF9XUldzb3NSSVdxYzJ2TGdmbmtyTGdCMU16MHhGaFRTLTRZZVJURXZPVGI2Umd1UW53aFlUNXo4WjhseHpFdmc?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "앤스로픽 호재 덮은 ‘AI 거품론’… 코스피 4900 붕괴 - 동아일보",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByaDh1QTlxV0xUQUY0Q0VMa3EtZHBKWmJzekxHbFo0dTJlZXpZZHRUcFY3aElFR2ZUMEpqZnN1Umc0YWtMcUx2bGl1a2VLUy1GeXk5WlRwZzlIeG1nTlRfLVlsNnRZWnVvNmNUeWd3ZTdMMzdoTHfSAWZBVV95cUxOVXhlY0xCY0RyclYwMmtxNUJPNl81Skk4cUkzdmdjSWdkYXNfQ2IwWnlyV3B6MlFqUGJSaktwanNuUHppbEpwZkFJeFRWSGg0VHN1bmR4OUlxNmplNW9LaGJodExmemc?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "앤트로픽 화려한 데뷔‥코스피는 4,800대로 - MBC 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zQmlLS1dOS1p4V2t1LXJCMHBYQXkwUmE1YnJhZVg3TWJISHVDeWM1dmVHbnNYX1NhRjYteUs0YkpNVXlEM2pVNTlXR0tIVDZ6N01kN3pGSFVEN0l3MUhFeUlKMGVTaGp4OUJ3ajNDMnhQWUI3aGZsetIBeEFVX3lxTE5YTDdCb3ZsSnJJVlRvaTV1Y1NQQ29OVnR5a1lEYWNfNnJMNU1BbVl3bjVVTnZDSlhYa0FYOGFsOW5kem5hdzh3X0c1Zzk0cWpLZ0xSQkh3MGpzczRVZmpMZHAyTVZkVmpkQnJ5RkdYZDB3UktkWnBnVw?oc=5",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "다시 5천선 내준 코스피…앤트로픽도 못 막은 AI 불안 - KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDX21YZTdjdjNfQkxRN1NJenhVaGg2cl85X2tSRmpvaUk0eVBoS1JMaXYzd1lmUktOTmpGVXR1ZXJSUERXNllfTDlnWWtNRy1Qc1o5ZTVCLTItcjQ?oc=5",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "나스닥 5.3% 폭락…엔비디아 호실적·앤트로픽 상장에도 AI 기술주 매도",
+          "summary": "20일(현지시간) 뉴욕증시에서 나스닥이 5.3% 급락하고 다우·S&P500도 조정 국면에 진입했습니다. 엔비디아 실적과 앤트로픽 상장 흥행에도 AI 관련 기술주 매도가 이어졌고, 상장 이틀째 앤트로픽은 장중 공모가 부근까지 하락했으며 소프트뱅크도 장중 급락했습니다.",
+          "sources": [
+            {
+              "title": "\"믿었던 AI마저\"…기술주 투매에 나스닥 5% 급락 [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026112110837",
+              "source": "한국경제"
+            },
+            {
+              "title": "나스닥, 기술주 매도에 5.3% 폭락…다우·S&P500도 조정 진입(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261121009252072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "엔비디아 호실적도 못 막았다…나스닥, 기술주 매도에 5.3% 폭락",
+              "url": "https://www.mk.co.kr/news/stock/12215112",
+              "source": "매일경제"
+            },
+            {
+              "title": "앤트로픽, 상장 이틀째 8.5% 급락…장중 공모가까지 떨어지기도",
+              "url": "https://www.yna.co.kr/view/AKR20261121011100091",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "앤트로픽 상장 이틀째 9% 급락 출발…AI 투자 불안 확산",
+              "url": "https://www.yna.co.kr/view/AKR20261121000600072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "앤트로픽 상장에도 꺼진 AI 기대…소프트뱅크 장중 16% 폭락",
+              "url": "https://www.hankyung.com/article/2026112001507",
+              "source": "한국경제"
+            },
+            {
+              "title": "앤트로픽 상장은 '마지막 불꽃놀이'...FT의 경고 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202611211036i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "원/달러 환율 상승, 국고채 금리는 하락",
+          "summary": "원/달러 환율은 달러 강세와 증시 급락에 따른 위험회피 심리로 6.2원 오른 1,336.2원에 마쳤습니다. 국고채 금리는 일제히 하락해 3년물이 연 3.642%를 기록했습니다.",
+          "sources": [
+            {
+              "title": "환율, 강달러·주가 급락에 6.2원 오른 1,336.2원",
+              "url": "https://www.yna.co.kr/view/AKR20261120132200002",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "국고채 금리 일제히 하락…3년물 연 3.642%",
+              "url": "https://www.yna.co.kr/view/AKR20261120145500008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "환율｜코스피 폭락 이어 환율 1,346원 급등…AI 투매에 금융시장 요동 - OBC 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nVFJGV0FoS0FycUlUbXFFUmNOUjlPbnI2dEZNR1ZkOU1yS1AyVDQ5dks4VklMMU5mamlNbFJSSkRNRWc5aWtaS2JYTHMwaDRLUXllZVVRcGJwSEpjcWQyQjkwbHF2MG9tTnc?oc=5",
+              "source": "OBC 뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "외국인 대규모 순매도·공매도 잔고 확대 논란",
+          "summary": "외국인은 올해 국내 주식을 역대급 규모로 팔았고 국채는 순투자로 돌아섰다고 전해졌습니다. 외국인 공매도 규모와 SK하이닉스 공매도 잔고가 크게 늘었다는 보도도 이어졌습니다.",
+          "sources": [
+            {
+              "title": "“주식 어디가 바닥인데요?” 외국인은 이미 탈출…이건 7.4조 샀다는데",
+              "url": "https://www.mk.co.kr/news/stock/12215101",
+              "source": "매일경제"
+            },
+            {
+              "title": "“코스피 올라도 하락에 베팅”…외국인 공매도 16조원, SK하이닉스 잔고 42배 - 데일리25",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XdEs4Tko5VUFSdUxvdHcxX2FpZE02ZmpFY0ZadU1ieXNhOVAxVU11ejEyZ3F0c3EzLXphOE40eGZGcHM2bW1MMnowOHBCSDRLUWFqMHY0dzRHMHhBZnRxcWNkNndvd1NhV1QycQ?oc=5",
+              "source": "데일리25"
+            },
+            {
+              "title": "'AI 테마' 한국·대만 증시 떠나더니…외국인 큰 손들 대신 몰려 '반전'",
+              "url": "https://www.hankyung.com/article/202611200157i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "골드만삭스, 코스피 목표치 1만2천에서 7,500으로 하향",
+          "summary": "골드만삭스가 5개월 만에 코스피 목표치를 1만2천에서 7,500으로 낮췄다고 보도됐습니다. 삼성증권 자문사 CEO 설문에서는 AI·기술주 고평가 조정이 최대 위험으로 꼽혔고, 응답자 3명 중 2명은 내년 코스피 7000 이상을 전망했습니다.",
+          "sources": [
+            {
+              "title": "코스피 목표치 ‘1만2천’→‘7500’…5개월만에 맘바꾼 골드만 - 문화일보",
+              "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93Q3BHaEZpRnIwM1dKX1dWQjVUUmZ3RXNMRGMtYlNYQnhUZmZDV2xsMzhrX1NUdmRLNWhadlhQQm9sanJYWnZ5X28tOWhjRGpw?oc=5",
+              "source": "문화일보"
+            },
+            {
+              "title": "삼성증권 자문사 CEO 10명 중 6명 “AI·기술주 고평가 조정이 최대 위험”",
+              "url": "https://www.mk.co.kr/news/stock/12214620",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "삼성전자·SK하이닉스 보유 개인 손실 확대, 레버리지 ETF 타격",
+          "summary": "삼전닉스 주주 1,100만명 가운데 절반 이상이 손실 중이라는 분석이 나왔습니다. SK하이닉스 레버리지 ETF는 고점 대비 90% 넘게 하락했고, 폭락장에서도 개인은 삼성전자·SK하이닉스를 순매수했습니다.",
+          "sources": [
+            {
+              "title": "삼전닉스 주주 1100만명…절반 이상이 '손실'",
+              "url": "https://www.hankyung.com/article/2026112007191",
+              "source": "한국경제"
+            },
+            {
+              "title": "울고 있는 1100만 삼전닉스 주주… 10명 중 6~7명이 손실중",
+              "url": "https://www.hankyung.com/article/202611197057i",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"2억7000만원이 1억 됐다\"…버티다 지친 삼전닉스 개미들",
+              "url": "https://www.hankyung.com/article/2026112007251",
+              "source": "한국경제"
+            },
+            {
+              "title": "1000만원 투자했으면 ‘200만원’…하이닉스 레버리지, 개미들의 무덤",
+              "url": "https://www.mk.co.kr/news/economy/12214520",
+              "source": "매일경제"
+            },
+            {
+              "title": "주가 폭락에도 1.5조 담았다…삼전닉스 또 베팅한 개미들",
+              "url": "https://www.hankyung.com/article/2026112007727",
+              "source": "한국경제"
+            },
+            {
+              "title": "삼전닉스 '와르르'…코스피·코스닥 5%대 급락에 개미들 '비명'",
+              "url": "https://www.hankyung.com/article/2026112003686",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"월요일엔 또 무슨 악몽이\"…삼전닉스 개미들 멘탈도 '바닥' [분석+]",
+              "url": "https://www.hankyung.com/article/2026112004446",
+              "source": "한국경제"
+            },
+            {
+              "title": "오전엔 순매도 1위였던 삼성전자…낙폭 커지자 오후엔 순매수 1위 [주식 초고수는 지금]",
+              "url": "https://www.mk.co.kr/news/stock/12214629",
+              "source": "매일경제"
+            },
+            {
+              "title": "가격 빠진 SK하이닉스 담은 초고수들…삼성전자 우선주 사고 보통주 팔았다 [주식 초고수는 지금]",
+              "url": "https://www.mk.co.kr/news/stock/12214379",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "서학개미, 엔비디아 대량 매수에도 평가손 확대",
+          "summary": "서학개미는 이달 엔비디아를 8천억원 매수했지만 6조원 평가손을 기록 중입니다. 최근 일주일 엔비디아 순매수는 5억달러로 1위였고 반도체 2·3배 ETF 쏠림도 이어졌습니다.",
+          "sources": [
+            {
+              "title": "국장서 당해놓고 또?…‘반도체 3배’ 이어 ‘엔비디아’ 쓸어 담는 서학개미",
+              "url": "https://www.mk.co.kr/news/stock/12215178",
+              "source": "매일경제"
+            },
+            {
+              "title": "[머니플로우] 서학개미, 이달 엔비디아 8천억 폭풍매수에도 6조 평가손",
+              "url": "https://www.yna.co.kr/view/AKR20261120136300008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "증권업 투자의견 중립 하향…\"배당 9%에도 모멘텀 부족\"",
+          "summary": "증권사가 증권업종 투자의견을 중립으로 낮췄습니다. 높은 배당수익률에도 주가 상승 동력이 부족하다는 판단입니다.",
+          "sources": [
+            {
+              "title": "\"배당 9%에도 모멘텀 없다\"…증권사 증권업 '중립' 하향",
+              "url": "https://www.hankyung.com/article/202611200061i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "주가누르기 방지법, 'PBR 0.8배' 기준 가닥",
+          "summary": "주가누르기 방지법의 적용 기준을 하위 25% 대신 PBR 0.8배로 정하는 방향으로 논의된다고 보도됐습니다. 정부안으로는 한계가 있다는 지적이 배경입니다.",
+          "sources": [
+            {
+              "title": "\"정부안으론 못막는다\"…주가누르기 방지법, '하위 25%' 대신 'PBR 0.8배'로 가닥",
+              "url": "https://www.hankyung.com/article/202611209876i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "엠비디 코스닥 신규상장 승인…다음 주 수요예측 4개사",
+          "summary": "한국거래소가 의료용 기기 제조업체 엠비디의 코스닥 신규 상장을 승인했고 첫 거래는 24일입니다. 다음 주 IPO 시장에서는 4개 기업이 수요예측을 진행합니다.",
+          "sources": [
+            {
+              "title": "'의료용 기기 제조업' 엠비디, 코스닥 신규상장…24일 첫 거래",
+              "url": "https://www.yna.co.kr/view/AKR20261120143600008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[IPO챗] 내주 엠비디 코스닥 입성…4개사 수요예측",
+              "url": "https://www.yna.co.kr/view/AKR20261120071600008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "스페이스X 5G 기지국 관련 삼성전자 공급망 수혜 기대",
+          "summary": "스페이스X가 통신망을 구축하면 삼성전자 공급망 등 국내 기업이 수혜를 볼 수 있다는 분석이 나왔습니다.",
+          "sources": [
+            {
+              "title": "\"스페이스X 5G 기지국, 삼전 공급망 수혜 기대\"",
+              "url": "https://www.hankyung.com/article/2026112007031",
+              "source": "한국경제"
+            },
+            {
+              "title": "스페이스X 통신망 깔면 누가 돈 버나…국내 수혜주 찾아보니",
+              "url": "https://www.hankyung.com/article/202611200231i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "good",
+              "reason": "스페이스X 5G 기지국 공급망 참여 기대"
+            }
+          ]
+        },
+        {
+          "title": "HD현대중공업 경영진 자사주 매입",
+          "summary": "HD현대중공업의 이상균 부회장과 조민수 사장이 각각 약 1억2,800만원어치 자사주를 장내 매수했습니다.",
+          "sources": [
+            {
+              "title": "HD현대중 이상균 부회장·조민수 사장, 자사주 500주씩 매입",
+              "url": "https://www.yna.co.kr/view/AKR20261120139900057",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 43,
+      "failedFeeds": [],
+      "overview": "AI 관련주 급락이 이어지며 S&P 500과 다우가 조정 구간에 진입했고 나스닥은 올해 상승분을 모두 반납했습니다. 반도체가 주간 기준 역대급 낙폭을 보였고 앤트로픽 IPO 부진과 엔비디아 SEC 회계 조사가 투자심리를 더 짓눌렀습니다.",
+      "keywords": [
+        {
+          "term": "AI 트레이드 붕괴",
+          "desc": "AI 관련주 매도가 시장 전반으로 번지며 S&P 500과 다우가 조정 구간에 들어갔고 나스닥은 연초 대비 마이너스로 돌아섰습니다."
+        },
+        {
+          "term": "반도체 급락",
+          "desc": "반도체 지수가 25년 만에 최악의 주간 성과를 냈고 엔비디아는 2008년 이후 최악의 주간 하락을 기록했습니다."
+        },
+        {
+          "term": "앤트로픽 IPO",
+          "desc": "상장 후 주가가 부진하고 대규모 보호예수 물량이 대기 중이어서 AI 업계 전반의 심리를 흔들고 있습니다."
+        },
+        {
+          "term": "엔비디아 SEC 조사",
+          "desc": "SEC의 회계 조사 소식이 더해지며 엔비디아 매도 압력이 커졌습니다."
+        },
+        {
+          "term": "변동성·위험회피",
+          "desc": "공포지수가 최대치에 근접하고 골드만삭스가 추가 하락 가능성을 언급하는 등 위험회피 분위기가 강합니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "S&P 500·다우 조정 진입, 나스닥은 연초 대비 마이너스 전환",
+          "summary": "AI 매도세로 S&P 500이 3.7% 급락하며 S&P 500과 다우가 조정 구간에 들어갔고 나스닥은 올해 상승분을 모두 반납했습니다. S&P 500 11개 업종이 모두 주간 1% 넘게 하락했고, 종목의 94%가 주간 하락했습니다. 비트코인도 6만 달러 아래로 떨어지는 등 매도세가 가상자산으로 번졌습니다.",
+          "sources": [
+            {
+              "title": "S&P 500 Is Set for Longest Losing Run Since 2020: Markets Wrap - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUE9Bem9kWjBIcUtfa0xHOW0yQm1mV3A0VFVFZlh4X0hvWjlmckZSTDNGWlB1NGtzWFkyTTVSc0tNNW9tbUxGNURvNExmRTdTYnJyTTJtUGd1dkEyZklWR2xOSkphQ2s1d0NjZE9CRDc4SWtreWJxbDVoOFFnM2toQldLUHR5VUZFTDk4bDBXaWdodTh1?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "AI sell-off batters Wall Street; S&P 500 enters correction, Nasdaq turns negative for year - The Times of India",
+              "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSFZzTkowM0h2V3JVRVhXZTRWeUZaUGRoZVYxbVZxeWNYcUQ5MnBaRXYxcUhyRzNjdzZ6UTcwemJNSEVDdVlZN1plaGc4QzVyTk9wa0hNajNGaUdSNjZBbXRWc2tKWnJBQThabVVLRl8yTE1mZnN4RDFqTXF2VHZIYnZEa2Q1YlZGcVR0SXRDcFdVUTdibjV4T0pfZDZoM2hNTDR6WVphekNQOUV6Ui04MzVaUHkzSWdIUWhBc0lPcDNYMVpIcUUtdHczWFNMWHRxUlNTanV0SmY0dVV6VFNJWXowTkN4YVlpR1ZsRjJiMVFMS05LX0pLZTdyVUhYODB2ajY1NWxIdVFlSFNud1HSAZMCQVVfeXFMTnZnaWV5aDFEaEcxc3NBWU9PNEg0Zm9SYmdzcDBxU2tvYUQ0X3k4REdnQU1TQWZaQ2Q1R3o4bDZURk9YNS1UeVNZTnhjMnNaVG8xM0xyQlFvMkNzbWljaU5VRy1OLUNVUkxFVkFMUThkMjRkaTdoaXBlT1FWYjJHbUtTSUFSU3dMRTkwdnpDX2ZVVTJqMXM3bUx3NE5RTlFjMURaaUNPMm01a1cwcjU0MEs3ZFJVTmF4dENKSGEzb3VvaE1ncDl4bHBDYksxWGRnM0JmNmw4dTlDTUZYcGxFcVl4cV8yeFR6SkN5VEd1RGhUN3JkTGczUWtmLU9kWWxVTUo4QXVkX0JKdUUzWWxEemtnQ1U?oc=5",
+              "source": "The Times of India"
+            },
+            {
+              "title": "US stocks: Wall Street ends sharply lower on AI selloff, S&P 500, Dow in correction - The Business Times",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSGRRc1diWF9PbGlBSzVkZFhYanh5TkVLbmVUb1dpbnBSYlUtRnJCSGtQMXJ5a0lMbzlMR0k3ZDdxeFRrVU1qVjdLSEw3QkdOSks5UjVMbGtOdUtmMmVldkx0dmxsQ3ZVWlRURXZCQ2ZHelktaW0wUTNFWUpteEE0dmdpRGt4blVmdHRvQTNMWlZ6NFg4Wl9MQzZvdWhXVndFU1MtUU5JLUlIb1VJQ2xyTE05WjJtdC1sOWtWcGdOWjVfUU4zRjJMcVR2M2RHNnFiRU1LN3FrVXAtSU5RZkxINWZnUUZRZw?oc=5",
+              "source": "The Business Times"
+            },
+            {
+              "title": "Wall St ends sharply lower on AI selloff, S&P 500, Dow in correction - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY0VmbDFSZy1pMm1jZlE3SG1PMDdjcHdmZnp3WWFQbTBSSHBndDktSEhpRFB4MkRYZUhTQXFhNm9YY0pwNlczMkxtOF9ZMVA2R1VHN2k1MmE3VkN6d292amFiX1JKUUxVcmN4NmxFTGYwbkhlakpkeTZ4eE5yRkxxTTlubE9PUU1jWmtrZVF6RjhiMWhhYmp2Q29Ucy1aMm13T0F0WTMwSGRBZWdQV3pyRjlZRm9pUEVnV0EzQQ?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Stocks Skid Into a Correction, as A.I. Worries Intensify - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XYVdGdzl2am5CT1o3QlFFV2duR2dJZzNpbjlrYWg2cU4tVHJwZ0I4WWhaVmd3ZHQ0cTVyRklGcHprTlk0UFEzenE2T2ZNZ1pvNXdKbDBySkFDXzA5cktobkRxaTcxdkZzWGtfXzVzLXZqeEhnSDk5VEROWGRsNzQ?oc=5",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Dow, S&P 500 enter correction as Nasdaq suffers worst week since 2020",
+              "url": "https://www.marketwatch.com/story/dow-s-p-500-enter-correction-as-nasdaq-suffers-worst-week-since-2020-bd74dadf?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "These stocks were crushed the most this week as the tech wreck accelerated",
+              "url": "https://www.marketwatch.com/story/these-stocks-were-crushed-the-most-this-week-as-the-tech-wreck-accelerated-8d6f7323?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "S&P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens - AP News",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY09GMmxTYlpRMnQ3YVJ4Q3BUdmg3NEFJWG5lVlh4TC0zZGxxZVcydTkwSkpiZUZfS3BXdlRab05HSW5TS0h5TDY5NFRKajBDSWdFbUdhNFIxMzUxc3pLRnEtMXVNblBwZmgteFlUWVhuS0lRU3diRGpWQnkyeWtDMGJiS3hzd2xCdUtDVHIxc0hOWGkwTHdPZ1FfenUwQQ?oc=5",
+              "source": "AP News"
+            },
+            {
+              "title": "U.S. Stocks Extend Plunge as AI Boom Turns to Bust - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1h6VEhXUGRDcE9hX25QQllJOF9uSmhUNERBSVdBNjRkU0gyaGRySGN0MXVXZERzUmhmdXJIUms2cFJJU2ZvdkVjUlB0RjRxSTQ4RFBiYTV0T0MyUFB5cWw0RWtuZzZrQXFwLUJqb3VsZGhacHR0NF9wTVMwc0tYUW1obFhUNHNVX0JEQnFKX2pRc1RWRGsxVw?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Stock Market Today, Nov. 20: Stocks Plunge as AI Trade Unwinds - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSExVOUo0ZWNCMmNFcWNNQnZoQzRndVlwaDFBTXRYRnpYV1lub1h2bUpGNGRMWG1JcVd3c1owbzZ6Uk8wTE51NTJVdW1sQ1NWMG9OR2dMblVDRGdUT2w1ZlJMY1RUdEZZOENGZ1VyaWN2Z0NYbWVTbThMS1Z4eXBhaHN3d2tGMHN3QVM5VVlFYmlPQWFIM19RdXBOSEQ5RzJrTEo1V3VQLUtWRjhJSTFzQWZTaThoWkRuYWY5TA?oc=5",
+              "source": "The Motley Fool"
+            },
+            {
+              "title": "Nasdaq stock market today: 2026 gains erased as Wall Street warns of further losses - Beinsure",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVpoZTBJdzBfamJDSm95LWhGRDhzMjJ5dmNBbTFNR2UtTTJYYjBNek94R0tUT1VBVnFlb2V0dlREbjdwUjkxTkd5b3hNRUFMTkFkVElQUVZDSVlyVkoxQmVENy1ySm9aY2tabXF5OTNkenpRVXUtWEluYkRIMW5ULUY4UDRTVi1k?oc=5",
+              "source": "Beinsure"
+            },
+            {
+              "title": "US tech stocks plunge into bear market in worst week since Covid-19 crisis - Financial Times",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcXlaSEs0VF84U3VRbVowdTMxMm5kRktENGl6bGtweEtZWVJfVzZQUWY3eUkyamtzMFBJYVBhWFMwSW8zWTBxSm1BWTU2aEZVX2RGOFhENWg1dU5CQ0lDNU53bFZldFlmaEZvSElQakZ6Zk1lWmFvYkMtUHEyS3pRX2FLYVQ?oc=5",
+              "source": "Financial Times"
+            },
+            {
+              "title": "Wall Street Nears Breaking Point as Fear Grips Global Markets - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzFZMUV0TnJwY0RVNXBBYzRZQVJZQ0lUYnhrMWhsTnZwU0xpVUlLejFRbTRvZUxOM3JLbmZGRTBNS0kyZ2NJMEtuUHZVRDE0YlFhM0NHaHF1eHZ0cnJsTlE0VHNBWVdodC01ZEtLZ0dUR3kycTBxSC1QdVNzUVRTaG9KcUtSQXZsWTZjdm5XdzR5UHJPZkgtV2xSeHJZMW15dnpDNG4xci16UmhXOXR4dTFR?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "Crypto Market Today, Nov. 20: Bitcoin Plunges Below $60,000 as Wall Street's Sell-Off Spreads to Crypto - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQ3VYWl9jUU5oTUQweVFUTGszYlNoVDBrWnhRLXJpVDVXc1dZZV83M1djV2pJSXRPXzlQTUVnM0VtYXlhWEFxcmtnT0VleUtxS0xoU2prblZhTHhZS3BxY3B2RElYQjkybTFqZkFHWEktY2g4Vzc4OGlfV3JPNm8tdUJDekNpV0RaVGo2RjVFbnZ2dGdFeXZYbV9LbFQzc3lZVWQ4Z3RmeXloSVY5RXJmeW5GRXFxVWRrcDd6NUl5MGZUenl3YzFxT094azZjX21pc3BBeDRGUEkwREkzcE9faDN0WGJQdndnejZrZVBtd0k3Z1lnNEE?oc=5",
+              "source": "The Motley Fool"
+            },
+            {
+              "title": "Markets plunge: Nasdaq erases 2026 gains, S&P and Dow enter corrections - NBC News",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRTk1MEVuRzZfdUVPMG9Mc3c4VFlvRUJRTGl0WUxTWVFOUG41LWJwWTFsbnNwcnktNjh5VE9IMUdLbHRuRnlEbUFZNlUyZGgxMG5admdobWx6R3VBU2VCb3BBczlUZU9sdmctenh6c2laaUpWSzYzWTBHaUh6UWhSWmVmOTRnRWdoVDM2MjRoWkM0LXU4cmc?oc=5",
+              "source": "NBC News"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "반도체주 주간 기준 역대급 폭락",
+          "summary": "주요 반도체 지수가 25년 만에 최악의 주간 성과를 냈고 반도체 시가총액은 일주일 새 2조 3천억 달러가 증발했습니다. 나스닥 100은 약세장 문턱에 다가섰습니다. 메모리 업체는 낮은 밸류에이션이 오히려 고점 신호일 수 있다는 분석도 나왔습니다.",
+          "sources": [
+            {
+              "title": "Chip stocks see $2.3 trillion weekly wipeout as panic grips the AI trade",
+              "url": "https://www.marketwatch.com/story/chip-stocks-see-2-3-trillion-weekly-wipeout-as-panic-grips-the-ai-trade-371f2f03?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Micron and Sandisk stocks might look like bargains, but analysts say that’s actually a red flag",
+              "url": "https://www.marketwatch.com/story/micron-and-sandisk-stocks-might-look-like-bargains-but-analysts-say-thats-actually-a-red-flag-da1f1f5d?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Chips suffer worst week since 2001 as the Nasdaq 100 nears a bear market - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQmc2cHN6ZXN3Y1BKcGNfazRTNUNYTWp2enR1RVp4d2VEWnE4NE4yWFhwQkpYSDRMdzU5U3RTQTdtMzFOSGtVYmd4RnZNYWthSGdPUVY2MmRab3FUX0lLQWdZZ19tSmh0NktIWUxLMXVQRVl3dDByUExZbzVENzhiY25vRTl2cnNJcEtkR202Q0tIdlFWWURQTEFDaHVORU1FYkR6MXJQaFpZdTU3Q1hvcjRPdXU3NXI3ekZKclJycmVROU84Q0E?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "reason": "AI 투자 거품 우려로 업종 전반의 투자심리가 크게 악화됨"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아, SEC 회계 조사 부담 속 2008년 이후 최악의 주간 하락",
+          "summary": "엔비디아가 SEC 회계 조사 소식까지 겹치며 2008년 이후 가장 큰 주간 낙폭을 기록했습니다. 한 펀드매니저는 불확실성이 이어지면 추가 매도에 취약하다고 말했습니다.",
+          "sources": [
+            {
+              "title": "Stock Market Today, Nov. 20: Nvidia's $2.5 Trillion Rout Deepens as SEC Accounting Probe Adds to Wall Street's AI Sell-Off - The Globe and Mail",
+              "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNaEVsLUZjcnRpM19SV1c5dUJIQ0k5NEtCeFNJajlPcmkzMlJVUUpPZXRZNXBfTEt2QzhjaHc3bUtoMmRXWlpEMGMzbjdkRGszVGJWcU1TZkJWNEo4M1p0VllJUFA5b1hCbUFLOUE2WktiSWhvSThXWmt1Q0gtNlVsMmF4M1dvemdtaUdMVXY2TnN1Vmd3aFNIZk1DQzd2OEhQNm51bEZ4VzY5dEZwQTg3RF9sOERLRk1ncWpFOVJqajNnb0QwNktnQWNHZXBoRW1hU01OeFpFQVNxZHNEd01leTJDcXFoSVBnc2Q0ZHpnaGJib2xxNGhCUk11cF9MX0p0UjUza04zcnRBbV9Idk1GRDduOWVwWlJNVGo4VHd3LWVrUHM?oc=5",
+              "source": "The Globe and Mail"
+            },
+            {
+              "title": "Nvidia’s stock clinches a stretch of weekly losses not seen since 2008",
+              "url": "https://www.marketwatch.com/story/nvidias-stock-heads-for-a-stretch-of-weekly-losses-unseen-since-2008-91aba9a6?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Nvidia Stock Just Lost $900 Billion in Its Worst Week Since 2008. The Last Time the SEC Examined Nvidia's Accounting, the Stock Fell 81% in a Year - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdnJqR3F2T2k5WWJrSkpOeGZHOG9TcWdPaU9Oei1JT0UzakQ2dUhzOElPdlpQZmhLc1Ryc3dYSGVuVnhjWnRFYUlxSGNlRjV3d0VPTmQ3QjEyUDdlVTliTkZkMzBkc0Q2MV9qci1YUWVtMzNGRjd2czYtZVpQNHYyeW1qTWNyWWI3WVNSejZkZnFSODE5SDhPN1JCY1ZoVU9GQ0RJbnc0Wmg1YUxOUTJhREswWFM2djRKbE9vWW80SDI1QmhGRmtzVEFnZkpFYjdZX3J1YzI3cWxkNkJqclgzVmFKem1najNPSmxtOTBGeVJuU3llUkJhaS0wVjFWTHFkeW1nVVhTNjZNRTFqNWZiRDc4VQ?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "SEC 회계 조사라는 새로운 불확실성이 부각됨"
+            }
+          ]
+        },
+        {
+          "title": "앤트로픽 상장 후 주가 부진, 대규모 보호예수 물량 우려",
+          "summary": "앤트로픽 주가는 상장 직후 8% 하락했지만 공모가는 웃돌았습니다. 시장에서는 이 부진이 기술주 전반에 부정적이라는 평가가 나옵니다. 대규모 보호예수 물량이 대기 중이라 공급 과잉 우려도 제기됩니다.",
+          "sources": [
+            {
+              "title": "Anthropic’s IPO Turmoil Caps $4 Trillion AI Wipeout on Wall Street - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlRWTmU1NlRGMjRnb2JGWUVrSTk4V3dTRWgyb2hlSXF6Y0FtVi1tREhvSUFPby1IVkphYVlXdGtpR2pvYmltRnpaUkI3RFBMeG05aExMWUs4Yi1rb05oTlBvNWpRUFhSNWc2NlRER205T1QzZU5PbVcwaTJEU1hpM1M2ZDFtd2RNamMtS2trTGtjWThBTXZ3MFJ6bEYxTTdxMmExQ1cwRXVTYk9OOENzTA?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Tech stock sell-off drags markets down as Anthropic shares slide - BBC",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvWXdRRmxWOFNxR2NhcHRNVlFLaXJGVGtlY1dQcWs3U1M1dHNKVGxLbEJ5RGRvT0Q4WjB2c2FjeldhcVlWMGNqYTNJLXFXRXU5bVB4NTRlZUVlNnc?oc=5",
+              "source": "BBC"
+            },
+            {
+              "title": "Anthropic's post-debut stumble delivers reality check for AI trade - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWtIWXhnWHpsWWZSZ2dFVFRFSXBHaUxOWlp1VnFSZEoycGRtMDE1NVhuM2NEa2ZUTHlLN0lFbG5aX295SThLcFVXMEV3VmJidHF2amdDelVYWWprLXRsNWpodU9LcERma2xnc2pWaTZGbmNHZnYwREdjQnBOcGR0S0JSdnZTaC1aYmtBWXdRXzJiVDhHbFBEZ3lDdWhzS3Q3dnFMY3d3cjZIdw?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Anthropic shares tumble as Wall Street enters correction territory - The Times",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMnhrVGcyWXh2TkU3d2E2c0xGOHNKQmFraFg0NDMzRnNwNGpGUTFEZVN3NTA0Rlo4S0IxaTJLVWhyR19uLUZvNUM3aFNYd2I2alEtRjlMb2hta3RvWWhnbVZJWFlDVWdKdXg0QU1OeG1VdTZOX0k5a2tQOWlpNmJUb19xZ1NKS1ZGV0s2X1FPNVYyb2VwX3BZRkM1d2FPVzFtS01QcUNhVWcycGRYNXhEeEFRNVdLaDAw?oc=5",
+              "source": "The Times"
+            },
+            {
+              "title": "Anthropic stock drops 8% after rip-roaring IPO - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1JHbkFlQm5mcHJFMmFVZzhqRnpfMkxwTUtwS0F0OTZicDN0VDNfdnoxVlBLcTViVXNDa2o1ZW4yVkpsd1daOFlQMXdZdjVWYzlkWnFVRHRhanJFRUlXNXBLd0E1Y1NlRlhieWR6V2hzSkkzTkZueE1HT24tOC1ZbHpUZHEzdnVfc3NPdFl3ZWtjMVpLVDdhd2F6VzRCTUJCTEdXMWFGNEJWS0k?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "The hidden catch in Anthropic’s IPO: Billions of locked-up shares are waiting in the wings",
+              "url": "https://www.marketwatch.com/story/the-hidden-catch-in-anthropics-ipo-billions-of-locked-up-shares-are-waiting-in-the-wings-279d33ce?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "US Stock Futures Dip as Anthropic Premiere Disappoints Investors - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnpNdWkxZGxrTWo0cjVOSUZNOHVscTlNcG5FdEdpZElURkFoUkRJcFp5VjB6NklrbG1NcjVjNmlEOG5yMlRpU2RJbGViSHVBZUIwZlgwcHp2eGQyVjhhRWtoRk1UWU5sOUM2cW5iZloyOVhtNHFBNi1DTmpYRE1KMGtPb0dDVVgyX1ZXT0VzcHFsa25YSE5xNFNmc2tPZzBCVVc1aHc3c2pjUG1DOE15MktCVV80dw?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "Anthropic’s stock sees dramatic slide but manages to stay above its IPO price",
+              "url": "https://www.marketwatch.com/story/anthropics-stock-slides-closer-to-ipo-price-and-drags-down-the-ai-trade-cc43a0c4?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "The bull market has a new problem. The 'smart money' is selling",
+              "url": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "앤트로픽",
+              "kind": "stock",
+              "effect": "bad",
+              "reason": "대규모 보호예수 물량이 풀릴 경우 공급 과잉이 우려됨"
+            }
+          ]
+        },
+        {
+          "title": "골드만삭스 \"매도세 이어질 수 있다\", 연말 랠리 전망도 신중",
+          "summary": "골드만삭스는 공포지수가 최대치에 근접한 가운데 이번 매도세가 더 이어질 수 있다고 진단했습니다. 연말 S&P 500 랠리에 대해서도 신중한 평가를 내놨습니다. 예측시장에서는 S&P 500이 8,000을 넘을 확률이 극히 낮아졌습니다.",
+          "sources": [
+            {
+              "title": "Goldman Sachs issues sobering verdict on S&P 500 year-end rally - Yahoo Finance Australia",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYVJrUVlvWm0wOFVOZVp2enp5M2JtbUp2VjY1aVRxakVSTWgtTWlCcjc4eEJsX3l0X3p1VmNmcEtFLU5PQkJwVlhSa2hGNExfSlNxMzV4al9PODk4aU1FcVBfQkZ0RkJCeW9RMXk5eUlNaWtvQUlyanpYUEppU210ODF5TDZFekRDOTYxSEhaTQ?oc=5",
+              "source": "Yahoo Finance Australia"
+            },
+            {
+              "title": "Goldman Says Stock Selloff Has Legs as Panic Index Nears Maximum - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSm5CUmxjQTkyRk0tVzItU1hfclVjZU1OVE5lTFVOUVcyWWZoMVFsMWNzS2RWWjhNSVJUekZZclhQa0lycTdja2l5THY4YWpnNkJ2UDQ0X3g1elEwYlZpeDJPWXBqblpmc1B2SktGOVlVb0pSMHRDMVpScVI0X3ZlOG1Zb2ZRM19vWGpjRW9IYlFVX2xBdVVleFk2RmE?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
+              "url": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "다음 주 블랙프라이데이 소비 지표에 시선",
+          "summary": "AI 매도로 흔들린 시장이 다음 주 블랙프라이데이 소비 동향을 주시하고 있습니다. 주택담보대출 금리는 증시 매도세 속에 하락했고 휘발유 가격도 올해 정점보다 내려왔습니다.",
+          "sources": [
+            {
+              "title": "Stock market selloff pushes mortgage rates down - RealEstateNews.com",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObkx0Ui1ETVZ4bWFDSFFjckd6Y1l3LWxkWHdGNUZmVFdXMUVVN0pQc0loVlBXTnlMUUtJY2xWalhvenhwckQySldVV2xTRlhQRDJqckRRdGlOOWFXTXVIa0RBNUl0bWxFOEt5MmItRHY1MGZEMTg2dWJ5QVJlQTVJR2YtTm1fcmZEUXk4Z0pTODZQZGs?oc=5",
+              "source": "RealEstateNews.com"
+            },
+            {
+              "title": "One thing Thanksgiving travelers can be thankful for: Gas prices are down 75 cents from this year’s peak",
+              "url": "https://www.marketwatch.com/story/one-thing-thanksgiving-travelers-can-be-thankful-for-gas-prices-are-down-75-cents-from-this-years-peak-efac1809?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Wall St Week Ahead 'Black Friday' brings consumer spending into focus for AI-rocked market - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVTIxbElDQVJDWHlhZ1FpYkZUYnVoNGxvNGZFU3BKTXpoR1Bfck1icUV2OHdGVW5aSEp6ak15Um5GSGgzbFF3ZEdZS2JudHJsZVZ5VnJMSDVnMVdBOTZKRUtJX1ZXQmotWjhqeHFuSV83U01LLUtWcHB5dEZHSEFza0tlSVc2ZlBKclJyWV9NS1pSaWJoRHN0c19SWlBpV2F0aFA5YVZRQ1oxeGxkTDNJZG5UeThHRTR1WUl5U2djSQ?oc=5",
+              "source": "Reuters"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "테이크투, GTA 6 흥행에도 주가는 부진",
+          "summary": "'GTA 6'가 이번 주 큰 화제였지만 테이크투 주가에는 호재로 작용하지 못했습니다. 시장 전반의 약세 영향이 큰 것으로 보입니다.",
+          "sources": [
+            {
+              "title": "Everyone’s making money off ‘GTA 6’ this week — except investors in Take-Two’s stock",
+              "url": "https://www.marketwatch.com/story/everyones-making-money-off-gta-6-this-week-except-investors-in-take-twos-stock-489ee01b?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
