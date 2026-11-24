@@ -195,6 +195,7 @@ kbd {
   left: calc(50% + 11px);
   font-size: 11px;
   line-height: 1;
+  white-space: nowrap; /* 잔 폭(26px) 안에 남은 자리가 2px뿐이라 두 자리 수가 한 글자씩 꺾였다 */
 }
 .seg .count:empty { display: none; }
 @media (prefers-reduced-transparency: reduce) {
