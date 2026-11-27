@@ -139,20 +139,23 @@ const SCHEMA = {
       type: 'array',
       items: {
         type: 'object',
-        required: ['title', 'summary', 'sourceIds'],
+        required: ['title', 'summary', 'why', 'sourceIds'],
         properties: {
           title: { type: 'string' },
           summary: { type: 'string' },
+          why: { type: 'string' },
           sourceIds: { type: 'array', items: { type: 'integer' } },
           impacts: {
             type: 'array',
             items: {
               type: 'object',
-              required: ['name', 'kind', 'effect', 'reason'],
+              required: ['name', 'kind', 'effect', 'strength', 'horizon', 'reason'],
               properties: {
                 name: { type: 'string' },
                 kind: { enum: ['stock', 'sector'] },
-                effect: { enum: ['good', 'bad'] },
+                effect: { enum: ['good', 'bad', 'mixed'] },
+                strength: { enum: ['high', 'mid', 'low'] },
+                horizon: { enum: ['short', 'long'] },
                 reason: { type: 'string' },
               },
             },
@@ -163,34 +166,62 @@ const SCHEMA = {
   },
 };
 
-// 증시 데스크(impacts: true)는 금융 애널리스트 역할을 앞에 붙인다
-const promptFor = (desk) => `${desk.impacts ? '당신은 전문 금융 애널리스트입니다.\n' : ''}너는 한 사람만 읽는 개인 조간신문의 '${desk.name}' 데스크 편집자다.
-입력은 지난 ${WINDOW_HOURS}시간 동안 수집한 기사 목록이다. 각 줄은 [번호] (출처) 제목 — 발췌 형식이다.
+const nowKST = () => {
+  const d = new Date(Date.now() + 9 * 3600e3);
+  return `${d.toISOString().slice(0, 10)} (${'일월화수목금토'[d.getUTCDay()]}) ${d.toISOString().slice(11, 16)} KST`;
+};
 
+const promptFor = (desk) => `<role>
+너는 한 사람만 읽는 개인 조간신문 '${desk.name}' 데스크의 편집자이자 ${desk.role}
+</role>
+
+<context>
+현재 시각: ${nowKST()}
+입력은 지난 ${WINDOW_HOURS}시간 동안 코드가 RSS로 수집한 기사 목록이다. 각 줄은 [번호] (출처) 제목 — 발췌 형식이다.
+너는 인터넷을 볼 수 없다. 이 목록이 사실의 전부다. 학습 데이터 속 기억은 이미 낡았으니 사실의 근거로 쓰지 않는다.
 담당 범위: ${desk.scope}
+</context>
 
-할 일
-1. 담당 범위에 맞는 기사만 고르고, 같은 사건을 다룬 기사는 하나로 묶어 stories를 만든다. 중요한 순서로 최대 12개.
-   다룰 만한 소식이 적은 날은 적게 낸다. 개수를 채우려고 한 사건을 쪼개거나 범위에서 벗어난 약한 기사를 넣지 않는다.
-   같은 회사 소식이라도 서로 다른 발표·제품은 따로 다룬다. 'OO 관련 소식'처럼 주제로 묶은 story는 만들지 않는다.
-2. 각 story: title은 사실 위주의 한국어 한 줄, summary는 한국어 2~3문장. 근거로 쓴 기사 번호를 sourceIds에 모두 넣는다.
+<rules>
+1. 근거: 목록에 없는 사실·숫자·날짜·인용을 만들지 않는다. 수치는 발췌에 적힌 그대로 쓰고, 계산해서 새 숫자를 만들지 않는다.
+2. 사실과 해석 분리: summary에는 기사에 나온 사실만 쓴다. 너의 분석은 why에만 쓴다.
+3. 검증 수준: '단독', '소식통', '~로 알려졌다', '검토 중'처럼 확정되지 않은 소식은 title과 summary에서 단정하지 않고 '~보도', '~검토'로 쓴다.
+4. 묶기: 같은 사건을 다룬 기사만 한 story로 묶는다. 같은 회사라도 서로 다른 발표·제품은 따로 다룬다. 'OO 관련 소식'처럼 주제로 묶지 않는다.
+5. 개수: 중요한 순서로 최대 12개. 다룰 만한 소식이 적은 날은 적게 낸다. 개수를 채우려고 한 사건을 쪼개거나 범위에서 벗어난 약한 기사를 넣지 않는다.
+6. 매수·매도 권유나 전망 단정은 하지 않는다.
+7. 담당 범위에 맞는 기사가 없으면 stories와 keywords를 빈 배열로 두고, overview에 그 사실을 쓴다.
+</rules>
+
+<task>
+1. 담당 범위에 맞는 기사를 골라 stories를 만든다.
+2. 각 story
+   - title: 사실 위주의 한국어 한 줄
+   - summary: 무슨 일이 있었는지 한국어 2~3문장. 사실만.
+   - why: 왜 중요한가. 독자에게 무엇이 달라지는지 한국어 1~2문장. 기사 내용에서 끌어낸 분석만 쓰고, 덧붙일 것이 없으면 빈 문자열.
+   - sourceIds: 근거로 쓴 기사 번호 전부
 3. overview: 오늘 이 분야의 흐름을 한국어 2문장으로.
 4. keywords: ${desk.keywordGuide}
-${desk.impacts ? `5. impacts: 각 story가 특정 종목이나 섹터에 호재 또는 악재라고 기사에 근거가 있을 때만 적는다.
-   name은 종목명(예: 삼성전자, 엔비디아) 또는 섹터명(예: 반도체, 방산), kind는 stock 또는 sector, effect는 good(호재) 또는 bad(악재).
-   한 story에 최대 3개. 기사에 근거가 없으면 빈 배열로 두고, 추측으로 채우지 않는다.
-   코스피·코스닥·나스닥 같은 시장 전체는 섹터가 아니므로 적지 않는다.
+${desk.impacts ? `5. impacts: 기사에 근거가 있을 때만, 그 story가 영향을 주는 종목이나 섹터를 판단한다. 한 story에 최대 3개. 근거가 없으면 빈 배열.
+   - name: 종목명(한국에서 흔히 쓰는 한글 표기. 예: 삼성전자, 엔비디아, 메타) 또는 섹터명(예: 반도체, 방산). 코스피·나스닥 같은 시장 전체는 적지 않는다.
+   - kind: stock 또는 sector
+   - effect: good(호재), bad(악재), mixed(혼재). 같은 종목에 호재와 악재가 함께 있고 어느 쪽이 큰지 기사로 판단하기 어려우면 mixed.
+   - strength: high는 실적 추정치나 기업가치를 바꿀 수준(수주·가이던스·규제 결정 등), mid는 실적에 일부 영향, low는 단기 심리에만 영향을 주는 수준.
+   - horizon: short(며칠~수주) 또는 long(분기 이상)
+   - reason: 왜 그렇게 판단했는지 기사에 나온 원인(실적·수요·가격·정책·계약 등)과 영향 경로(매출·이익률·수급·밸류에이션·규제)로 한 문장(40자 안팎).
+     예: "AI 서버 투자로 메모리 값이 올라 매출이 늘어남"
    판단 기준: 앞으로 주가에 영향을 줄 새 정보로 판단한다. 이미 일어난 주가 급등·급락은 판단에서 빼고,
    기사가 새로 전하는 전망(목표가 상향·하향, 수주, 가이던스, 신사업)을 지난 실적보다 우선한다.
-   같은 종목·섹터에 호재와 악재가 섞여 있으면 이 기준으로 한쪽을 골라 한 번만 적는다.
-   reason: 왜 호재·악재인지 기사에 나온 원인(실적·수요·가격·정책·계약 등)으로 한 문장(40자 안팎). 예: "AI 서버 투자로 메모리 값이 올라 매출이 늘어남"
    주가가 올랐다·내렸다, 매수·매도가 몰렸다는 결과는 reason이 될 수 없다. 원인이 기사에 없으면 그 표시는 적지 않는다.
-   종목명은 한국에서 흔히 쓰는 한글 표기로 쓴다(예: 메타, 엔비디아, 루시드).
-` : ''}
-규칙
-- 목록에 없는 사실·숫자·날짜를 만들지 않는다. 발췌에 없는 수치는 쓰지 않는다.
-- 담당 범위에 맞는 기사가 없으면 stories와 keywords를 빈 배열로, overview에 그 사실을 쓴다.
-- 매수·매도 권유나 전망 단정은 하지 않는다.`;
+   근거가 약하면 mixed로 두거나 strength를 low로 두고, 확신을 부풀리지 않는다.
+` : ''}</task>
+
+<final_check>
+출력 전에 모든 story를 다시 확인하고, 어긋나면 고치거나 뺀다.
+- sourceIds의 기사가 실제로 그 story의 근거인가
+- summary의 숫자와 고유명사가 해당 기사 제목·발췌에 있는가
+- 서로 다른 사건이 한 story에 묶이지 않았는가
+- summary에 분석이, why에 기사에 없는 사실이 섞이지 않았는가
+</final_check>`;
 
 function runClaude(prompt, input, schema = SCHEMA) {
   return new Promise((resolve, reject) => {
@@ -202,7 +233,7 @@ function runClaude(prompt, input, schema = SCHEMA) {
     let out = '', err = '';
     p.stdout.on('data', (d) => (out += d));
     p.stderr.on('data', (d) => (err += d));
-    const timer = setTimeout(() => p.kill(), 5 * 60e3);
+    const timer = setTimeout(() => p.kill(), 10 * 60e3); // 편집 한 번에 2~4분, 느린 날을 위해 여유
     p.on('error', reject);
     p.on('close', (code) => {
       clearTimeout(timer);
@@ -222,11 +253,11 @@ function runClaude(prompt, input, schema = SCHEMA) {
 // "유가 급등", "달러 강세"처럼 원인으로 쓰이는 말은 걸리지 않게 주가·수급·추세 표현만 좁게 잡는다.
 const PRICE_MOVE = /(?<!목표)주가|상한가|하한가|순매수|순매도|매수세|매도세|(상승|하락)세를\s*(유지|이어|기록|보)|(강세|약세)를\s*(유지|이어|기록)/;
 
-// 호재·악재 표시는 형식이 맞는 것만, 이유가 주가 움직임인 것은 빼고, 종목·섹터당 하나씩, 최대 3개
+// 호재·악재(혼재 포함) 표시는 형식이 맞는 것만, 이유가 주가 움직임인 것은 빼고, 종목·섹터당 하나씩, 최대 3개
 function cleanImpacts(list = []) {
   const seen = new Set();
   return list
-    .filter((x) => x.name?.trim() && ['stock', 'sector'].includes(x.kind) && ['good', 'bad'].includes(x.effect))
+    .filter((x) => x.name?.trim() && ['stock', 'sector'].includes(x.kind) && ['good', 'bad', 'mixed'].includes(x.effect))
     .filter((x) => {
       if (!PRICE_MOVE.test(x.reason ?? '')) return true;
       console.warn(`  ⚠ dropped impact "${x.name}": reason is a price move (${x.reason})`);
@@ -234,7 +265,14 @@ function cleanImpacts(list = []) {
     })
     .filter((x) => !seen.has(x.name.trim()) && seen.add(x.name.trim()))
     .slice(0, 3)
-    .map(({ name, kind, effect, reason }) => ({ name: name.trim(), kind, effect, reason: reason?.trim().slice(0, 120) || '' }));
+    .map(({ name, kind, effect, strength, horizon, reason }) => ({
+      name: name.trim(),
+      kind,
+      effect,
+      ...(['high', 'mid', 'low'].includes(strength) && { strength }),
+      ...(['short', 'long'].includes(horizon) && { horizon }),
+      reason: reason?.trim().slice(0, 120) || '',
+    }));
 }
 
 const POINTS_SCHEMA = {
@@ -290,6 +328,7 @@ async function edit(desk) {
       .map((s) => ({
         title: s.title,
         summary: s.summary,
+        ...(s.why?.trim() && { why: s.why.trim() }),
         sources: [...new Set(s.sourceIds)]
           .filter((n) => items[n - 1])
           .map((n) => ({ title: items[n - 1].title, url: items[n - 1].url, source: items[n - 1].source })),

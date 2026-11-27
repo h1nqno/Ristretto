@@ -357,10 +357,12 @@ kbd {
 /* 지수와 같은 한국식: 호재는 상승 빨강, 악재는 하락 파랑 */
 .impact.good { color: var(--up); background: color-mix(in srgb, var(--up) 13%, transparent); }
 .impact.bad { color: var(--down); background: color-mix(in srgb, var(--down) 13%, transparent); }
+.impact.mixed { color: var(--ink-2); background: color-mix(in srgb, var(--muted) 14%, transparent); }
 .story.is-read:not(.is-selected) .impact { opacity: 0.6; }
 button.impact { gap: 3px; padding-right: 6px; cursor: pointer; transition: background 0.15s, transform 0.1s; }
 button.impact.good:hover, button.impact.good[aria-expanded="true"] { background: color-mix(in srgb, var(--up) 22%, transparent); }
 button.impact.bad:hover, button.impact.bad[aria-expanded="true"] { background: color-mix(in srgb, var(--down) 22%, transparent); }
+button.impact.mixed:hover, button.impact.mixed[aria-expanded="true"] { background: color-mix(in srgb, var(--muted) 24%, transparent); }
 button.impact:active { transform: scale(0.96); }
 button.impact svg { width: 13px; height: 13px; transition: transform 0.3s var(--ease-out); }
 button.impact[aria-expanded="true"] svg { transform: rotate(180deg); }
@@ -413,6 +415,16 @@ button.impact[aria-expanded="true"] svg { transform: rotate(180deg); }
   line-height: 1.8;
   color: var(--ink-2);
 }
+.reader-why {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--desk, var(--muted)) 7%, transparent);
+  font-size: 15.5px;
+  line-height: 1.7;
+  color: var(--ink-2);
+}
+.reader-why strong { display: block; margin-bottom: 2px; font-size: 13px; font-weight: 650; color: var(--desk, var(--ink)); }
 .reader-points-head { margin: 32px 0 10px; font-size: 13px; font-weight: 650; color: var(--muted); }
 .reader-points { margin: 0; padding-left: 1.4em; font-size: 15.5px; line-height: 1.7; color: var(--ink-2); }
 .reader-points li + li { margin-top: 8px; }

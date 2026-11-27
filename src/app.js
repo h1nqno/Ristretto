@@ -46,7 +46,10 @@ function sourceLine(sources) {
 // ---------- 그리기 ----------
 
 // 호재는 빨강, 악재는 파랑(지수 상승·하락과 같은 색). 종목은 이름만, 섹터는 '○○ 섹터'
-const impactLabel = (x) => `${x.name}${x.kind === 'sector' ? ' 섹터' : ''} ${x.effect === 'good' ? '호재' : '악재'}`;
+const EFFECT = { good: '호재', bad: '악재', mixed: '혼재' };
+const impactLabel = (x) => `${x.name}${x.kind === 'sector' ? ' 섹터' : ''} ${EFFECT[x.effect]}`;
+// 강도·시간축은 펼친 설명에만 (예전 호에는 없다)
+const impactDetail = (x) => [x.strength && `강도 ${{ high: '상', mid: '중', low: '하' }[x.strength]}`, x.horizon && { short: '단기', long: '중장기' }[x.horizon]].filter(Boolean).join(' · ');
 const impactsHTML = (list = []) => list.length
   ? `<span class="impacts">${list.map((x) => `<span class="impact ${x.effect}">${esc(impactLabel(x))}</span>`).join('')}</span>`
   : '';
@@ -89,6 +92,7 @@ function readerHTML(d, i) {
     <h2 class="reader-title">${esc(s.title)}</h2>
     ${s.impacts?.length ? `<div class="reader-impacts">${impactButtonsHTML(s.impacts)}${PANEL}<p class="impact-note">기사 내용을 바탕으로 AI가 분류했습니다.</p></div>` : ''}
     <p class="reader-summary">${esc(s.summary)}</p>
+    ${s.why ? `<p class="reader-why"><strong>왜 중요한가</strong>${esc(s.why)}</p>` : ''}
     ${s.points?.length ? `<h3 class="reader-points-head">핵심 정리</h3><ol class="reader-points">${s.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>` : ''}
     <h3 class="reader-sources-head">출처 ${s.sources.length}건</h3>
     <ul class="sources">${links}</ul>
@@ -365,7 +369,8 @@ function toggleChip(btn) {
 
 function toggleImpact(btn) {
   const x = deskOf(deskId).stories[selected[deskId]].impacts[+btn.dataset.impact];
-  togglePanel(btn, btn.closest('.reader-impacts'), `<strong>${esc(impactLabel(x))}</strong>${esc(x.reason)}`, x.effect);
+  const detail = impactDetail(x);
+  togglePanel(btn, btn.closest('.reader-impacts'), `<strong>${esc(impactLabel(x))}${detail ? ` · ${detail}` : ''}</strong>${esc(x.reason)}`, x.effect);
 }
 
 // ---------- 모바일: 데스크 스와이프 + 세그먼트 ----------
