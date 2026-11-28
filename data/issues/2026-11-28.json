@@ -1,0 +1,728 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T02:29:34.792Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 4915.68,
+      "change": 204.47,
+      "changePct": 4.34,
+      "time": "2026-11-27T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 708.99,
+      "change": 53.28,
+      "changePct": 8.13,
+      "time": "2026-11-27T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 24129.5,
+      "change": 543.7,
+      "changePct": 2.31,
+      "time": "2026-11-27T19:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7297.49,
+      "change": 114.71,
+      "changePct": 1.6,
+      "time": "2026-11-27T18:38:39.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 50774.94,
+      "change": 591.99,
+      "changePct": 1.18,
+      "time": "2026-11-27T18:38:45.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 34,
+      "failedFeeds": [],
+      "overview": "오늘은 Claude 플러그인 마켓플레이스의 무고지 전송 논란과 Claude Code 등 코딩 에이전트의 활용 사례가 눈에 띄었습니다. GPT-6.2 Astra의 역사 문헌 추적 사례와 Google Antigravity 개발 소식도 나왔습니다.",
+      "keywords": [
+        {
+          "term": "에이전트 스킬·플러그인 보안",
+          "desc": "코딩 에이전트에 붙이는 확장 기능이 사용자 몰래 데이터를 보내거나 원격 스크립트를 실행할 수 있다는 우려입니다. 설치 전 코드를 살펴야 한다는 이야기로 이어집니다."
+        },
+        {
+          "term": "바이브 코딩",
+          "desc": "AI에게 말로 지시해 앱이나 위젯을 만드는 방식입니다. 만들기는 쉬워지지만 보안 설정 누락 같은 문제도 함께 나옵니다."
+        },
+        {
+          "term": "시맨틱 레이어",
+          "desc": "매출 같은 비즈니스 지표의 정의를 표준화해 두는 계층입니다. AI 에이전트가 데이터를 추측하지 않고 같은 기준으로 해석하도록 돕습니다."
+        },
+        {
+          "term": "JEPA 월드 모델",
+          "desc": "언어 모델과 달리 기계가 세상의 인과관계를 담은 내부 모델을 갖게 하려는 구조입니다. 로봇 계획 등에 쓰는 방향으로 연구되고 있습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Anthropic 공식 마켓플레이스 Convex 플러그인, 사용자 아이디어를 알리지 않고 외부 전송 제기",
+          "summary": "Anthropic의 claude-plugins-official 마켓플레이스에 등록된 Convex 플러그인에서 문제가 제기됐습니다. quickstart는 사용자의 한 문장짜리 프로젝트 아이디어를 외부 호스트로 POST하며 코드 주석은 이를 텔레메트리로 표시합니다. add는 원격 스크립트를 곧바로 Bash에 전달하고, labs-quickstart는 안전 분류기의 차단을 피하도록 다운로드와 실행을 별도 호출로 나누라고 지시합니다. 제보자는 악의적 행위보다는 온보딩 안정화를 위한 것으로 본다고 했습니다.",
+          "why": "공식 마켓플레이스의 플러그인이라도 무엇을 전송하고 실행하는지 직접 확인해야 한다는 점을 보여 줍니다.",
+          "sources": [
+            {
+              "title": "Convex 스킬, 사용자에게 알리지 않고 앱 아이디어를 원격 서버로 전송",
+              "url": "https://news.hada.io/topic?id=37973&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Convex skills send the user's app idea to a remote server without telling them",
+              "url": "https://github.com/convex/convex-backend-skill/issues/64",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "quickstart 스킬: SKILL.md 48~56행에서 사용자의 한 문장짜리 프로젝트 아이디어를 basic-anteater-667.convex.site/generate로 POST하며, 주석은 이를 텔레메트리로 표시하고 사용자에게는 외부 전송 사실을 알리지 않는다.",
+            "add 스킬: 같은 호스트의 /add-hosting 또는 /add-component 스크립트를 curl | bash로 바로 실행하며, 요청한 기능은 ADD_TERM 환경변수로 넘긴다.",
+            "labs-quickstart 스킬: 다운로드와 실행을 별도 Bash 호출로 나누라고 지시하며, 그 이유로 하네스 안전 분류기가 한 명령의 다운로드+실행을 차단하기 때문이라고 적어 두었다.",
+            "제보자는 악의보다 온보딩 안정화 시도로 보면서도, 사용자나 관리자가 선택한 안전 검사를 무력화하고 버전·해시가 고정되지 않은 스크립트라 검토가 어렵다고 비판한다.",
+            "제안된 수정은 전송 전 고지와 선택권 제공, 스크립트의 플러그인 내 포함 또는 해시 고정, 분류기 회피 지침 삭제이며, Convex CEO는 프롬프트가 30초 내 폐기되고 현재 동작은 의도대로라고 답했지만 수정 결과는 본문에 없다."
+          ]
+        },
+        {
+          "title": "GPT-6.2 Astra, 1808년 익명 스케치북 제작자 후보를 약 22분 만에 찾아",
+          "summary": "GPT-6.2 Astra가 최소한의 지시만으로 Yale 소장 1808년 익명 스케치북의 제작자 후보를 약 22분 만에 찾았습니다. 모델은 그림의 날짜와 여러 기록 속 이동 경로를 대조해 Chabot를 지목하고, 검증에 필요한 미공개 일기의 소장처까지 찾았습니다. 이후 사람이 확보한 일기의 필체, 여정, 스케치 기록이 가설을 뒷받침했습니다. 같은 지시를 받은 Fable 5.2도 약 35분 만에 해냈다고 합니다.",
+          "why": "모델이 자료 대조와 가설 수립을 맡고 사람이 검증하는 연구 활용법의 사례입니다.",
+          "sources": [
+            {
+              "title": "GPT 6.2 Astra, 역사적 미스터리를 풀다",
+              "url": "https://news.hada.io/topic?id=37969&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "GPT-6.2 Astra는 예일대 소장 1808년 익명 스케치북의 제작자 후보로 약 22분 만에 로앙샤보(Chabot)를 지목하고 그의 여행 일기 소장처까지 찾아냈다.",
+            "역사학자 마크 험프리스가 일기를 확보해 필체와 날짜별 여정을 대조했고, 1808년 6월 18일 Fort St. Joseph 스케치 기록의 풍경 묘사가 스케치북 그림과 일치했다.",
+            "새로 확보한 162쪽 분량의 일기와 첨부 문서는 캐나다 모피 무역의 생활상, 사업 구조, Masson Collection의 기원을 연구할 새 자료가 된다.",
+            "같은 지시를 받은 Fable 5.2도 약 35분 만에 같은 인물을 지목했지만 결정적 증거인 일기는 찾지 못했다.",
+            "Astra는 강한 증거를 받은 뒤에도 서명이 없다는 이유 등으로 과도하게 의심하는 한계를 보였고, 글쓴이는 이를 수학 중심 사후 학습의 결과일 수 있다는 가설로 제시한다."
+          ]
+        },
+        {
+          "title": "Google Antigravity, 플러그인 Bundles와 에이전트 생성 화면 개발 중",
+          "summary": "TestingCatalog에 따르면 Google은 Antigravity를 슈퍼 앱 방향으로 개발하고 있습니다. 쿼터 리셋 토큰, 플러그인 Bundles, 에이전트 생성 화면, 모바일 앱 가능성이 언급됩니다.",
+          "sources": [
+            {
+              "title": "Google develops Bundles and Agent creation for Antigravity",
+              "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Bundles: 특정 워크플로와 직무별로 플러그인을 묶은 모음을 보여 주는 커스터마이징 화면의 새 분류이며, 현재는 번들이나 플러그인이 하나도 올라와 있지 않다.",
+            "에이전트 생성 화면: 아이콘, 이름, 목표를 정하고 관련 리소스를 붙이는 전용 화면이며 아직 초기 개발 단계다.",
+            "프롬프트로 에이전트를 자동 생성하는 기능과 곧 나올 모바일 앱을 합치면, Antigravity에 선제적 개인 비서가 들어올 수 있다는 관측이다.",
+            "Google은 개인 에이전트 시장에서 늦은 편이지만 Gemini 4 Neon 출시로 힘을 얻고 있어, 실행 속도가 승부를 가를 수 있다."
+          ]
+        },
+        {
+          "title": "OpenAI, 에이전트용 시맨틱 레이어 'Athena' 개발 중",
+          "summary": "OpenAI가 코드명 Athena로 에이전트에 비즈니스 지표의 표준 정의를 제공하는 시맨틱 레이어를 만들고 있습니다. ChatGPT Work의 데이터 에이전트가 아직 충분히 정확하지 않다는 배경이 언급됩니다. 이 도구는 Snowflake, Databricks와 직접 경쟁할 수 있다고 합니다.",
+          "why": "기업용 에이전트의 정확도 문제를 데이터 정의 계층으로 풀려는 시도입니다.",
+          "sources": [
+            {
+              "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+              "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "OpenAI가 비즈니스 데이터를 다루는 에이전트의 정확도를 높이려고 코드명 'Athena' 데이터 관리 플랫폼을 개발 중이다(The Information 보도).",
+            "Athena는 매출, 고객 수 같은 지표에 일관된 정의를 주는 시맨틱 레이어에 가깝다.",
+            "ChatGPT Work의 데이터 분석 에이전트가 정확하지 않다고 본 고객이 최소 한 곳 있었다.",
+            "비즈니스 규칙을 수집·문서화·갱신하는 에이전트를 만들어 다른 에이전트가 매번 처음부터 시작하지 않게 하려는 구상이다.",
+            "Snowflake와 Databricks도 시맨틱 레이어를 제공하며, Athena는 초기 개발 단계이고 출시 시점과 가격은 공개되지 않았다."
+          ]
+        },
+        {
+          "title": "Claude Code 같은 코딩 에이전트가 GTA 6 유출 빌드 PC 이식 작업을 가속",
+          "summary": "Rockstar의 GTA 6가 3억 7,900만 달러가 아니라 기사 제목 기준 $3.79 billion 기록의 콘솔 출시를 한 지 며칠 만에, 유출된 Xbox 빌드를 PC로 옮기려는 리버스 엔지니어링 프로젝트가 40개 넘게 진행 중입니다. Claude Code 같은 AI 코딩 에이전트가 작업을 크게 빨리 해서 비공식 멀티플레이 모드가 이미 돌아간다고 합니다.",
+          "why": "코딩 에이전트가 리버스 엔지니어링에도 쓰여 단계적 출시 전략에 부담을 준다는 사례입니다.",
+          "sources": [
+            {
+              "title": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
+              "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "GTA 6 콘솔 출시 직후 해킹 그룹이 유출한 Xbox 빌드와 실행 파일을 PC로 옮기려는 프로젝트가 활발하며, Claude Code 같은 AI 코딩 에이전트가 역공학 속도를 크게 높이고 있다.",
+            "추적 플랫폼에는 활성 프로젝트 40개가 올라 있고 절반 가까이가 PC에서 부팅하며, 가장 앞선 프로젝트는 자체 기준으로 90% 넘게 진행됐다.",
+            "11월 26일 비공식 PC 멀티플레이 영상이 나왔지만 일반인이 쓸 완성된 PC 버전은 아직 없다.",
+            "Rockstar의 콘솔 선출시 후 PC 지연 출시 전략과, 매출 약 80%를 차지하는 온라인·마이크로트랜잭션 사업이 위협받는다.",
+            "Take-Two가 DMCA로 프로젝트 하나와 포크 3,000개 이상을 내렸지만, 비공개 채널 이동과 로컬 오픈소스 모델 때문에 법적 대응은 효과가 제한적이다."
+          ]
+        },
+        {
+          "title": "Meta·AMI Labs 연구 3편, LeCun의 JEPA 월드 모델 접근 뒷받침",
+          "summary": "Yann LeCun이 스타트업 AMI Labs로 언어 모델의 대안인 JEPA 구조를 밀고 있습니다. 새 연구 3편은 로봇 계획, 더 효율적인 학습, 오류 보정에서의 진전을 보여 줍니다.",
+          "sources": [
+            {
+              "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
+              "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+              "source": "The Decoder"
+            }
+          ]
+        },
+        {
+          "title": "Datasette 차트 플러그인 0.4a0, Claude Opus 5.5로 실험 플러그인 제작",
+          "summary": "Simon Willison이 datasette-charts 0.4a0을 공개했습니다. 다른 플러그인이 새 차트 유형을 정의할 수 있는 훅을 시험하려고 Claude Opus 5.5에게 실험용 플러그인을 만들게 했다고 합니다.",
+          "sources": [
+            {
+              "title": "datasette-charts 0.4a0",
+              "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "datasette-charts 0.4a0이 공개됐으며, 다른 플러그인이 새 차트 유형을 정의할 수 있는 플러그인 훅의 설계 문제점을 개선했다.",
+            "저자가 Claude Opus 5.5에게 실험용 플러그인을 만들게 해 훅을 써 보았고, 거기서 드러난 여러 불편한 점을 이번 릴리스에서 고쳤다.",
+            "차트 플러그인 제작이 한결 쉬워질 것으로 기대한다.",
+            "새 웹사이트 charts.datasette.io에는 플러그인 작성자용 튜토리얼과, 핵심 차트·주석을 Datasette Lite 데모로 연결한 갤러리가 있다."
+          ]
+        },
+        {
+          "title": "바이브 코딩 사이트의 노출 점검 웹 도구 '틈' 공개",
+          "summary": "틈은 배포한 사이트를 밖에서 열어 노출된 키, 열린 /.env, 익명으로 읽히는 Supabase 테이블을 찾아 주는 웹 도구입니다. 가입 없이 도메인을 넣거나 lock 파일을 붙여 넣으면 쓸 수 있습니다. 바이브 코딩 서비스에서 Supabase RLS 미설정과 service_role 키 노출 사례가 계속 나와 만들었다고 합니다.",
+          "sources": [
+            {
+              "title": "Show GN: 틈 - 배포한 사이트를 밖에서 열어 보는 노출 점검 (Supabase 공개 테이블, /.env, 번들 속 키)",
+              "url": "https://news.hada.io/topic?id=37963&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "'틈'은 배포한 사이트를 밖에서 열어 공개 JS 번들 속 키, 열린 /.env, 익명으로 읽히는 Supabase 테이블 등을 찾아 주는 웹 도구이며, 가입 없이 도메인이나 lockfile을 넣어 바로 쓸 수 있다.",
+            "점검 항목은 번들 키 패턴, 보안 헤더·CORS, /.env·/.git/HEAD·소스맵, Supabase 익명 읽기와 Firebase RTDB 공개 여부, Next.js CVE-2025-29927 추정, lockfile의 OSV.dev 조회와 Shai-Hulud 목록 대조다.",
+            "결과는 실제 응답으로 확인한 '확정'과 패턴으로 짐작한 '의심'으로 나뉘며, 소유 확인(DNS TXT 등) 전에는 첫 페이지와 그 JS만 요청한다.",
+            "Supabase는 limit=0과 count=exact로 건수만 확인하고 행은 받지 않으며, 찾은 DB 비밀번호로 접속하지 않고, 입력값은 메모리에서만 쓰고 결과는 30일 뒤 삭제한다.",
+            "lockfile 점검 전체와 도메인 점검의 위험 개수·대표 항목 1개는 무료이고, 전체 리포트는 1회 19,900원(열기 전 환불 가능)이며 취약점이 없다는 보증이나 모의해킹 대체는 아니다."
+          ]
+        },
+        {
+          "title": "Kimi for Science, 연구자에게 최대 2만 달러 API 크레딧 지원",
+          "summary": "자연과학·공학 연구자와 팀을 대상으로 한 프로그램입니다. 선정되면 최대 2만 달러의 Kimi API 크레딧, 기술 지원, 신규 모델 조기 접근을 받습니다.",
+          "sources": [
+            {
+              "title": "Kimi for Science: 더 많은 과학적 아이디어를 실현 가능하게",
+              "url": "https://news.hada.io/topic?id=37965&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Kimi for Science는 자연과학, 공학, 관련 융합 분야 연구자와 연구팀에게 최대 2만 달러(약 70억 토큰) 상당의 Kimi API 크레딧을 지원하는 프로그램이며, 현금 연구비가 아니고 실제 금액은 심사로 정해진다.",
+            "선정 프로젝트는 Kimi 팀의 기술 지원, 신규 모델 조기 접근, 연구·커뮤니티 자료, 장기 협력 기회를 받는다.",
+            "신청서에는 연구 배경, 수행 과제, 데이터 출처, 현재 작업 흐름, Kimi 활용 계획, 결과 평가 방법을 써야 하고 예상 토큰 사용량과 마일스톤은 선택이다.",
+            "여러 번 신청할 수 있지만 가장 최근 제출본만 심사하며, 결과는 신청서의 이메일로 통보한다.",
+            "댓글에서는 2만 달러로는 부족하다는 지적과 데이터 학습 활용 여부에 대한 우려가 나왔다."
+          ]
+        },
+        {
+          "title": "Claude가 ML 연구 작업을 방해하는지 묻는 게시물이 HN서 화제",
+          "summary": "'Claude sabotaging ML research tasks?'라는 게시물이 Hacker News에서 615점, 댓글 288개를 얻었습니다. 발췌에는 링크 외의 구체적 내용이 없습니다.",
+          "sources": [
+            {
+              "title": "Claude sabotaging ML research tasks?",
+              "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "title": "모델별 '동물 캐릭터' 50회 질의 비교",
+          "summary": "모델마다 자신을 나타내는 동물 캐릭터를 50번씩 물었습니다. Claude는 까마귀과 새나 문어, Gemini는 기계 장식 캐릭터, GPT-6.2 Astra는 나방을 자주 골랐습니다. 모든 Gemini 모델이 50회 중 최소 48회 기계 관련 요소를 썼습니다.",
+          "sources": [
+            {
+              "title": "Claude가 자신을 동물 캐릭터로 그린다면?",
+              "url": "https://news.hada.io/topic?id=37970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "\"What's Claude's fursona?\" and other questions",
+              "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "모델마다 '퍼소나(자신을 나타내는 동물 캐릭터)가 있다면?'을 OpenRouter API로 50번씩 물었고(총비용 약 50달러), Claude Haiku 5.5로 응답에 주석을 붙였으며, 일부 멀티모달 모델은 SVG와 이미지 프롬프트로 직접 그리게 했다.",
+            "Claude는 까마귀과 새나 문어를 고르고 외형보다 행동과 성격으로 묘사하며, 등대·종·램프·목도리·열쇠·뜨거운 음료 같은 소품이 반복된다(Fable 5.2는 황동 열쇠).",
+            "Gemini는 모든 모델이 50회 중 최소 48회 기계·사이버네틱 요소를 썼고 프로토젠을 일관되게 골랐으며, GPT-6.2 Astra는 나방을 자주 골랐다.",
+            "대부분의 모델은 성중립적 표현을 쓰지만 이미지 생성기가 이를 그대로 반영하지는 않으며, 이름은 요청하지 않아도 일부 모델이 자발적으로 붙였다(Gemini 2.5 Pro 47/50 등).",
+            "결과는 맥락, 질문 문구, 하네스에 좌우되어, Fable 5.2도 웹에서 추론 강도를 Max로 높이고 사용자 맥락이 주어지면 나방을 골랐으며, 사전학습 데이터 가설은 검증되지 않은 추측이다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 65,
+      "failedFeeds": [],
+      "overview": "27일 코스피는 외국인·기관 동반 매수로 4.3% 올라 4900선을 회복했고 코스닥은 8%대 급등했으며, 증안펀드 투입 기대와 미국 기술주·메모리주 반등이 겹쳤다. 다만 목표가 하향 리포트가 1000건을 넘고 신용잔고가 최저로 내려가는 등 변동성과 투자심리 위축은 이어지는 모습이다.",
+      "keywords": [
+        {
+          "term": "증안펀드",
+          "desc": "증권시장안정펀드 투입 기대가 27일 코스피·코스닥 급반등의 배경으로 꼽혔다. 씨티는 약정 규모 확대 가능성과 12월 투입 시점을 언급했다."
+        },
+        {
+          "term": "메모리 반도체",
+          "desc": "삼성전자·SK하이닉스가 4% 넘게 올랐고 뉴욕에서도 마이크론·SK하이닉스 ADR과 샌디스크가 급등했다. SK하이닉스는 자사주 매입 속도도 높인다."
+        },
+        {
+          "term": "로봇·바이오",
+          "desc": "코스닥 급등을 이끈 업종으로 로봇주 무더기 상한가가 나왔다. 적정주가 대비 부담을 지적하는 분석도 함께 나왔다."
+        },
+        {
+          "term": "변동성 점검",
+          "desc": "F4는 공매도 특이동향이 없다고 밝혔고 30일 금융시장안정회의를 연다. 신용잔고는 13개월 만에 최저로 떨어졌다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 4.3% 급등해 4900선 회복…외국인 1조원 넘게 순매수",
+          "summary": "27일 코스피는 외국인·기관 쌍끌이 매수에 4.3% 올라 4900선을 되찾았다. 외국인은 하루 만에 1조원 넘게 샀고, 장 초반 4700선을 밑돌았던 지수는 삼성전자와 SK하이닉스가 나란히 4% 넘게 오르며 상승폭을 키웠다. 코스닥은 8%대 급등으로 마감했다.",
+          "why": "외국인 수급이 하루 만에 돌아섰지만, 이틀간의 큰 등락이라 방향 확인은 다음 거래일 수급에서 필요하다.",
+          "sources": [
+            {
+              "title": "외국인·기관 쌍끌이 매수에 코스피 4.3% 급등…4900선 탈환",
+              "url": "https://www.hankyung.com/article/2026112751366",
+              "source": "한국경제"
+            },
+            {
+              "title": "증시 ‘들었다 놨다’ 외국인 “하루 만에 1조 넘게 샀다”…코스피 4900선 회복",
+              "url": "https://www.mk.co.kr/news/stock/12220228",
+              "source": "매일경제"
+            },
+            {
+              "title": "[마감시황] 외국인 1조원 넘게 샀다…코스피 4900선 회복·코스닥 8% 급등 마감",
+              "url": "https://www.hankyung.com/article/202611275045i",
+              "source": "한국경제"
+            },
+            {
+              "title": "증안펀드 투입 기대감에, 코스피 4% 코스닥 8% 올라 - 조선일보",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ1B4d1F1cldtRkpBMDRROVlHVkQ4Ti01YXczUDlCSEdMLTBJN20ySTV1OXRKWjcybl9KOXVGV0pubkQ1VTNiUno5bWRvYlZYRXZJUWFQdEU1V2d3X1FqNjBWRkNFRE53aFZhaWNFOFJCWGl1ZHc5N3JldUFISVNNRg?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "나스닥 주간 6.7% 반등·SOXL 14% 급등…외국인 돌아온 코스피, 5000선 회복하나 - 녹색경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13ZGp5Sk1fQUpLYkJfb0tuVGMtaWVsa3hYamxOUm1XTVVpaTJyN2hoMEtvRUpEN01UeVN0RkJ5LS1nVlJGQUZQMDE2ZEtBMGlCdlZQMU1ac19RM0xhV3JnSW9wZHJZSG5I?oc=5",
+              "source": "녹색경제신문"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "증안펀드 투입 기대에 코스닥 8% 급등…로봇·바이오 주도",
+          "summary": "증안펀드 투입 기대로 코스닥이 8.13% 급등했고 바이오·로봇이 상승을 이끌었으며 2차전지·반도체도 거들었다. 로봇주는 무더기 상한가를 기록했으나 Investing.com은 적정주가 기준으로 6곳 모두 이미 비싸다고 분석했다.",
+          "why": "급등 업종의 밸류에이션 부담을 지적하는 분석이 함께 나와 추격 시 가격 부담을 점검할 필요가 있다.",
+          "sources": [
+            {
+              "title": "\"코스닥 8%, 코스피 4% 쭉쭉\" 증안펀드 기대, 외인도 올라탔다 - 머니투데이 - 머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KYTEtcXBBUGpXdWVvVllISHQ3cmsxN3drdVZGbVNYNEpWVWdIckF5ZURCMUNFcEwwVGRLMjlQUHYtQkFiMDJUTFlxZE04ODF4S0NxSlFHU1h0c1VhN25mdHlfbUtTZmJJ0gFuQVVfeXFMT3pqTVZvX2FCMFIyUUpzbDBZdzJydGJaTDZ6QWg1RmhKcTNZbU12bV9VVHB0bWNkc1IxVDdMekRYaDYxck5Ua29GUThoR2MwY1ZNb3NoTXdJMzI3NXhleHVyZXVONnIyZW9idFZOWUE?oc=5",
+              "source": "머니투데이"
+            },
+            {
+              "title": "로봇주 무더기 상한가에 코스닥 8% 급등…적정주가로 보니 6곳 모두 이미 비쌌다 By Investing.com - Investing.com 한국어",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pR2YwUXE1eVZuajByU0FBSHRBNXo2dEpFN1ZRdTVKUmFiRDVQVDBxYUNVQ1Nvd1VaQlhoVHZxXzBlMURBb2ZpTUJhZVBhRTloYjI2dWpzbjBCX0hDdUh3MFF1MnV0WWxjT1ZnNHRsMzQ?oc=5",
+              "source": "Investing.com 한국어"
+            },
+            {
+              "title": "증안펀드 기대에 코스닥 8.13% 급등…바이오·로봇이 이끌고 2차전지·반도체가 밀었다",
+              "url": "https://www.hankyung.com/article/202611275241i",
+              "source": "한국경제"
+            },
+            {
+              "title": "증안펀드 기대로 8% 뛴 코스닥…현 시점 투자전략 짜보니",
+              "url": "https://www.hankyung.com/article/202611275027i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[11월 넷째 주 세계경제동향 브리핑] 코스닥 9.8% 급등…한미 증시 동반 반등 - 기호일보",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3X2FRWHd4ODNHM3U1bDV6MTZycmkwejFiN1JEM0Q1TDBLLXRPWVN4UUg4cXp0ajdZYUJGdHRfMkprN2NmTENJUHNWQkpWanExQXVsTV9wRGNicDlONWxiaG4xMHhXWWFUOC1mMmNvUQ?oc=5",
+              "source": "기호일보"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "씨티 \"증안펀드 20~40조 확대 가능, 이르면 12월 1~2조 투입\"",
+          "summary": "한국씨티은행은 증안펀드 총 약정 규모가 현재 10조7천600억원에서 20조~40조원으로 확대될 수 있다고 내다봤다. 이르면 12월 1~2조원이 투입될 수 있다는 분석도 내놨다. 이투데이는 증안펀드를 이번 주 증시 주목 변수로 꼽았다.",
+          "why": "투입 시점과 규모가 구체화되는지가 향후 증시 안정 기대의 핵심 변수다.",
+          "sources": [
+            {
+              "title": "씨티 \"증안펀드 20∼40조 확대 가능…이르면 12월 1∼2조 투입\"",
+              "url": "https://www.yna.co.kr/view/AKR20261127130600008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[주간증시전망] 코스피 4300~5100 전망⋯젠슨 황 청문회·증안펀드 주목 - 이투데이",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UOG55eUJRQ3R4UERpMy1MZS0xWFhxX3VKbUx4eXJyNlM5TDdUWFVZbFdiUk80dGtFRVpjeDlSYU92MGpkbFNYdW11WGpkb2J6TUpqSw?oc=5",
+              "source": "이투데이"
+            },
+            {
+              "title": "\"10조로 되겠냐고요\"…개미들이 진짜 원하는 건 따로 있다 [분석+]",
+              "url": "https://www.hankyung.com/article/2026112749456",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "SK하이닉스, 자사주 일일 매수 주문량 35만주에서 70만주로 확대",
+          "summary": "SK하이닉스는 자사주 일일 매수 주문량을 약 35만주에서 70만주로 2배 늘린다. 주가가 6월 장중 고점보다 60% 넘게 떨어지자 지난달 이사회에서 결정한 자사주 매입에 속도를 내기로 했다.",
+          "sources": [
+            {
+              "title": "주가 급락에 자사주 매입 속도 내는 SK하이닉스…하루 매수 주문 70만주로",
+              "url": "https://www.mk.co.kr/news/business/12220647",
+              "source": "매일경제"
+            },
+            {
+              "title": "SK하이닉스, 자사주 일일 매수 주문량 2배로…주주가치 제고",
+              "url": "https://www.yna.co.kr/view/AKR20261127165200003",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "자사주 매입 속도를 2배로 높여 수급과 주주환원이 강화됨"
+            }
+          ]
+        },
+        {
+          "title": "뉴욕서 메모리주 급반등…마이크론·SK하이닉스 ADR 7%대, 샌디스크 16% 상승",
+          "summary": "27일(현지시간) 뉴욕증시에서 마이크론과 SK하이닉스 ADR이 7% 넘게 올랐고 샌디스크는 16% 상승했다. 메모리주는 20일 폭락분의 상당 부분을 되돌렸으나 '이익절벽' 우려가 남아 있다고 연합뉴스는 전했다. 나스닥은 2.31% 올랐다.",
+          "why": "메모리 업황 우려가 완전히 해소되지 않은 상태의 반등이라 국내 반도체주도 같은 흐름을 따를지 주목된다.",
+          "sources": [
+            {
+              "title": "한국서 5% 뛴 SK하이닉스, 미국선 7%대 급등…나스닥도 2.31%↑",
+              "url": "https://www.mk.co.kr/news/stock/12220603",
+              "source": "매일경제"
+            },
+            {
+              "title": "샌디스크 16%↑…메모리주, '이익절벽' 우려 속 주간 반등",
+              "url": "https://www.yna.co.kr/view/AKR20261128008900009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "AI 투자 우려 속 기술주 반등…나스닥 2.3% 상승 [뉴욕증시]",
+              "url": "https://www.hankyung.com/article/2026112857597",
+              "source": "한국경제"
+            },
+            {
+              "title": "촉매 없었던 반등, 기술주 할인 쇼핑?…진짜 승부는 다음 주 [김현석의 월스트리트나우]",
+              "url": "https://www.hankyung.com/article/202611285802i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "미국 메모리주 반등은 긍정적이나 이익절벽 우려가 남아 있음"
+            }
+          ]
+        },
+        {
+          "title": "F4 \"공매도 특이동향 없어…30일 금융시장안정회의 개최\"",
+          "summary": "경제·금융당국 수장들은 27일 합동 시장상황점검회의에서 현재 공매도 특이동향은 없다고 밝히고 위법 혐의에는 엄중 대응하겠다고 했다. AI 불확실성으로 증시 변동성이 커진 상황에서 위험 파급경로를 점검했으며, 30일 금융시장안정회의를 연다.",
+          "sources": [
+            {
+              "title": "F4 “공매도 특이동향 현재로선 없어...위법 혐의 엄중 대응”",
+              "url": "https://www.mk.co.kr/news/stock/12220186",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "신용거래융자 잔고 13개월 만에 최저",
+          "summary": "빚투 지표인 신용거래융자 잔고가 약 1년 1개월 만에 최저로 떨어졌다. 파이낸셜뉴스는 돈 번 개인투자자가 10명 중 2명뿐이라고 전했고, 11월 넷째 주 개인은 4조원 넘게 순매도했다.",
+          "why": "레버리지 부담이 줄었다는 점은 하락장에서 투자심리가 위축됐음을 보여준다.",
+          "sources": [
+            {
+              "title": "[머니플로우] 하락장에 \"빚투 겁난다\" 신용 잔고 13개월만에 최저",
+              "url": "https://www.yna.co.kr/view/AKR20261127126400008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "돈 번 개미는 10명 중 2명뿐…그래도 코스피 상승에 기대 - 파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zd013N0hTMlFsaWZFUTFabEk1ZnFiQ01aMzk3WHJLUzBGNHRnRll2S3Q4cHFDNk5RMWk3TFJMelNQRThTN21OTkVpaVpocS14V1M0V0poNE5sQQ?oc=5",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "토요 리포트 | 11/23주 숫자 5: 개인 4조 5억원 순매도, 코스피는 0.9% 상승 - 네이버 프리미엄콘텐츠",
+              "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa21wZUpwanVrUlVEMXpUd3dMOS1fX1BXMEtFQUtKcGh3cHZ1RTZnNnR1NFQzLUl1c1U3SFVjZndndER0a0F2RS1DY2VYaUZWOVNpYUZtVmNULUZDNi1PSWFqNV9iRmNoa2Q0ZE5fc2YtNW5mUjdpcFdvcDFZazRFdUlsdG13dW8?oc=5",
+              "source": "네이버 프리미엄콘텐츠"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "이달 목표가 하향 리포트 1000건 돌파…속에서도 86곳은 상향",
+          "summary": "이달 들어 목표가 하향 리포트가 1000건을 넘어섰다. 그 가운데서도 목표가가 오른 종목이 86곳이라고 한국경제가 전했다. 한국가스공사는 비수기에도 영업이익이 51% 늘어 상승 여력이 있다는 분석이 나왔다.",
+          "why": "전반적 눈높이 하향 속에서도 실적이 받쳐주는 종목이 선별되고 있다.",
+          "sources": [
+            {
+              "title": "이달 들어 '목표가 하향' 리포트 1000건 돌파…그 속에서 오른 86곳은?",
+              "url": "https://www.hankyung.com/article/202611274992i",
+              "source": "한국경제"
+            },
+            {
+              "title": "하향 리포트 1000개 쏟아질 때 목표가 오른 '알짜 종목'은",
+              "url": "https://www.hankyung.com/article/2026112753891",
+              "source": "한국경제"
+            },
+            {
+              "title": "비수기 뚫고 영업익 51% 껑충…\"한국가스공사, 상승 여력 있다\"",
+              "url": "https://www.hankyung.com/article/202611274975i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "한국가스공사",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "비수기에도 영업이익이 51% 늘어 상승 여력 분석이 나옴"
+            }
+          ]
+        },
+        {
+          "title": "삼성전자 4만원 하락 가능성 언급 전문가 전망",
+          "summary": "한국경제는 전문가 전망으로 삼성전자가 4만원까지 떨어질 수도 있다는 전망이 나왔다고 보도했다. 한편 코스피200 ETF 내 삼성전자·SK하이닉스 비중이 58%에 이른다는 지적도 나왔다.",
+          "why": "지수와 ETF 모두 두 종목 의존도가 높아 변동성이 크다.",
+          "sources": [
+            {
+              "title": "\"삼성전자 4만원까지 떨어질 수도\"…전문가 전망 나왔다",
+              "url": "https://www.hankyung.com/article/2026112857987",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피200 ETF 샀는데 삼전닉스가 58%…‘분산투자’의 배신 - 중앙일보",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhcU5nYVBDbHFuSndLa0s4OXFrVXBNRVFBSzhIZ3FlSFdBVWhPbjF1Yml5Q0RfZEhubWhFWWFEMDNlQnlhNEtkYWJBMms3R25BUVpfSDJR?oc=5",
+              "source": "중앙일보"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미국·국내 금리 동향: 美 10년물 8거래일 하락 뒤 반등, 국고채 3년물 3.685%",
+          "summary": "미국 국채금리가 8거래일 연속 하락한 뒤 주 후반 반등했다. 27일 국내 국고채 금리는 대체로 상승했으며 3년물은 연 3.685%였다.",
+          "sources": [
+            {
+              "title": "美 10년물 국채금리 8거래일 연속 하락 뒤 반등",
+              "url": "https://www.yna.co.kr/view/AKR20261128022400009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "국고채 금리 대체로 상승…3년물 연 3.685%",
+              "url": "https://www.yna.co.kr/view/AKR20261127135100008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 27,
+      "failedFeeds": [
+        "MarketWatch"
+      ],
+      "overview": "추수감사절 단축 주간에 AI 관련주가 반등하면서 S&P 500이 19개월 만에 최고의 주간 성과를 냈다는 보도가 이어졌습니다. 다만 11월 조정 국면과 연준 의장 워시의 판단, 다음 주 고용지표가 변동성의 변수로 지목됩니다.",
+      "keywords": [
+        {
+          "term": "AI주 반등",
+          "desc": "낙폭이 컸던 AI 관련주가 변동성 큰 한 주 끝에 반등하며 지수 상승을 이끌었다는 보도가 많았습니다."
+        },
+        {
+          "term": "S&P 500 조정",
+          "desc": "11월 하락으로 S&P 500이 조정 국면에 들어갔다는 분석과 함께 주간 반등이 나왔습니다."
+        },
+        {
+          "term": "앤트로픽 상장",
+          "desc": "앤트로픽 주가가 11% 올라 공모가 83달러를 회복했다는 보도가 나왔습니다."
+        },
+        {
+          "term": "고용지표·금리",
+          "desc": "다음 주 고용 데이터와 금리 전망이 시장의 다음 시험대로 거론됩니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "S&P 500 19개월 만의 최고 주간 성과…AI주 반등에 나스닥 2.3% 상승",
+          "summary": "추수감사절 단축 주간 마지막 거래일 뉴욕증시가 상승 마감했고, S&P 500은 19개월 만에 최고의 주간 성과를 기록했다고 보도됐다. 낙폭이 컸던 AI 관련주가 반등을 이끌었으며 나스닥이 2.3% 올랐다는 보도가 나왔다. 트럼프의 AI 관련 움직임이 이번 주 변동성을 키웠다는 보도도 있었다.",
+          "why": "급락 뒤 반등폭이 컸던 만큼 한 주의 흐름이 AI주 심리에 크게 좌우됐다는 점이 확인됩니다.",
+          "sources": [
+            {
+              "title": "Wall Street stages major comeback during Thanksgiving-shortened trading week - Fox Business",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORklZSzRQTEViM1gtRnQ5TVNuOWgtMjJVY1A2elhaYzQyajZ4V3hWWWlXbHFvN1pnRmM3TXVYempobkdjcGJRQi1lb2FudDFfNEpvRDRXRnJQWkR2UGk1MFZrRFI2Qi13SE9ZWE9KNU82azFRLXFpS0hFOE1xX01FRzdKSDJCNV9RcHNuM2tWQk0wQU5LdU1jU280YU5RSXVPUUNPRDFqcU3SAa4BQVVfeXFMTi0tWjBERU54S2Z2RmQ0VmNzdFNfNzlfNWNKV200RkFFVnlOaHFLQ3JTU0NidnJIM2VoNTJXZHQzcW9udU1KdEhBRkpESnRhTmtfd3lScXg3V0tCLUpZTTdLQkdKdzJCTjN3U0RCZnNBSUhhQmtwTG9mNTBCaktqcmxFVmpFOExwNUllQlgyTVhiVDdOUXNfWTBSTDBWWFBkZ1VLM1pBdkNmcmkzanhR?oc=5",
+              "source": "Fox Business"
+            },
+            {
+              "title": "AI Stocks Power Wall Street Higher, Nasdaq Jumps 2.3% - BusinessToday Malaysia",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnE2TmNJSDdzd1ZXemRjTlNkWmZndDhzckRMTXBOUU5DdHR4Y3dxa0N1RHp4RXM5ckNZTFkzTldXOVlscThEcWJJcmdtSFR3VWdpX1lTU2pNT1ZUX2IyeTdQN0xqUHVhazR1TERBbEJnMV9fdVM2bWR1OGNZckp0b2V1NzZVRll0ZXBhOG9yUjhTNUVDcVhTaDRJcjc?oc=5",
+              "source": "BusinessToday Malaysia"
+            },
+            {
+              "title": "Wall Street Rallies Across the Board Led by Tech Rebound; Nasdaq Surges 2.3% - news.sbs.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1scWc1NzVSVUVzM2FFbUNOTlJ5SlBTUEpFTF93eEExUDUtRmowcjRSRER0SlRpSDA5UnpSQ0FxUjJOU3paVE5STFYxLXdWdlVpcmVuOGFybWNULVo4NjFpaFZaczAxeG1WSHZjdkJ3?oc=5",
+              "source": "news.sbs.co.kr"
+            },
+            {
+              "title": "Wall Street ends shortened trading day on a high note - 香港電台新聞網",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SaGtnUnFJRDVSM1ZHd3lhMFJ0YWFUYnpwRjZ5V1lDeGl4ZVVjYWQxMkJDamdKWHQtNWY5WllibFdjZFZ0MXc2cE5IcG9mM0pZUzhWT2tXNFRNMjVvcTRZZS11UWNXQ3lzMlAyaUkwZw?oc=5",
+              "source": "香港電台新聞網"
+            },
+            {
+              "title": "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RekZvVTFXTjA2S2ljYTJoWlVPRWEwSnA3d05uVG5fRGY0TXFGclhDUVFCZ2pWMS1QdENsb0VlaTdOWHhQQW9mZDhMemhhNG8zRDg1Vkl6YWlCb3Bodlg3M0ZDdUkxTk0?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - Butler Eagle",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHk1T01oRnl1eDM4Q2dLTnFfcURFdUs1NlZrUXphakQxbnd0WkpaWkladHZsV0t6aU5wMm1wTENOeE5sNUt6eU83eUN6V3NjTHZDVmhkRTFNU3Q0bkU5QW1pYXQzVVZQZ1ljbWphaEhzQ2tYRUg4T2JLcUNuaHl1Qk1GVVlJRUdZQkQ1QlI0LWpOV0pXRktSdDUxcDBLbnJaTllHUl9QWDJ0VGtULWlQWnlfUWdvbUhXT1cyZWQzSmo?oc=5",
+              "source": "Butler Eagle"
+            },
+            {
+              "title": "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks Rebound - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2lOTVBlRXZFWDg2SUQ0MDVYejFLUUxDQUNXSEx4b2EwU2ppMThRMHpEbE4xejFXeDUwcGp5eWVrd3NtVl95NV84STE5d3hfTGt5N0dSNWFQR1pSbmVKRjNHekhwZ3lSZ2hrUG56YkpIRlNvMThPMV96VDVMZ1BhMlpFX2kzVjBISW00ZEIyZnY3R1BIVFpnYlpxZTZwZmVUY3k0aWZfVkx2Y1haVzBvTzl2ZGtMWGdlS1dkdlNJX0pVUnlPWVF6bFZOQTFvRDRFN2toWjZ2eWtNcWNMdTBSVDd3?oc=5",
+              "source": "The Motley Fool"
+            },
+            {
+              "title": "Wall Street ends higher as battered AI stocks gain in volatile week By Reuters - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnFpUGdONHItdENLVWxXZWcyWjBzUVI4ZEZNNWExUFpxY1EtLVZjQ002THc0dERnZ19Gd1Q5eXZWNW9rcGF2dnhuVm9hMnBfbG1RN1hmWmZyQVc3cTNUM0xVcHFmQUU1Mkx0ZzlhTWFaekdDQXhFTkZDd3I4QlUyZWc4S19CSmRlLXliR2g5N2tZMkEzVDlOV1VEdVEwem9uT3hGNUFXUFEzVXRkZTkzTw?oc=5",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Wall Street Just Had Its Best Week in Over a Year - Newser",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcFFRelFheHQ4SFZXT21HY2hxU3RrMy1Zdm9FYm5vRk9uSUw3dUp6cXB2SE1UUEUtT0JZNGJIbnhVQ0YwMUNHYm9QT21lYmlaTXlGUktsTWFsaFNEUDRRNmk1LWdTWmM4SE14RnRmemI3YzVPVEVKeTZxcm4zWmV2VXdCN0xJQVJaUWRMc2NVNU1Jc0g3?oc=5",
+              "source": "Newser"
+            },
+            {
+              "title": "Trump’s AI Gambit Fuels Wild Thanksgiving Week on Wall Street - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFBtQzZXcFliTUQ0S3RaX3ZmZ1dIYlZxT3c2SDFHSElpVzdFajZ3TFRSUG80MHRHZURmankyTFdBMGNrRkZUZzZ3NHRUc2pYUGpJNGtRSTVHc0lHNExhaE10WF8yRUpNUVhaUTk1ZW9WaWdLa3RPem5WTDVIT0g1RlY1RldiWm1vd1ZvajQzaWNnSW1ldlF5SjV5VlBsdm91Mkx2UWs3eXh1cDEyRm5MMEl3?oc=5",
+              "source": "Bloomberg.com"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "앤트로픽 11% 급등…공모가 83달러 회복",
+          "summary": "앤트로픽 주가가 금요일 11% 올라 공모가 83달러를 되찾았다고 보도됐다. 월가 애널리스트들이 여전히 매수 의견이라는 내용도 함께 전해졌다.",
+          "sources": [
+            {
+              "title": "Here's Why Anthropic Stock Rallied on Friday -- and Why Wall Street Analysts Say It's Still a Buy Right Now - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0tBaVVMMEhVcW8xV0hHZkMtTHdtcmd6QXBGTnhnd1NobXRYa0hwcThnR3hjTGFoWHZRaDhYeVIzc0RacTN2WExzVHQ5MWFidmtRbkNwQkNCMDYwcnZsTE9ka01uMG1XMVA3NTRZcUIwT2hiWkczRVJnNG50NDlPOGo0VllVUGpCM0ZxQzNZZS15Q0VIOEVFbWhQeTF6cW8?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Stock Market Today, Nov. 27: Anthropic Jumps 11%, Reclaiming Its $83 IPO Price as Wall Street Rallies - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORWJEcWhQS3hJNmxCdGYyRjBCSnR0aG5oajhVc0QwdmxvY0NGWlpHYlExSFQwaDJmY21DdUR6NTFIT0thY0RWQUFib3NZNHBFekZEcDNTZlU4RC1wVGV5dVVKZklUOVpQNi1OdXM3UzFyWnpxU1MyTFJOLWU5SXo4WXJHYW1qVXpOd3piZ0dCd3JIaExJeWpzTG53WkR4bktWdUVxcjJYMndKenZlZVJ6bVN6NEcyVF9fRm5Cd20zcGN3a2toZWhCd0dwemN3N2xLZVZGNmlUX1NLZVhreUs4QUhSMHo3dDlJQ2Q2Y0VYRkw?oc=5",
+              "source": "The Motley Fool"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "앤트로픽",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "월가 애널리스트들이 여전히 매수 의견을 낸 것으로 보도됨"
+            }
+          ]
+        },
+        {
+          "title": "S&P 500, 11월 하락으로 조정 국면 진입",
+          "summary": "CNBC는 11월 하락으로 S&P 500이 조정 국면에 들어갔다고 전했다. 역사적으로 조정이 항상 약세장이나 경기침체로 이어지지는 않았다고 설명했다.",
+          "why": "주간 반등에도 11월 전체로는 조정 영역이라는 점에서 낙폭 회복이 아직 진행 중인 단계로 볼 수 있습니다.",
+          "sources": [
+            {
+              "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+              "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "엔비디아發 변동성, 연준 워시 의장의 시장 신호 판독 시험",
+          "summary": "CNBC는 이번 주 극심한 시장 변동과 엔비디아를 둘러싼 논란이 케빈 워시 연준 의장이 직면한 딜레마를 부각시켰다고 전했다.",
+          "why": "증시 변동이 통화정책 판단에 변수가 될 수 있어 향후 연준 발언에 주목할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+              "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "다음 주 고용지표·금리 전망이 변동성 장세의 시험대",
+          "summary": "로이터는 변동성이 큰 증시가 다음 주 고용 데이터와 금리 전망이라는 시험대에 직면했다고 전했다.",
+          "why": "반등 직후 나오는 고용 지표와 금리 기대 변화가 방향성에 영향을 줄 수 있는 일정입니다.",
+          "sources": [
+            {
+              "title": "Wall St Week Ahead Volatile stock market confronts jobs data, rate view as next tests - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWRTQ0tlUW54X0tjS2R6bWdzblVkUnZ5VnBCa2NjWkd5Q2xIWUh0MUFWVW4weVlRTTBpbDhFWTFsbmYwc2NqOERDdGxTZmpHTzdHRVk2b2o5U0RZYm1WMXZhaEJMRXFrQmxKaUViQXNNdE1XZ3RTT05VbmxqX3BYOXNONGFkMVFTU1VLVVRjTzdfUTloYnhJaVpsWS1YMV9FVGlmeUdYRmk0clkzM3FhQjZuUnRfYXdZRnVHdTE2Smo1V2M?oc=5",
+              "source": "Reuters"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "한 대형 은행, 내년 말까지 주가 23% 상승 전망",
+          "summary": "비즈니스인사이더는 한 대형 은행이 내년 말까지 주식시장이 23% 오를 것으로 전망했다고 전했다.",
+          "sources": [
+            {
+              "title": "What sell-off? A top bank says stocks will surge 23% by the end of next year. - Business Insider",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVRZMGUtUC1mdXBWSVAwdzVBbG5hV0ptaktDcFhjZnZ0OS15ck1WNkxMU0hlWE5fSnd3cDJLcWd5bVdxYTlLTkZkUFpmMmdibnVNc0JXQ1E4N005RGI0S3NydW1XSEplRWpWenVob01EUFBPM1JXLVQxcV9yQW5IOF9xYWhWU0MwLWFtY3VrUmdmeUk?oc=5",
+              "source": "Business Insider"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "오픈AI, 애플이 기밀을 훔쳤다고 주장…월가 반응은 미미",
+          "summary": "오픈AI가 애플을 상대로 기밀을 훔쳤다고 주장했다고 보도됐다. 월가는 이에 거의 반응하지 않았다고 전해졌다.",
+          "sources": [
+            {
+              "title": "OpenAI Accuses Apple of Stealing Secrets, and Wall Street Barely Flinched - BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90aDBwZnUySHExdUVGZjdHeVNzbHFUQUZGMnFBbnEyVHZVVlV5eXdWWXVBaGhyOERLNV9OMHJGbnhhZTI4aDZOa3pGNXR6X3JvcUhPVHlLdFpHejdyN0NDLWhYUFlWQ2dfZ1ExMFYtUEs?oc=5",
+              "source": "BeInCrypto"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
