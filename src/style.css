@@ -177,6 +177,10 @@ kbd {
   -webkit-backdrop-filter: blur(20px) saturate(180%);
   backdrop-filter: blur(20px) saturate(180%);
 }
+/* 홈 화면 앱에선 아래 안전 영역(홈 인디케이터 자리, 아이폰 34pt)이 통째로 여백이 돼 탭 바가 높아 보인다. 절반만 쓴다 */
+@media (display-mode: standalone) {
+  .seg { padding-bottom: calc(env(safe-area-inset-bottom) / 2 + 4px); }
+}
 .seg-btn {
   display: flex;
   flex-direction: column;
