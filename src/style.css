@@ -140,6 +140,10 @@ kbd {
   padding: calc(env(safe-area-inset-top) + 8px) 12px 8px 16px;
 }
 .topbar .brand { margin-right: auto; }
+/* iOS 26 홈 화면 웹앱은 상태바 아래 ~100pt를 흐리게 덮는다. Safari 탭에선 없어서 PWA일 때만 헤더를 그 아래로 내린다 */
+@media (display-mode: standalone) {
+  .topbar { padding-top: calc(env(safe-area-inset-top) + 48px); }
+}
 .date-btn {
   display: inline-flex;
   align-items: center;
