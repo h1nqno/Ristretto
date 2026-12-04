@@ -4,10 +4,16 @@ on:
   schedule:
     # GitHub는 예약 실행을 몇 시간씩 늦추거나 건너뛴다(2026-10-09·10 실제로 10시 넘어 실행).
     # 그래서 여러 번 걸고, 먼저 도는 것이 발행한다. 나머지는 오늘 자가 있으면 바로 끝난다.
-    - cron: "0 20 * * *" # 05:00 KST
+    # 2026-12-02·03: 20시간 지연과 한 묶음 통째 누락으로 이틀 결호 → 낮 동안 고루 흩어 걸고,
+    # GitHub가 붐비는 정각은 피한다.
+    - cron: "7 20 * * *" # 05:07 KST
     - cron: "20 21 * * *" # 06:20 KST (겨울 미국 장 마감 06:00 KST 뒤)
-    - cron: "0 22 * * *" # 07:00 KST
-    - cron: "0 23 * * *" # 08:00 KST
+    - cron: "13 22 * * *" # 07:13 KST
+    - cron: "43 23 * * *" # 08:43 KST
+    - cron: "17 2 * * *" # 11:17 KST
+    - cron: "17 5 * * *" # 14:17 KST
+    - cron: "17 8 * * *" # 17:17 KST
+    - cron: "17 11 * * *" # 20:17 KST
   workflow_dispatch:
 
 concurrency: daily-issue
@@ -28,6 +34,12 @@ jobs:
           git pull -q --ff-only
           if [ -f "data/issues/$(TZ=Asia/Seoul date +%F).json" ]; then
             echo "Today's issue already exists. Skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # 밤 예약이 밀려 자정을 넘기면 '오늘'이 다음 날로 바뀐다 → 새벽 05시 전에는 발행하지 않는다
+          if (( 10#$(TZ=Asia/Seoul date +%H) < 5 )); then
+            echo "Before 05:00 KST ($(TZ=Asia/Seoul date '+%F %H:%M')). Leaving it to the next schedule."
             echo "skip=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
