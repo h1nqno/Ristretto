@@ -26,7 +26,7 @@ flowchart LR
 | 깨우기 | [daily.yml](.github/workflows/daily.yml) | GitHub Actions가 빈 리눅스 머신을 하나 빌려 수집부터 저장까지 실행한다. 끝나면 머신은 사라진다. |
 | 수집 | [make-issue.mjs](scripts/make-issue.mjs), [markets.mjs](scripts/markets.mjs) | [desks.json](data/desks.json)에 적힌 피드에서 지난 24시간 기사를 받는다. 날짜 없는 글과 지난 호에 실린 주소는 빼고 데스크당 최대 120건으로 추린다. 지수 5개는 Yahoo Finance에서 받는다. AI는 쓰지 않는다. |
 | 편집 | [make-issue.mjs](scripts/make-issue.mjs) | 데스크마다 Claude를 한 번씩 부른다. AI 데스크는 고른 기사의 원문을 다시 읽혀 '핵심 정리'를 붙이느라 한 번 더 부른다. |
-| 저장 | [data/issues/](data/issues/) | 날짜별 JSON 파일 하나를 main에 커밋한다. |
+| 저장 | [data/issues/](data/issues/) | 날짜별 JSON 파일 하나를 `ristretto-bot` 이름으로 main에 커밋한다. |
 | 배포 | [build.mjs](scripts/build.mjs) | Cloudflare가 push를 보고 빌드한다. 최근 30호 데이터를 `index.html` 안에 넣어 정적 파일로 올린다. |
 | 읽기 | [src/](src/) | 브라우저는 `index.html` 하나만 받는다. 데이터가 이미 안에 있어서 서버에 다시 묻지 않는다. |
 

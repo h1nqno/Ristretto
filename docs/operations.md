@@ -27,13 +27,13 @@
 
 ## 배포 (처음 한 번)
 
-1. **GitHub 비공개 저장소**를 만들고 이 폴더를 push.
+1. **GitHub 저장소**를 만들고 이 폴더를 push.
 2. **구독 토큰** — 터미널에서 `claude setup-token` → 출력된 토큰을
    repo Settings → Secrets and variables → Actions → `CLAUDE_CODE_OAUTH_TOKEN` 로 저장. 유효기간 1년.
    (줄바꿈 주의: 아래 "Claude 계정 바꾸기" 2단계 참고)
 3. **Cloudflare** — Workers & Pages → Create → Import a repository → 이 저장소.
    Worker 이름 `ristretto`(wrangler.jsonc와 같아야 함), Build command `node scripts/build.mjs`, Deploy command `npx wrangler deploy`.
-4. **Cloudflare Access (빼면 안 됨)** — repo가 비공개여도 배포 URL은 누구나 열린다.
+4. **Cloudflare Access (빼면 안 됨)** — 걸지 않으면 배포 URL은 누구나 열린다.
    Workers & Pages → `ristretto` → Access 탭 → Protect this Worker behind Access → **All traffic** → 정책 **Cloudflare account** →
    **Session Duration은 길게(예: 1개월)** — 짧으면 폰 PWA에서 자꾸 로그인을 다시 묻는다.
    정책에 `Email domain`(예: naver.com)을 고르면 그 도메인 전체가 들어올 수 있으니 고르지 않는다.
@@ -94,7 +94,7 @@
 ## 알아둘 것
 
 - GitHub 예약 실행은 늦어지거나 건너뛸 수 있다.
-- 비공개 저장소는 Actions 무료 시간(월 2,000분) 안에서 돈다. 한 번에 3분 남짓이라 월 100분 정도.
+- 저장소가 공개라 Actions 사용 시간에 요금이 붙지 않는다. 비공개로 되돌리면 무료 시간(월 2,000분) 안에서 돈다. 한 번에 3분 남짓이라 월 100분 정도.
 - 구독 토큰은 1년짜리다. 만료되면 발행이 실패하고 GitHub이 메일로 알려 준다 — 위 "Claude 계정 바꾸기"의 2~4단계로 갱신.
 - 토큰은 구독 사용량에서 차감된다. 하루 3회 편집 호출이라 평소 사용에 비해 작다.
 - 폰 홈 화면의 아이콘과 이름은 **추가할 때 저장**된다. 바꾼 뒤에는 홈 화면에서 지우고 다시 추가해야 보인다.
