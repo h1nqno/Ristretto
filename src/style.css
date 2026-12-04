@@ -239,6 +239,10 @@ kbd {
   scroll-snap-stop: always;
   padding: 20px max(16px, calc((100% - 680px) / 2)) calc(env(safe-area-inset-bottom) + 92px);
 }
+/* 홈 화면 앱에선 탭 바 아래 여백을 절반만 쓰니(.seg) 본문 끝 여백도 같이 줄인다 */
+@media (display-mode: standalone) {
+  .desk { padding-bottom: calc(env(safe-area-inset-bottom) / 2 + 92px); }
+}
 
 /* ---------- 데스크 ---------- */
 .desk-head h2 {
