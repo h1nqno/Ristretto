@@ -138,12 +138,14 @@ kbd {
   align-items: center;
   gap: 6px;
   padding: calc(env(safe-area-inset-top) + 8px) 12px 8px 16px;
+  /* iOS 26 홈 화면 웹앱은 상단을 흐리게 덮는데, 맨 위에 폭 꽉 찬 불투명 sticky/fixed 상자가 있으면
+     그 색의 단색 띠로 바꾼다. 일반 흐름 요소는 후보가 안 돼서 sticky + 배경색을 준다 */
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background: var(--bg);
 }
 .topbar .brand { margin-right: auto; }
-/* iOS 26 홈 화면 웹앱은 상태바 아래 ~100pt를 흐리게 덮는다. Safari 탭에선 없어서 PWA일 때만 헤더를 그 아래로 내린다 */
-@media (display-mode: standalone) {
-  .topbar { padding-top: calc(env(safe-area-inset-top) + 48px); }
-}
 .date-btn {
   display: inline-flex;
   align-items: center;
