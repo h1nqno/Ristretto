@@ -627,8 +627,10 @@ button.impact[aria-expanded="true"] svg { transform: rotate(180deg); }
   background: var(--line);
 }
 .sheet-body { overflow-y: auto; overscroll-behavior: contain; padding-bottom: env(safe-area-inset-bottom); }
-.sheet .reader-inner { padding: 2px 20px 28px; animation: none; }
+.sheet .reader-inner { position: relative; padding: 2px 20px 28px; animation: none; } /* relative: 양옆에 붙이는 옆 기사(peek)의 기준 */
 .sheet-body { touch-action: pan-y; }
+.sheet[data-kind="story"] { height: 90dvh; } /* 기사마다 길이가 달라도 넘긴 뒤 시트 높이가 튀지 않게 */
+.sheet[data-kind="story"] .sheet-body { flex: 1; } /* 짧은 기사 아래 빈 곳에서도 밀고 끌 수 있게 */
 .sheet .reader-title { font-size: 23px; }
 .sheet .reader-summary { font-size: 16.5px; }
 .sheet[data-kind="dates"] .sheet-body { padding: 0 12px calc(env(safe-area-inset-bottom) + 16px); }

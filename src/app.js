@@ -455,6 +455,19 @@ const canStep = (step) => {
   return !!d?.stories && i >= 0 && i < d.stories.length;
 };
 
+// 이전·다음 기사를 지금 기사 양옆(지금 보이는 높이)에 미리 붙여 둔다. 밀면 같이 딸려 들어와 빈 화면이 안 생긴다
+function peek(inner) {
+  if ($('.reader-inner', inner)) return;
+  for (const step of [-1, 1]) {
+    if (!canStep(step)) continue;
+    inner.insertAdjacentHTML('beforeend', readerHTML(deskOf(deskId), selected[deskId] + step));
+    const n = inner.lastElementChild;
+    n.inert = true;
+    Object.assign(n.style, { position: 'absolute', top: `${sheetBody.scrollTop}px`, left: `${step * sheetBody.clientWidth}px`, width: '100%' });
+  }
+}
+const unpeek = (inner) => $$('.reader-inner', inner).forEach((n) => n.remove());
+
 let sliding = false; // 넘어가는 중에 또 밀면 두 칸 넘어가지 않게
 function slideStory(step, fromX = 0) {
   if (sliding || !canStep(step)) return;
@@ -464,12 +477,12 @@ function slideStory(step, fromX = 0) {
   current.style.transform = '';
   if (reduceMotion.matches) { openStory(selected[deskId] + step); return; }
   sliding = true;
-  current.animate([{ transform: `translateX(${fromX}px)`, opacity: 1 }, { transform: `translateX(${-step * w}px)`, opacity: 0 }], { duration: 200, easing: ease })
+  peek(current);
+  current.animate([{ transform: `translateX(${fromX}px)` }, { transform: `translateX(${-step * w}px)` }], { duration: 320, easing: ease })
     .onfinish = () => {
       sliding = false;
       if (!sheet.classList.contains('is-open')) return; // 넘어가는 사이에 시트를 닫았으면 다시 열지 않는다
-      openStory(selected[deskId] + step);
-      $('.reader-inner', sheetBody).animate([{ transform: `translateX(${step * w * 0.3}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, easing: ease });
+      openStory(selected[deskId] + step); // 옆 기사가 이미 제자리에 와 있으니 그대로 바꿔 끼운다
     };
 }
 
@@ -503,8 +516,10 @@ sheetBody.addEventListener('touchmove', (e) => {
   if (touch.mode === 'dismiss') {
     sheet.style.transform = `translateY(${Math.max(0, touch.dy)}px)`;
   } else {
+    const inner = $('.reader-inner', sheetBody);
+    peek(inner);
     const x = canStep(touch.dx < 0 ? 1 : -1) ? touch.dx : rubber(touch.dx, sheetBody.clientWidth);
-    $('.reader-inner', sheetBody).style.transform = `translateX(${x}px)`;
+    inner.style.transform = `translateX(${x}px)`;
   }
 }, { passive: false });
 
@@ -525,7 +540,8 @@ function endTouch() {
     else {
       const from = inner.style.transform;
       inner.style.transform = '';
-      inner.animate([{ transform: from || 'none' }, { transform: 'none' }], { duration: 320, easing: 'cubic-bezier(0.32, 0.72, 0, 1)' });
+      inner.animate([{ transform: from || 'none' }, { transform: 'none' }], { duration: 320, easing: 'cubic-bezier(0.32, 0.72, 0, 1)' })
+        .onfinish = () => inner.style.transform || unpeek(inner); // 그새 다시 밀기 시작했으면 옆 기사를 남겨 둔다
     }
   }
 }
