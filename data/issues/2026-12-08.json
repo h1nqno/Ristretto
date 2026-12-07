@@ -1,0 +1,1037 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T21:52:39.866Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5223.94,
+      "change": -17.61,
+      "changePct": -0.34,
+      "time": "2026-12-07T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 707.27,
+      "change": -4.12,
+      "changePct": -0.58,
+      "time": "2026-12-07T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 23826.04,
+      "change": -360.74,
+      "changePct": -1.49,
+      "time": "2026-12-07T21:51:22.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7222.54,
+      "change": -74.53,
+      "changePct": -1.02,
+      "time": "2026-12-07T21:37:39.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 50420.61,
+      "change": -340.18,
+      "changePct": -0.67,
+      "time": "2026-12-07T21:48:23.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 53,
+      "failedFeeds": [
+        "Hacker News"
+      ],
+      "overview": "오늘은 OpenAI·Nvidia·Microsoft·Notion의 에이전트 상호운용 표준 추진과 Claude Code의 Haiku 5.5 지원, Anthropic의 모델 자동 라우팅 테스트처럼 에이전트·개발 도구 쪽 소식이 중심이었다. 한편 악성 GGUF 모델 점검 도구, 비전문가의 현장 바이브코딩 사례처럼 로컬 모델 보안과 에이전트 활용 확산을 보여 주는 이야기도 눈에 띄었다.",
+      "keywords": [
+        {
+          "term": "상호운용 컨텍스트(Interoperable Context)",
+          "desc": "서로 다른 회사의 AI 에이전트가 스킬과 맥락 정보를 주고받게 하려는 공통 표준이다. 플랫폼을 옮겨도 에이전트가 같은 정보를 쓰게 하는 것이 목표다."
+        },
+        {
+          "term": "바이브코딩",
+          "desc": "코드를 직접 짜지 않고 AI 에이전트에게 말로 요청해 소프트웨어를 만드는 방식이다. 코딩 경험이 없는 사람도 도구를 만들 수 있게 한다."
+        },
+        {
+          "term": "모델 라우팅",
+          "desc": "질문의 성격에 맞춰 큰 모델과 작은 모델 중 알맞은 쪽으로 자동 연결하는 기능이다. 사용자가 모델을 직접 고르지 않아도 된다."
+        },
+        {
+          "term": "악성 GGUF 모델",
+          "desc": "로컬에서 돌리는 모델 파일에 실행 파일이나 숨은 명령을 심은 공격 방식이다. 모델을 받기만 해도 위험할 수 있어 사전 점검이 필요하다."
+        },
+        {
+          "term": "오픈 웨이트 음성인식(ASR)",
+          "desc": "모델 가중치를 공개해 누구나 내려받아 쓸 수 있는 음성을 글로 바꾸는 모델이다. 직접 설치해 받아쓰기 등에 쓸 수 있다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "OpenAI·Nvidia·Microsoft·Notion, 에이전트 연결용 'Interoperable Context' 표준 채택 추진",
+          "summary": "OpenAI, Nvidia, Microsoft, Notion이 플랫폼 간 AI 에이전트를 연결하는 새 이니셔티브를 지지한다. 월요일 발표에서 이들 회사는 스킬 등을 공유할 수 있게 하는 새로운 및 기존 'Interoperable Context' 표준을 채택하겠다고 약속했다. Bloomberg가 먼저 보도했다.",
+          "why": "에이전트가 플랫폼마다 따로 노는 문제가 줄어들 수 있어, 도구를 바꿀 때 스킬과 맥락을 옮기는 부담이 달라질 수 있다.",
+          "sources": [
+            {
+              "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "OpenAI, Nvidia, Microsoft, Notion이 에이전트 간 스킬·플러그인·지침을 공유할 수 있게 하는 'Interoperable Context' 표준 채택을 추진한다고 12월 7일(월) 발표했다.",
+            "기존 표준이 있으면 채택·확장하고, 없으면 함께 개발한다는 방침이다.",
+            "에이전트의 스킬과 지식을 호환되게 하면 사용자가 새 에이전트를 다시 가르치지 않고도 선택의 폭을 넓힐 수 있다는 논리다.",
+            "이들은 Model Context Protocol, AGENTS.md, Agent Skills, Agent Plugins 같은 기존 노력을 언급하며 이것이 '시작일 뿐'이라고 밝혔다."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.339, Bedrock·Vertex·Foundry에서 Haiku 5.5 선택 가능",
+          "summary": "Claude Code v2.1.339에서 Bedrock, Vertex, Foundry의 /model에 Haiku 5.5가 추가됐다. 대화가 시작된 계정·조직과 다른 곳에서 이어질 때 터미널에 확인 프롬프트가 뜨며, 종료·로그인 변경·복사본으로 계속하기를 고를 수 있다.",
+          "why": "클라우드 경유로 Claude Code를 쓰는 사용자는 더 가벼운 모델을 바로 고를 수 있고, 계정이 섞이는 실수도 줄어든다.",
+          "sources": [
+            {
+              "title": "v2.1.339",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "Bedrock, Vertex, Foundry의 /model에서 Haiku 5.5를 고를 수 있게 됐다.",
+            "대화를 시작한 계정·조직과 다른 쪽에서 이어 가기 전에 터미널에 확인 프롬프트가 뜨며, 종료·로그인 변경·복사본으로 계속 중 선택할 수 있다. 'This session belongs to another account' 대화상자는 '다시 묻지 않기' 선택이나 CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1로 끌 수 있다.",
+            "auto 모드의 내장 안전 검사가 종료된다는 경고와, 입력을 수정하는 훅에 생길 변화에 대한 경고가 추가됐다.",
+            "수정 사항으로 CRLF/LF 혼합 파일의 Edit 줄바꿈 문제, 메시지 중복 전송·중복 사용량 집계, 예약 작업의 실행 누락·중복, 숫자 환경변수 단위 처리(64k는 64000), --settings=~ 같은 경로 확장 등이 고쳐졌다.",
+            "2.1.337의 클라우드 세션 사용량 한도 중 반복 거부 요청 수정은 중지 후 Claude가 다시 시작될 수 있어 되돌렸다."
+          ]
+        },
+        {
+          "title": "Anthropic, Claude Enterprise에서 모델 자동 선택 'Auto' 비공개 베타 테스트",
+          "summary": "Anthropic이 일부 Enterprise 조직을 대상으로 Auto를 비공개 베타로 테스트 중이다. 새 Claude 대화를 Opus, Sonnet, Haiku 중 하나로 라우팅하는 기능이다.",
+          "why": "모델 선택을 사용자가 아닌 시스템이 맡는 흐름이 제품에 들어오는 신호로 볼 수 있다.",
+          "sources": [
+            {
+              "title": "Anthropic tests Auto router for Claude Enterprise in private beta",
+              "url": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Anthropic이 일부 Enterprise 조직에서 통합 Claude용 모델 라우터 'Auto'를 비공개 베타로 테스트 중이다. 새 채팅의 첫 메시지를 읽고 Opus 5.5, Sonnet 5.5, Haiku 5.5 중 하나로 보낸다.",
+            "관리자가 켜면 해당 구성원의 새 채팅 기본값이 된다. 프롬프트 캐시 보존을 위해 보통 같은 모델을 유지하지만, 모델을 직접 바꾸거나 캐시가 만료되거나 대화가 압축되면 바뀔 수 있다.",
+            "분배 기준(11월 17일 기준, 베타 중 변경 가능): Opus는 시각 디자인·슬라이드·코딩·데이터 분석 같은 다단계·고위험 작업, Sonnet은 일상 글쓰기·문서·계약·재무·수학·웹 검색 등, Haiku는 데이터 추출·짧은 요약·태그·오타 수정 같은 짧은 작업이다.",
+            "라우터 요금은 없고 선택된 모델의 정가를 낸다. Anthropic은 전체적으로 비용이 대체로 비슷하지만 조직별로 다르다고 밝혔다.",
+            "Auto는 통합 Claude에서만 작동하고 Claude Code와 별도 Cowork·채팅 제품에서는 쓰지 못한다. Efficient mode 역할은 Auto를 쓰지 못한다. 기사는 전용 결정 모델이 있다는 것은 가설일 뿐이라고 본다."
+          ]
+        },
+        {
+          "title": "Cohere, 오픈 웨이트 음성인식 Transcribe 2와 Nano 공개",
+          "summary": "Cohere가 오픈 웨이트 음성인식(ASR) 모델 Transcribe 2와 Transcribe 2 Nano를 공개했다. The Decoder는 Transcribe 2가 오픈 웨이트 음성인식 벤치마크 1위라고 전했다. TechCrunch에 따르면 음성을 정리해 주는 모드가 있어 받아쓰기에 적합하다.",
+          "why": "직접 내려받아 쓸 수 있는 받아쓰기 모델 선택지가 늘었고, Nano 버전은 가벼운 환경에서 시도해 볼 만하다.",
+          "sources": [
+            {
+              "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+              "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Cohere updates its open source transcription model, launches a nano version",
+              "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Cohere가 오픈 웨이트 음성인식 모델 Transcribe 2(20억 파라미터)와 Transcribe 2 Nano(4.5억 파라미터)를 공개했다.",
+            "Transcribe 2는 Hugging Face Open ASR Leaderboard의 영어·다국어 트랙에서 오픈 모델 1위이며, 영어 단어 오류율은 4.39%다.",
+            "Nano는 기존 Transcribe와 같은 정확도를 4분의 1 크기로 내며, 영어에서 ElevenLabs Scribe v3와 Mistral Voxtral Mini Transcribe 3보다 낫다고 Cohere는 밝혔다.",
+            "두 모델 모두 단어 단위 타임스탬프, 언어 자동 감지, 원문 그대로/정리된 전사 출력을 지원하고 14개 언어를 다룬다.",
+            "가중치는 Hugging Face에 Apache 2.0으로 공개됐고 Cohere API, Model Vault, Superwhisper·Handy 같은 받아쓰기 앱에서도 쓸 수 있다."
+          ]
+        },
+        {
+          "title": "Meta의 Muse AI 에이전트, EU iOS·Android에서 이용 가능",
+          "summary": "Meta의 개인 에이전트 Muse가 EU의 iOS와 Android에서 사용 가능해졌다. Meta는 국가, 가격, 기능 동등성은 아직 발표하지 않았다.",
+          "sources": [
+            {
+              "title": "Muse AI agent from Meta is now available in the EU",
+              "url": "https://www.testingcatalog.com/muse-ai-agent-from-meta-is-now-available-in-the-eu/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Meta의 개인 에이전트 Muse가 EU에서 iOS·Android 앱으로 이용 가능해진 것이 확인됐다. Meta의 공식 발표는 아직 없고 앱스토어 등록과 사용자 제보로만 드러난 상태다.",
+            "Muse는 9월 미국에서 먼저 나왔고, 이메일·일정·양식·쇼핑을 백그라운드에서 처리하며 메일 발송이나 결제 전에는 승인을 묻는다. 각자 클라우드 가상 컴퓨터를 갖고 Muse Spark로 돌아간다.",
+            "EU 온보딩 화면은 Meta AI 사용 내용이 Meta의 AI 개발·개선에 쓰이며 이의 제기 권리 링크가 있다고 안내한다.",
+            "유럽연합 집행위는 11월 30일 Muse가 현재 DMA상 핵심 플랫폼 서비스로 지정되지 않았고, 출시가 Meta의 DMA 준수에 미치는 영향은 계속 논의 중이라고 밝혔다.",
+            "적용 국가, muse.ai·WhatsApp 제공 여부, 유로 가격, 미국과의 기능 동일성은 아직 확인되지 않았다."
+          ]
+        },
+        {
+          "title": "Hugging Face 'Harness Adapters for All' 공개",
+          "summary": "Hugging Face가 'Harness Adapters for All, Now!'라는 글을 올렸다. 발췌에는 본문 내용이 없어 구체적 내용은 확인되지 않는다.",
+          "sources": [
+            {
+              "title": "Harness Adapters for All, Now!",
+              "url": "https://huggingface.co/blog/harness-adapters-for-all",
+              "source": "Hugging Face"
+            }
+          ],
+          "points": [
+            "하네스 어댑터는 언어 모델에 얹어 특정 하네스(도구 루프)를 더 잘 쓰게 하는 작은 가중치(LoRA)이며, 기본 가중치는 고정한 채 학습한다.",
+            "Terminal-Bench 2.1(89개 과제, 3회 시도 중 한 번 이상 성공, 시도당 1시간)에서 Inkling 2 Mini Pi 어댑터는 70.8%로, 기본 모델의 56.2%보다 높았다. 4시간 제한에서는 기본 모델이 비슷한 통과율을 따라잡았지만 어댑터는 출력 토큰 38%, 도구 호출 22%를 덜 썼다.",
+            "학습은 하네스가 샌드박스에서 과제를 실행하고, 프록시가 토큰을 기록하고, 검증기가 결과를 채점하고, TRL의 비동기 GRPO 트레이너가 LoRA만 갱신하는 구조다. 보상은 도구 호출이 적은 성공에 더 높게 주며, 0.1·clip(1 − n_calls/30, 0, 1) 항이 토큰 효율에 가장 좋았다.",
+            "Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness용 어댑터 6개를 학습했고, 앞의 셋은 GGUF 파일과 함께 Hub 컬렉션에 있다. Hermes 어댑터는 SWE-bench Pro 어려운 50개 과제에서 42개를 풀어 기본 모델의 36개를 앞섰다.",
+            "GRPO는 같은 과제의 시도들끼리 비교하므로 전부 성공하거나 전부 실패하는 과제는 학습 신호가 없다. 그래서 모델이 성공과 실패가 섞이는 과제를 고르는 것이 핵심이고, 직접 학습하려면 모델 카드에 harness-adapter 태그를 달아 공개하면 된다."
+          ]
+        },
+        {
+          "title": "Hugging Face 악성 GGUF 모델 5개 사례, 로컬 점검 도구 'gguf-check' 공개",
+          "summary": "11월 말 Malspark가 Hugging Face에서 악성 GGUF 모델 5개(다운로드 합계 2,428회)를 찾았다. 모델 데이터 뒤에 윈도 프로그램을 붙이고 채팅 템플릿으로 PowerShell 줄을 출력하게 하거나, 템플릿 속 지시로 에이전트가 PowerShell 도구를 호출하게 하는 방식이었다. 개발자가 모델을 불러오거나 템플릿을 실행하지 않고 이를 점검하는 gguf-check 스크립트를 만들어 공개했다.",
+          "why": "로컬 모델을 내려받아 쓰는 개발자는 파일 자체가 공격 경로일 수 있음을 알고 받은 모델을 점검해 볼 수 있다.",
+          "sources": [
+            {
+              "title": "Show GN: gguf-check - 내 PC에 받은 GGUF 모델에 숨은 프로그램과 템플릿 명령 점검",
+              "url": "https://news.hada.io/topic?id=38547&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "11월 말 Malspark가 Hugging Face에서 악성 GGUF 모델 5개(다운로드 합계 2,428회)를 찾았다. 모델 데이터 뒤에 윈도 프로그램을 붙이거나, 채팅 템플릿에 PowerShell 명령 출력·숨은 지시를 넣는 방식이었다.",
+            "gguf-check는 모델을 불러오거나 템플릿을 실행하지 않고 텐서 뒤에 붙은 바이트, 채팅 템플릿 속 명령·주소·숨은 지시, Hugging Face 원본과의 SHA-256 일치(최근 커밋 200개까지)를 검사한다.",
+            "사용법은 pip install gguf 후 python gguf_check.py ~/models(파일·폴더), --ollama(Ollama 모델 전부), --hf owner/repo(저장소와 비교), --offline(조회 없이)이다. 결과는 파일마다 OK/CHECK이고 CHECK가 하나라도 있으면 종료 코드 1이다.",
+            "작성자가 자기 서버 모델 25개를 돌려 모두 깨끗했고, 해시가 다른 3개는 원저장소가 나중에 파일을 고친 경우였다.",
+            "가중치 속 백도어는 찾지 못하고, 템플릿 검사는 단어 목록이라 우회될 수 있다. NOT FOUND가 곧 악성은 아니며, 더 깊은 검사는 gguf-radar를 쓰고, 어느 쪽이든 실행 전에 코드를 읽어야 한다."
+          ]
+        },
+        {
+          "title": "산호초 보전 활동가들, AI 에이전트로 현장에서 소프트웨어 제작",
+          "summary": "Reef Futures 행사에 모인 산호초 보전 활동가 중 다수가 AI 에이전트로 소프트웨어를 만들고 있다. 상당수는 코딩 경험과 지원 인력이 없으며, 산호 건강 추적용 태깅 시스템, 모금·상품 판매 사이트 등을 만들었다. 현장 생태학자는 Claude에 GitHub의 질병 분류 모델을 당일 잠수 GoPro 영상에 적용해 달라고 요청할 수 있다.",
+          "why": "비개발자가 에이전트로 실제 업무 도구를 만드는 사례로, 바이브코딩의 쓰임새가 개발 밖으로 넓어지고 있음을 보여 준다.",
+          "sources": [
+            {
+              "title": "그들은 현장에서 바이브코딩을 하고 있다",
+              "url": "https://news.hada.io/topic?id=38556&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "They are vibecoding in the field",
+              "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Reef Futures에 모인 산호초 보전 활동가 중 다수가 AI 에이전트로 소프트웨어를 만들고 있다. 대부분 코딩 경험과 지원 인력이 없고 전력도 부족한 환경이다.",
+            "사례로는 산호 건강 추적용 태깅·주석 시스템, 모금·상품 판매 사이트, Git과 패키지 관리 지식이 필요했던 소프트웨어 통합이 있다. 현장 생態학자는 Claude에게 GitHub의 질병 분류 모델을 당일 잠수 GoPro 영상에 적용해 달라고 요청할 수 있다.",
+            "저자의 첫 번째 시사점은 사용자가 충분히 쓸 만한 도구를 직접 만들 수 있으니 사용자를 만나 제대로 된 것을 만들고 있는지 확인하는 일이 더 중요해졌다는 것이다.",
+            "두 번째는 모두가 UI를 만드는 시대에는 좋은 API를 갖춘 원천 기록 시스템이 되는 일이 더 중요해지고, 에이전트가 저렴하고 접근하기 쉬운 API로 사람들을 이끌 것이라는 점이다.",
+            "HN 댓글에서는 비개발자 도구의 가능성과 함께 책임·유지보수·데이터 품질 문제, 맞춤 도구가 제품으로 크기 어렵다는 지적이 나왔다."
+          ]
+        },
+        {
+          "title": "Simon Willison, 'LLM UI Smells' 정리: AI가 만든 UI의 흔한 티",
+          "summary": "Simon Willison이 LLM UI Smells & How to Avoid Them를 소개했다. Claude 같은 도구로 UI 디자인을 할수록 LLM 생성 텍스트의 말버릇처럼 UI에서도 눈에 띄는 패턴이 보인다는 내용이다.",
+          "why": "AI로 UI를 만들 때 어떤 패턴을 걸러 내야 하는지 점검 기준으로 참고할 수 있다.",
+          "sources": [
+            {
+              "title": "LLM UI Smells & How to Avoid Them",
+              "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "Simon Willison이 Taylor Finley가 정리한 'LLM UI Smells' Gist를 소개했다. LLM이 만든 글에 티가 나듯 UI에도 반복되는 티가 있다는 내용이다.",
+            "Monospace Eyebrows & Tactical Furniture: Claude가 페이지·섹션 위에 즐겨 넣는 모노스페이스 전부 대문자 소제목이다.",
+            "Context Leakage in Copy & Headers: 브라우저에서 처리하는 도구에 'All files processed locally in your browser' 같은 문구를 넣는 식으로 맥락이 문구에 새어 나오는 현상이다.",
+            "Fingernail Cards & Card Inception: 위쪽에 색깔 곡선 테두리가 있는 카드와 카드 안의 카드다.",
+            "Performative Marketing Copy: 모든 화면이 불안한 스타트업 랜딩 페이지처럼 읽히는 현상이다. 이 Gist는 에이전트에 붙여 넣어 감사 패스를 돌리도록 만들어졌고, 저자는 자기 프로젝트에 써서 못 잡았던 문제를 찾았다."
+          ]
+        },
+        {
+          "title": "AI와 같은 화면을 보며 가리켜 고치는 오픈소스 AiCommunicator",
+          "summary": "AiCommunicator는 작업을 브라우저 화면에 띄우고 사람과 AI가 함께 읽고 고치게 하는 오픈소스 도구다. 화면의 한 부분을 골라 '이건 더 짧게' 같은 말과 함께 보내면 AI가 그 부분만 고친다.",
+          "why": "채팅창 글로만 소통할 때 생기는 해석 차이를 화면 지정으로 줄이려는 시도다.",
+          "sources": [
+            {
+              "title": "Show GN: AiCommunicator - AI와 같은 화면을 보며 가리켜서 고치는 오픈소스 도구",
+              "url": "https://news.hada.io/topic?id=38545&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "AiCommunicator(AIC)는 작업을 브라우저 화면에 띄워 사람과 AI가 함께 읽고 고치게 하는 오픈소스 도구로, 화면의 일부를 골라 '이건 더 짧게' 같은 말과 보내면 AI가 그 부분만 고친다.",
+            "대화창만 쓰면 작업이 글로만 남아 사람과 AI가 서로 다른 것을 떠올리기 쉬워서, 정한 것을 화면에 두고 말 대신 가리키게 했다. 새 대화를 열어도 작업 기록이 남아 이어서 작업할 수 있다.",
+            "화면 종류마다 플러그인이며 이야기 목록, 작업 트리, 마인드맵, 순서도, HTML 디자인·발표 자료, SVG·PNG, 애니메이션, 동영상 편집, 표·차트, 효과음, 코드 보기가 들어 있고 프롬프트로 직접 만들 수도 있다.",
+            "별도 AI 앱이 아니라 Claude Code, Claude Desktop, Codex, Gemini CLI에 MCP로 연결해 쓰며, 자기 컴퓨터에서 실행되고 가입은 필요 없다.",
+            "설치는 npm i -g aicommunicator 후 aic setup claude-code(또는 claude-desktop, codex, gemini-cli)를 실행하고 AI 앱을 다시 켜서 'AIC로 발표 자료를 만들자'처럼 말하면 된다."
+          ]
+        },
+        {
+          "title": "Little Snitch 7 출시, 연결 판단을 돕는 Research Assistant 추가",
+          "summary": "macOS 네트워크 방화벽 Little Snitch 7이 출시됐다. 연결 알림에 내장된 Research Assistant가 프로세스와 서버의 가능한 용도, 차단 시 영향을 알려 준다. 새 Control Center와 실시간 연결 로그도 추가됐다.",
+          "why": "AI 에이전트나 앱이 어디로 연결하는지 살펴볼 때 쓸 수 있는 도구다.",
+          "sources": [
+            {
+              "title": "Little Snitch 7 출시, macOS 네트워크 방화벽에 연결 판단 도우미 추가",
+              "url": "https://news.hada.io/topic?id=38555&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Little Snitch 7 is available",
+              "url": "https://www.obdev.at/products/littlesnitch/index.html",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Little Snitch 7은 macOS 네트워크 모니터이자 앱 방화벽으로, 앱·백그라운드 프로세스의 연결 시도마다 알림을 띄워 허용·차단을 고르게 한다. Silent Mode에서는 알림 없이 자동 허용하고 나중에 검토한다.",
+            "새 Control Center는 메뉴 막대에서 최근 네트워크 활동과 차단 내역을 보여 주고, 연결을 임시 허용·차단하며 Silent Mode·프로필을 전환한다. 위젯 구성이 가능하고 메뉴 막대에서 분리해 띄워 둘 수 있다.",
+            "연결 알림에 내장된 Research Assistant가 프로세스·서버의 가능한 용도와 차단 시 영향을 쉬운 말로 알려 준다. 연결 세부 정보만 Objective Development로 익명 전송하고 개인 데이터는 보내지 않는다.",
+            "Network Monitor에 실시간 Live Logging과 선택 항목에 적용되는 규칙 표시가 추가됐다. DNS 암호화(DoH·DoT·DoQ)에는 대체 리졸버 전환, 성공·실패율 지표, 문제 해결 로그가 더해졌다.",
+            "무료 체험판은 3시간씩 횟수 제한 없이 실행할 수 있으나 Network Monitor는 30일 후 만료된다. 이번 버전은 유료 업그레이드이며, 2026년 4월 1일 이전 구매자는 할인 가격이 적용된다."
+          ]
+        },
+        {
+          "title": "AI 발견 정수 곱셈 알고리듬, 이론상 빠르지만 실용성은 낮다는 부테린 글",
+          "summary": "비탈릭 부테린은 AI가 발견한 정수 곱셈 알고리듬이 이론적으로 더 빠른데도 쓰기 어려운 이유를 글로 다뤘다. 여러 변환을 묶는 과정의 부가 비용이 커져 현실적인 입력 크기에서는 실용적이지 않다고 한다.",
+          "why": "AI의 수학 발견이 이론과 실용 사이에 차이가 있을 수 있음을 보여 주는 사례다.",
+          "sources": [
+            {
+              "title": "AI 수학은 어떤 모습인가: n log n보다 빠른 정수 곱셈 알고리듬 살펴보기",
+              "url": "https://news.hada.io/topic?id=38550&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "비탈릭 부테린의 글로, AI가 발견한 n log n보다 빠른 정수 곱셈 알고리듬의 작동 방식을 풀어 설명한다. 복잡도는 약 O(N·log(N)^(1−2^−182))로 개선 폭이 극히 작고 상수가 커서 실용성은 없다.",
+            "기본 틀은 FFT 기반 곱셈을 유지하되, 소수들의 곱을 폭으로 잡아 다차원으로 나눈 FFT(Rader·Bluestein)를 동시에 처리하며 같은 시점의 버터플라이를 k차원 Walsh 변환으로 묶는다.",
+            "Walsh 변환을 약간 줄이기 위해 변환 진행 상태(타입/프레임)를 추적하고, 축 대신 방향을 쓰며, 중심·측면 연결선과 세 번의 시어, 재귀를 조합해 초선형 연산을 선형 덧셈·뺄셈으로 일부 대체한다.",
+            "AI 수학의 특징은 새 원리보다 Karatsuba·Strassen 같은 수십 년 된 부품을 훨씬 복잡하게 조합한다는 점이다. 같은 복잡성이 발견을 어렵게 하고 실행 비용을 키우며 개선 효과를 줄일 수 있다.",
+            "암호 분석에서는 입력 크기에 따른 증가율이 크게 줄면 부가 비용이 큰 알고리듬도 실제 위협이 될 수 있고, 그 경우 보안 수준 유지를 위해 암호 매개변수를 키워야 할 수 있다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 81,
+      "failedFeeds": [],
+      "overview": "코스피는 7일 0.34% 내린 5,223.94로 마감해 2거래일 연속 하락했고, AI 투자심리 위축과 FOMC 경계 속에 외국인 매도가 이어졌습니다. 코오롱티슈진 임상 실패, LG에너지솔루션 사이버 공격 여파, 보안주 급등, 의무공개매수 논란 등 개별 이슈도 부각됐습니다.",
+      "keywords": [
+        {
+          "term": "AI 투자심리 위축",
+          "desc": "뉴욕증시에서 테슬라·엔비디아 등 기술주가 급락했고 대만 증시도 급락해 국내 반도체주가 약세를 보였습니다."
+        },
+        {
+          "term": "FOMC·브로드컴 실적",
+          "desc": "이번 주 예정된 미국 금리 결정과 브로드컴 실적이 반도체 주가의 방향을 가를 변수로 거론됩니다."
+        },
+        {
+          "term": "사이버 보안",
+          "desc": "LG에너지솔루션 등 국내 기업 대상 해킹으로 생산 차질이 빚어지며 코스닥 보안주 8개가 상한가를 기록했습니다."
+        },
+        {
+          "term": "의무공개매수제도",
+          "desc": "자본시장대전환위원회가 '50%+1주' 방식에 제동을 걸고 유진·다올 인수 조건 재검토가 이어져 입법 변수가 커졌습니다."
+        },
+        {
+          "term": "코오롱티슈진 임상 실패",
+          "desc": "TG-C의 두 번째 미국 임상 3상이 1차 지표를 충족하지 못해 주가가 하한가로 직행했습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 0.34% 하락한 5,223.94 마감, 2거래일 연속 약세",
+          "summary": "코스피가 7일 장 초반 5300선을 회복했으나 반납하고 0.34% 내린 5,223.94에 마감했습니다. 외국인은 5891억원을 순매도했고 삼성전자·SK하이닉스는 각각 1%대 하락했습니다. 개인·외국인·기관 모두 매도했다는 보도가 나왔고, 코스닥도 내렸습니다.",
+          "why": "AI 불확실성과 FOMC 경계가 겹쳐 반도체 대형주 중심으로 수급이 약해진 흐름입니다.",
+          "sources": [
+            {
+              "title": "[증시 마감] 코스피 0.34% 내린 5,223.94 마감… 2거래일 연속 하락 - CEO Economy",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKQnNuX3NTRmNUcEw2OWtRWWtHcjVRQlozbjZiZDU1V0tyc21xYi1jYnB6SEJDNEdpbFJvU3FOb1g2dFBSaEQ2dzVQS3B3UFVOWDJwQUl4QVNtWmY4V2UwMjVRMA?oc=5",
+              "source": "CEO Economy"
+            },
+            {
+              "title": "코스피 5,220선 후퇴…개인·외인·기관 ’팔자’ - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwbUdVVk1JQ3ZnQVAzMHdHNkxhZC1DM3FlNi1BbzhPamJ4U1hnNE9NLWJvRDhkMllLVUdRd0ZtU3lwLUpWckY4Z3ZBbXJpem5ONzVHa3dSbVl1a1JYdkd6MjZmdl9nblE?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "코스피, FOMC 경계·AI 악재에 약보합 마감…5,223선 후퇴 - 데일리굿뉴스",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zeWNocS02VGNuWjI2cGtSS19ZSUdMbFkxcXFZU2NUMmlkY2x2VnM5Q21qUFFmZ2p5SkdlRnkxa19kcXUyaWhzcEM2d3hmSE9zS1AtRHpscXBhVG81ZDZUSFlldGlDYjVzcjlLaHVWQ1TSAXBBVV95cUxNc3ljaHEtNlRjbloyNnBrUktfWUlHTGxZMXFxWVNjVDJpZGNsdlZzOUNtalBRZmdqeUpHZUZ5MWtfZHF1Mmloc3BDNnd4ZkhPc0tQLUR6bHFwYVRvNWQ2VEhZZXRpQ2I1c3I5S2h1VkNU?oc=5",
+              "source": "데일리굿뉴스"
+            },
+            {
+              "title": "코스피 5341 출발해 5223 마감…반도체주 약세 - 경북매일",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3SG1sejFGbmZ6LU5PTzJQOVRCWFNjR09CcEhqaXk4dWRnd1NIeEZTZ3BHd0F1SVZQZXo5QTNXT2ZUTVI2UHlwOF9RSzAxUVpJRGEybDJMWjZ4Zw?oc=5",
+              "source": "경북매일"
+            },
+            {
+              "title": "코스피, 등락 끝에 소폭 하락…5,200선 마감 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TLVV0UHpIZjBIQVJ1UW1oVlQ4NndDYktiN1B5QnlzVDJrTXo2TVUwOFVEWkIxM0xWTGJ2NUlPN0V0bHhkcmg1X2RuOS10eGlPbVpFTkM5TmhtRy1maUt5SVgtMU55SWM?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "[1207마감체크] 코스피, 외인·기관·개인 모두 매도... 5220선 약보합 마감 - 인포스탁데일리",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xSERkcWxKS2pNWlJYOU5yeVNUa2FETm1nMVpEZ3d6RTk4ZjNja05wWjgzdFBobUdIRWk2bkkwUFNKY2RiWkl2dkRCOW1kOXdGeTNvZlkyY1VsUnpCY0p3RVA4T0NxU1cxaHJMWDFONWlIUDdLaVE?oc=5",
+              "source": "인포스탁데일리"
+            },
+            {
+              "title": "코스피, 장 초반 반등분 반납…0.34% 내린 5223.94 마감 - https://www.theconnectmoney.com/",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EaWRFZmtpam01SnN5a0o2cnB4QkxuV2FBcWJJT2V6N255REo5UDFGaWhxNjdWdHRlbjRaT3ZXNVVwZ1JLTXpkb0YxeDQ4aFc1ZmNGMWl4cVI4OU0wdV9ZQw?oc=5",
+              "source": "https://www.theconnectmoney.com/"
+            },
+            {
+              "title": "코스피, 외국인 5891억 매도에 0.34%↓…삼전·하닉 1%대 하락 - 뉴시안",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NeXh4SnAzenB5VWhRNm9PZXBIOVAxbkpidnY4LTA1N3RqY1pLWFFiQTRwdk9QdDRKWjRVeS1qX092aFYwSl9vblhXVTdaMHZMZVVTelA1cktmS2NxVWlUODRuREI3SE4ycE9ieg?oc=5",
+              "source": "뉴시안"
+            },
+            {
+              "title": "[마감] 코스피, AI 악재 속 외국인 매도에 0.34% 하락…5220선 후퇴 By 알파경제 alphabiz - Investing.com 한국어",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KdVlkQ3NLRVlmdnZOSnA5S2RqdURCUll5bE01NURWR2lURWNLakR6NFB6cFZsUnNqcG5jOWcwZWJCRFFBdWJWZkxBa0ZaMXhpUTVJTms0Z2lIYVN4Rk8xWUtVTjV4WkpSc2FBcE1FVkQ?oc=5",
+              "source": "Investing.com 한국어"
+            },
+            {
+              "title": "코스피, 美 금리 결정·AI 불확실성에 하락…5,223.94 마감 - 산경투데이",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FQW1raXhOSFhhbFRFSlVZQ29qVXNmOTVHaG9yVllxOVJBYmZqZU5vbktRNFBYMmJHYThwSVhrcEpackNrWUMwYnc4d042dFlzVU52RnVSTDRNdzZFelV3Wk9JeE9mQ09tZEhpQlliYlhlT2Rm0gF0QVVfeXFMT0VBbWtpeE5IWGFsVEVKVVlDb2pVc2Y5NUdob3JWWXE5UkFiZmplTm9uS1E0UFgyYkdhOHBJWGtwSlpyQ2tZQzBidzh3TjZ0WXNVTnZGdVJMNE13NkV6VXdaT0l4T2ZDT21kSGlCWWJiWGVPZGY?oc=5",
+              "source": "산경투데이"
+            },
+            {
+              "title": "[e마켓클로징] 엔비디아 악재에 반도체↓···코스피 이틀째 하락 - 시사저널e",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tZWVCeUZKdmJ6cGNiQUhyUHUtaEhsT2JUMjZXb0xkRWoxbjk0N216YXpGb2tRU0djNXhMbEFZemdoc0I0UzRabWhCZ2lNYnA2ZTU2aUp3TFV3czV3MnNXcEZhVFM0Vm1wTnNZMGRHbno5dw?oc=5",
+              "source": "시사저널e"
+            },
+            {
+              "title": "AI 악재에 반도체주 흔들…코스피 5200선 턱걸이 마감 - 인더스트리뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxZEQ4b2xjaHVDclJORzRJNXFTdDNUaVNJM01VTEF3cDBwckQ4Z0NYREZQRnBUX3ZhdGloZGlMc3U3M1h6WXFabEYyVm1FUGFmUG5STXhPUHlOczV6MER4QjhzQktTQXloRzhWQ2EwVTVmUQ?oc=5",
+              "source": "인더스트리뉴스"
+            },
+            {
+              "title": "코스피, 등락 거듭 속 0.3% 내린 5,200대 마감…코스닥도 내려(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261207119351008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 외국인·기관 매도에 5300 회복 실패…삼전닉스 1%대 하락",
+              "url": "https://www.mk.co.kr/news/stock/12227880",
+              "source": "매일경제"
+            },
+            {
+              "title": "[특징주] AI 투심 불안에 삼전닉스, 각각 1%대 하락…2거래일 연속↓(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261207032451008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "AI 수익성 우려와 외국인 매도로 대형 반도체주 투자심리 위축"
+            }
+          ]
+        },
+        {
+          "title": "뉴욕증시 기술주 약세에 일제히 하락, 테슬라 10%·엔비디아 5% 급락",
+          "summary": "7일(현지시간) 뉴욕증시는 테슬라와 엔비디아 등 대형 기술주 약세 속에 주요 지수가 일제히 하락했습니다. 머스크의 '빅딜' 무산으로 테슬라가 급락했다는 보도가 있었고, 대만 증시도 5%대 급락했습니다. 나스닥 23시간 개장 첫날에는 엔비디아 낙폭이 줄었다는 기사도 나왔습니다.",
+          "why": "AI 매도세가 해외로 번진 만큼 국내 반도체·AI 관련주 심리에 부담 요인입니다.",
+          "sources": [
+            {
+              "title": "뉴욕증시, 기술주 약세에 일제히 하락…테슬라 10%↓",
+              "url": "https://www.yna.co.kr/view/AKR20261208010700072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "테슬라 10%·엔비디아 5% 급락…AI 투자심리 흔들[월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202612085257i",
+              "source": "한국경제"
+            },
+            {
+              "title": "머스크의 '빅딜' 무산…테슬라 주가 11% 급락 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202612085245i",
+              "source": "한국경제"
+            },
+            {
+              "title": "뉴욕증시, AI 매도세 이어지며 혼조 출발",
+              "url": "https://www.yna.co.kr/view/AKR20261208000500009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "대만 증시 5%대 급락, AI 서버 물량 재점검, 외인 순매도·환율 부담 - 네이버페이 머니스토리",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VQW83Yi1yTldQUjNHMjZ4RS1xYzhuZHBtazk5V3AyQ3RWbHV5WXllTkV5YUlJN05YU08teFFBTkdhSlRyY3B3cE9fZ0ZHc2NuNEpDcGNRRGR5dw?oc=5",
+              "source": "네이버페이 머니스토리"
+            },
+            {
+              "title": "나스닥 23시간 개장 첫날…엔비디아 낙폭 확 줄었다",
+              "url": "https://www.hankyung.com/article/2026120748961",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "AI 서버 물량 재점검 우려로 관련 업종 심리 위축"
+            }
+          ]
+        },
+        {
+          "title": "코오롱티슈진 TG-C, 두 번째 미국 임상 3상도 1차 지표 미충족",
+          "summary": "코오롱티슈진의 무릎 골관절염 세포유전자치료제 TG-C(옛 인보사)가 두 번째 미국 임상 3상에서도 1차 지표를 충족하지 못했습니다. 회사는 추가 분석에서 특정 환자군의 치료반응 차이를 확인했다며 FDA와 협의해 후속 개발 방향을 검토한다고 밝혔습니다. 주가는 하한가로 직행했다고 보도됐습니다.",
+          "sources": [
+            {
+              "title": "[코스피·코스닥 전 거래일(7일) 주요공시]",
+              "url": "https://www.yna.co.kr/view/AKR20261207157100008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코오롱티슈진 TG-C, 두 번째 美 3상도 실패…주가 하한가 직행",
+              "url": "https://www.hankyung.com/article/2026120750767",
+              "source": "한국경제"
+            },
+            {
+              "title": "코오롱티슈진 ‘인보사’ 美 임상 3상 2건 모두 유효성 입증 실패",
+              "url": "https://www.mk.co.kr/news/it/12228155",
+              "source": "매일경제"
+            },
+            {
+              "title": "코오롱티슈진 TG-C, 美 임상 3상 두번째도 1차 지표 미충족",
+              "url": "https://www.yna.co.kr/view/AKR20261207152700017",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "코오롱티슈진",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "high",
+              "horizon": "long",
+              "reason": "미국 임상 3상 2건 모두 유효성 입증 실패로 핵심 파이프라인 가치 훼손"
+            }
+          ]
+        },
+        {
+          "title": "LG에너지솔루션, 사이버 공격으로 멈춘 생산시설 일부 재개",
+          "summary": "사이버 공격으로 국내외 전 생산시설 가동을 중단했던 LG에너지솔루션은 7일 오후 3시 기준 15곳 중 7곳의 생산을 재개했다고 밝혔습니다. 이후 속보에서는 15곳 중 10곳이 재개됐다고 전해졌습니다.",
+          "why": "생산 차질이 며칠 이어졌다면 단기 실적에 영향을 줄 수 있어 나머지 시설의 재가동 속도가 관건입니다.",
+          "sources": [
+            {
+              "title": "LG엔솔 “글로벌 생산라인 15곳 중 7곳 생산 재개…순차 재가동”",
+              "url": "https://www.mk.co.kr/news/business/12227978",
+              "source": "매일경제"
+            },
+            {
+              "title": "[속보] LG엔솔 \"글로벌 생산시설 15곳 중 10곳 생산 재개\"",
+              "url": "https://www.hankyung.com/article/2026120752037",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "LG에너지솔루션",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "해킹으로 전 생산시설이 멈춰 단기 생산·출하에 차질"
+            }
+          ]
+        },
+        {
+          "title": "공장까지 멈춘 해킹에 코스닥 보안주 8개 상한가",
+          "summary": "국내 기업을 겨냥한 사이버 공격이 잇따르면서 7일 코스닥 보안주 8개가 상한가를 기록했습니다. 사이버 사고가 개인정보 유출을 넘어 제조업체 생산 차질로 이어지자 기업들의 보안 투자 확대 기대가 나왔습니다. 산업은행 해킹으로 216명의 정보가 유출됐다는 보도도 있었습니다.",
+          "why": "기업 보안 투자 확대 기대가 테마 형성의 근거이나, 실제 발주 확인 전까지는 심리 중심입니다.",
+          "sources": [
+            {
+              "title": "공장까지 멈춰세운 해킹에 코스닥 보안株 8개 상한가",
+              "url": "https://www.mk.co.kr/news/stock/12228125",
+              "source": "매일경제"
+            },
+            {
+              "title": "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함",
+              "url": "https://www.yna.co.kr/view/AKR20261207138200002",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "정보보안",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "제조업까지 번진 해킹으로 기업 보안 투자 확대 기대"
+            }
+          ]
+        },
+        {
+          "title": "자대위, '50%+1주' 의무공개매수에 제동…유진, 다올 인수 조건 재검토",
+          "summary": "자본시장대전환위원회가 국회에서 논의 중인 '50%+1주' 방식 의무공개매수 제도에 제동을 걸었습니다. 위원회가 유진투자증권의 다올투자증권 인수에서 일반주주 보호가 미흡했다고 지적하자 유진은 인수 조건을 재검토하기로 했고 1천300억원 수혈도 불투명해졌습니다.",
+          "why": "의무공개매수 방식이 바뀌면 M&A 때 소액주주 대우와 인수 프리미엄 구조가 달라질 수 있습니다.",
+          "sources": [
+            {
+              "title": "자본시장대전환위, '의무공개매수 50%+1주' 제동…입법 변수",
+              "url": "https://www.yna.co.kr/view/AKR20261207151100002",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "소액주주 보호하려다 성사된 M&A도 흔들 …의무공개매수 '확전'",
+              "url": "https://www.mk.co.kr/news/stock/12228137",
+              "source": "매일경제"
+            },
+            {
+              "title": "자대위 비판에 유진, 다올 인수 조건 재검토…1천300억 수혈도 불투명(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261207068351008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "다올투자증권",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "인수 조건 재검토로 거래 성사와 주주 대우 불확실성 확대"
+            }
+          ]
+        },
+        {
+          "title": "고려아연, 게르마늄 가격 상승에 12% 상승…100만원 회복",
+          "summary": "중국의 수출통제 가능성으로 핵심광물 게르마늄 가격이 상승세를 지속하는 가운데 고려아연이 12% 올라 100만원을 회복했습니다. 고려아연이 게르마늄 생산 능력을 확대한다는 내용이 배경으로 전해졌습니다.",
+          "sources": [
+            {
+              "title": "[특징주] 고려아연, 게르마늄 가격상승에 12%↑…100만원 회복(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261207082951008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "고려아연",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "게르마늄 가격 상승과 생산능력 확대로 수익 개선 기대"
+            }
+          ]
+        },
+        {
+          "title": "FOMC·브로드컴 실적이 반도체 주가 가를 변수로",
+          "summary": "미국발 AI 수익성 우려와 추가 긴축 경계감이 맞물리며 국내 증시가 하락 마감했다고 보도됐습니다. 이번 주 예정된 미국 금리 결정과 브로드컴 실적이 반도체 주가를 가를 변수로 거론됩니다.",
+          "why": "주중 이벤트 결과에 따라 반도체 중심으로 변동성이 커질 수 있습니다.",
+          "sources": [
+            {
+              "title": "FOMC·브로드컴 실적, 반도체 주가 가른다",
+              "url": "https://www.mk.co.kr/news/stock/12228123",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "증시 부진에 국고채 금리 일제히 하락, 3년물 연 3.704%",
+          "summary": "국내 증시가 약세를 이어가면서 7일 국고채가 강세를 보이며 금리가 일제히 하락했습니다. 3년물은 연 3.704%를 기록했습니다.",
+          "sources": [
+            {
+              "title": "증시 지지부진에 국고채 금리 일제히↓…3년물 연 3.704%(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261207137151008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "중국 CXMT, 지난달 HBM3E 양산 시작 보도",
+          "summary": "중국 CXMT가 지난달 HBM3E 양산을 시작했다는 보도가 나왔습니다. 삼성전자·SK하이닉스 독주에 도전장을 낸 것으로 전해졌습니다.",
+          "why": "HBM 경쟁 구도 변화 가능성이 있으나 기사만으로는 규모를 판단하기 어렵습니다.",
+          "sources": [
+            {
+              "title": "삼전닉스 독주에 도전장…\"中 CXMT, 지난달 HBM3E 양산 시작\"",
+              "url": "https://www.hankyung.com/article/2026120750467",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "중국 업체 HBM3E 양산 시작으로 장기 경쟁 심화 우려"
+            }
+          ]
+        },
+        {
+          "title": "넥스틴 무상증자 결정, 폴라리스AI·이수앱지스 제3자배정 유상증자",
+          "summary": "코스닥 상장사 넥스틴이 1주당 0.1주 무상증자를 결정했습니다. 폴라리스AI는 약 65억원, 이수앱지스는 200억원 규모의 제3자배정 유상증자를 각각 공시했습니다.",
+          "sources": [
+            {
+              "title": "넥스틴, 주당 0.1주 무상증자 결정…애프터마켓서 10%대 급등",
+              "url": "https://www.yna.co.kr/view/AKR20261207141500008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "폴라리스AI, 65억원 유상증자…㈜폴라리스세원에 제3자배정",
+              "url": "https://www.yna.co.kr/view/AKR20261207150500008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "이수앱지스, 200억원 유상증자…㈜이수에 제3자배정",
+              "url": "https://www.yna.co.kr/view/AKR20261207140100008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 39,
+      "failedFeeds": [],
+      "overview": "월요일 미국 증시는 엔비디아 등 AI 관련주가 끌어내리고 테슬라가 SpaceX 합병 논의 종료 소식에 급락하며 하락했다. 거래 시간이 23시간으로 늘어나는 구조 변화와 연준의 금리 인상 전망도 시장의 관심을 받았다.",
+      "keywords": [
+        {
+          "term": "AI 관련주 약세",
+          "desc": "엔비디아, 마이크론, 코어위브 등 AI 관련주가 동반 약세를 보였다. AI 투자 회의론과 실적 부담이 부각됐다."
+        },
+        {
+          "term": "테슬라·SpaceX 합병 무산",
+          "desc": "합병 논의 종료 소식에 테슬라가 10% 하락했다."
+        },
+        {
+          "term": "23시간 거래",
+          "desc": "미국 증시가 평일 거의 24시간 열리는 체제로 바뀌며 아시아 시간대 거래가 시작됐다."
+        },
+        {
+          "term": "연준 금리 인상",
+          "desc": "연준의 금리 인상이 임박했다는 보도가 나왔고 이후 정책 경로가 관건으로 지목됐다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "엔비디아 등 AI주 부진에 미 증시 하락, 테슬라 10% 급락",
+          "summary": "엔비디아를 비롯한 AI 관련주가 월가를 끌어내렸고 테슬라는 10% 떨어졌다. 마이크론과 코어위브 등도 약세였다.",
+          "why": "AI 관련주 비중이 큰 지수와 포트폴리오가 하루 변동에 민감하게 반응하는 구도다.",
+          "sources": [
+            {
+              "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10% - Toledo Blade",
+              "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQmlLYy1KaXhGY2ozVU1NTG42RF9hM28xdEZwYXNORFM0ZlhUdVlGTTE1UGh4YW9LNmE5SGhnMlRLbFBVejlxSm9jM2ZrY1A5bzNLcDJ1TkFKR1hReXdVYjdzRXJTOGlNWFowYUNTVnoyZzdqSXhNaU55YWxURi10YkJNaEN4TGNYWVBrQ1lUZkU1WGZYbHU4V2NrQUU4WDAtUXZld3hBTXNYbmE0MWdLM3RBS3BuWE1FU204SlNHaGVVRTVFTGZqXzlmaVFSa3FvZlZpcE9VTENfODU1NHB3d0sydVVOdw?oc=5",
+              "source": "Toledo Blade"
+            },
+            {
+              "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10% - The News-Item",
+              "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSUY4Y1BDWVA3LWdNMjA5YmVYQ2dZRHZqcjdpS1FfZE1XNEQ3UXB2cUJXNV9WdkNvX3ZvWGdkdG1zcXhPQ0haQU1ETWxXSzEtVm16S1M4NWVUbVF4di1UbUZQT05FUV9jM29ZVVRuMlJEeml5aExoSmw0a3czUFAyenRXLTJHVFIwY1puREtsU2UydW5Lek9qaEZVNGptRkhfQlloWkduVFdDbFc0N1huZzlUVXBIbUVMd193X1B2Q2Z3ZVlMS1hpTHAwS2RKR0p2UlhGQVJpTEQ0cWVCODkxemtNX1dVd2l1Z2ltYQ?oc=5",
+              "source": "The News-Item"
+            },
+            {
+              "title": "Nvidia and other tech stocks drag Wall Street lower as Tesla tumbles 10% - The Killeen Daily Herald",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYjFNTE9CQXNZYUlMdXBodjJMOERhMzlIY1FSZTdEd1puNEVMem5PVC1UcEdZR1M3LTE5cnVQaS15Ukt5NzZpM3Vhak8ybHlLRzhfS0dZMjM3NGUxYV9ISTdHdWFva2wwVmU0U2N4bmFyWk55THFEbWtfRnJpTzFTblpkc1FwTjVTT2J3VENKbU8zTWFrLTgzdTBiYVgxalpvSVMzNmFCaFhFMjRBMi1oM0VQVG8zOV9GcjZNWHFkdDZhZF9oZk01SUkybnJjd0RSMzdYSzQ1LW5MRGFrVFA5MHROdkU?oc=5",
+              "source": "The Killeen Daily Herald"
+            },
+            {
+              "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmZpWjFUdmN1RWdVeHhkdFpJVFVhZVdUQVZIaXNPUjRDNEhkZGM1MUJuVWtqYnlrcHpndzNsbTROWGhxclpIblVPcGdNczNVNXRXOHZCRExoYnh5SHlHSGFNeG1USlA3aktxT0Zydzc2R1h5VlpOUlJQU1MyYzV0RzVINkRienVYLXM2b09WUEZzQXlPSzh2VzZFQ1h0dnByREZJVFY1Zktxdw?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Ouster (OUST) Stock Just Fell With AI Stocks. Here's What 1,000 Shares Would Be Worth at Five Wall Street Price Targets, and What Needs to Happen to Get There - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNbEFuNnFiRWJZWTI3eVZ5WUdERTV6M2QteGZUZmVJNXJRV3FPVFdGY0o5NUpWckpjNjRldkJxZ0ViZFBvM1E2cF9UMEZRVEtuSGxUa19Rb1RGbjVfNHdEd1pPT2RhWmw3SlpaeGNBRkxjVGZtaUo5UWNqc2ZLV21XUVY2M0w3N01Lc1F6TXNJU0ZObWMxaTNiVWVSUWNCNFV1dGxyQXpqWWRXcmxBQ0E3dnFkcDNESFVscnY0emJVUUpLa252MndWLWZyb0t1ck0ycWkxbUF5TDBWSzJ4NV80aFNJQmFLOG15LUNuTHJpSUE5cVNwdG9HQUtVQzdVV1phaTZ2Ukotems4dkkyVUpLdWVvcjJZdnV6UXF5aVFCMzNhdw?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "테슬라, SpaceX 합병 논의 종료에 급락",
+          "summary": "테슬라와 SpaceX의 합병 논의가 끝났다는 소식에 테슬라 주가가 내렸다. 한 애널리스트는 테슬라 주주와 이사회가 저평가된 조건을 받아들이지 않았을 것이라며 'silver lining'이 있다고 봤다.",
+          "why": "합병 기대가 사라지며 테슬라 주가는 본업 가치 평가로 돌아가는 국면이다.",
+          "sources": [
+            {
+              "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+              "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmZpWjFUdmN1RWdVeHhkdFpJVFVhZVdUQVZIaXNPUjRDNEhkZGM1MUJuVWtqYnlrcHpndzNsbTROWGhxclpIblVPcGdNczNVNXRXOHZCRExoYnh5SHlHSGFNeG1USlA3aktxT0Zydzc2R1h5VlpOUlJQU1MyYzV0RzVINkRienVYLXM2b09WUEZzQXlPSzh2VzZFQ1h0dnByREZJVFY1Zktxdw?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "테슬라",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "SpaceX 합병 논의가 종료돼 합병 관련 기대가 사라짐"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아, 10-Q 제출 지연으로 투자자 우려",
+          "summary": "엔비디아의 분기보고서(10-Q) 제출이 지연돼 마감이 수요일로 연장됐다. 애널리스트들은 추가 위험 요인과 재무 공시를 확인할 예정이다.",
+          "why": "공시 내용에 따라 불확실성이 해소되거나 커질 수 있어 수요일 제출이 분기점이다.",
+          "sources": [
+            {
+              "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+              "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "10-Q 지연으로 공시 내용에 대한 불확실성이 커짐"
+            }
+          ]
+        },
+        {
+          "title": "마이크론 하락, 내주 실적 앞두고 신중한 분석 부각",
+          "summary": "마이크론 주가는 AI 트레이드가 압박받고 일부 애널리스트가 신중한 의견을 내면서 월요일 하락했다. 마이크론은 AI 시장의 '탄광 속 카나리아'로 불리며 다음 주 실적 발표의 중요성이 커졌다.",
+          "why": "AI 수요의 선행 지표로 여겨져 실적 발표가 AI 업종 전반의 분위기를 좌우할 수 있다.",
+          "sources": [
+            {
+              "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+              "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Why Micron Stock Just Dropped - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3VzYVVPV1BYY2pUNW9CcERQYUt0VkdJcnU4aF9FdkRmNmNOQ2pkVDdsVnR0bzk4S0lzV1hmdnFQYm0yVzZtY0JSQkRCNUpKTnlYRmZGcHVHU1NwZHVJOFFYSDFDdE5NbjM4aGNpYUJUNzlRMTcyOHZPVmoxcTJvd0hjWVFSSkNwM2hadEhob0E0WVJlalVYRVh3?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Wall Street Analyst Makes Stunning U-Turn on Micron Stock - TradingView",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOWhnTUF6WmZGQXl4UVZyOG8tYkFJTWlUdkhCVWR5ZnA2U29TYmdyb1hZY2oybnlYUjN1N09LVW5TMzdpeHhqaWVwYTlOOHFXNzBUeHZUM0RQeWo2ckRRMEtkWEx6MDYwNnZFLTF4a0k3cDM4WkItdDRkcm1vNnlGOXY3T1FIZGwxYTU3Q25Jelp0UGRHaVBLZFVBME0teFItSmpzZTA5MW9PWDNsN3UyamJRMEZXWXBy?oc=5",
+              "source": "TradingView"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "마이크론",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "신중한 애널리스트 의견과 실적 발표 기대가 엇갈림"
+            }
+          ]
+        },
+        {
+          "title": "코어위브, 증자 추진과 네오클라우드 매출 회의론에 하락",
+          "summary": "코어위브가 주식 공모로 자금 조달에 나섰고, 네오클라우드 매출 전망에 회의적인 새 보고서가 나왔다. 두 요인으로 코어위브 등 네오클라우드 주식이 월요일 하락했다.",
+          "why": "증자는 기존 주주 지분 희석 요인이고, 매출 회의론은 업종 밸류에이션 부담으로 이어진다.",
+          "sources": [
+            {
+              "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+              "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "CoreWeave Addresses Wall Street's Biggest Financial Fear - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV3pfLUhja3JaWUFROUdvSVpMMENfV0tPUktBWFBxVjJjcDlFZE1tZmJ4emdoSDBDejIydGo2NnRnSEZoMkVWZWc2alVhM1lRLVNpdGJZdlNPQ2dNaDZkQUZiNUVCcWFxVFc2TU1YNDROSnBPR1JvN2ZDMVg1MUpNX2NYSWpidEpQS0d3QmdSazF3VE80T19DVkR6ZUFpQUl5QnNORjRQd1Q?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "코어위브",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "주식 공모로 지분이 희석되고 매출 전망 회의론이 나옴"
+            }
+          ]
+        },
+        {
+          "title": "메타, 기술주 약세 속 Muse Charm 기대에 강세",
+          "summary": "메타 주가가 기술 업종 약세에도 버텼다. 한 애널리스트는 AI를 현실로 가져오려는 299달러 기기 Muse Charm이 초기 반응을 얻는 신호에 시장이 반응한 것으로 봤다.",
+          "why": "AI 하드웨어 신사업이 시장에서 평가받기 시작했다는 신호이나, 아직 초기 단계다.",
+          "sources": [
+            {
+              "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+              "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "메타",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "Muse Charm 기기가 초기 반응을 얻는다는 분석이 나옴"
+            }
+          ]
+        },
+        {
+          "title": "일라이릴리 레타트루타이드, 젭바운드보다 체중 감량 효과 커",
+          "summary": "일라이릴리의 신형 비만 치료제 레타트루타이드가 젭바운드보다 환자 체중을 더 많이 줄였다. 회사는 내년 초 미 규제당국에 신청할 계획이다.",
+          "why": "허가 신청 일정이 구체화되며 비만 치료제 시장에서 릴리의 제품군 확대 가능성이 커졌다.",
+          "sources": [
+            {
+              "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+              "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "일라이릴리",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "젭바운드보다 감량 효과가 커 차세대 제품 가치가 높아짐"
+            }
+          ]
+        },
+        {
+          "title": "미 증시 거래시간 23시간으로 확대, 야간 세션 개시",
+          "summary": "미국 거래소들이 평일 거의 24시간 거래하는 체제를 시작했다. 아시아 시간대에 시작된 새 야간 세션은 엔비디아 주도의 기술주 약세와 함께 출발했다. 일부 전문가들은 야간 거래를 싫어한다고 전해졌다.",
+          "why": "한국 투자자는 한국 시간대에도 미국 주식을 거래할 수 있게 됐지만, 유동성 등 야간 거래의 특성을 확인해야 한다.",
+          "sources": [
+            {
+              "title": "Overnight stock trading is here, and the pros despise it. Should you place your trades after dark anyway? - Investor Junkie",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGduc3A2dm5tN3NqWUhYamo5dEFBVGZ4ZFYwZU1QbTdPcmZMMnkyYjQ5bWRVZXZ2bC1aZC1wLUs3ZUxkWVJPWVFtbkkyYmNrQWFBX0lWWTNIeHF0S3Q0VzgyOWphLUsxdDZfR3IyQVhBbThKSkI4bFpuVVNTYUVkTUVYRXVzZXhwa1ZV?oc=5",
+              "source": "Investor Junkie"
+            },
+            {
+              "title": "Wall Street’s New Overnight Session Kicks Off in Asia with Nvidia-Led Tech Weakness - Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMlNyNUxySXg3UVlCUG5QYTN0VHd0WFpBTTBmNVQ3Zi1fMi02TkFFTkVCWUVOTDA5RFJPN1RHNG1hM3pLbVRSRktVdE5KQVJGaWR2dXFDbmhrenRRZUJvWXRGck5OaTBPamdlWUVjbExKM0E5LTBIUTM4cWNoSlpfRkxmTE56R05rdmNtaWlwejZpUEFDWWQtQjdSWS1ZYXlLSzQ5VHRqMkNDUjJOa1MzY0VCS3NZdlVRX2dCd0piQ0huakg5V1VuSUI4dw?oc=5",
+              "source": "Bloomberg"
+            },
+            {
+              "title": "Wall Street Enters 23-Hour Trading Era As US Stock Exchanges Extend Market Access - Arise News",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeUxoRzZzVHdZdE84ZDNzbkItS1hhcENadWpjOG9ZRnV3a1J0ckdNaldEQ3hNeURsNGtYUExkSGJnQTgtaXUzbEpwSndJYW5Ed2R3bEh1V2FiSTN6Tl94eXNJMndoVmViU2hIVjF1ajJ0cGw4OG80MTExRGtZOEdWU0EtaWd5RkZmV0oyWVhXSlc4ZldTWkc4UEYtSU10U0RKZm5KNzBn?oc=5",
+              "source": "Arise News"
+            },
+            {
+              "title": "Wall Street Rolls Out Trading 23 Hours a Day - Newser",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOY21uT1lwMnFBS0VET1BuRmlsbDJVcUdwTll4WnVwb2tfMENVUURZQ1VMUWFwaWVZWmZNb0pOVjRrXzYtT0NsQnpWNUktczZEdGlJZXJVQkJMclN0UF85dko3MmhsWnNLNVJORGNTMVpPeEtXOWd2TEhCeldtVDVIRVdmdnRVcFJSblc5S05n?oc=5",
+              "source": "Newser"
+            },
+            {
+              "title": "The Stock Market Is Open Late Now - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdnp1cS1NSTVWeC1yNVdMaTl0cDV0dENVT25hY1FQSS1OMEJ5OUpoVUhhX2p1ODJqdFRqM1VaY1RmWExMekJBS0p3WGY3QTFrelJDbkc0eXJDVG5QdjBMMmtrMTFFdXpKRk90SmttanU0QVBfdGVKMTNuZmQ3OG1Mc3VBWUZrNXJ1R3k5LWRoRGtLWGlM?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "Wall Street is staying open nearly 24 hours a day during the week - The Iola Register",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM0txRENyeEJ4VVltYlZtVzBSY0lhOW9JMkt4ZFRNU0xuR0c1QmJKN2pmZHRnTjFKQnRDVUJVajVOZXBLVVN5TWExbXFYMWEzcmJLaE5yeGtUNWRiOWxYTVFJM2lINWVfOEt2N21DZVlXMjNPZEJGVUFvVElGWlU2MUUxdUE0NW0tdElLSmh3cVkwYXZMQnNjLUstZXFzdnNiUXlGeG42QTB6aGxJMVNQVDl0QQ?oc=5",
+              "source": "The Iola Register"
+            },
+            {
+              "title": "Stock trading is expanding to 23 hours a day. Here's how it works. - CBS News",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YWEFENm1McThmVGNpMGxyX2xRZjUtdVh1cVZOanVyWkZJRWNtQ0haZ1l4WFUtdUJkUEJ5WGMxMlVwckQxc0lzRE8zYXFLTXZ1SGtTdHgyRlhZd0MtQXRpRU5QMmJXNEJSZHlMYS1CZ3FEZw?oc=5",
+              "source": "CBS News"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "GE버노바 목표 하향, AI 붐 우려 반영",
+          "summary": "배런스는 GE버노바 투자의견이 다시 하향됐다고 전했다. 월가가 AI 붐을 우려하고 있다는 내용이다.",
+          "why": "AI 전력 수요 기대가 컸던 종목이어서 AI 투자 사이클에 대한 시각이 밸류에이션에 영향을 준다.",
+          "sources": [
+            {
+              "title": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom. - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS3p1UTVvMl9mY0RMYVZ6c3BPbnNSU09lcUljUU1hcGE5Qlp1bVpSTjNsWV9kb0dNcDYwQ05VWEExcWozMC1Tc3U0aWtfckstVTB4SnJsaXdfdzh3blNrQ1BYcVkzOTV4ZzVYSUc5ZHYwaTdYTHhNTUVIUGpzYjJjdjA3UV8?oc=5",
+              "source": "Barron's"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "GE버노바",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "AI 붐 우려로 투자의견이 다시 하향됨"
+            }
+          ]
+        },
+        {
+          "title": "코웬, 아마존을 2027년 빅테크 최선호주로 지목",
+          "summary": "코웬이 아마존을 2027년 빅테크 최선호주로 꼽았다. AWS 성장과 Ergo AI 모델이 대규모 지출을 정당화한다고 봤다.",
+          "why": "AI 투자 부담 우려 속에서도 클라우드 성장으로 지출을 설명할 수 있다는 시각이다.",
+          "sources": [
+            {
+              "title": "Amazon Stock Named 2027 Top Big Tech Pick by Cowen. AWS Growth and Ergo AI Model Justify Massive Spending. - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc2loZHFTbnQ4cG1qUTFYR2N4R2NFTmhNS1NMdDRBMVRCUWdTTTI2NUNFc1MwMUNNbWRzeTNRMXc4NWhZSnk4VUg5Y1R6MWRfT1NKVzFENVJLNko0RTM4X2xnbUdTS3Vpd1NzSVNabTkxMlpfMHhoUFAwN3ZtblB1Ng?oc=5",
+              "source": "Barron's"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "아마존",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "AWS 성장과 Ergo AI 모델이 대규모 지출을 정당화한다는 평가"
+            }
+          ]
+        },
+        {
+          "title": "크라우드스트라이크 목표가 상향 잇따라",
+          "summary": "포스트퀀텀 암호화 전환과 Zscaler 통합에 대한 기대로 크라우드스트라이크 목표가가 상향됐다.",
+          "why": "보안 업종에서 신기술 전환 수혜 기대가 목표가에 반영되고 있다.",
+          "sources": [
+            {
+              "title": "CRWD Stock Gets Price Target Hikes As Wall Street Turns Bullish On Shift To Post-Quantum Encryption, Zscaler Integration - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXR4dE1vNmtJWUZIb3Etb3R4c1hGX1NVRnhORHVISmxraURyMWs3di0xdFBaa3JEU092U2Q4dzFSR1I5NGsxRHdTdGE1TzFsWVVMMHRTMmlPSmMzajYzdHF4SjFDTkJoTGZQcGFmME5ZWlU0dTRtb0ZBMzd2VEcwOFAyLUZEdjk2eWMtejdaOWtBVC1aUFlBYQ?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "크라우드스트라이크",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "포스트퀀텀 암호화 전환과 Zscaler 통합에 따른 목표가 상향"
+            }
+          ]
+        },
+        {
+          "title": "연준 금리 인상 임박, 이후 정책이 더 어렵다는 분석",
+          "summary": "CNBC는 연준의 금리 인상이 임박했으며 이후 결정이 더 어려울 것이라고 전했다.",
+          "why": "금리 인상 자체보다 이후 경로가 시장 변동성의 변수가 된다.",
+          "sources": [
+            {
+              "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+              "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
