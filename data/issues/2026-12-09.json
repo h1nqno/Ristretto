@@ -1,0 +1,930 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T22:28:04.963Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5328.41,
+      "change": 104.47,
+      "changePct": 2,
+      "time": "2026-12-08T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 729.53,
+      "change": 22.26,
+      "changePct": 3.15,
+      "time": "2026-12-08T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 24026.11,
+      "change": 200.07,
+      "changePct": 0.84,
+      "time": "2026-12-08T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7257.08,
+      "change": 34.54,
+      "changePct": 0.48,
+      "time": "2026-12-08T21:27:48.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 50738.8,
+      "change": 318.19,
+      "changePct": 0.63,
+      "time": "2026-12-08T21:30:37.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 74,
+      "failedFeeds": [
+        "Hacker News"
+      ],
+      "overview": "구글 Nano Banana 3, GitHub Copilot Fusion, Slack용 Claude Tag처럼 바로 써 볼 수 있는 도구 출시가 이어졌고, 에이전트를 실제 업무에 연결하기 위한 인증 표준과 도입 가이드도 함께 나왔습니다. 한편 Anthropic이 암호 해독 연구에 Claude 사용을 막으면서 모델 능력이 커질수록 사용 정책이 달라지는 흐름도 드러났습니다.",
+      "keywords": [
+        {
+          "term": "에이전트형 사용(agentic usage)",
+          "desc": "사람이 한 번씩 묻는 대신 AI 에이전트가 이전 지시와 도구 결과를 반복해 넣으며 여러 단계를 스스로 수행하는 사용 방식입니다. OpenRouter 집계에서 요청 수는 적어도 토큰과 지출 비중이 크게 나타났습니다."
+        },
+        {
+          "term": "모델 라우팅",
+          "desc": "작업마다 어떤 AI 모델을 쓸지 시스템이 자동으로 골라 주는 방식입니다. Copilot Fusion이 매 턴 모델과 작업 흐름을 정하는 것이 예입니다."
+        },
+        {
+          "term": "레이어 기반 이미지 편집",
+          "desc": "AI가 만든 그림을 배경·객체·텍스트 층으로 나눠 따로 고칠 수 있게 하는 기능입니다. Nano Banana 3가 최대 6개 레이어와 SVG 내보내기를 지원합니다."
+        },
+        {
+          "term": "에이전트 인증 표준",
+          "desc": "AI 에이전트가 사람 대신 외부 시스템에 접근할 때 안전하게 권한을 받는 방법을 정한 공통 규격입니다. Anthropic이 Workload Authorization Grant를 공개 표준으로 내놓았습니다."
+        },
+        {
+          "term": "eval(평가)",
+          "desc": "AI 기능이 의도대로 동작하는지 정해진 기준으로 반복 점검하는 테스트입니다. 에이전트를 실제 서비스에 넣을 때 설계부터 승인까지 거치는 핵심 단계로 언급됩니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "구글, Nano Banana 3 공개…레이어 분리·객체별 편집·SVG 내보내기 지원",
+          "summary": "구글이 이미지 모델 Nano Banana 3를 공개했습니다. 완성된 이미지를 최대 6개 레이어로 나누고 편집 가능한 SVG로 내보낼 수 있으며, 네이티브 투명도와 최대 8K 해상도를 지원합니다. Gemini, Search, Flow, API와 Adobe Firefly, Figma Weave 등에서 쓸 수 있고, Gemini 앱에서는 사용자 지정 스타일도 만들 수 있습니다.",
+          "why": "생성 후 수정이 어려웠던 이미지 모델이 포토샵식 레이어 편집 영역으로 들어왔습니다. 디자인 작업에서 재생성 대신 부분 수정으로 쓸 수 있는지 시험해 볼 만합니다.",
+          "sources": [
+            {
+              "title": "Google launches Nano Banana 3 with layers and object editing",
+              "url": "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+              "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Nano Banana 3 - 객체별 정밀 편집과 레이어 분리를 지원하는 이미지 모델",
+              "url": "https://news.hada.io/topic?id=38617&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+              "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+              "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+              "source": "The Verge"
+            },
+            {
+              "title": "Nano Banana 3 brings precise creative control to your images",
+              "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+              "source": "Google DeepMind"
+            }
+          ],
+          "points": [
+            "Nano Banana 3 공개: 구글이 가장 정밀하다고 내세운 이미지 모델로, 12월 8일부터 전 세계에 순차 배포되며 이미지 생성을 편집 워크플로로 바꾼다고 설명함.",
+            "객체·레이어 편집: 이미지 속 개별 객체를 인식해 탭·낙서·텍스트로 하나만 골라 바꿀 수 있고, 평면 이미지를 배경·객체·텍스트 레이어로 나누며 가려진 배경도 채움.",
+            "색·글꼴·투명 배경: 정확한 hex 코드로 색을 바꾸고 글꼴 이름으로 텍스트 스타일을 바꾸며, 스티커·아이콘·누끼용 투명 배경을 지원함.",
+            "API와 Flow에서는 SVG 출력이 레이어 파일과 편집 가능한 텍스트를 반환하고, 출력은 기본 1K·2K에 4K·8K 업스케일을 지원함.",
+            "API 모델 ID는 gemini-nano-banana-3이며 유료 티어 전용이고, 가격은 Nano Banana 2.1과 같아 1K 0.034달러, 2K 0.0504달러, 4K 0.113달러, 8K 0.3402달러임.",
+            "구글 자체 평가에서 Layered SVG와 Layer Decomposition은 GPT-Image-2.5 Sunburst를 앞서지만 색 제어는 Sunburst가 앞서며, 모든 이미지에 SynthID 워터마크와 C2PA가 붙음."
+          ]
+        },
+        {
+          "title": "GitHub Copilot Fusion, 전 요금제 정식 출시…매 턴 모델 선택",
+          "summary": "Copilot Fusion이 모든 Copilot 요금제에 정식 출시됐습니다. 사용자가 Standard, High, Max 중 추론 수준을 고르면 Fusion이 매 턴 사용할 모델과 다중 모델 사용 여부를 정합니다. Artificial Analysis Coding Agent Index v2.1에서 Fusion Max가 17개 에이전트 중 1위였고, 작업당 비용은 4.13달러로 Claude Opus 5.5(max)를 쓰는 Claude Code보다 67% 낮다고 합니다.",
+          "why": "모델을 직접 고르지 않고 비용과 성능 균형을 맡기는 방식이 코딩 에이전트의 기본값이 되어 가는 신호입니다. 비교 수치는 발표된 평가 기준에 따른 것이라 직접 써 보며 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "Copilot Fusion - 매 턴 모델과 작업 흐름을 선택하는 코딩 에이전트",
+              "url": "https://news.hada.io/topic?id=38623&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Copilot Fusion 정식 출시: 전 Copilot 요금제에서 Standard·High·Max 중 추론 수준을 고르면 매 턴 모델, 작업 흐름, 추론 강도를 알아서 정해 줌. 일상 작업은 Standard, 대부분의 기능 개발·디버깅은 High, 대규모 리팩터링·마이그레이션·어려운 터미널 작업은 Max가 맞음.",
+            "작업 흐름은 세 가지로, Single은 모델 하나가 처리하고 대부분의 턴이 여기에 해당하며, Cascade는 효율적 모델의 결과를 1~5점으로 채점해 3점 미만이면 강한 모델이 고치고, Critique는 다른 계열의 비평 모델 최대 3개가 검토한 뒤 원래 모델이 수정함.",
+            "캐시 비용 때문에 하나의 루트 모델이 대화를 유지하고 작업이 실제로 바뀔 때만 모델을 전환하며, 이 정책으로 루트 모델 변경 비율이 52%에서 37%로 줄었음.",
+            "Artificial Analysis Coding Agent Index v2.1에서 Fusion Max가 60점으로 17개 중 1위이며 작업당 4.13달러로 Claude Code의 Opus 5.5(max)보다 67% 낮고, Terminal-Bench 4.1 해결률은 71.2%임. 다만 여러 턴의 대화형 작업에서는 최상의 단일 모델을 넘지 못함.",
+            "사용법은 Copilot 클라이언트를 업데이트하고 모델 선택기에서 Copilot Fusion과 강도를 고르는 것이며, 사용한 모델별 표준 요금으로 과금되고 유료 요금제는 2026년 12월 31일까지 30% 할인되며 관리자는 허용 모델 제어와 기본값 지정이 가능함."
+          ]
+        },
+        {
+          "title": "Slack에서 Claude Tag 정식 출시",
+          "summary": "Claude Tag가 Slack에서 정식 출시됐습니다. Slack에서 @Claude로 팀원처럼 호출하거나 채널을 감시하게 해 분류, 조사, 업무 마무리를 맡길 수 있습니다.",
+          "sources": [
+            {
+              "title": "Claude Tag is now generally available in Slack",
+              "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Claude Tag가 Slack에서 정식 출시되어 스레드에서 @Claude를 태그해 작업을 맡길 수 있고, 채널 대화와 맥락을 이해해 태그 없이도 끼어들 수 있음. 이를 끄려면 채널을 Only when @-mentioned로 설정함.",
+            "활용 사례로 GitHub 연동 시 버그 보고에서 PR 초안을, Snowflake 같은 웨어하우스 연동 시 질문에서 쿼리와 차트를, 온콜 알림·버그·지원 요청의 1차 분류와 조사를 받을 수 있음.",
+            "보안·관리 면에서 Claude는 외부 시스템 접근 권한 없이 시작하고 관리자가 채널별로 커넥터 공유를 정하며, 서비스 계정 작업은 각 도구 감사 로그에 남고 개인 커넥터 작업은 해당 멤버 이름으로 기록됨.",
+            "Team·Enterprise 플랜에서 쓸 수 있고 Owner가 워크스페이스를 연결하고 지출 한도를 설정해 켜며, 좌석당 추가 요금은 없고 사용량으로 과금함.",
+            "제약으로 zero data retention, 고객 관리 암호화 키, HIPAA 구성 조직에는 제공되지 않고 데이터 레지던시와 BAA도 지원하지 않으므로 보호 대상 건강 정보 업무에는 쓸 수 없음. 시작은 바쁜 트리아지·온콜 채널에 추가해 보는 것이 권장됨."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.340: 관리자용 노력 수준 잠금, Vertex AI 구글 로그인",
+          "summary": "Claude Code v2.1.340에는 관리형 설정에 lockedEffortLevel이 추가돼 관리자가 조직의 effort level을 고정할 수 있습니다. Anthropic Enterprise Admin Console로 관리되는 Vertex AI 사용 조직은 /login에서 구글 로그인을 쓸 수 있고, 이때 개인 gcloud 자격 증명 대신 이 로그인이 쓰입니다.",
+          "sources": [
+            {
+              "title": "v2.1.340",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "관리자용 설정: managed settings에 lockedEffortLevel을 추가해 조직의 노력 수준을 잠글 수 있고, Gateway에는 managed.require_loaded_settings와 감사 이벤트의 로그인·IP·user agent 기록이 추가됨.",
+            "Vertex AI를 쓰고 Anthropic Enterprise Admin Console로 관리되는 조직은 /login에서 구글 로그인을 쓸 수 있으며, 이때 본인의 gcloud 자격 증명 대신 이것이 사용됨.",
+            "동작 변경으로 accept edits 모드는 모든 mv 전에 확인을 묻고(무인 실행은 Bash(mv *) 같은 허용 규칙 필요), auto mode는 안전 검사에 걸린 MCP 브라우저·시뮬레이터 동작을 규칙이 허용해도 차단함.",
+            "macOS 15 이상의 computer use가 백그라운드에서 동작하고, Team·Enterprise 로그인이 만료되면 저장된 Console 로그인으로 계속하지 않고 대체로 멈춤.",
+            "Intel Linux 컨테이너 크래시, 재개 대화의 메시지 누락, git 무응답 시 멈춤, 붙여넣기 손실, MCP 도구 문제 등 다수 버그가 수정되었고, 2.1.339의 일부 플러그인 비활성화 회귀도 고쳐짐.",
+            "Claude Desktop이 2026년 12월 17일부터 받지 않는 설정 네 가지(예: chatTabEnabled)에 대해 Gateway가 시작 시 경고함."
+          ]
+        },
+        {
+          "title": "Anthropic, Claude의 암호 해독 연구 사용 금지…수학 연구 차단 가능성도 경고",
+          "summary": "Anthropic이 사용 정책을 바꿔 널리 쓰이는 암호를 깨는 새로운 방법이나 개선된 방법의 개발, 그 보안이 의존하는 수학 문제 풀이에 Claude를 쓰지 못하게 했습니다. 최근 AI 모델이 암호의 약점을 찾아낸 사례가 배경이라고 밝혔습니다. 필터가 정수론 연구까지 막을 수 있다고 경고했고, Anthropic 소속 수학자 Levent Alpöge는 AI 지원 증명을 추가로 발표했습니다.",
+          "why": "모델 능력이 오르면서 사용 정책이 실제 업무 범위를 제한하는 사례가 나왔습니다. 수학·보안 분야 사용자는 필터에 걸릴 가능성을 염두에 둘 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+              "source": "The Verge"
+            },
+            {
+              "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+              "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+              "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Quoting Anthropic",
+              "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+              "source": "Simon Willison"
+            },
+            {
+              "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+              "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Anthropic이 사용 정책을 갱신해 Claude로 널리 쓰이는 암호를 깨는 새롭거나 개선된 방법(표준 알고리즘 공격, 양자내성 후속 알고리즘, 보안 통신 프로토콜 설계 등)을 연구하는 것을 막음.",
+            "이 안전장치는 Claude Opus 5.5, Fable 5.2, Mythos 5.2에 적용되며, 최근 AI 모델이 암호 약점을 찾아낸 일에 따른 조치임.",
+            "앱에 암호화를 추가하거나 비암호 양자 알고리즘을 개발하거나 암호 코드의 버그를 찾는 일은 막으려는 대상이 아님.",
+            "새 암호 설계나 일부 수학 연구 같은 위반이 아닌 작업도 차단될 수 있다고 Anthropic이 인정했으며, 피드백에 따라 안전장치를 계속 다듬겠다고 함."
+          ]
+        },
+        {
+          "title": "Anthropic, 프로덕션 AI 에이전트 도입 가이드와 엔지니어링 프로세스 공개",
+          "summary": "Anthropic이 고객 사례를 바탕으로 AI 에이전트를 프로덕션에 올리는 실무 가이드를 냈습니다. 프로토타입은 며칠이면 만들지만 대부분의 노력은 시스템 접근, 보안 검토, 승인에 들어간다고 하며, 5단계 프로세스를 권하고 에이전트를 만들기 전에 단순한 코드로 충분한지 먼저 확인하라고 합니다. 별도 글에서는 현장 투입 엔지니어가 사용 사례 접수, 설계, eval, 승인을 거쳐 에이전트를 운영에 올리는 과정을 소개했습니다.",
+          "why": "에이전트 도입의 병목이 모델 성능보다 권한과 검토 절차에 있다는 점을 보여 줍니다.",
+          "sources": [
+            {
+              "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+              "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "How Anthropic's engineers turn ideas into AI agents",
+              "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Anthropic 가이드는 프로토타입은 며칠이면 만들 수 있지만 프로덕션까지는 훨씬 오래 걸리며, 특히 규제 산업에서 시스템 접근 확보, 보안 검토, 전문가 테스트와 승인이 가장 큰 시간 소모라고 짚음.",
+            "다섯 단계는 유스케이스 우선순위 정하기, 워크플로 분석과 아키텍처 설계, 에이전트 구축과 테스트, 출시 승인, 장기 운영이며, 첫 질문은 단순한 코드로 해결되는지 확인하는 것임.",
+            "인수 기준 설정과 보안 검토는 초기에 하라고 권장함.",
+            "테스트는 합성 케이스 대신 실제 프로덕션 데이터를 쓰고 라이브 시스템과 나란히 에이전트를 돌리며, 출시 전에 운영 담당자를 지정해야 함."
+          ]
+        },
+        {
+          "title": "Anthropic, 에이전트 보안 접근용 공개 표준 'Workload Authorization Grant' 발표",
+          "summary": "Anthropic이 에이전트의 안전한 접근을 위한 공개 표준 Workload Authorization Grant를 공개했습니다. 발췌에는 제목 외의 세부 내용이 없습니다.",
+          "why": "에이전트가 외부 시스템에 접근하는 권한 문제가 표준화 논의로 넘어가고 있음을 보여 줍니다.",
+          "sources": [
+            {
+              "title": "Workload Authorization Grant: an open standard for secure agent access",
+              "url": "https://claude.com/resources/articles/workload-authorization-grant",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Workload Authorization Grant(WAG)는 OAuth 기반 공개 표준으로, 에이전트가 추적 가능한 신원과 범위가 제한된 접근 권한으로 도구와 시스템을 쓰게 하며 Anthropic이 공동 저술하고 Claude Tag와 Claude Managed Agents에서 베타로 지원함.",
+            "공유 API 키나 서비스 계정에서는 어떤 에이전트가 호출하는지 알 수 없고, 과한 권한이 부여되며, 하나를 차단하려면 모두의 키를 교체해야 하는 문제가 있음.",
+            "WAG에서는 각 에이전트가 플랫폼에서 수명이 짧은 자체 자격 증명을 받아 인가 서버에 제시하고 액세스 토큰을 받으므로, 공유 키 없이 에이전트별 추적과 개별 폐기가 가능함.",
+            "에이전트 플랫폼이 발급하고 MCP 서버가 수용하며 ID 공급자가 중간에서 신뢰를 맡는 구조로, Datadog·PostHog가 MCP 서버에서 지원하고 Defakto는 지원 중이며 Okta는 지원을 준비 중이고 CVS Health가 활용함.",
+            "IETF 초안으로 Anthropic, Defakto, Okta, OpenAI, Ping Identity 엔지니어가 공저했으며, Claude Tag는 공개 베타, Claude Managed Agents는 비공개 베타로 쓸 수 있음."
+          ]
+        },
+        {
+          "title": "Intuit QuickBooks 플러그인, Claude에 연동",
+          "summary": "Intuit의 QuickBooks와 Accountant Suite 플러그인이 Claude에 들어왔습니다. 기업과 회계사가 Claude에서 장부를 관리하고, 저장 전에 변경 사항을 검토할 수 있습니다.",
+          "sources": [
+            {
+              "title": "Bringing QuickBooks Financial Platform into Claude",
+              "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Intuit와 협력해 QuickBooks in Claude 플러그인과 Intuit Accountant Suite 플러그인(미국 베타)을 출시했으며, 기존 커넥터의 보고서·청구·급여 조회에 더해 총계정원장 읽기·쓰기가 처음 가능해짐.",
+            "소상공인은 거래 분류, 계정 대사, 청구서 관리, 연체 독촉 메일 초안 작성, 손익·현금흐름 조회, 급여 지급 여력 확인을 Claude에 맡길 수 있고, 반복 규칙은 승인 후에만 적용됨.",
+            "회계사는 Accountant Suite로 여러 고객 장부를 한곳에서 자기 사무소 기준에 맞춰 관리하며, 변경은 저장 전에 승인함.",
+            "통제 면에서 모든 변경을 승인한 뒤에만 저장하고, 추적 가능한 ID가 각 변경을 대화와 연결하며, 장부는 QuickBooks에 남고 플러그인은 언제든 연결을 끊을 수 있음.",
+            "Anthropic에 따르면 8만 5천 개 넘는 기업이 사용했고 그중 80%가 반복 사용자이며 12만 건 넘는 대사가 완료되었음."
+          ]
+        },
+        {
+          "title": "OpenRouter, 1년간 3,130조 토큰 처리 분석…에이전트형 키가 토큰 79% 차지",
+          "summary": "OpenRouter의 지난 1년 처리량은 3,130조 토큰으로 전년 대비 약 25배, 지출은 약 9배 늘었습니다. 11월 에이전트형 API 키는 요청의 21%였지만 토큰의 79%, 지출의 54%를 차지했습니다. 오픈 웨이트 모델의 토큰 점유율은 11월 23일 주간 78%에 달했으나 지출의 약 4분의 3은 여전히 비공개 모델에 집중됐습니다.",
+          "why": "사용량의 중심이 사람의 대화에서 긴 문맥을 반복 입력하는 에이전트로 옮겨 갔음을 보여 줍니다. 오픈 모델은 물량에서, 비공개 모델은 지출에서 우위인 이원 구조입니다.",
+          "sources": [
+            {
+              "title": "OpenRouter가 3,130조 토큰으로 본 2026년 AI 사용 현황",
+              "url": "https://news.hada.io/topic?id=38624&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "State of AI, 2026",
+              "url": "https://openrouter.ai/state-of-ai/2026",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "OpenRouter의 지난 1년(2025년 12월~2026년 11월) 처리량은 약 3,130조 토큰과 2,093억 건 요청으로 전년보다 토큰은 약 25배, 지출은 약 9배 늘었음.",
+            "에이전트형 API 키는 11월 요청의 21%였지만 토큰의 79%, 지출의 54%를 차지했으며, 요청당 토큰은 인간형의 약 24배이고 에이전트형 입력의 캐시 읽기 비율은 55%에서 91%로 올랐음.",
+            "오픈 웨이트 모델의 토큰 점유율은 11월 23일 주 78%에 이르렀지만 지출의 약 4분의 3은 여전히 비공개 모델이 차지했고, 오픈 웨이트 토큰의 83%는 중국 개발사 몫이며 DeepSeek 비중이 큼.",
+            "1월 초~11월 말 유료 토큰은 52배, 지출은 8.4배 늘었고 100만 토큰당 평균 지출은 0.88달러에서 0.14달러로 84% 내렸으며, 11월 토큰의 84%가 출시 3개월 미만 모델에 집중되고 유료 계정당 평균 모델 수는 3.2개에서 4.6개로 늘었음.",
+            "코딩 토큰 1위는 자주 바뀌었으나 Claude가 52주 중 44주 코딩 지출 1위였고, 벤치마크 순위와 실제 사용량은 일치하지 않았으며 OpenRouter 데이터는 전체 AI 시장을 대표하지 않는다는 한계가 있음."
+          ]
+        },
+        {
+          "title": "Canva, 플랫폼 전반에서 디자인하는 AI 에이전트 'Cora' 출시",
+          "summary": "Canva가 AI 에이전트 Cora를 공개했습니다. Canva의 포맷과 도구를 깊이 이해해 프레젠테이션, 문서, 시트, 웹사이트, 소셜 게시물, 영상 등을 만들 수 있습니다. TechCrunch는 이번 출시가 해고와 성장 둔화 이후에 나왔다고 전했습니다.",
+          "sources": [
+            {
+              "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+              "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Canva’s new AI agent can design across its entire platform",
+              "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "Canva가 플랫폼 전반에서 포스터, 웹사이트, 스프레드시트, 프레젠테이션, 차트를 만드는 AI 어시스턴트 Cora를 출시했으며, 이번 주부터 무료·유료 사용자에게 Standard·Premium·Ultra 모델 선택과 함께 배포함.",
+            "Canva 자체 이미지 생성·디자인 편집 모델과 편집 가능한 디자인을 이해하는 모델 위에서 돌아가며, 이로써 AI 비용을 90% 줄이겠다고 밝힘.",
+            "4월 개편 어시스턴트가 사용량과 비용을 폭증시켜 일부 AI 기능 출시를 멈춘 전례가 있고, Cora는 기존의 부분별 다중 에이전트보다 도구 간 조율과 디자인 가이드라인 준수가 낫다고 함.",
+            "디자인이 비슷해지는 것을 막으려 템플릿을 더 눈에 띄는 곳에 두고 AI 어시스턴트는 옆에 배치하며, 대략적인 아이디어를 음성으로 설명할 수도 있음.",
+            "배경은 Canva가 직원 22%를 감원하고 연간 성장 전망을 낮춘 상황이며, 범용 챗봇과 Adobe·Figma·Gamma의 경쟁이 커지고 있음."
+          ]
+        },
+        {
+          "title": "Nothing, 199달러 AI 회의 노트 이어버드 'Ear Note' 공개",
+          "summary": "Nothing이 199달러짜리 노트 작성용 이어버드 Ear Note를 내놨습니다. 회의를 녹음하고 중요한 내용을 정리해 주는 제품으로, Nothing은 사람들이 이미 이어버드를 들고 다니기 때문에 이 형태를 골랐다고 밝혔습니다.",
+          "why": "Plaud 같은 회의 녹음 기기 범주에 이어폰 형태가 등장했습니다.",
+          "sources": [
+            {
+              "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+              "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+              "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "Nothing이 첫 AI 기기로 199달러(영국 179파운드)짜리 이어버드 Ear (note)를 공개했으며, 회의를 녹음하고 전사하는 용도임.",
+            "케이스는 레트로 테이프 레코더 모양에 Talk·Record 버튼이 있고, Super Mics로 최대 5m 거리 소리를 녹음하며 외부 마이크로도 쓸 수 있고, 512MB 내장 메모리에 53시간 저장하며 한 번 충전으로 28시간 녹음함.",
+            "Essential 앱(iOS·Android·Mac, 웹)이 전사, 요약, 실행 항목 추출을 하며 요약 템플릿은 6가지 중 고르거나 직접 만들 수 있고, MCP 연동과 Granola 제휴도 제공함.",
+            "녹음 중 케이스 표시등이 켜지고 통화 녹음 시 상대에게 음성 알림이 나가지만, 범위 안의 대화를 동의 없이 녹음하는 것을 막을 장치는 없으며 동의를 받으라고 권고만 함.",
+            "월 300분 무료 전사가 포함되고 연 69.99달러면 월 1,200분, 연 149.99달러면 무제한이며, 하드웨어와 무제한 요금제 묶음은 249달러이고 출시 기념으로 12개월 무제한 전사를 무료로 줌."
+          ]
+        },
+        {
+          "title": "Roblox, AI 게임 제작 도구 Build를 미국에 출시",
+          "summary": "Roblox가 AI 게임 제작 도구 Build를 미국에 내놨습니다. 회사는 130만 명 넘는 플레이어가 이 도구로 30만 개가 넘는 게임을 만들었다고 밝혔습니다.",
+          "sources": [
+            {
+              "title": "Roblox brings its AI game creation tool Build to the US",
+              "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Roblox가 모바일에서 텍스트 프롬프트로 기본 게임을 만들어 주는 AI 도구 Build를 미국에 출시했으며, 프로그래밍 경험이 없어도 되고 만든 게임을 수정·공유할 수 있음.",
+            "이미 캐나다, 뉴질랜드, 싱가포르, 세르비아, 태국에서 제공 중이며 130만 명 넘는 플레이어가 30만 개 넘는 게임을 만들었고, 글로벌 출시는 내년 예정임.",
+            "앞으로는 객체를 가리키며 \"더 크게\"라고 말하거나 대략적 배치를 스케치하거나 참고 이미지를 넣는 등 3D 세계 안에서의 멀티모달 제작과, 플레이어의 의도를 기억하는 에이전트를 목표로 함.",
+            "기존 개발자는 경쟁이 늘고 저품질 게임이 넘칠 수 있다는 우려가 있고, 구글이 지난주 내놓은 Pillowfort 같은 경쟁 도구도 있음."
+          ]
+        },
+        {
+          "title": "OpenAI, Codex로 취약점 대응 조율 사례 공개",
+          "summary": "OpenAI가 Codex를 활용해 중대한 취약점 대응을 조율하고, 소프트웨어 제품 전반의 위험을 평가하며, 패치 전에 방어를 시험하는 방법을 소개했습니다. 별도로 Perplexity가 GPT-6 Astra, GPT-6 Sol로 검색을 만들고 엔지니어들이 Codex와 Daybreak으로 소프트웨어를 개발한다는 사례도 공개됐습니다.",
+          "sources": [
+            {
+              "title": "Scaling a coordinated response to critical vulnerabilities",
+              "url": "https://openai.com/index/vulnerability-response-with-ai",
+              "source": "OpenAI"
+            },
+            {
+              "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+              "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+              "source": "OpenAI"
+            }
+          ],
+          "points": [
+            "OpenAI는 Codex와 프런티어 모델로 취약점이 여러 제품에 어디까지 영향을 미치는지 추적하고, 노출 대상을 판단하며, 패치 전 보호책을 시험하는 대응 조율을 계속하고 있음.",
+            "Searchlight Cyber의 Adam Kues가 Codex와 Daybreak 모델로 Windows .NET에서 NemesIIS라는 심각한 취약점을 발견했고, Exchange Server와 SharePoint Server가 공유하는 소프트웨어의 논리 결함 연쇄였음.",
+            "OpenAI가 테스트한 Exchange 서버에서는 로그인 없는 원격 코드 실행이 가능했지만 SharePoint 서버에서는 사이트 콘텐츠 추가·편집 권한이 있는 계정이 필요했으며, 이 차이가 우선 보호할 서버를 정하는 데 영향을 줌.",
+            "Microsoft와 CISA에 공동 보고했고 패치 전에 임시 보호책을 설계·시험했으며, Microsoft 업데이트는 취약점이 Exchange·SharePoint를 넘어선다고 밝혀 조직은 .NET Framework 설치 위치를 확인하고 보안 업데이트를 적용해야 함.",
+            "OpenAI는 Daybreak 접근을 신뢰할 수 있는 연구자·보안 업체·오픈소스 관리자·핵심 서비스 보호 조직으로 넓혔고, Patch the Planet으로 오픈소스 유지관리자의 취약점 조사와 패치도 지원함."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 64,
+      "failedFeeds": [],
+      "overview": "코스피는 8일 하락 출발 후 기관·기타법인 매수로 2% 오른 5328.41에 마감했지만 외국인은 1조원가량 순매도했다. 오늘 밤 미국 FOMC 결정과 JP모건의 내년 코스피 전망치 대폭 하향(1만2500→7200)이 투자심리의 핵심 변수다.",
+      "keywords": [
+        {
+          "term": "FOMC",
+          "desc": "8~9일 연준 금리 결정을 앞두고 월가는 12월 25bp 인상을 한목소리로 예상한다는 보도가 나왔다. 관건은 내년 인상 횟수다."
+        },
+        {
+          "term": "JP모건 목표치 하향",
+          "desc": "JP모건이 내년 코스피 전망치를 1만2500에서 7200으로 42% 낮췄다. ETF 변동성 확대와 AI 투자심리 약화가 이유로 거론됐다."
+        },
+        {
+          "term": "지주사·저PBR",
+          "desc": "PBR이 낮은 기업에 페널티를 주는 법안이 국회를 넘으면서 지주회사 주가가 일제히 올랐다."
+        },
+        {
+          "term": "외국인 매도·수급 공방",
+          "desc": "코스피가 반등했지만 외국인은 1조원을 팔았고 기관과 기타법인이 받아냈다."
+        },
+        {
+          "term": "철강 업황 바닥론",
+          "desc": "공급 과잉에 눌렸던 철강주가 바닥 통과 분석과 저평가 부각으로 급등했다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 2% 반등한 5328.41 마감…외국인 1조원 순매도",
+          "summary": "8일 코스피는 하락 출발했으나 전 거래일 대비 104.47포인트(2.00%) 오른 5328.41로 마감했고 코스닥도 3%대 올랐다. 기관 저가 매수와 기타법인 순매수가 지수를 떠받쳤고 외국인은 1조원을 팔았다. LG에너지솔루션은 생산 재개 소식에 7%대 급등했다.",
+          "why": "지수 반등이 외국인이 아닌 국내 기관·기타법인 수급에 의존한 만큼, 외국인 매도 지속 여부가 지수 안정의 변수다.",
+          "sources": [
+            {
+              "title": "[속보] 코스피, 반등 성공해 2% 오른 5328…코스닥도 3%대↑",
+              "url": "https://www.mk.co.kr/news/stock/12228905",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피, 기관 저가 매수세에 5320선 상승 마감...생산 재개 LG엔솔 7%대 급등도 - 한국증권신문",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9saC14eHZlMERxZWVOM0hfNEFDMGVJWVZ6cDlrMFAweGZyVDQ5TU83dUc2OFUtZzlVMkpTM1dsUlYzMkxLTGtHT21rUVNHb1RkeXhkNzJCaC00RG9jS2FrbWFlSTUxYnZRSFFpSg?oc=5",
+              "source": "한국증권신문"
+            },
+            {
+              "title": "[마감시황] \"번스타인 쇼크도 이겼다\"...기타법인 순매수에 코스피 2% 반등",
+              "url": "https://www.hankyung.com/article/202612087149i",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피 5,300선 반등 마감…수급 공방은 계속 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVMDJQN2w5aXdRMU9TUTRfVUdvc1VUYnJiR09YMlhtczFQcXNlMWM1c0E2TlhqdnF3S2IzTE50X2FvMDE1N25tZ0JNZEVSaEJ1UTMtZmhHeDlaVm9tNDBaakZFMWQ0a2M?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘 밤 미국 금리 결정 주목 - 업코리아",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMmpfZVYtTEducFhER1dyZXNIUnVBdEwzaVotX3U5bXo1S040NHhOdHVEaFJxQmlVX0ZWQ0hvNjNJR09kVXQtZ0Vlcm5BZkJEcGhia2EycFBMSEthSnJqcHZrYlNMcjJoU2RLd0dB?oc=5",
+              "source": "업코리아"
+            },
+            {
+              "title": "코스피 시가 대비 +4.2% 마감, 외국인은 1조 팔았다… 오늘 밤 반도체·엔비디아 10-Q·FOMC 체크 (12월 8일) - 네이버 프리미엄콘텐츠",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNXzZ5ZTR1NEdMcGdIZjFONDBvbzFnaF84M2lZNGM3TmU3dFB0RkRHYnVkTEpvZFZwV0djSzZhYVE0RU9vNXhfYWppTVpNWDlzYWdDNW1TSlI2WW9sSmRhcDh6T3ZVMV9mUDM3SWU3el9oNjdvVVM5MmlhVk42MzZaVTdLeTFERmNtbHVxTm1kZEZtemFv?oc=5",
+              "source": "네이버 프리미엄콘텐츠"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "LG에너지솔루션",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "생산이 재개돼 가동 차질 우려가 줄어듦"
+            }
+          ]
+        },
+        {
+          "title": "JP모건, 내년 코스피 전망치 1만2500에서 7200으로 42% 하향",
+          "summary": "JP모건이 내년 코스피 전망치를 1만2500에서 7200으로 42% 낮췄다. 보도에서는 ETF 변동성 확대와 AI 투자심리 약화가 이유로 지목됐다. 한국경제는 '44만전자·270만닉스' 전망이 담긴 보고서에 개인투자자가 술렁였다고 전했다.",
+          "why": "외국계 대형 IB의 목표치 하향은 외국인 수급 심리에 부담이 될 수 있다. 다만 하향 후 수치도 현재 지수보다 높다.",
+          "sources": [
+            {
+              "title": "JP모건, 코스피 목표치 6월보다 42% 낮춰…내년 7200 제시 [줍줍리포트] - 서울경제",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LRWR0bWNTTHM5VnJsemJtYTdTaG84RkFDd2lFdWhYeXVDMkFsQ3h2Q3Z5b2t3ZGk1S0JvRHdwbDluS0xtTnVOdkRqc294NjNuOVHSAVNBVV95cUxPXzdOZmFHb0o4SjRDLXZxU0VnVFp4eFdESzA2RTlNdGVrZGhaeTRlMDFQdzBjZ1h3YUtXQXM0UXd3bVZLV3BqaVZWZWZ6SzByVXUxRQ?oc=5",
+              "source": "서울경제"
+            },
+            {
+              "title": "JP모건, 내년 코스피 전망치 42% 낮춰...ETF의 변동성 확대와 AI 투자심리 약화 지목 - 비욘드포스트",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jcklJWjJURnhJTVdjbGRSTGlPa2pmWkFrczBwWkNRc1IxYkMyT0Uyd0dKT0FqZVNVcUR1d0pwMDY3eXZ4TmF4ZUxDX252MFR2UXRsdUVkNWRZNXBrRkNyNUcwX2E1SXlkdUUwckhNQTVJdE8wYmRlNl9Pcmw?oc=5",
+              "source": "비욘드포스트"
+            },
+            {
+              "title": "JP모간, 내년 코스피 전망치 1만2500→7200…42% 하향 - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PV3NmcXpHOGJDdVhmRmlYOW4tNkZVd2ViWEJvQV9tT2NLRm53ZXJRbmlMdnpTWi14WnVXQzNvQm14cDZlc2pEV0tyV3o2S3d0X0Q3WERDY09VTllX?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "코스피 1만2500 간다더니…JP모건, 7200으로 전망치 낮췄다 - 미주중앙일보",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kb1Jxalpham1pUkJjUVJYRHpucE5zQXlqbnRXa29lVHFXM0ZkOEdCM1RjbVBBczhIXzJTOUZha1RrR0RHS0wtc2l5U2Y0a0RRY0xVeEZ6TkJ1bEFHWlZsV1V3?oc=5",
+              "source": "미주중앙일보"
+            },
+            {
+              "title": "1만2500에서 7200으로⋯JP모건, 코스피 전망 42% 깎았다 - 국민일보",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZbTlBb1RMQUVUNmluZ0hwVnFYSVZMdjlmTm5lTjBiTm9Ed1lZR2hvOWZ6NXE1SVc0UmQ5eVhSMnVZVTVmNU1kZGt1WTljdzVsV3RubkZBRTc?oc=5",
+              "source": "국민일보"
+            },
+            {
+              "title": "JP모건, 코스피 1만2500 간다더니…7200으로 눈높이 낮췄다",
+              "url": "https://www.hankyung.com/article/2026120876177",
+              "source": "한국경제"
+            },
+            {
+              "title": "JP모건, 내년 코스피 전망치 하향…시장 변동성 우려 - 국제신문",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGNKV3pMZHpIeE01UEQzVHhzSXZvNHR3UjVOcHBNeVY3OFhmUzhlWmJ1WXZCOU9ZVzI0c0pWSGxXWmtuSFVxR3JNb1FUSE5fTk5vWEgyOWlzT3diUmRvNkh1WWRxLW1PVVdkZFNiaTMyVzk1ZWVwOG5lM0VXUnhXdUdxNGZoS09RRHdTSDRB?oc=5",
+              "source": "국제신문"
+            },
+            {
+              "title": "'44만전자·270만닉스' 간다더니…새 보고서에 개미들 '술렁' [분석+]",
+              "url": "https://www.hankyung.com/article/2026120869486",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "AI 투자심리 약화 지목으로 반도체 기대가 낮아짐"
+            }
+          ]
+        },
+        {
+          "title": "연준 FOMC 개막…월가 12월 25bp 인상 예상, 내년 횟수가 관건",
+          "summary": "월가는 12월 25bp 인상을 한목소리로 전망하며 내년 한 번이냐 두 번이냐가 관건이라고 한국경제가 전했다. 코스피 시황 기사들은 오늘 밤 미국 금리 결정을 주목 이벤트로 꼽았다. 나스닥은 결정을 앞두고 기술주 반등에 0.84% 올랐다.",
+          "why": "점도표에서 내년 인상 횟수가 달라지면 외국인 수급과 성장주 밸류에이션에 영향을 줄 수 있다.",
+          "sources": [
+            {
+              "title": "월가 \"12월 25bp 인상\" 한목소리…관건은 내년 한 번이냐, 두 번이냐 [Fed 워치]",
+              "url": "https://www.hankyung.com/article/202612097780i",
+              "source": "한국경제"
+            },
+            {
+              "title": "FOMC 개막…점도표에 따른 채권 투자 전략은",
+              "url": "https://www.hankyung.com/article/202612087574i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[속보] 나스닥 0.84%↑…연준 금리 결정 앞두고 기술주 반등에 상승",
+              "url": "https://www.hankyung.com/article/2026120978647",
+              "source": "한국경제"
+            },
+            {
+              "title": "뉴욕증시, 기술주 강세에 일제히 상승…나스닥 0.8%↑",
+              "url": "https://www.yna.co.kr/view/AKR20261209010100072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘 밤 미국 금리 결정 주목 - 업코리아",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMmpfZVYtTEducFhER1dyZXNIUnVBdEwzaVotX3U5bXo1S040NHhOdHVEaFJxQmlVX0ZWQ0hvNjNJR09kVXQtZ0Vlcm5BZkJEcGhia2EycFBMSEthSnJqcHZrYlNMcjJoU2RLd0dB?oc=5",
+              "source": "업코리아"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미국 반도체지수 0.65% 하락…마이크론 1.93%↓, SK하이닉스 ADR 2.47%↑",
+          "summary": "미국 반도체지수가 0.65% 내렸고 마이크론은 1.93% 하락했다. SK하이닉스 ADR은 2.47% 상승했다. 엔비디아 10-Q 공시도 오늘 밤 체크 포인트로 거론됐다.",
+          "sources": [
+            {
+              "title": "[속보] 美 반도체지수 0.65%↓…마이크론 1.93% 하락·SK하닉 ADR 2.47% 상승",
+              "url": "https://www.hankyung.com/article/2026120978657",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피 시가 대비 +4.2% 마감, 외국인은 1조 팔았다… 오늘 밤 반도체·엔비디아 10-Q·FOMC 체크 (12월 8일) - 네이버 프리미엄콘텐츠",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNXzZ5ZTR1NEdMcGdIZjFONDBvbzFnaF84M2lZNGM3TmU3dFB0RkRHYnVkTEpvZFZwV0djSzZhYVE0RU9vNXhfYWppTVpNWDlzYWdDNW1TSlI2WW9sSmRhcDh6T3ZVMV9mUDM3SWU3el9oNjdvVVM5MmlhVk42MzZaVTdLeTFERmNtbHVxTm1kZEZtemFv?oc=5",
+              "source": "네이버 프리미엄콘텐츠"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "지주사 저PBR 정책 랠리…'주가 누르기 방지법' 국회 통과",
+          "summary": "PBR이 낮은 기업에 페널티를 주는 '주가 누르기 방지법'이 국회 문턱을 넘으면서 지주회사 주가가 일제히 올랐다. 2028년부터는 PBR 0.8배 미만 기업이 대상이라는 내용이 전해졌다. LG·GS·농심홀딩스, DL·오리온·세아 등 중소형 지주사가 거론됐다.",
+          "why": "규제가 저PBR 해소 유인을 만들어 지주사 재평가 논리가 생겼다. 다만 시행이 2028년이라 단기 급등 이후 지속성은 별도 확인이 필요하다.",
+          "sources": [
+            {
+              "title": "지주사 저평가 해소 기대감 … LG·GS·농심홀딩스 주목",
+              "url": "https://www.mk.co.kr/news/stock/12229150",
+              "source": "매일경제"
+            },
+            {
+              "title": "PBR 0.2배, 이제는 호재…DL·오리온·세아 등 중소형 지주사 '정책 랠리'",
+              "url": "https://www.hankyung.com/article/202612087028i",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피 전약후강 반등과 저PBR 지주사 강세 - 네이버페이 머니스토리",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pZ3h6QVlGVFZVVExrZjNxLW0ycUtSSExaekFENlhvUDZiV0VrQ2lFRm5CNTBwd1JTazFFLTFDVVpnTDVTZ3dleFFGZUFrSnJXSk5rRDl0SVRCdw?oc=5",
+              "source": "네이버페이 머니스토리"
+            },
+            {
+              "title": "“그날의 공포, 40% 반등으로 극복” … 지주사가 일으켜 세운 코스피",
+              "url": "https://www.mk.co.kr/news/business/12228974",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "지주회사",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "저PBR 페널티 법안으로 저평가 해소 유인이 생김"
+            }
+          ]
+        },
+        {
+          "title": "철강주 급등…현대제철 12%↑",
+          "summary": "글로벌 공급 과잉과 수요 부진에 눌렸던 철강주가 일제히 급등해 현대제철이 12% 올랐다. 업황이 바닥을 지나고 있다는 분석과 저평가 매력이 부각됐다.",
+          "sources": [
+            {
+              "title": "철강株 바닥 찍었나…현대제철 12% '쑥'",
+              "url": "https://www.mk.co.kr/news/stock/12229151",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "철강",
+              "kind": "sector",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "바닥론은 나왔으나 공급 과잉 해소 근거는 약함"
+            }
+          ]
+        },
+        {
+          "title": "쏠리드, 미국 계열사 SOLiD Gear 316억원 주식 취득",
+          "summary": "쏠리드는 미국 통신장비 판매 계열사 SOLiD Gear 주식 2만8천주를 약 316억원에 취득해 지분율 100%가 된다고 공시했다.",
+          "sources": [
+            {
+              "title": "쏠리드 \"계열사 SOLiD 주식 316억원어치 취득…지분율 100%\"",
+              "url": "https://www.yna.co.kr/view/AKR20261208171100008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스피·코스닥 전 거래일(8일) 주요공시]",
+              "url": "https://www.yna.co.kr/view/AKR20261208179800008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "카카오 인적분할 기일 내년 3월로 또 연기",
+          "summary": "카카오 인적분할 기일이 내년 3월 1일로 한 달 더 늦춰졌다. 재상장·변경상장은 3월 23일로 재차 연기됐고 카카오AI 재상장 심사에 시간이 더 걸린다고 전해졌다.",
+          "why": "분할 일정이 지연되며 관련 불확실성이 이어진다.",
+          "sources": [
+            {
+              "title": "카카오 인적분할 3월로 또 밀려...카카오AI 재상장 심사 시간 더 걸려",
+              "url": "https://www.mk.co.kr/news/it/12228910",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "카카오",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "분할 일정이 지연돼 불확실성이 길어짐"
+            }
+          ]
+        },
+        {
+          "title": "예탁결제원까지 뚫렸다…증권업계 '연쇄 AI 해킹' 보도",
+          "summary": "한국경제는 예탁결제원까지 뚫렸다며 증권업계에서 연쇄 AI 해킹이 벌어지고 있다고 전했다. 별도로 현대카드 해킹으로 가맹점주 개인정보 80여만건이 유출됐다는 속보가 나왔다.",
+          "why": "금융권 보안 사고가 이어져 보안 투자와 규제 부담이 커질 수 있다.",
+          "sources": [
+            {
+              "title": "예탁결제원까지 뚫렸다…증권업계서도 '연쇄 AI해킹'",
+              "url": "https://www.hankyung.com/article/202612087076i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[속보] 현대카드 해킹으로 가맹점주 개인정보 80여만건 유출",
+              "url": "https://www.yna.co.kr/view/AKR20261208177600002",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "국내 MMF 설정액 300조원 육박…사상 최대",
+          "summary": "국내 머니마켓펀드 설정액이 300조원에 육박하며 사상 최대로 불어났다. 증가분 대부분은 법인 자금이며 반도체 호황에 따른 대기업 현금성 자산 확대가 배경으로 꼽혔다.",
+          "why": "대기성 자금이 늘었다는 신호지만 증시 유입 여부는 기사만으로 판단하기 어렵다.",
+          "sources": [
+            {
+              "title": "반도체발 유동성 유입…MMF 300조 사상최대",
+              "url": "https://www.mk.co.kr/news/stock/12229138",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 37,
+      "failedFeeds": [],
+      "overview": "기술주가 이틀간의 하락을 딛고 반등하면서 주요 지수가 올랐고, 시장은 연준의 12월 금리 결정을 앞두고 경계하는 모습이었다. 엔비디아 칩 밀수 기소와 AI 트레이드에 대한 점검이 기술업종 부담으로 이어졌고, 룰루레몬 가이던스 하향 등 개별 이슈도 있었다.",
+      "keywords": [
+        {
+          "term": "연준 12월 금리 결정",
+          "desc": "주요 지수가 반등했지만 투자자들은 연준 결정을 앞두고 불안해했고, VIX는 22 위에 머물렀다."
+        },
+        {
+          "term": "엔비디아·칩 밀수",
+          "desc": "미 법무부가 엔비디아 칩의 중국 밀수 혐의로 3명을 기소했고, 이번 분기 기술업종 약세의 배경으로 거론된다."
+        },
+        {
+          "term": "기술주 반등",
+          "desc": "빅테크가 이틀간의 하락을 딛고 반등하며 S&P 500, 다우, 나스닥을 끌어올렸다."
+        },
+        {
+          "term": "24시간 거래·토큰화 주식",
+          "desc": "월가가 평일 거의 24시간 거래를 도입하고 NYSE와 나스닥이 토큰화 주식 경쟁에 나섰다."
+        },
+        {
+          "term": "연말 소비·가이던스",
+          "desc": "룰루레몬이 사이버 파이브 기간 부진을 이유로 연간 전망을 낮췄다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "기술주 반등에 美 3대 지수 상승, 연준 결정 앞두고 관망",
+          "summary": "기술주가 이틀간의 하락을 딛고 반등하며 S&P 500, 다우, 나스닥이 올랐다. 다우지수는 313포인트 상승 마감했고 50,700선 위로 올라섰다는 보도가 나왔다. 엔비디아 선물은 4거래일 하락 뒤 오름세를 보였다.",
+          "why": "반등에도 투자자들이 연준 결정 전 경계를 늦추지 않아 상승의 지속성은 확인이 더 필요하다.",
+          "sources": [
+            {
+              "title": "Dow Jones closes 313 points higher as technology stocks lead Wall Street rebound - Invezz",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR0dpbGxWcnlFSDJEVGwtRVJyVFBSM253cU42ek8wSWhjeDlkQm5OendybmIycXZqLWxwU01Zb3locUoxcE4xdEpsdXZ6aUp2Rjh5ZnEtN0dJZkZTVjlRSTlqUUgxSnY1SEtualJVcTNJOEFGaC04LTRoUndDOXRNZkdOazY3T0Rpb1JWekhoQnZ0T2tMX1BwV3dOcWxvS3FTVXZxODR5MWxhbk51dFZkWnl2ckh2Slk4S1hF?oc=5",
+              "source": "Invezz"
+            },
+            {
+              "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher - Barchart.com",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeFBUcklmTUsxaFM5THlWTURsM3N5TzVYdy1sVnFYZEl0and6LXZucGlHSERwSWR1Zm9adG1lQl9xOFFwRExxcjRkZVlKM3BwQ2Z3ZXVEVER6WWUzNnVLNW44VEFVT3JYdzJ6djZYSDhJNUVMbzBFNDlpOWR4QWp0Rk9Wck50NVA4MzU5Q0ZRRnRReVpKQnlVY1cyODQ1Yk01clpiQ0pFM19RTDBUSi1aeWhtN3hjcTJLT3lTZ2tsQkNXZGhfeWFObjk1WEpjbW9xUlVz?oc=5",
+              "source": "Barchart.com"
+            },
+            {
+              "title": "Dow Jones (DJIA) rebounds above 50,700: Wall Street's 2027 forecasts point to further gains - Beinsure",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaF9zUWM5UGxRcDI2aHdMbnhVRTNuSUZzMWhicUxJaXBIdmhoMFdfNFkwTXZHNm1zNXM4ZnREMmZBMDRJYkQ3aUozcE9tVlRIenRwcXZwU0Q1MlpxbzExeTNIa2M2VjJQR0k2eUZMVWdCUXczNmxZR2hFcklMQ1dEZTFqOE0?oc=5",
+              "source": "Beinsure"
+            },
+            {
+              "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Wall Street gains ground as big technology companies shake off a two-day sell-off - The Killeen Daily Herald",
+              "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNHZiZzVjZzVELVZ4UEJZWnBVbGJYUFE5R21GMXI4ekE1WXBPWnRVMnlyeHZQZ3V3a2huRFVMdXl3UEthNU1iOWFhblU5NWFnVWZiNnFsOVgtOHlhZFNVVTNPanlJV3RHZmg5anE5ZnhEbkRPcDRxWHg1VmR1TFcyc2Y3X2s3SVlpWGdPV3lfWnVkanJNNmwwQUJvdFF6anJZQV8yd2U4Wk9ZWFNhZnRmX1pCWXJ1NXRlcENTRWIxSzVRVjdiZk9MMkNMeDZGRURtcUFzVXBPQ1BkbDgxODZocHVSbWJwNWg3dVlnbW83d2dXVXBhUnc?oc=5",
+              "source": "The Killeen Daily Herald"
+            },
+            {
+              "title": "Wall Street indexes gain as tech rebounds, investors await Fed decision - marketscreener.com",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnpKVFYwWkpnVHlTUHh2SGJ4Y2Z1eG9QR1hqZklxeXYtZ2l6TjdOZE9OUFB5NGdVNmNZT0lWZDZHbkJlSUtINWpJMVVmMUtmTFdKWnFRNXkxUklqY2FRaVFYc3VjMVBHU25SXzBGc2RwV2ZUVjU0Z0p5WmJZcG1iTG42YVRqeEh4QjViaDQwejNXVldpQVFJOUE5aE1kUnhaVDFRdV9rSU1ibUFGNHNLdUpEVzZ4MXd0VS1uSmE1UU8?oc=5",
+              "source": "marketscreener.com"
+            },
+            {
+              "title": "U.S. indexes move past choppiness, rising as Wall Street awaits Fed's decision (SP500:) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0hscTMyWGRhQU5GUUhxQ29OXzFtZWxMa0xBenNVWEFIdjZOWWczbUNLQjBLanhETGR4R2VFc2k3eWR1M3k1QjV6T2hOYkFMUEV6VnhfQVYtMlQxcnhHUV84b3Y5Vkc3dThmc1R2NmpVN0k2ZFBCV1JFRTdabDU2Y0NKUmJXVnN4RzM3OVFQX3g?oc=5",
+              "source": "Seeking Alpha"
+            },
+            {
+              "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "Stocks Gain as Tesla Continues Slide - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3M2WkcyaVlCdFFWbi1TUDVyU2phbnlzR3FCSFpSaEhWUk9hNnpzaWZuQVk5Y1NrU1J4bzZaWnhTTU42RTNXUWpLZXBsV1NCUVRWYVdwVzhQdnEwYjRzVlpPdW1VZEhDWkpUMG02SVdPZVllVVpGbnFjOElPUEpqdGJJX0haS2J5Y1Y2ag?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "연준 금리 결정 앞두고 불안 지속, VIX 22 상회",
+          "summary": "화요일 주가는 올랐지만 내부를 보면 반등이 잠정적이라는 분석이 나왔다. VIX는 22 위에서 소폭 낮아졌다. 한 매체는 연준이 금리를 계속 올릴 가능성이 높다고 전했다.",
+          "why": "금리 결정이 단기 변동성의 핵심 변수임을 시사한다.",
+          "sources": [
+            {
+              "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
+              "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Cboe Volatility Index (VIX) eases above 22 as Wall Street awaits December Fed rate decision - Beinsure",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObmJaNWllV093N29UY2lIUmlRVThrdjhjZW9XZjhUUmFKNVc5MnFIY2ZmSVVCM01HSFVyVmNYS2ZyNUxzeEdjTnR3NnpQVVFPZXJZaWFGTWRpTWpzeVZNakx1TXR3Y3o1dVpKVWZLRE5aQjVCdUhiOTZrWTlFc3BOcldR?oc=5",
+              "source": "Beinsure"
+            },
+            {
+              "title": "Fed likely to keep raising rates despite Wall Street warnings - PrimeXBT",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTi00OE96NDI4bGUtNTZhSUZjYkMxZmREZFVoUFc3cnl1a0RzYXYySkpYdlRZVmJ2Y0J0V21LWDZDN0hyNmxPZzhpRVRUYnB4NW1DV0lmN0Y1NlYzQlZKX083dWs4M19wZXVZQ0R2eHQ5ZHhfSXpNQTRlS1RXeVRSMWQyakVKMnRqUkxqY19tUzgtUQ?oc=5",
+              "source": "PrimeXBT"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미 법무부, 엔비디아 칩 중국 밀수 혐의로 3명 기소",
+          "summary": "법무부는 엔비디아 칩을 중국으로 밀수한 혐의로 3명을 기소했으며, 이들은 엔비디아 직원이 아니다. 몇 주째 누가 수출통제 규정을 어겼는지에 관심이 쏠려 있었다. S&P 500 기술업종은 이번 분기 엔비디아, 칩 밀수, AI 트레이드에 대한 검증 속에 급락했다.",
+          "why": "규제 불확실성이 엔비디아와 기술업종 전반의 부담으로 이어지고 있다.",
+          "sources": [
+            {
+              "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+              "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+              "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "수출통제 위반 조사로 중국 관련 규제 부담이 커짐"
+            }
+          ]
+        },
+        {
+          "title": "룰루레몬, 사이버 파이브 부진 이유로 연간 전망 하향",
+          "summary": "룰루레몬은 사이버 파이브 기간의 약한 판매 추세를 이유로 연간 전망을 낮췄다.",
+          "why": "연말 쇼핑 시즌 초반 소비 둔화 신호로 읽힌다.",
+          "sources": [
+            {
+              "title": "Lululemon has gotten off to a tough start this holiday season",
+              "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "룰루레몬",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "high",
+              "horizon": "short",
+              "reason": "연간 가이던스 하향으로 실적 추정치가 낮아짐"
+            }
+          ]
+        },
+        {
+          "title": "핌코 \"인플레이션 정점 지났다\" 주장",
+          "summary": "핌코가 인플레이션이 정점을 지났다는 역발상 전망을 내놓았다.",
+          "sources": [
+            {
+              "title": "Has inflation peaked? This bond giant says yes.",
+              "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "트럼프 행정부 규칙, 401(k)에 사모펀드·암호화폐 허용",
+          "summary": "트럼프 행정부의 새 규칙이 사모펀드와 암호화폐를 401(k)에 편입할 수 있도록 했다고 워싱턴포스트가 전했다.",
+          "sources": [
+            {
+              "title": "Trump rule allows private equity, crypto into 401(k)s, in victory for Wall Street - The Washington Post",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXFxZFNwQjRpUU1Tcmk0UmExQkRIR19CVXJXZ3pScjlyNXlJakdtaHpJV1FNbGhPaWtTSVB6bTN1ZTRHd0h0U0lnRWNPVGpncU9DU29KY1ZBdlZBeHRLYmdsaUJNU3lJd3dPWDZSczhWaWVlcXlHTTc0NVIxQ1Y1WVkzZTJXWkc2bVBqVURXa3d0N3BPUjBKR1FJM29FZVNzSzFrSV9aYkRhU2lW?oc=5",
+              "source": "The Washington Post"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "NYSE·나스닥, 토큰화 주식 경쟁 및 평일 24시간 거래 확대",
+          "summary": "NYSE와 나스닥의 경쟁이 토큰화 주식으로 옮겨가고 있다. 월가는 평일 거의 24시간 열리는 거래를 도입했고, 23시간 거래 롤아웃에서 배운 점이 소개됐다.",
+          "sources": [
+            {
+              "title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHM4ZGJ1LUNTYWVmTVBra3pxU2tnYTZUbU9VaHlFV2RPN1Nvc0p5RXF1RnJISEFFS0NoODg3YUFXeUFZb2lEbEZSV3EtbGcwQnE1SlYxVjBmTGRGZVRSZEtRN2pCREZTWXBfdlpTYTd6U2E5VHVaNGdmNHZRQnlpcU91QzAzbHRfalZ0MTY0VFlhUUoyZ2pyOFRBVXZnWlZnZHB3eTJHS05USFdEUEUxdUZ5NA?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMm9vNnRHQ1ZtV2tQbWVyRTVyN25FQzZNRkN1MHBxUU5aQjEweXpWYVRkSlZTTHdyLUNQdDdobXVGc2xoWklDU3UtNVdTZm9SLVdhOW5EUkdGWmlpZFJRVFhQZDM3eTBTX3ZSYlRsOXA0cmNmVFc1OXN6VHQ0YW96aTRMcEZoSU04RE1aZm5tOVNyVkloMHQ5SElBS19IY1NvQmIwVk12YlktT3pKcjNVeFRTQll1Zi13Q3JYeERMUGtWSWpOeFQ2THdmc0diZ1hoNk9nMQ?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Wall Street is staying open nearly 24 hours a day during the week - Inquirer.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0dRSzZsYWJTREJEZGtBZjVkcWlSQ1RsMWJwOXpNdHV3NC1QdXI2bndTbTNjUmdWMFNIMjhlMTk3ZmN0cjVfRmNraUVEaFNNYXJiOGdmSkc3eks5RU10ZFRVc1dDYUd5WS1jMTNXWDh6aU40NDQySmZFd3MwSFFrdU9aek1JUEdIalg2ZEd2amkxeGExOHNKZ3BFdDc1U2lDYlZBMmtORUlrMEduX0liMEJScw?oc=5",
+              "source": "Inquirer.com"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "스페이스X 락업 해제 물량 출회 예정",
+          "summary": "스페이스X 주식 수억 주가 화요일 거래 가능해질 예정이다. 한 애널리스트는 주가 하락이 매도를 제한할 수 있다고 봤다.",
+          "sources": [
+            {
+              "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+              "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "AT&T 하락, 차터 상승…케이블 우려 과도했나",
+          "summary": "배런스는 AT&T 주가가 내리고 차터는 올랐으며 케이블이 우려만큼 망가지지 않았다고 전했다.",
+          "sources": [
+            {
+              "title": "AT&T Stock Is Down, Charter Is Up. Cable Isn’t as ‘Broken’ as Feared. - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkJyNE80MmtHN0R5a2dsQUhFX0kwTnlaSlFxWV84TnFQQlNJd0dVdWg1eDBFN25kRktUSnJPVGpWYjlDY09DVEZPTzN2UGU4anA0ckcweGNvMXRiUGt5ZlFNQy1MZW9WT3NPUzk1M0Nxa04tNnZROTBSb0tkOUVyMlVHQVpONlB4cGRrTG5OUEJNd05xLUYwRDNsd1BtZ2hH?oc=5",
+              "source": "Barron's"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
