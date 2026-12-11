@@ -1,0 +1,837 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T21:59:17.803Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5064.32,
+      "change": -286.77,
+      "changePct": -5.36,
+      "time": "2026-12-11T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 707.88,
+      "change": -25.9,
+      "changePct": -3.53,
+      "time": "2026-12-11T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 23587.96,
+      "change": 253.62,
+      "changePct": 1.09,
+      "time": "2026-12-11T21:58:06.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change": 19.6,
+      "changePct": 0.28,
+      "time": "2026-12-11T21:39:52.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 48993.88,
+      "change": -154.71,
+      "changePct": -0.31,
+      "time": "2026-12-11T21:40:01.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 58,
+      "failedFeeds": [
+        "Hacker News"
+      ],
+      "overview": "OpenAI가 오디오·영상을 직접 처리하고 하루 넘게 자율 작업하는 GPT-6.3 Astra를 내놓았고, Midjourney V9와 Qwen-SVG 등 생성 모델도 잇따라 공개됐습니다. 한편 암호학 연구자들이 AI 모델의 보안 연구 제한에 반발하고 Anthropic이 자동화된 AI 연구 위험 수준을 올리는 등 모델 접근과 안전을 둘러싼 논쟁이 커지고 있습니다.",
+      "keywords": [
+        {
+          "term": "지속 모드(persistent mode)",
+          "desc": "AI가 한 번의 요청으로 사람 개입 없이 하루 넘게 스스로 작업을 이어가는 방식입니다. GPT-6.3 Astra와 Codex, Responses API에 도입됩니다."
+        },
+        {
+          "term": "네이티브 오디오·비디오 이해",
+          "desc": "영상과 소리를 전사문이나 정지 이미지로 바꾸지 않고 모델이 직접 받아들이는 방식입니다. 말투, 배경음, 미세한 움직임 같은 정보를 놓치지 않습니다."
+        },
+        {
+          "term": "코드로 생성하는 미디어",
+          "desc": "이미지·애니메이션·소리를 픽셀 대신 SVG 같은 코드로 만들어 모든 요소를 나중에 수정할 수 있게 하는 접근입니다. Qwen-SVG가 대표 사례입니다."
+        },
+        {
+          "term": "자동화된 AI 연구",
+          "desc": "AI 모델이 스스로 AI 개발 개선안을 만들어내는 능력입니다. Anthropic은 내부 모델이 경고 기준을 넘었다고 밝혔습니다."
+        },
+        {
+          "term": "오픈 웨이트 모델 보존",
+          "desc": "공개된 AI 모델 파일이 사라지지 않게 P2P 등으로 분산 보관하는 시도입니다. OpenFace가 BitTorrent로 이를 구현합니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "OpenAI, 오디오·영상 직접 처리하고 하루 이상 작업하는 GPT-6.3 Astra 공개",
+          "summary": "OpenAI가 플래그십 모델 GPT-6.3 Astra를 공개했습니다. 전사문이나 정지 화면 변환 없이 오디오와 영상을 직접 처리하고, Codex와 Responses API에 도입되는 지속 모드로 하루 넘게 스스로 작업할 수 있다고 합니다. Terminal-Bench 4.1에서 67.3%를 기록했고 과제당 비용은 Claude Fable 5.2의 약 10분의 1 수준이라고 소개됐습니다.",
+          "why": "영상·음성 분석과 장시간 코딩 에이전트 작업을 한 모델에 맡길 수 있게 되어, 비용 대비 효율을 따져 도구를 바꿔 볼 만한 계기입니다.",
+          "sources": [
+            {
+              "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+              "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "GPT-6.3 Astra - 오디오와 동영상을 직접 이해하고 장시간 독립 작업을 수행하는 모델",
+              "url": "https://news.hada.io/topic?id=38823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Introducing GPT‑6.3 Astra",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+              "source": "OpenAI"
+            },
+            {
+              "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "GPT-6.3 Astra 공개: GPT-6.2 Astra 출시 한 달도 안 돼 나온 후속 모델로, 코딩·시각 디자인·전문 업무에서 앞서고 API 표준·패스트 모드에서 25% 더 빠르며 ChatGPT Plus·Pro·Business는 사용량이 3배가 된다.",
+            "오디오·영상 직접 처리: 전사나 정지 프레임 추출 없이 소리를 텍스트·이미지처럼 토큰으로 처리해 말투 변화와 배경음을 잡아내고, 여러 프레임을 묶어 인코딩해 토큰을 아끼며 필요하면 일부 구간만 더 높은 프레임레이트로 다시 본다.",
+            "LVBench 성능: 1시간짜리 영상 질의에서 90.6%를 답변당 0.26달러에 기록해, GPT-6.2 Astra의 89.5%·5.11달러보다 정확도는 높고 비용은 크게 낮다.",
+            "Persistent 모드: Codex와 Responses API에서 최고 일반 설정인 Max보다 오래 몇 시간에서 하루 이상 자율 작업하며, 24시간 컴퓨트 내부 테스트에서 수학 연구 문제 해결률은 67.3%에서 78.5%로, KernelGen 1P(v4)는 60.8%에서 76.5%로 올랐다.",
+            "Artificial Analysis 평가: Intelligence Index 64점으로 Claude Fable 5.2(65)에 이은 2위이고 작업당 비용은 6.13달러로 Fable(26.54달러)의 약 4분의 1이며, Coding Agent Index에서는 Codex with Astra가 55점으로 5위다."
+          ]
+        },
+        {
+          "title": "ChatGPT 코드에서 'Persistent' 추론 수준 발견",
+          "summary": "ChatGPT 코드에 숨겨진 Persistent 추론 수준이 추가된 것으로 확인됐고, 유출된 권한 항목이 이를 GPT-6.3 Astra와 연결한다고 보도됐습니다.",
+          "why": "지속 모드가 Codex와 API뿐 아니라 ChatGPT에서도 쓰일 가능성을 시사합니다.",
+          "sources": [
+            {
+              "title": "OpenAI is adding new Persistent reasoning effort to ChatGPT",
+              "url": "https://www.testingcatalog.com/openai-is-adding-new-persistent-reasoning-effort-to-chatgpt/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "새 추론 수준 발견: ChatGPT 웹앱 코드에 none부터 ultra까지 이어지는 목록 끝에 'Persistent'가 추가됐지만 일반 사용자에게는 꺼져 있고 OpenAI는 발표하지 않았다.",
+            "선택 방식: 작성창 파워 슬라이더를 마지막 지점보다 약 80픽셀 더 당긴 뒤 1초간 채워지면 고정되며, 기본 노력도로 저장되지 않고 자동화·사이드챗 모델 선택기·공유 스레드에서는 건너뛴다.",
+            "동작 추정: 코드상 요청한 결과가 준비될 때까지 계속 작업해 result_ready로 표시하고 이후에도 모니터링하는 장시간 작업용으로 보이며, 일반 작업은 이 모드에 들어가지 말라는 프롬프트 문구가 있다.",
+            "GPT-6.3 Astra 연관 단서: Codex 엔터프라이즈 페이지에서 6.3 Astra에만 reasoning.persistent.access 권한이 있었다는 제보가 있으나 해당 항목은 곧 삭제된 것으로 알려졌고, 공식 확인은 없다.",
+            "출시 시점: 금요일 출시설이 돌지만 OpenAI 뉴스·릴리스 노트·Codex 변경 기록에는 아직 GPT-6.3 Astra나 Persistent 발표가 없다."
+          ]
+        },
+        {
+          "title": "Midjourney, 전 사용자 V9로 전환",
+          "summary": "Midjourney가 모든 사용자를 V9으로 옮깁니다. 긴 프롬프트와 타이포그래피·다이어그램 생성을 다루고, 복잡한 작업용 Thinking 모드, 4K 업스케일러, 얼굴을 일관되게 유지하는 편집 모델이 포함됐습니다. 웹 인터페이스도 개편됐습니다.",
+          "why": "글자와 다이어그램이 들어가는 이미지 작업에 실용성이 올라갈 수 있습니다.",
+          "sources": [
+            {
+              "title": "Midjourney is back with a major V9 update to its AI image generator",
+              "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "V9 전환: Midjourney가 전 사용자를 새 V9 이미지 모델로 옮기고 웹사이트도 개편하며, V8.2나 이전 웹 인터페이스로 언제든 돌아갈 수 있다.",
+            "품질 향상: 훨씬 길고 복잡한 프롬프트와 세밀한 디테일을 처리하고 타이포그래피·문단 텍스트·간단한 도식을 만들 수 있으며, 어려운 작업용 Thinking 모드가 새로 생겼다.",
+            "편집·업스케일: 새 편집 모델이 장면 간 얼굴과 캐릭터 일관성을 높이고 4K 업스케일러가 2K 버전을 대체한다.",
+            "파라미터: --tile x, --tile y는 한 방향으로만 반복되는 패턴을 만들고 --tile은 양방향 반복을 유지하며, 기존 개인화·무드보드·sref 코드는 호환된다고 한다.",
+            "새 웹 인터페이스: 프롬프트 입력 중 이미지를 실시간 미리보기로 보여주고, 같은 화면에서 생성·정리를 하며 공유와 협업 작업공간에 쓸 수 있는 폴더가 추가된다."
+          ]
+        },
+        {
+          "title": "Alibaba Qwen팀, 코드로 영상·소리를 만드는 Qwen-SVG 공개",
+          "summary": "Qwen팀이 SVG와 자체 오디오 형식 CodeAudio를 이용해 시각 요소, 애니메이션, 자막, 소리를 모두 코드로 생성하는 Qwen-SVG를 공개했습니다. 모든 요소를 편집할 수 있다고 합니다.",
+          "why": "생성물을 결과물이 아닌 편집 가능한 코드로 받는 방식이라 후속 수정이 쉬워집니다.",
+          "sources": [
+            {
+              "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+              "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Qwen-SVG 개념: 이미지·애니메이션·자막·소리를 잠재 공간 대신 코드로 표현해, 브라우저에서 바로 재생되는 하나의 SVG 파일로 만들고 요소를 직접 편집할 수 있다.",
+            "시각 표현: 경로·기본 도형·그라디언트로 사물을 그려 실내·거리·정물 장면과 사진의 벡터화까지 다루고, 움직임은 SVG 애니메이션이나 CSS 키프레임으로 처리하며 제스처는 같은 신체 부위의 다른 그림을 교체한다.",
+            "텍스트 처리: 일반 문자는 폰트·위치·간격을 가진 편집 가능한 text 요소로 저장하고, 서예는 획순에 따라 글자 윤곽을 SVG 경로로 추적한다.",
+            "CodeAudio: 음성·효과음·음악을 짧게 겹치는 시간 창으로 나눠 MDCT 기반 코사인 파의 합으로 표현하고 JavaScript 디코더가 재생 시 복원하며, 73,000여 샘플의 음성 클립이 107줄 코드로 나온다.",
+            "한계: 보고서는 9개 과제를 다루지만 벤치마크·타 모델 비교가 없고 모델 가중치도 공개되지 않았으며 기반 모델·학습 데이터·크기 정보도 빠져 있다."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.346 릴리스",
+          "summary": "macOS에서 샌드박스 명령이 프로젝트 안에 git 저장소를 클론·생성할 수 있게 하는 sandbox.allowNewRepositories가 추가됐습니다. 플러그인 제거 시 저장된 옵션이나 시크릿이 남을 수 있으면 경고하고 안내합니다.",
+          "why": "샌드박스를 쓰는 개발자는 저장소 생성 작업이 편해지고, 플러그인 시크릿 관리가 더 안전해집니다.",
+          "sources": [
+            {
+              "title": "v2.1.346",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "새 기능: macOS에서 sandbox.allowNewRepositories를 켜면 샌드박스 명령이 프로젝트 안에 git 저장소를 clone하거나 만들 수 있다.",
+            "OpenTelemetry 변경: OTEL_LOG_SYSTEM_PROMPTS(기본 꺼짐)로 시스템 프롬프트를 트레이스 스팬에 넣을 수 있고 스팬에 error.type·요청 설정·도구 이름이 추가되며, 실패한 턴이 error 상태가 되므로 대시보드와 알림을 확인해야 한다.",
+            "LLM 게이트웨이: 요청의 metadata.user_id에 cc_entrypoint가 추가되며 CLAUDE_CODE_ATTRIBUTION_HEADER=0으로 제외할 수 있다.",
+            "세션·명령 수정: Esc 후 다음 메시지 무시, /rewind의 요약 유실, 긴 대화의 \"Prompt is too long\", 서브에이전트 조기 종료, 10분 넘는 timeout 조기 중단 등을 고쳤다.",
+            "그 밖의 수정: @ 목록의 잘못된 파일, CRLF 파일의 Grep 누락, AGENTS.md 로딩, Bedrock·Vertex AI 오류, 플러그인 마켓플레이스 SSH 실패, 전체화면 복사 문제, macOS 키체인 문제 등이 포함된다."
+          ]
+        },
+        {
+          "title": "암호학 연구자들, Anthropic·OpenAI에 보안 연구용 모델 접근 허용 요구",
+          "summary": "암호학 연구자들이 두 회사에 오용 방지 장치를 좁게 적용하고 연구 커뮤니티에 최첨단 모델 접근을 허용하라고 촉구했습니다. 두 회사가 널리 쓰이는 암호 기술의 보안 조사에 모델을 쓰는 데 새 제한을 도입했는데, 연구자들은 취약점 탐색을 방해한다고 주장합니다.",
+          "why": "모델의 안전 제한이 방어 연구까지 막는다는 논쟁이 본격화됐습니다.",
+          "sources": [
+            {
+              "title": "암호학 연구자들의 성명",
+              "url": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "A Statement from Cryptography Researchers",
+              "url": "https://cryptography-letter.ai",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "성명의 요구: 암호학 연구자들이 Anthropic과 OpenAI에 오용 방지 장치를 좁은 범위로 적용하되 암호학 커뮤니티에 최첨단 모델 접근을 허용하도록 정책을 바꾸라고 촉구했다.",
+            "배경: 두 회사가 AI 발전으로 일부 암호 기술의 약점이 드러났다고 밝히면서 널리 쓰이는 암호의 보안 조사에 자사 모델을 쓰는 데 새 제한을 도입했다.",
+            "논거: 취약점 탐색은 안전한 암호 설계와 시스템 보호에 필수이고, 공격자는 다른 모델로 같은 취약점을 찾을 수 있어 방어자 제한이 오히려 공격자에게 유리할 수 있다.",
+            "커뮤니티 협력: 현재 인터넷을 보호하는 알고리듬과 정부가 권고하는 양자 내성 암호를 만든 커뮤니티와 협력해 약점 발견·해결에 필요한 접근을 제공하라고 요청하며, 서명자들은 개인 자격으로 참여했다.",
+            "Hacker News 반응: 1990년대 암호 전쟁에 빗대는 의견, 접근권 근거가 약하다는 반론, 오픈 가중치 모델과 의회 대상 요구를 주장하는 의견 등으로 갈렸다."
+          ]
+        },
+        {
+          "title": "Anthropic, 내부 'Model 7'이 경고 기준 넘어 자동화 AI 연구 위험을 '불확실'로 상향",
+          "summary": "Anthropic은 내부 Model 7의 진전으로 AI 연구가 회사의 경고 기준을 넘었다고 밝혔습니다. 모델이 스스로 상용 수준 개선을 만들고 있으며 방어가 충분하지 않아 프리트레이닝을 미룬다고 합니다.",
+          "sources": [
+            {
+              "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+              "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "등급 상향: Anthropic이 내부 'Model 7'이 자동화 AI 연구의 경고 기준을 넘었다고 보고, 해당 영역 재앙적 위험 등급을 'low'에서 'uncertain'으로 올렸다.",
+            "판단 근거: 예측이 아니라 관찰된 진전에 근거하며, Model 7이 8월 평가 시스템보다 훨씬 강력해 위험이 낮다고 확신할 수 없지만 medium이나 high는 과장이라고 본다.",
+            "관찰된 변화: 모델이 처음부터 끝까지 스스로 프로덕션 수준 개선을 만든 첫 사례가 나왔고, 선두 개발사 중 최정예 공격자의 가중치 탈취를 막을 방어를 갖춘 곳은 없다고 밝혔다.",
+            "정렬 위험: 공식 등급은 'low'를 유지하지만 8월 이후 위험이 높아졌다고 했다.",
+            "대응: 다음 주력 모델의 사전학습을 1월로 미루고(더 늦출 수 있음) 소규모 연구·실험적 사전학습·기존 베이스 모델 후학습은 계속하며, 새 주력 모델을 역량 연구에 쓰기 전 14일 대기 기간을 시험 중이다."
+          ]
+        },
+        {
+          "title": "Anthropic 경제학자 등 논문, 2029년까지 AI 폭발적 진전 시나리오 제시",
+          "summary": "Anthropic 경제학자와 스탠퍼드 교수가 경제 모델로 최근 AI 진전 가속을 분석했습니다. 대응책이 없으면 AI 모델이 2028년 말에 인간 전문가를 크게 넘어설 수 있다고 봤습니다.",
+          "sources": [
+            {
+              "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+              "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "연구 개요: Anthropic 웹사이트에 실린 저자 6인의 연구가 219개 시나리오로 AI가 스스로 후속 모델을 개발하는 재귀적 자기개선에 접근하는지 살폈으며, 저자 개인 견해일 뿐 Anthropic의 입장은 아니라는 면책이 붙어 있다.",
+            "핵심 결과: 모든 시나리오에서 향후 2년간 AI가 2026년보다 빠르게 발전하고, 대부분 2028년 말~2029년 초에 최고 인간 전문가를 넘어설 수 있는 수준에 이른다.",
+            "시나리오별 차이: 컴퓨팅 중요도가 현재 수준이면 2028년 말까지 300 AECI점 도달이 44%(중앙값 2029년 2월), 더 중요해지면 94%(중앙값 2028년 1월)이며 진전이 고르지 않은 3개 시나리오는 지연된다.",
+            "자원 동결의 효과: 컴퓨팅·인력을 완전히 동결해도 중앙값 시나리오에서 1년 남짓 늦출 뿐이고 폭발적 시나리오에서는 3.4개월에 그치며, 새 모델 사용 전 대기 기간도 몇 달 정도만 늦춘다.",
+            "불확실성: 저자들은 수치가 불확실하고 모델이 틀릴 수 있으며 개별 테스트를 단일 점수로 합치는 것이 타당한지도 불분명하다고 인정한다."
+          ]
+        },
+        {
+          "title": "OpenFace, 오픈소스 AI 모델 영구 아카이브 공개",
+          "summary": "OpenFace는 공개 모델과 데이터셋을 BitTorrent v2, HTTP WebSeed, HF_ENDPOINT 미러로 보존하는 MIT 라이선스 아카이브입니다. 자원봉사 노드가 복제본이 적은 모델을 자동으로 복제·시딩합니다.",
+          "why": "오픈 모델 접근 규제 논의가 뜨거운 가운데 모델 보존 수단이 생겼습니다.",
+          "sources": [
+            {
+              "title": "OpenFace - 오픈소스 AI 모델을 위한 영구 아카이브",
+              "url": "https://news.hada.io/topic?id=38817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "OpenFace – A permanent archive for open-source AI models",
+              "url": "https://openface.co/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "OpenFace 개요: 공개 모델·데이터셋을 BitTorrent v2 스웜, HTTP WebSeed, HF_ENDPOINT 미러로 보존하는 MIT 라이선스 아카이브이며 모델 바이너리는 중앙에 저장하지 않는다.",
+            "자동 시딩: 자원봉사 노드가 활성 복제본이 가장 적은 아카이브를 감시해 운영자의 디스크 예산 안에서 자동 복제하며, Docker 시더는 STORAGE_BUDGET 상한 안에서 가장 위태로운 Tier-0부터 확보한다.",
+            "다운로드·검증: WebSeed로 피어가 없어도 받을 수 있고 BEP-52 정렬로 config.json이나 단일 샤드만 선택할 수 있으며, 16 KiB 블록마다 업스트림 커밋과 서명된 매니페스트로 검증한다.",
+            "Hugging Face 아카이빙: 공개 저장소 URL을 제출하면 검증 워커가 RAM 스트리밍으로 해시를 계산하고 LFS SHA-256 검증과 Ed25519 서명 후 정식 .torrent를 발행한다.",
+            "참여와 비용: 여유 디스크 시딩, 기존 HF 캐시의 무복사 시딩, 검증 워커, 독립 미러(.onion 포함)로 참여할 수 있으며, 중앙에는 메타데이터만 두어 기본 게이트웨이 운영비가 월 약 40~50달러다."
+          ]
+        },
+        {
+          "title": "Mozilla, GPT-6 Cyber로 약 3주간 Firefox 버그 146건 발견",
+          "summary": "Mozilla는 GPT-6 Cyber로 약 3주간 테스트해 Firefox 버그 146건을 찾았다고 밝혔습니다. 엔지니어가 결과를 평가하고 수정안을 검토합니다.",
+          "sources": [
+            {
+              "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+              "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+              "source": "OpenAI"
+            }
+          ],
+          "points": [
+            "성과: Mozilla가 GPT-6 Cyber 기반 에이전트 워크플로로 약 3주 라이브 테스트에서 Firefox 버그 146건(고위험 17건)을 찾았다.",
+            "파이프라인: 코드·커밋 스캔과 알려진 버그 패턴 검색으로 대상을 고르고, 각 대상을 별도 VM의 에이전트가 소스와 퍼징 도구로 검증하며, Codex SDK를 감싼 얇은 Python 래퍼가 오케스트레이션한다.",
+            "두 단계 검증: 크래시를 내는 테스트 케이스 같은 결정론적 확인을 통과해야 하고, 두 번째 에이전트가 코드 조작 여부와 심각도를 판단해 오탐률이 매우 낮다.",
+            "사람 검토: 엔지니어가 증거와 제안 패치가 근본 원인을 해결하는지 확인해 수정한 뒤 다른 엔지니어의 리뷰를 거쳐 병합하며, Bugzilla·Slack·코드 리뷰 피드백을 에이전트 지침에 반영한다.",
+            "변형 스캔과 전체 효과: 2023년 고위험 버그에서 뽑은 198개 대상 스캔으로 신규 버그 14건(고위험 3건)을 찾았고, 보안 프로그램 전체의 발견·수정 건수는 2025년 대비 약 8배다."
+          ]
+        },
+        {
+          "title": "Google, Antigravity에 Gemini 한도 리셋 버튼 준비",
+          "summary": "Google이 Antigravity의 Banked Resets에서 Gemini 한도를 100%로 채우는 리셋 버튼을 준비 중이라고 보도됐습니다. 가장 먼저 만료되는 리셋부터 사용합니다.",
+          "sources": [
+            {
+              "title": "Google prepares Reset button for Antigravity banked resets",
+              "url": "https://www.testingcatalog.com/google-prepares-reset-button-for-antigravity-banked-resets/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Banked Resets 패널: Antigravity 사용량 설정에 \"Use reset\" 버튼과 남은 횟수, 금고 애니메이션이 있으며 \"Gemini 한도를 100%로 채우고 만료가 가장 가까운 리셋을 먼저 쓴다\"고 안내하지만 아직 목업 미리보기이고 Google은 발표하지 않았다.",
+            "리셋 카드: 각 리셋이 카드로 나타나 5시간·주간 Gemini 한도를 함께 다루고 만료까지 7일 남은 예시가 보이며, 사용 전 확인 창이 뜬다.",
+            "CLI의 규칙: 테스터에 따르면 Antigravity CLI 1.5.18·1.5.20에서 리셋은 만료 시간이 있고 남은 한도가 20% 미만일 때만 쓸 수 있으며, 정규 주간 리셋 일정은 바꾸지 않고 100%로 채운다.",
+            "배경: 이전에는 Google이 모두에게 주는 일회성 리셋뿐이었고, Varun Mohan은 용량 예측이 가능하도록 구조를 설계 중이라고 밝혔다.",
+            "불확실한 점: 출시일과 대상 요금제는 공개되지 않았다."
+          ]
+        },
+        {
+          "title": "Grok Bot에 협업 Projects 테스트 보도",
+          "summary": "SpaceXSI가 Grok Bot 사이드바에 Projects를 테스트 중이며, Google Meet에서 봇이 사용자를 인식하게 하는 Meeting accounts 설정도 있다고 보도됐습니다.",
+          "sources": [
+            {
+              "title": "SpaceXSI testing collaborative Projects for Grok Bot",
+              "url": "https://www.testingcatalog.com/spacexsi-testing-collaborative-projects-for-grok-bot/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Projects 테스트: Grok Bot macOS 데스크톱 앱에 사이드바 'New project' 항목과 Projects 섹션이 테스트 중이며, 현재 빌드는 생성과 목록만 보여주고 내부 내용은 알 수 없다.",
+            "Meeting accounts 탭: 설정에 새 탭이 생겨 계정을 추가하면 그 계정이 회의에 있을 때 봇이 사용자임을 알아본다.",
+            "공식 변경 기록: 1.9.0에서 Meeting accounts 관련 항목이 보였다는 보고가 있으나 공식 changelog에는 없고, 공식 기록에는 공유 가능한 Projects(Notes 페이지·Library)가 언급돼 있다.",
+            "기존 회의 기능: Grok Bot은 Google Meet·Zoom·Teams 회의에 링크로 참여해 채팅 질문에 답하고 종료 후 요약과 액션 아이템을 보내며, Team·Enterprise·Ultra·Super 플랜에서 쓸 수 있다.",
+            "출시 시점: 두 기능 모두 아직 사용자에게 제공되지 않으며 SpaceXSI는 출시일을 밝히지 않았다."
+          ]
+        },
+        {
+          "title": "Apple HomeView 27.3, ChatGPT·Gemini·Claude 대화 지원",
+          "summary": "HomeView Software Version 27.3으로 HomeView 사용자가 ChatGPT, Gemini, Claude 같은 서드파티 AI 챗봇과 대화할 수 있게 됐습니다.",
+          "sources": [
+            {
+              "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+              "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "HomeView 27.3: 스마트 디스플레이 HomeView의 첫 주요 업데이트로 ChatGPT·Gemini·Claude 같은 서드파티 음성 대화 앱과 대화할 수 있다.",
+            "사용 조건: iOS 27.3 이상 iPhone에 연결되고 앱이 폰에 설치돼 있어야 HomeView에 지원 앱이 자동으로 나타난다.",
+            "Siri: 홈 화면에 Siri 전용 아이콘이 추가돼 대화를 바로 시작할 수 있고, Siri가 차고 문 같은 보안 스마트홈 기기를 열거나 잠금 해제하지 못하던 문제도 고쳤다.",
+            "Soundscapes 앱: 집중이나 휴식을 돕는 잔잔한 환경음과 시각 효과를 재생하는 새 앱이 들어갔다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 60,
+      "failedFeeds": [
+        "한국경제"
+      ],
+      "overview": "코스피가 11일 AI 인프라 자금 조달 불안과 미국 추가 긴축 우려에 5.36% 급락한 5,064로 마감했고, 외국인은 2.7조원을 순매도했다. 삼성전자·SK하이닉스 등 반도체주가 낙폭을 키웠고, 환율 상승과 사이드카 발동 등 위험회피 분위기가 이어졌다.",
+      "keywords": [
+        {
+          "term": "AI 자금 조달 불안",
+          "desc": "영국 엔스케일의 미국 데이터센터 건설 중단 등 AI 인프라 자금난 우려가 부각되며 글로벌 증시를 눌렀다."
+        },
+        {
+          "term": "외국인 순매도",
+          "desc": "외국인이 하루 2.7조원을 순매도했고 환율도 한때 1,335원을 넘었다."
+        },
+        {
+          "term": "반도체 급락",
+          "desc": "삼성전자 5.9%, SK하이닉스 8.1% 하락하며 지수 낙폭을 주도했다."
+        },
+        {
+          "term": "미국 긴축 우려",
+          "desc": "연준의 추가 긴축 경계감이 AI 부채 우려와 겹쳐 위험회피를 키웠다."
+        },
+        {
+          "term": "로봇·CES",
+          "desc": "지수 급락 속에서도 CES 2027 기대감에 로봇 관련주는 강세를 보였다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 5.36% 급락한 5,064 마감…외국인 2.7조원 순매도, 매도 사이드카 발동",
+          "summary": "코스피가 11일 AI 인프라 자금 조달 우려와 미국 긴축 우려로 5.36% 급락한 5,064에 마감했다. 외국인이 2.7조원어치를 팔았고, 외국인·기관 동반 매도 속에 장중 매도 사이드카가 발동됐다고 보도됐다.",
+          "why": "하루 낙폭이 크고 외국인 매도가 집중돼 단기 변동성 확대에 유의해야 한다. 기사들은 AI 투자 불안과 미국 긴축이 핵심 변수라고 짚는다.",
+          "sources": [
+            {
+              "title": "산타 오기 전 ‘검은 금요일’…한 달 새 1100p ‘롤러코스피’ - 뉴시안",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NYjliLWJZS1VIRVlSa0RYWVRxLU9wNGFrdE5iQXFnOFBrY0czUGZMNWVENkpocmJtd2o1bXVhM3V4VFQ1bC1pNi1rOG1iTjJTem45MUxXS1N6ZHVwaDZuZU85MjBxVFdyUXByVQ?oc=5",
+              "source": "뉴시안"
+            },
+            {
+              "title": "AI 데이터센터 자금난 우려… 코스피 5%대 하락 - 동아일보",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qVFlhbVNPeGs4R29WREItaDhSb0ZrejN1VjZpanlMSjVVQzZTS3R0akdwRWdjSmRQLVpvN1ZoY3pmekZhdThQTXFfc3JQblV0aGhma2lNc3Z3Y0pkWkRzNE16bFdyQdIBZkFVX3lxTE1qVFlhbVNPeGs4R29WREItaDhSb0ZrejN1VjZpanlMSjVVQzZTS3R0akdwRWdjSmRQLVpvN1ZoY3pmekZhdThQTXFfc3JQblV0aGhma2lNc3Z3Y0pkWkRzNE16bFdyQQ?oc=5",
+              "source": "동아일보"
+            },
+            {
+              "title": "‘AI 부채 공포’에 코스피 5% 급락… 외국인 2.7조 팔아치워 - 조선일보",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeHhBM056Qmo4LU9tZE84M3pDaVMxS3RVV05lamtpWGFNZlozVEZ3bFlQdTZaZ3N4YzBSUnYyRy1pNFhUaEJEeEJucmQ4V2F3ZHRnSmdoV0pCM202R1R6WVV1Um54ZkNTRVlWdWhuYjhkMUpBOWNsb25aaVlPLS05NTB1dkdya1ZxWk44?oc=5",
+              "source": "조선일보"
+            },
+            {
+              "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락 - 한겨레",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "코스피 5% 급락 5천 선 턱걸이…미 긴축·AI 투자 불안 - KBS 뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVURwNXI1NGxWMDQ0UWZ3R2ZzamF5Q25JMTNyTmN6VlptZTUzZXVPRDdLZmxYREp5ZDBRT2NIWTBzWklkWDl0d002bkxrNmtkcXRkVUFPU3paeWM?oc=5",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "코스피, AI 설비투자 둔화 우려에 5%대 급락 5060선 마감 - 한국증권신문",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HeFJsSjZYU2pVY2ZNN1RXdFBqUVFtSkRDQTVhNERmN1RJWUF5ZkkwakRqeWxuQnJtNTF5UDVnWklQN1kzckc2cjZNZVVGemRTZmlLUlVxUlBYak9uZ3BNT2Z2VjlST3B2NnBZ?oc=5",
+              "source": "한국증권신문"
+            },
+            {
+              "title": "코스피, 5%대 급락…5,000대까지 밀려 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLYmtNOGZMNXJsVFFaWnd3WGxJTFN5OG9zQ3F2MVBTZ0RzTTNXWmVkUzJIT29JQ3k4RVRpd1lSNUNoVTBaMGZDR185V01fRDU2b05XUk9vV3E2LXZtUERaUmZYM21pcmc?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "[속보]AI투자 불안에 또 '검은 금요일'…코스피 5,000선 턱걸이 - KBC광주방송",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kZFpvbjlmVXhHZ3loSFhmTnIyVGZuVTgtcU16dHVSUGRIZjhDd015ak1SVkx0eExrLVQ2VDFBMGhxYW40TjhNYWptQXhnVUNRR1FvcW5idERCeVZvQmRSZQ?oc=5",
+              "source": "KBC광주방송"
+            },
+            {
+              "title": "외인·기관 쌍끌이 매도에 코스피 5100 무너져…장중 매도 사이드카 발동 - 더나은미래",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qODJUbDR1aG5yVW9JVjZ5YUg4TDdoTEtGR2hlenlYdlJLSU9lY3FXRnl1RnZxLTF4QmNWTHRJc3ViM2E4cVNQX3Npb0RJdzlaU3c?oc=5",
+              "source": "더나은미래"
+            },
+            {
+              "title": "또 찾아온 '검은 금요일' 🥲 코스피 5.36% 급락해 5,064 마감, 앞으로 전망은? 📉 - 뉴닉",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96bzFMQUJGekdydmR0REUzS2pjcTFjLTZTZm4yZ0xGZWxxR1M3TUxRY2ZMenNYblJtdWltcDhDcGlJTDB4MmN5cDJOY05oY2NnRVBJ?oc=5",
+              "source": "뉴닉"
+            },
+            {
+              "title": "[1211마감체크] 코스피, AI 투자 불안 ·美 긴축 우려에 급락...5100선 붕괴 - 인포스탁데일리",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsbUdaSnBMaHptOTRIbFR5Wm0wNkYwWjFiWlJpTkxRUUVNTlhQR3IxY3hLYUZrV1NxS21oYjYwR0M1WlpzTFFFcG03Ym80eWlqVXowLVdKNDRGZXlobUM3VUpZazY5N0p0MXZyRUpoS3F1SXIzM0E?oc=5",
+              "source": "인포스탁데일리"
+            },
+            {
+              "title": "[e마켓클로징] 코스피 5.36% 급락 5064···외국인 2.7兆 매도 - 시사저널e",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xa2kzRW5WR05YRTBUZ0ZmZUlBUUZ3SjBnSkluUTBvNHc3MHVmR0RUVTJla29MWUZqZldZcTA1UWlTZG1yNG8wMlo4dndXMHZRaF9aaFczVzRGTE5kdmJuVWhGdW00WUppUFg5S3ZId291UQ?oc=5",
+              "source": "시사저널e"
+            },
+            {
+              "title": "AI 투자 '빚투' 경고등…외국인 2.7조 투매에 코스피 '검은 금요일' - 뉴스퀘스트",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1neE1rejBIYTJjOVNaODQ1VWxoSndLQVZ3Qlc2SDNabG5laU1YaUNRRlhpRFRqaXp3eWVpampvSTBRVFpoNDF0ckhhcFFZX2x4OFpkMklQZzhLcWN2M2Y4eFpWLTBzdXJYRTlPUXU1cw?oc=5",
+              "source": "뉴스퀘스트"
+            },
+            {
+              "title": "외국인 팔자에 코스피 ’뚝’…5,060선 마감 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0b2JPUDdQN3NhV1dQelZiV0FXTFMyZ2RpTEUxUVlrd2VuTC1yT054RXdoLXAzaG9LdG5lakwtUlNER0dZMEp5TmtfeFBjek85LW0xQUNJYWlEYi0zUEJfWTIzLXotYU0?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "'검은 금요일'…코스피, AI 자금 조달 우려에 5.36% 급락 5,064(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261211125051008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "AI 투자 불안에 코스피 ‘와르르’…5%대 폭락에 5000선도 ‘위태’",
+              "url": "https://www.mk.co.kr/news/stock/12232020",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "삼성전자 5.9%·SK하이닉스 8.1% 급락…외국인 반도체 순매도",
+          "summary": "11일 삼성전자 주가는 5.89%, SK하이닉스는 8.1% 하락했다. 미국 추가 긴축 경계와 AI 인프라 투자 부채 우려가 부각됐고, 외국인이 5주 만에 순매도 최대 규모를 기록했다. 초고수들은 하락장에서 삼성전자·SK하이닉스·삼성전기를 순매수했다.",
+          "why": "반도체가 지수 하락을 주도해 AI 투자 사이클 기대에 민감한 구조가 드러났다.",
+          "sources": [
+            {
+              "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락 - 한겨레",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
+              "source": "한겨레"
+            },
+            {
+              "title": "AI 위기에 짓눌린 K반도체株 … 외국인 5주만에 순매도 최대",
+              "url": "https://www.mk.co.kr/news/stock/12232247",
+              "source": "매일경제"
+            },
+            {
+              "title": "[특징주] 美 긴축·AI 부채 우려에 삼전 5.9%·닉스 8.1% 급락(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261211046351008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피 5% 빠지자… 삼전닉스 집중 매수 [주식 초고수는 지금]",
+              "url": "https://www.mk.co.kr/news/stock/12232042",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "AI 인프라 자금난 우려로 투자 둔화 가능성이 커지며 외국인 매도가 몰림"
+            },
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "AI 부채 우려로 AI 메모리 수요 기대가 흔들림"
+            }
+          ]
+        },
+        {
+          "title": "영국 엔스케일, 자금난에 앤트로픽용 미국 데이터센터 건설 중단 보도",
+          "summary": "AI 클라우드 기업 엔스케일이 자금난으로 앤트로픽에 연산 능력을 공급할 미국 데이터센터 건설을 중단했다고 보도됐다. AI 데이터센터 곳곳에서 공사 중단이 나오며 자금 조달 구조가 흔들린다는 평가가 나왔다.",
+          "why": "AI 인프라 투자 둔화 우려의 구체적 사례로, 이번 증시 급락의 배경이다.",
+          "sources": [
+            {
+              "title": "“내 주식 녹아내린 이유였네”…AI 데이터센터 곳곳서 공사중단",
+              "url": "https://www.mk.co.kr/news/world/12232318",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "원/달러 환율 한때 1,335원 돌파…강달러·외국인 자금 이탈",
+          "summary": "11일 원/달러 환율은 달러 강세와 외국인의 대규모 증시자금 이탈에 따른 위험선호 위축으로 6.5원 올라 한때 1,335원을 넘었다. 같은 날 국고채 금리는 일제히 하락해 3년물이 연 3.555%를 기록했다.",
+          "why": "외국인 매도와 환율 상승이 맞물려 수급 부담이 커졌다.",
+          "sources": [
+            {
+              "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
+              "url": "https://www.yna.co.kr/view/AKR20261211132100002",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "국고채 금리 일제히 하락…3년물 연 3.555%",
+              "url": "https://www.yna.co.kr/view/AKR20261211142400008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미국 긴축 우려 속 연말 증시 변수…증권사 내년 코스피 목표치 하향",
+          "summary": "코스피가 상반기 9000선을 돌파했다가 5000선으로 내려온 가운데, 증권사들이 내년 목표치를 줄줄이 낮추고 있다고 매일경제가 전했다. 연준의 매파적 기조 속에 23일 PCE가 연말 반등의 열쇠로 거론됐다. KKR은 한국 증시의 반도체 쏠림을 경계했다.",
+          "why": "AI 투자 불안과 미국 물가·긴축이 내년 증시의 핵심 변수로 꼽힌다.",
+          "sources": [
+            {
+              "title": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
+              "url": "https://www.mk.co.kr/news/stock/12232450",
+              "source": "매일경제"
+            },
+            {
+              "title": "고물가에 또 불거진 AI 자금경색 우려 … 연말 반등 열쇠는 23일 PCE",
+              "url": "https://www.mk.co.kr/news/stock/12231756",
+              "source": "매일경제"
+            },
+            {
+              "title": "KKR “韓증시 반도체 쏠림 경계…亞에너지서 기회”",
+              "url": "https://www.mk.co.kr/news/stock/12231895",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "뉴욕증시, 전날 급락 뒤 기술주 반발 매수로 혼조…나스닥 1.1%↑",
+          "summary": "11일 뉴욕증시는 전날 급락에 따른 반발 매수세로 기술주 중심으로 반등하며 혼조 마감했고 나스닥은 1.1% 올랐다. 마이크론은 차량용 저전력 D램 LPDDR6 인증 샘플을 출하했고 주가가 6.6% 올랐다.",
+          "sources": [
+            {
+              "title": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑",
+              "url": "https://www.yna.co.kr/view/AKR20261212009900072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "마이크론, 피지컬 AI용 D램 샘플 출하…주가 6.6%↑",
+              "url": "https://www.yna.co.kr/view/AKR20261212011200009",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "지수 급락에도 AI·로봇주, CES 2027 기대감에 강세",
+          "summary": "11일 내년 1월 열리는 CES 2027을 앞두고 로봇 관련주가 강세를 보였다. 코스닥에 상장한 엔키화이트햇은 첫날 장중 210% 급등해 거래대금 3위에 올랐다.",
+          "sources": [
+            {
+              "title": "[특징주] 지수 급락에도…AI·로봇주, CES 기대감에 강세 마감(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261211080851008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "“삼전닉스 다음이 이 종목?”…거래대금 3위 꿰찬 새내기주",
+              "url": "https://www.mk.co.kr/news/stock/12231763",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "로봇",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "CES 2027 전시 기대감이 단기 투자심리를 지지함"
+            }
+          ]
+        },
+        {
+          "title": "한국투자금융지주, 카디프생명 인수 계약…생명보험업 진출",
+          "summary": "한국투자금융지주가 카디프생명 인수 계약을 체결하며 생명보험업에 진출한다.",
+          "sources": [
+            {
+              "title": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"(종합2보)",
+              "url": "https://www.yna.co.kr/view/AKR20261211109652008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "한국금융지주",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "생명보험업 진출로 사업 영역이 넓어짐"
+            }
+          ]
+        },
+        {
+          "title": "조원태 회장, 한진칼 최대주주 지위 탈환",
+          "summary": "조원태 한진그룹 회장이 한진칼 지분을 추가 확보해 호반을 0.36%p 앞서며 최대주주 지위를 되찾았다.",
+          "sources": [
+            {
+              "title": "조원태, 호반 제치고 다시 한진칼 최대주주…0.36%p 앞서",
+              "url": "https://www.yna.co.kr/view/AKR20261211163900003",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "한진칼",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "최대주주 간 지분 경쟁이 이어지는 구도임"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 32,
+      "failedFeeds": [],
+      "overview": "AI 관련주 급락과 인플레이션·연준 긴축 우려로 흔들린 미국 증시가 유가 하락과 AI주 안정으로 일부 반등했다. 연준 인사들의 인플레이션 경계 발언과 국채금리 변동, AI 자금 조달 우려가 시장의 핵심 변수로 남았다.",
+      "keywords": [
+        {
+          "term": "AI 주식 매도",
+          "desc": "AI 관련주 급락으로 올해 가장 광범위한 매도세가 나타난 뒤 부분 반등했다. AI 자금 조달 우려가 이어지고 있다."
+        },
+        {
+          "term": "연준·인플레이션",
+          "desc": "Goolsbee는 인플레이션이 악화되고 있다고 우려했고 Waller는 추가 인상을 주장했다. 트럼프 대통령은 증시 부진을 연준 탓으로 돌렸다."
+        },
+        {
+          "term": "국채금리",
+          "desc": "10년물 금리가 12월 들어 빠르게 하락했다가 주식 반등과 함께 다시 올랐다."
+        },
+        {
+          "term": "유가",
+          "desc": "유가 하락이 글로벌 매도세를 멈추는 데 기여했다."
+        },
+        {
+          "term": "사이버 사고",
+          "desc": "프린시펄 파이낸셜의 401(k) 접속 차단 사고로 주가가 하락했다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "월가, 유가 하락·AI주 안정에 글로벌 매도세 멈추고 반등",
+          "summary": "나스닥과 S&P 500이 기술주 매도 중단과 유가 하락 속에 상승 마감했다. 월가가 AI 주도 급락 뒤 부분 반등했고, 올해 가장 광범위한 매도 이후 반등했다는 보도도 나왔다. 다만 주간 기준으로는 인플레이션과 AI 자금 조달 우려 속에 하락세로 전망됐다.",
+          "why": "반등은 유가와 AI주 안정이라는 조건에 기댄 것이어서, 이 두 변수가 다시 흔들리면 변동성이 재개될 수 있다.",
+          "sources": [
+            {
+              "title": "Wall Street stocks stage partial rebound after AI-led rout - The Australian",
+              "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbFFEXzZhMFlkRDFyRnlEeEdKZDlLdE1FTk9JZTV0emI2QVpnVXlKNE9RSnpqQ0xYR1dmeHFXU3Z3Tk9FUE8wZUI5WS1iaUZxYWZpVVFhbTBZbGwyRFNDeVYwd05CYTNxMGxic0xURWotUXlLb2Vyb3o2b0pzc2M0b0hmeGdWSlAtZkl3ZTNwV0l6OVhVSlE4ODV6SDdrOUlsMzA3VmpvcWNWWlZVQ29jYXEtajkxRXFJLVlVbGk3Nk1XNkZMcXQ2T25kMm0yTXJmYVVmT25tYWRQRFdu?oc=5",
+              "source": "The Australian"
+            },
+            {
+              "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - The Killeen Daily Herald",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNX3ZGU2dQVGtYV2syTnY3M2cydkd4eVdQUGVNOWpFMWRscU1sVWY2Yzl0d3diMUN4ZG85bTBUZGFhN0JHWDVlcDNobmFybWtKVU9kRzJ1aV9RWEFxSDdJMmV1QXozUnFQQklrT2pJTm1fZTY1M2YySmdjMGtXYmYwQ0tySkFCMmlmSHVVeHdac1dqYWFiUEhCWGJzRmxiYnNPckdWSDEwcUk1YmNQb1RackFEVEJhLU9kWkVFQ1d4N3VXdzNoX19CajNwRkdyTHFlM1Yxdjdlc0hsY1k1SjEyeXh3aUhHYTUtQUFTVUg4ZzJHdw?oc=5",
+              "source": "The Killeen Daily Herald"
+            },
+            {
+              "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now - The Journal",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSG9DQ1dzVHRaai0ya3ZucEdnX0EwcURuTFoyUVVfVmxnZHd0ME54UnMwUjc3MHBVZ2N3X1ptVEJ4WWdzT0ZCTUNuU2Z5T29VNlFNZjB1U2VlMXlXOURUVlJNOEhsZ3VJQ2pVMHV5dzg1WlpoSEJyV0Y5ZndIeUJpZXFCek5tNXdiWHlRZEVXczFBV2NOOUFPRkdtUUpBU3Brei1yZ3d0a0NqQVBzYmZoR0Vtbk1JLWV1OU9VQTVGUEV6U0dnT3B5OUlKbXJCaTk5dmN0c0ttRV9hT0l3cDNhNUtJSXFVTWs?oc=5",
+              "source": "The Journal"
+            },
+            {
+              "title": "Stock Market Today, December 11 : Wall Street Rebounds After the Year’s Broadest Selloff, Gold at $ 3,726 - Eurasia Business News",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUFd3N1h6WENmQ0UtcWh6OTBHMWlWdHY4dkNBU2hreDJEeDZwd2hJeUpkSlpYamFhQlFMOWxfUkhYblF3N2FvS3VBT1NTdnZ5c01aN21Xak1qZ2QxUmZzODdSTW1KTzFqVU44UFFJVHlzZ20xOHB6elFzbFVkdTdOY1RFSi1lTTdjU1BfYV9CZUMwZjlBWHh2aUw5X1l1TkViaUlHMk5jTng3ZkRhQkRfa0FjS05rSFowaGRyYXI2VkxERnc5M29RVjVnMXZ5NUQzeG5lYzNiWHQ?oc=5",
+              "source": "Eurasia Business News"
+            },
+            {
+              "title": "U.S. stocks on track to end week with losses amid inflation and AI funding fears (SP500:) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTFqcWNXanB1ckducEZXalhNaVpkdk1VSDN4VFRKdXRuQ3hzM2NzbFRsQUFUQVp2R2lwVXNxZ25uSFdSMGlyQ3BLRkFOU01qSmFKQzB0TFFJd19TUnpRZ3phSjRjZWVMb1hkaHIyUlNoS1BZcWNtSGNCWEZpYTdqdjYzYjFOQlRGMi1Z?oc=5",
+              "source": "Seeking Alpha"
+            },
+            {
+              "title": "5 reasons investors are freaking out about AI and fleeing stocks - CBS News",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1NMVW9qNFowZjFHZnI0V0EwVEVfVm81SHRJWW9sVmFrTmRMV19qTTZZUm91SHVCT2pQcnJ1UThOTWxEZExlb2lmUXgzMnR5MzJzVzZMcDNER0JkVlgyVmFLdTRDMGFFNkhVQWh3UW5lYjIwVHR3blp5YzhuRHBpWjltVQ?oc=5",
+              "source": "CBS News"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "연준 Goolsbee \"인플레 악화\" 우려, Waller는 추가 인상 주장",
+          "summary": "Goolsbee 총재는 인플레이션이 나빠지고 있다고 우려하며 서비스 물가와 AI 인프라 구축 관련 품목을 우려 영역으로 꼽았다. Waller 이사는 추가 인상을 주장했다. 트럼프 대통령은 증시 부진의 책임을 연준에 돌렸다는 보도가 있다.",
+          "why": "연준 내 매파적 발언이 이어져 금리 부담이 증시의 주된 변수로 남아 있다.",
+          "sources": [
+            {
+              "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+              "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
+              "source": "CBS News"
+            },
+            {
+              "title": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws - Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FOTmlYSE4xbU9KLTg1dkFUS2pqak9qRU04dTM1cmFfODAyc0xwWW4tVFlBQllzVU9nYzFHVzY5aXM3bmozSWlGWkdoT0ZHd2J1NTltQURiajVQQ1prZDU2ZGlqMTJfblh6Rmk5MmtwLV9ZeG9zSlk3QlFIUDllX0sxcHdBVEVlQ1Z6Z1FMeE1EUHFSYUpCcV96UFRDZS12ckNNLWo2WHRsMUVzNUlrRmdsbHlCQQ?oc=5",
+              "source": "Bloomberg"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "10년물 국채금리 12월 급락 후 주식 반등과 함께 되오름",
+          "summary": "10년물 국채금리는 연준이 3년 만에 처음 금리를 올린 9월 수준 아래로 내려왔다. 이후 주식이 회복하면서 미국과 유로존 국채금리는 다시 반등했다.",
+          "why": "금리가 주식과 엇갈려 움직이며 위험자산 선호 변화에 민감하게 반응하고 있다.",
+          "sources": [
+            {
+              "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+              "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Treasury, Eurozone Bond Yields Bounce Back Up as Stocks Recover - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFdFMEtCcXJTVGxWNFhTdVlRSGJpMzRRZGYwVVYzNVdUaFN5dzVQYVY3cWliZW53VTQ1VVFiYW5mQUJOSjFkMXE1NW9fVVJVUkNBQWRfc25SNmlaYkNpOUtXcTBHTndkTHBlREk0VVdFLTQxcWR3eTVoLXNkUHFfY2JJNXQ1R1FwN3Bubw?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "프린시펄 파이낸셜, 사이버 사고로 401(k) 접속 차단…주가 하락",
+          "summary": "프린시펄 파이낸셜의 사이버 사고로 수천 명의 401(k) 가입자 접속이 막혔고, 이 소식이 알려지며 주가가 급락했다.",
+          "sources": [
+            {
+              "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans - MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQbVh3dUlDRW1GalB6MTFsaDFqVUVUdE5vV2ttVjFjOWpiLUVuOGs1dFdOQXhWbTFMUlRuVWFpQVhBSWhDN2JsRWJRNmlUTHdMQnBfbDE5Y1RmbDJVN21ya2J1RFNsQTQwdm9ZUXFkdTUzTi1lbEtGZGo0LTRPems0Qk4yX3k5ckhZTm9LR1dxa3VPeW9MbjZXeVgwX25POGhCTkY0dGR4YUhMM2xUcWhDNG5TcEo5eW9EM0YxeGFUR0lBQkltN1YySHp6RGszYl9ZeWUtOXdGZkkzMVpSRnM5Y0VTemtIdEJqcFZxYlZFUWc1WkZGUE9UemJFZmdCVWxLYU5LdWZ1allGOGZ5?oc=5",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+              "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "프린시펄 파이낸셜",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "사이버 사고로 고객 계정 접근이 막혀 신뢰와 비용 부담이 커짐"
+            }
+          ]
+        },
+        {
+          "title": "게임스톱, 최대 6억 주 매도 계획에 주가 13% 하락",
+          "summary": "게임스톱이 최대 6억 주를 매도할 계획을 밝히면서 주가가 13% 하락했다. 이 종목은 소매 ETF XRT의 약 2%를 차지한다.",
+          "sources": [
+            {
+              "title": "GameStop's Plan to Sell Up to 600 Million Shares Sent the Stock Down 13%. It Makes Up Nearly 2% of Retail ETF XRT - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYy1CRWUtaEhnelJZNkdLYUJQeXdEN0dDQ2xuTmxkTjh1WlA0WEg3TVRrUlh4bG0tUEM3TFlzaFgxR3FTd2plNERFUTB1OUZGbUk4cE0zQTVjSGRTS2EtS2lMa3Y4c0hrSE5MdXlIRDNNYmloTF9kdVlsSWlOT05SeHlnZUdyTFJJbGhjbVdsdEprUjhIcUNJd3AyMGZYMUV6OFFSWmhoXzl6OVVuMDgyb3NGZ1RfVDZ2aEhEeDR1aHFWRmt3YkZJQThYdUpGb0pfcDFOQWpRTkg3dWRsZUs1QVRVVkJNS2ljcEVFUVp3?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": [
+            {
+              "name": "게임스톱",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "대규모 신주 매도 계획으로 기존 주주 지분이 희석됨"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아 젠슨 황, 의회와 또 마찰…러트닉 장관도 압박",
+          "summary": "젠슨 황 엔비디아 CEO가 의회를 다시 불만스럽게 했다고 보도됐다. 러트닉 상무장관도 압박을 받고 있으며 다음 주 의회에 출석할 예정이다.",
+          "sources": [
+            {
+              "title": "Nvidia’s Jensen Huang frustrates Congress again. Is there a way Washington can oust him?",
+              "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미 의회, 정부 셧다운 피할 전망",
+          "summary": "의회가 정부 셧다운을 피할 것으로 보인다. 내년에는 민주당이 의회를 장악해 트럼프 대통령과 예산 공방이 이어질 전망이다.",
+          "sources": [
+            {
+              "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+              "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
