@@ -1,0 +1,981 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T22:40:35.927Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5131.24,
+      "change": 66.92,
+      "changePct": 1.32,
+      "time": "2026-12-14T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 734.17,
+      "change": 26.29,
+      "changePct": 3.71,
+      "time": "2026-12-14T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 23308.75,
+      "change": -279.21,
+      "changePct": -1.18,
+      "time": "2026-12-14T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 6984.58,
+      "change": -81.59,
+      "changePct": -1.15,
+      "time": "2026-12-14T21:53:31.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 48499.55,
+      "change": -494.33,
+      "changePct": -1.01,
+      "time": "2026-12-14T21:53:36.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 70,
+      "failedFeeds": [],
+      "overview": "오늘은 화면을 실시간으로 보며 컴퓨터를 조작하는 에이전트(OpenAI Skydive, DeepSeek 업데이트)와 하나의 대화에서 백그라운드 작업을 맡기는 비서형 에이전트(Gemini agent, ChatGPT)가 동시에 나왔습니다. Claude 위젯, Grok 앱 배포 등 만들고 배포하는 기능도 일반 사용자 쪽으로 넓어졌습니다.",
+      "keywords": [
+        {
+          "term": "실시간 컴퓨터 사용(Computer Use)",
+          "desc": "AI가 화면을 보면서 직접 클릭하고 입력해 앱을 조작하는 기능입니다. 스크린샷을 한 장씩 분석하는 방식에서 실시간 영상을 보는 방식으로 옮겨 가고 있습니다."
+        },
+        {
+          "term": "도구 병렬 호출",
+          "desc": "AI 에이전트가 여러 도구를 한 번에 동시에 호출해, 응답을 차례로 기다리는 시간을 줄이는 방식입니다."
+        },
+        {
+          "term": "프로액티브 에이전트",
+          "desc": "사용자가 시키기 전에 일정 충돌이나 긴급 메일 같은 것을 먼저 알려 주고 백그라운드에서 일을 처리하는 AI 비서입니다."
+        },
+        {
+          "term": "에이전트 모드 통합",
+          "desc": "별도 에이전트 모드를 두지 않고 일반 대화 안에서 복잡한 작업을 처리하게 하는 흐름입니다. 필요하면 더 높은 추론 수준으로 자동 전환됩니다."
+        },
+        {
+          "term": "설명 기반 앱·위젯 생성",
+          "desc": "원하는 것을 말로 설명하면 AI가 위젯이나 호스팅 앱을 만들어 주는 기능입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "OpenAI, Mac용 ChatGPT에 실시간 컴퓨터 조작 'Skydive' 도입",
+          "summary": "OpenAI가 macOS ChatGPT 앱에 음성이나 텍스트 지시로 Mac을 실시간 조작하는 Skydive를 선보였습니다. 스크린샷 방식 대신 데스크톱 실시간 영상 스트리밍을 쓰고 음성도 모델에 직접 전달하며, OSWorld 2.1 평가에서 정확도는 비슷하게 유지하면서 작업당 시간을 11분에서 약 2분으로 줄였다고 합니다. Pro와 Business Premium 사용자 대상이며 The Verge는 새 GPT-6.1 Terra 모델로 작동한다고 전했습니다.",
+          "why": "컴퓨터 사용 에이전트의 병목이던 속도가 크게 줄었다는 주장이어서, Mac에서 반복 작업을 맡겨 볼 만한 수준인지 직접 확인해 볼 시점입니다.",
+          "sources": [
+            {
+              "title": "OpenAI launches Skydive for real-time computer use on Mac",
+              "url": "https://www.testingcatalog.com/openai-launches-skydive-for-real-time-computer-use-on-mac/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Skydive - 음성이나 텍스트로 Mac을 조작하는 ChatGPT 인터페이스",
+              "url": "https://news.hada.io/topic?id=39001&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+              "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+              "source": "The Verge"
+            },
+            {
+              "title": "Meet Skydive",
+              "url": "https://openai.com/index/meet-skydive",
+              "source": "OpenAI"
+            }
+          ],
+          "points": [
+            "Skydive 소개: Mac용 ChatGPT 데스크톱 앱에 추가된 새 인터페이스로, 음성이나 텍스트 지시를 받아 화면을 보면서 클릭·입력·앱 이동을 실시간으로 수행한다.",
+            "제공 범위: 유럽경제지역·영국·스위스를 제외한 모든 Pro 사용자와 전 세계 Business Premium 사용자에게 제공되며, Windows와 제외 지역은 추후 지원 예정이다.",
+            "속도: 기존 ChatGPT 컴퓨터 사용 대비 응답이 Default에서 17배, Fastest에서 26배 빠르고, OSWorld 2.1에서 정확도는 비슷하되 작업당 약 2분(기존 11분)이 걸린다.",
+            "제어와 안전: 마우스를 움직이면 제어권이 돌아오고, 메시지 전송이나 영구 삭제 전에는 확인을 위해 잠시 멈추며, 중지 버튼이나 Escape 두 번으로 멈출 수 있다.",
+            "사용량: 기존 ChatGPT·Codex 한도를 공유하며, 전부 Skydive에 쓸 경우 Pro 100은 주 5시간, Pro 200은 10시간, Pro 500은 Default 25시간(Fastest 2.7시간), Business Premium은 5시간이다.",
+            "개인정보: 이미지·영상·음성은 저장하지 않지만, 안전 점검에 걸리면 대화 기록과 화면 요약, 행동 기록이 보관될 수 있다."
+          ]
+        },
+        {
+          "title": "Google, 프로액티브 'Gemini agent' 4개국에 출시",
+          "summary": "Google의 Gemini agent는 하나의 대화에서 여러 작업을 백그라운드로 동시에 처리하고, Gmail과 Google Calendar를 바탕으로 아침 브리핑과 선제 알림을 제공합니다. 미국, 캐나다, 호주, 한국에서 무료로 제공되며, 메시지 전송이나 결제 같은 행동 전에는 사용자 확인을 거칩니다. The Decoder는 Gemini 4 Live도 함께 소개했습니다.",
+          "why": "한국이 첫 출시 국가에 포함돼 국내 사용자도 바로 써 볼 수 있습니다. 비서형 에이전트 경쟁이 Meta Muse와 맞물려 본격화되고 있습니다.",
+          "sources": [
+            {
+              "title": "Google launches proactive Gemini agent in the Gemini app",
+              "url": "https://www.testingcatalog.com/google-launches-proactive-gemini-agent-in-the-gemini-app/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Gemini Agent - 하나의 대화에서 여러 작업을 맡기고 필요한 알림을 받는 AI 비서",
+              "url": "https://news.hada.io/topic?id=38998&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+              "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Google’s new Gemini agent takes on Muse and Instinct",
+              "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Gemini AI is getting a Muse-like agentic makeover",
+              "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "Gemini agent 소개: Gemini 앱의 새 Agent 탭에서 빠른 질문, 장기 계획, 백그라운드 심부름을 하나의 대화로 처리하는 개인 비서이며, 미국·캐나다·호주·한국에서 무료로 제공된다.",
+            "능동 동작: 매일 아침 우선순위·일정 충돌·메일 현황을 정리해 주고, 미결제 청구서나 이중 예약처럼 필요한 때만 알려 준다.",
+            "할 수 있는 일: Gmail·캘린더·드라이브와 연동해 일정 등록, 답장 초안 작성, 가격 비교와 특가 감시, Google Pay 결제를 하고, 허락하면 사이트 로그인과 업체 전화까지 한다.",
+            "지역 제한: Google Pay 결제는 미국만, 업체 전화는 미국·캐나다·호주만 가능하다.",
+            "안전장치: 메시지 전송이나 구매 전에는 음성이나 한 번의 탭으로 확인을 받고, 진행 상황은 Activity에서 보며 직접 화면을 넘겨받을 수 있다.",
+            "Gemini Live 업그레이드: Gemini 4 Live 모델 기반으로 카메라·화면 공유와 여러 심부름 동시 지시가 가능하며, 통화를 끊어도 작업이 이어지고, 영국·EEA는 제외하고 70개 이상 언어로 제공된다."
+          ]
+        },
+        {
+          "title": "DeepSeek, V4.1-Flash-1214 공개…병렬 도구 호출·컴퓨터 사용 강화",
+          "summary": "DeepSeek-V4.1-Flash-1214가 웹, 앱, API에 적용됐고 오픈 웨이트이며 가격은 그대로입니다. 자체 평가로 Terminal Bench 4.1 61.1점, OSWorld V2.1 83.3점을 기록했습니다. The Decoder는 큰 폭의 점수 상승에도 선두 상용 모델과는 상당한 격차가 있다고 평가했습니다.",
+          "why": "가격 변동 없이 병렬 도구 호출을 지원해, 에이전트용 저비용 모델을 찾는 개발자가 시험해 볼 만합니다.",
+          "sources": [
+            {
+              "title": "DeepSeek releases V4.1-Flash-1214 with better computer use",
+              "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+              "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+              "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+              "source": "Hacker News"
+            },
+            {
+              "title": "DeepSeek-V4.1-Flash-1214 - 자율 컴퓨터 조작 능력 강화, 도구 병렬 호출로 작업 시간 단축",
+              "url": "https://news.hada.io/topic?id=38984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "릴리스: DeepSeek-V4.1-Flash-1214가 웹·앱·API에 공개됐고 가중치는 MIT 라이선스로 Hugging Face와 ModelScope에 올라왔으며, API 호출 방식은 그대로다.",
+            "핵심 변화: 병렬 도구 호출로 도구 결과를 기다리는 횟수를 줄여 작업이 더 빨리 끝나고, 컴퓨터 사용 기능도 강화됐다.",
+            "벤치마크(자체 발표): Terminal-Bench 4.1 61.1, OSWorld V2.1 83.3(기존 74.9), SWE-sweep 13.1(기존 4.9)이며, Terminal-Bench Science와 THU-ResearchMath에서는 상용 최상위 모델과 격차가 남아 있다.",
+            "컴퓨터 사용 조건: 1214 이후 모델만 지원하고 1017 등 이전 모델은 권장되지 않으며, DeepSeek Harness에서는 기본으로 꺼져 있고 macOS 14 이상과 Windows 11 x64에서 동작한다.",
+            "가격: deepseek-flash는 컨텍스트 100만 토큰이고, 입력·출력 100만 토큰당 비수기 $0.15/$0.60, 피크 시간 $0.30/$1.20이다."
+          ]
+        },
+        {
+          "title": "OpenAI, ChatGPT 'Work' 모드를 일반 대화에 통합",
+          "summary": "OpenAI가 별도의 Work 모드를 없애고 고급 에이전트 기능을 일반 ChatGPT 대화에 넣었습니다. 복잡한 작업에서는 더 높은 추론 수준으로 자동 전환하거나 전환을 제안하며, ChatGPT와 Codex는 토큰 허용량을 공유합니다.",
+          "why": "모드를 고르지 않아도 되지만, Codex와 사용량을 함께 쓰므로 소비량을 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+              "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "통합: ChatGPT의 'Chat'과 'Work' 탭이 사라지고 모든 에이전트 기능을 일반 대화에서 쓸 수 있으며, 대화는 기본 Instant 모드로 시작한다.",
+            "자동 전환: 복잡한 작업이면 ChatGPT가 추론 수준을 자동으로 올리거나 제안하는데, 직접 요청이면 바로 실행하고 질문형이면 먼저 설명한 뒤 동의를 받는다.",
+            "끄는 방법: 설정 → 일반에서 'Automatic Higher Intelligence'를 끄면 제안만 하고 자동으로 시작하지 않는다.",
+            "공유 한도: Plus·Pro·Business에서 ChatGPT와 Codex가 사용량 한도를 공유하며, 텍스트 전용 Instant 대화는 무제한이지만 높은 추론, 고급 모델, 음성 모드, 이미지 생성은 한도를 소모한다.",
+            "적용 범위: Plus·Pro·Business에 전 세계 적용 중이고 Enterprise는 몇 주 내 적용되며, Codex는 데스크톱 앱에서 별도로 유지된다."
+          ]
+        },
+        {
+          "title": "Claude, 설명만으로 홈 화면 위젯 제작(베타)",
+          "summary": "Claude 앱에서 iPhone, iPad, Android 홈 화면용 맞춤 위젯을 설명만으로 만들 수 있게 됐습니다. Pro, Max, Ultra 요금제에서 베타로 제공되며 앱 업데이트가 필요합니다.",
+          "why": "코드 없이 개인용 위젯을 만들 수 있어 활용 범위가 모바일로 넓어졌습니다.",
+          "sources": [
+            {
+              "title": "Claude now builds custom widgets on iOS and Android",
+              "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Make your own phone widgets with Claude",
+              "url": "https://claude.com/resources/articles/make-widgets",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "기능: 원하는 모습을 설명하면 Claude가 홈 화면 위젯을 만들어 주며, 연결한 앱의 데이터를 가져와 최신 상태를 유지한다.",
+            "요건: iOS 26.4 이상 또는 Android 12 이상에서 Pro·Max·Ultra 요금제의 최신 Claude 앱이 필요하고 현재 베타다.",
+            "만드는 법: 앱을 업데이트하고 Claude에게 위젯을 요청한 뒤 수정을 거쳐 홈 화면에 추가하며, 설정의 Widgets에서 템플릿으로 시작할 수도 있다.",
+            "권한과 갱신: 위젯당 연결 앱 하나 또는 승인한 웹사이트를 쓸 수 있고, 앱을 닫아도 15~60분마다 갱신되며 7일간 앱을 열지 않으면 갱신이 멈춘다.",
+            "제한: 위젯 생성과 요청은 요금제 사용량을 소모하고, 위젯당 하루 30회 Claude 요청 제한이 있으며, 공유와 대부분의 건강·금융 커넥터는 아직 안 되고 시크릿 채팅에서는 만들 수 없다."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.347, /eval-builder 베타 추가",
+          "summary": "Claude Code v2.1.347에 유료 플랜 대상 베타 /eval-builder가 추가됐습니다. 과거 pull request로 /code-review를 시험해 REVIEW.md 변경이 도움이 되는지 볼 수 있습니다. 자동 모드가 막은 작업을 허용하는 프롬프트도 추가됐습니다.",
+          "why": "리뷰 지침을 감이 아니라 과거 PR로 검증할 수 있게 됐습니다.",
+          "sources": [
+            {
+              "title": "v2.1.347",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "/eval-builder(베타): 유료 Claude 요금제에서 과거 풀 리퀘스트로 /code-review를 시험해 REVIEW.md 변경이 도움이 되는지 확인할 수 있다.",
+            "자동 모드 허용 프롬프트: 자동 모드가 막은 동작을 허용하는 프롬프트가 추가돼, 터미널에서는 ctrl+x y로 항상 허용, ctrl+x o로 한 번 허용한다.",
+            "안전 점검: macOS·Linux·WSL에서 홈 폴더, 전체 디스크, 최상위 시스템 폴더에 대한 rm을 스크립트 안에서도 거부한다.",
+            "관리자·로그인: 기기 관리로 회사 로그인(inferenceIdpOidc, ANTHROPIC_BASE_URL 설정)을 지원하고, MCP 서버 스킬(베타)은 disableDirectMcpSkills를 false로 설정한 클라우드에서 쓸 수 있다.",
+            "주요 수정: /compact 후 질문 없이 진행하라고 안내되던 문제, /rewind 후 에이전트가 남는 문제, 메모리 덮어쓰기, Jupyter 셀 오삭제, SessionStart 훅 중복 등이 고쳐졌다."
+          ]
+        },
+        {
+          "title": "Grok Bot, 앱 제작·배포 기능 추가",
+          "summary": "Grok Bot이 호스팅, 데이터베이스, 사용자 로그인이 내장된 앱을 만들고 배포할 수 있게 됐습니다. 게시 전에 보안 점검도 실행됩니다.",
+          "why": "챗봇이 앱 배포까지 맡는 경쟁이 확대되고 있습니다.",
+          "sources": [
+            {
+              "title": "Grok Bot can now build and deploy hosted web apps",
+              "url": "https://www.testingcatalog.com/grok-bot-can-now-build-and-deploy-apps-with-hosting-and-sign-in/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "기능: Grok Bot이 호스팅, 데이터베이스, 사용자 로그인이 내장된 앱을 만들고 배포할 수 있으며, 클라우드 에이전트가 필요하고 로컬에서는 지원되지 않는다.",
+            "인프라: 앱마다 다른 팀과 분리된 전용 호스팅 계정에 배포되고, 필요하면 Postgres 데이터베이스가 자동 생성된다.",
+            "공유: 비공개·팀 앱은 Grok Build 로그인 뒤에 있고, 개인 요금제는 공개 공유가 가능하며, Teams·Enterprise는 관리자가 켜기 전까지 공개 공유가 꺼져 있다.",
+            "게시 절차: 게시 전 미리보기와 URL 선택이 가능하고 게시하기 전에는 공개되지 않는다.",
+            "보안 검사: 게시 전 항상 켜진 검사 네 가지가 앱 파일과 자격 증명 파일의 시크릿을 막고 .env 파일과 소스맵을 제외하며, AI 보안 검토가 심각한 문제를 차단한다.",
+            "요금제: 클라우드 에이전트를 쓸 수 있는 모든 유료 요금제에서 쓸 수 있고, 해당하지 않는 요금제에서는 업그레이드 안내와 함께 Page 제작을 제안한다."
+          ]
+        },
+        {
+          "title": "Simon Willison, 에이전트 작업 영상 기록용 shot-scraper video 소개",
+          "summary": "Simon Willison이 shot-scraper CLI의 video 명령을 소개했습니다. YAML로 단계 순서를 기술해 에이전트가 작업을 영상으로 남기도록 돕는 도구입니다.",
+          "why": "에이전트 작업 결과를 눈으로 검증하는 실용적 방법입니다.",
+          "sources": [
+            {
+              "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+              "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "shot-scraper video: 터미널에서 스크린샷을 찍고 웹페이지와 상호작용하는 shot-scraper CLI에 올해 추가된 명령이다.",
+            "방식: 웹사이트에 수행할 동작 순서를 YAML로 적으면 그 동작을 하는 동안 영상을 녹화한다.",
+            "설계 의도: 에이전트가 shot-scraper video --help 출력을 읽고 문법을 익혀 쉽게 작성하도록 만든 형식이며, 에이전트가 자기 작업을 영상으로 남기는 용도다."
+          ]
+        },
+        {
+          "title": "Google Antigravity CLI, 25MB 로그에 3.5시간 동안 287GB 기록 버그",
+          "summary": "Antigravity CLI가 백그라운드 명령 출력이 갱신될 때마다 약 1초 간격으로 로그 파일을 다시 쓰는 버그가 보고됐습니다. 약 3시간 30분 동안 287GB가 기록됐고 Linux, macOS, Windows에서 재현됐습니다. 최초 신고 약 한 달 뒤의 CLI 1.5.30에서도 확인됐습니다.",
+          "why": "이 CLI를 장시간 백그라운드 작업에 쓴다면 디스크 쓰기량을 점검해야 합니다.",
+          "sources": [
+            {
+              "title": "Google Antigravity CLI, 25MB짜리 백그라운드 작업 로그에 약 3시간 30분 동안 287GB 기록",
+              "url": "https://news.hada.io/topic?id=38985&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+              "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "버그: Antigravity CLI가 백그라운드 명령 출력이 갱신될 때마다 약 1초 간격으로 로그 파일을 비우고 전체를 다시 써서, 25MB 로그에 약 3.5시간 동안 287GB가 기록됐다.",
+            "영향 범위: Linux·macOS·Windows에서 재현됐고 최초 신고 약 한 달 뒤인 CLI 1.5.30과 Desktop 2.40.0에서도 그대로이며, 방치된 작업뿐 아니라 정상 종료하는 명령에서도 발생한다.",
+            "증폭 구조: 매번 현재 로그 크기만큼 다시 쓰므로 누적 쓰기량이 실행 시간의 제곱에 비례하며, 초당 약 1KB를 출력하는 개발 서버는 첫 1시간에 약 6.5GB, 8시간에 약 400GB를 쓰는 셈이다.",
+            "SSD 영향: Linux 측정에서 압축이 잘 안 되는 출력은 프로세스 쓰기량의 약 78%가 NVMe에 실제로 도달했고, 모바일·임베디드 플래시에도 부담이 될 수 있다.",
+            "원인과 제안: 작업 진행 기록 루틴이 전체 출력을 O_TRUNC로 다시 쓰는 구현 결함이며, 새 출력만 O_APPEND로 기록하고 작업별 로그 크기 상한을 두자는 개선안이 나왔다.",
+            "별개 문제: 대화 SQLite WAL의 쓰기 증폭은 이슈 #1486에서 따로 추적하며 이번 측정에서는 부차적 원인이었다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 88,
+      "failedFeeds": [],
+      "overview": "코스피는 전 거래일 5%대 급락을 딛고 1.3% 반등해 5,130선에서 마감했고 코스닥은 3.71% 올랐으나, 외국인은 7거래일째 순매도했다. 뉴욕증시는 AI 투자와 고금리 우려로 3대 지수가 1%대 하락했고 필라델피아 반도체지수는 3% 내려, 오라클·마이크론 실적 발표를 앞두고 AI 불안이 이어지고 있다.",
+      "keywords": [
+        {
+          "term": "코스피 반등",
+          "desc": "5%대 급락 하루 만에 1.3% 올라 5,130선을 회복했으나 외국인은 7거래일째 팔았다."
+        },
+        {
+          "term": "AI 투자 우려·반도체",
+          "desc": "뉴욕에서 필라델피아 반도체지수가 3% 하락했고 엔비디아는 수출통제 논란으로 19개월 만에 최저를 기록했다."
+        },
+        {
+          "term": "국제유가 하락",
+          "desc": "지난달 국제유가가 18% 가까이 급락해 수입물가가 하락했고, 항공주와 한전 주가가 올랐다."
+        },
+        {
+          "term": "주주환원·자사주 소각",
+          "desc": "대신증권이 550억원대 자사주 소각을 발표했고, 삼성전자·SK하이닉스 내년 주주환원 규모 전망 기사도 나왔다."
+        },
+        {
+          "term": "ETF 담보대출",
+          "desc": "급락장에서 ETF를 팔지 않고 담보로 현금을 빌리는 개인투자자가 늘고 있다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 1.32% 반등해 5,131.24 마감…코스닥 3.71%↑, 외국인 7거래일째 순매도",
+          "summary": "코스피가 14일 전 거래일의 5%대 급락을 딛고 66.92포인트(1.32%) 오른 5131.24에 마감했다. 코스닥은 3.71% 상승했다. 외국인은 7거래일째 매도했고, 기관 매수세와 저가매수, 중동 긴장 완화가 상승 배경으로 언급됐다.",
+          "why": "급락 후 반등이지만 외국인 매도가 이어져 추세 전환으로 보기에는 이르다는 지적이 기사에 나온다.",
+          "sources": [
+            {
+              "title": "5% 폭락 하루 만에 코스피 5100선 회복…외국인은 7거래일째 팔았다 - 데일리25",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ocWtEdDFxUjJTeDNHZzB0VlBJMEFPM2VfOXgwWDZvSnZwWTloWi1vVXFtSWhTV1ZfT3huanlVM0xRc3YwcFVFZzlPOFN3NmhYVnZCalEwLU00S0w2N08ydEdNX0N3T0p2VWk4NGx3?oc=5",
+              "source": "데일리25"
+            },
+            {
+              "title": "코스피, 외국인 매도세에도 5,100선 회복…코스닥 3.71% 급등 - 신문고뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zaVY1RkFLX2ZGM2pqRTN0NnRTVWNhWVBweFNVdjRQZVA5QnA1VVNDcEVCaW82Nkg4cUxBSW1tQ05nSWZSQ2d3?oc=5",
+              "source": "신문고뉴스"
+            },
+            {
+              "title": "지난주 급락 딛고 반등한 코스피…5,100선 회복 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHRWEwUmRFLXZyUUwtenAySFFJcDAya3ZLTzFVaXRLaGRWOFRaRVg1bFBRYWRqZWt2QmlHNjlMc0MtRDB2cy1acm5rcFdYV0FJYk1nZnJiMjF2czNjM0xXazNCcm9WTFE?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "코스피 반등 5,100선 회복...미 AI 기업 실적발표에 촉각 - YTN",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Vem9hNHpsLTZXcWlaQU1pd2dHZGxhdV9SUEV2TUlnUGpBYm40TTdYekxNYVMwT0ZyTnVWTmhVREtGalZhcGM3ME1xenh5MWM2V2xhVzFlcFd3dU1PdkE?oc=5",
+              "source": "YTN"
+            },
+            {
+              "title": "코스피 5%대 급락 딛고 5130선 회복…코스닥은 3.71% 급등 - https://www.theconnectmoney.com/",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxSE9CTVdUQzZQUmF3M3o2LXNPSVJsUTlQLWl5b1lPckNCV1l4bF9IQ2xiaXg0Qm84WE50WTJuOGRqVUxmd0l0WEMtdThDd255Nk5XajVYaFhPc1hhR21BMQ?oc=5",
+              "source": "https://www.theconnectmoney.com/"
+            },
+            {
+              "title": "코스피, 기관 매수세에 5130선 상승 마감...유가 하락 항공株 ‘강세’도 - 한국증권신문",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHY2NzMjVDMER4NWQyTGJrWktyYy0xUmdzYzFwcm1hcDdob29hZmdJZE5XaGpqal9YWVdBS1Iwb3dPM2FXSGpIY2RRRVZFMWltd29yS3ktenRDZ3lIdEdkcTZRRGpJN2NkYmE0Mw?oc=5",
+              "source": "한국증권신문"
+            },
+            {
+              "title": "코스피, 급락 딛고 1.3% 반등…5,130선 회복 - 데일리굿뉴스",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51bXVWR3pHNU1ILU9oS1hwLTZ5QXF0aDM1aHQyZ05QZWE0Si16UGZrRWgyOUhJN0tqYnFqcXRIbkpoeV9HczMydUJqWHprNWV1ck4xNU1SamQ1YWZCRHNLLTdLWjRiRWVpdkdmb9IBcEFVX3lxTE9PTk1jV2c3VndMejV4Z1lHOTU0STB6Y1JKRmFia3RDLTNYRDlhb1p0Nm9QdXU5V1c0bDdEbnloZFpEdFJISnpKMGpOcFZXYkZ5MWNHWlJTSVlnUFpac2tNX0pOZDBUbFA5clh3bktHaEg?oc=5",
+              "source": "데일리굿뉴스"
+            },
+            {
+              "title": "코스피, 5%대 급락 딛고 5100선 회복…외인 매도세에 추세 반등은 '안갯속' - 경북도민일보",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iN0htbGhDVlJEZ0FjaGVpOHF2V29xSmNqcHBMVzFRRzNRS3FkQWdNeTFwM0p2cFdZeC1OZmdFYzdlcU5WQ1E1RmZwRTZZbFE1SUVSdDhfSUR0dmpISDBBbUowUjBHWVNXMlE?oc=5",
+              "source": "경북도민일보"
+            },
+            {
+              "title": "코스피, 외국인 순매도 뚫고 1%대 반등…코스닥은 3.71% 상승 - 더나은미래",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rX3YzbjlXSHFOMkZVZi0yQXhaVTFXWTNJbk1NT1B4MlFyTEhORXBiSU8wcVc4QjUxaTdTTkFwcm1zTlZRbWlGTi02eGZZUTNTZ1E?oc=5",
+              "source": "더나은미래"
+            },
+            {
+              "title": "코스피, 외인 매도에도 1.3% 상승…코스닥은 3.71% 올라 - MTN 머니투데이방송",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE03VlFDQmk5aDFBS2hlTzJlcVNFQmFPbENhWTJVb3pjM1VSX3Q3bk1LeHhreWgzRndZZERfWk93NUlTN1JJMlA5a3FCQ3cxeEZXQl9VaERNTlJLR25u?oc=5",
+              "source": "MTN 머니투데이방송"
+            },
+            {
+              "title": "코스피, 중동 긴장 완화에 1.32% 반등…5100선 회복 - 인더스트리뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sdzlnTW5JOHpCRloyZVl4enFXdzFzTm1sMWRvQTlEVDc4NldMZWZCa2I4M19tNW55czFydDcwSW43Mm9WMXlvck9rNXlDZzZmQjBmT3ZEOWd0eXJnR2JqUHFzNWstSXNuRmRnRm9laHd6QQ?oc=5",
+              "source": "인더스트리뉴스"
+            },
+            {
+              "title": "코스피, 저가매수에 급락 딛고 1.3% 반등…코스닥 3.7%↑(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261214135200008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[포토] 코스피 5130선 안착…코스닥 3.71% 급등",
+              "url": "https://www.hankyung.com/article/202612148932i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[마감시황] 외인 '팔자'에도 코스피 1.32% 상승…코스닥 3.71%↑",
+              "url": "https://www.hankyung.com/article/202612148802i",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피, 1%대 올라 5100선 회복…외국인은 7거래일째 팔았다",
+              "url": "https://www.hankyung.com/article/2026121488546",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피, 1.3% 반등하며 5130선 마감…코스닥은 3%대↑",
+              "url": "https://www.mk.co.kr/news/stock/12233687",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피, 반등 출발해 5100선 회복…장 초반 2%대 ‘쑥’",
+              "url": "https://www.mk.co.kr/news/stock/12233340",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "뉴욕증시 3대 지수 1%대 하락…필라델피아 반도체지수 3%↓, 엔비디아 19개월 만에 최저",
+          "summary": "14일(현지시간) 뉴욕증시 3대 지수가 AI 투자와 고금리 장기화 우려로 1%대 하락했다. 필라델피아 반도체지수는 3% 내렸고, 엔비디아는 미 의회 압박 속 수출통제 논란으로 19개월 만에 최저를 기록했다. 오라클은 장 마감 후 실적이 시장 예상을 상회했다고 전해졌다.",
+          "why": "전일 미국 AI·반도체 약세와 오라클·마이크론 실적 발표가 오늘 국내 반도체 대형주 흐름의 변수가 된다.",
+          "sources": [
+            {
+              "title": "기술·금융株 부진에 주요지수↓…오라클, 장 마감 후 실적 '상회' [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026121597406",
+              "source": "한국경제"
+            },
+            {
+              "title": "뉴욕증시, AI 투자·고금리 우려 지속…3대지수 1%대 하락(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261215011151072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "뉴욕증시 1%대 하락…오라클 장 마감 후 강세 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202612159721i",
+              "source": "한국경제"
+            },
+            {
+              "title": "'美의회 압박' 엔비디아 19개월만에 최저…반도체지수 3%↓",
+              "url": "https://www.yna.co.kr/view/AKR20261215012700009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "뉴욕증시, 기술주·은행주 약세에 반등 실패…3대지수 1%대↓",
+              "url": "https://www.yna.co.kr/view/AKR20261215011100072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[속보] 필라델피아 칩지수 3% 하락…오라클·마이크론 실적 앞둔 AI불안",
+              "url": "https://www.hankyung.com/article/2026121597037",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "AI 투자 우려와 엔비디아 수출통제 논란으로 반도체 투자심리가 위축됨"
+            }
+          ]
+        },
+        {
+          "title": "국제유가 급락…11월 수입물가 4.1%↓, 항공주·한전 강세",
+          "summary": "지난달 국제유가가 18% 가까이 급락해 11월 수입물가가 두 달 연속 하락했다. 14일 코스피 마감에서 유가 하락 영향으로 항공주가 강세를 보였고, 한전 주가는 6.79% 상승했다.",
+          "why": "유가 하락은 연료비 비중이 큰 업종의 비용 부담을 덜어주는 방향으로 작용한다.",
+          "sources": [
+            {
+              "title": "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락",
+              "url": "https://www.yna.co.kr/view/AKR20261214166200002",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 기관 매수세에 5130선 상승 마감...유가 하락 항공株 ‘강세’도 - 한국증권신문",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHY2NzMjVDMER4NWQyTGJrWktyYy0xUmdzYzFwcm1hcDdob29hZmdJZE5XaGpqal9YWVdBS1Iwb3dPM2FXSGpIY2RRRVZFMWltd29yS3ktenRDZ3lIdEdkcTZRRGpJN2NkYmE0Mw?oc=5",
+              "source": "한국증권신문"
+            },
+            {
+              "title": "국제유가 급락세에…한전 주가 6.79% 상승",
+              "url": "https://www.hankyung.com/article/202612148895i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "한국전력",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "국제유가 하락으로 연료비 부담이 줄 것이라는 기대가 반영됨"
+            },
+            {
+              "name": "항공",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "유가 하락으로 연료비 부담이 줄어듦"
+            }
+          ]
+        },
+        {
+          "title": "대신증권 550억원대 자사주 소각 발표…애프터마켓서 10%대 급등",
+          "summary": "대신증권이 14일 550억원대의 자사주 소각 계획을 발표했다. 애프터마켓에서 주가는 10%대 급등했다.",
+          "sources": [
+            {
+              "title": "대신증권, 550억원대 자사주 소각…애프터마켓서 주가 급등(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261214148651008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "대신증권, 애프터마켓서 10%대 급등",
+              "url": "https://www.yna.co.kr/view/AKR20261214148600008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "대신증권",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "자사주 소각으로 주당 가치와 주주환원 기대가 높아짐"
+            }
+          ]
+        },
+        {
+          "title": "삼성전자·SK하이닉스 내년 326조 주주환원 전망 보도",
+          "summary": "한국경제는 삼성전자와 SK하이닉스의 내년 주주환원 규모가 326조원에 이를 것이라는 전망을 전했다. 다른 기사는 두 종목이 코스피 시가총액의 절반을 차지한다고 짚었다.",
+          "why": "코스피 비중이 큰 두 종목의 주주환원 전망은 지수 방향성과 외국인 수급에 영향을 줄 수 있다.",
+          "sources": [
+            {
+              "title": "삼전닉스 달릴까…\"내년 326조 주주환원\"",
+              "url": "https://www.hankyung.com/article/2026121492461",
+              "source": "한국경제"
+            },
+            {
+              "title": "[기자수첩] 코스피 절반 쥔 삼성·하이닉스, 40년 전 日 닮아가나 - 뉴스톱",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNnNZV2ppOGVabTRoaTRMeTRvSnBhNXluM1lfc2MxTE9GMjVlS3hMVXJabDB4YjZTeVhaclY4V1JweEctMm1pTDY3RHBJT2tFV2liWFgyMUs3aVQ5UFE?oc=5",
+              "source": "뉴스톱"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "한국은행, 국내 생산 금 350㎏ 첫 매입…13년 만의 실물 금 매입",
+          "summary": "한국은행이 국내에서 생산된 금 350㎏을 처음 매입했다고 14일 밝혔다. 실물 금 매입은 13년 만이다.",
+          "sources": [
+            {
+              "title": "한은, 국내 생산 금 350㎏ 첫 매입…13년만에 실물 금 매입",
+              "url": "https://www.yna.co.kr/view/AKR20261214158900002",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "ETF 담보대출 1년새 3배…급락장에서 팔지 않고 현금 빌리는 개인 늘어",
+          "summary": "ETF를 팔지 않고 담보로 맡겨 현금을 빌리는 개인투자자가 늘고 있다. 삼성·메리츠증권의 ETF 담보대출은 11월에만 536억원 늘었고, 1년 새 3배가 됐다.",
+          "why": "급락장에서 매도를 피하려는 레버리지 수요가 늘어 추가 하락 시 담보 부담이 커질 수 있다.",
+          "sources": [
+            {
+              "title": "“말이 쉽지 누가 손절합니까”…ETF 담보로 현금 빌리는 개미 급증",
+              "url": "https://www.mk.co.kr/news/stock/12234170",
+              "source": "매일경제"
+            },
+            {
+              "title": "ETF 담보대출 1년새 3배 늘어",
+              "url": "https://www.mk.co.kr/news/stock/12233941",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "AI 거품 붕괴 시 한국·대만 피해 최대 경고…한국, 증시안정펀드 10조 확충 추진",
+          "summary": "AI 투자가 거품으로 꺼지는 최악 시나리오에서 1.7조달러 손실이 나고 한국과 대만이 최대 피해를 볼 것이라는 분석이 나왔다. 코스피가 상반기 2배 뛴 뒤 40% 급락했고, 대만은 20조원 안정펀드를 풀었으며 한국은 10조원 확충을 추진한다는 보도가 있었다.",
+          "why": "한국 증시의 AI·반도체 쏠림이 하락 위험 요인으로 지적되고 있으며 정책 대응도 거론된다.",
+          "sources": [
+            {
+              "title": "\"AI 거품 터지면 1.7조달러 손실…한국·대만에 최대 피해\"",
+              "url": "https://www.yna.co.kr/view/AKR20261214136400009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피 상반기 2배 뛴 뒤 40% 급락…대만은 20조 안정펀드 풀고 한국은 10조 확충 추진 - 글로벌이코노믹",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaUtOTVhjODVtMjRINVY2a0xWbWFzdmRhcDRxYzR4dEd3anZoUmt4Z2Job1U3eGJNdk5QeUl2cVlyZE1RRlhZNFdDbEdtWThPdHZ1ckJzcUZ3dEpPd0dWc2E1WlpVNlBkZlRfclFsckNOZzREdHptV2dnOGVEU0tlZA?oc=5",
+              "source": "글로벌이코노믹"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "월가 IB, 내년 S&P500 20% 상승 전망",
+          "summary": "월가 주요 투자은행들이 통화긴축 부담과 AI 투자 둔화 우려에도 내년 미국 증시가 큰 폭으로 반등할 것이라고 전망했다. 금리인상 종료와 기업실적이 상승을 이끈다는 내용이다.",
+          "why": "미국 증시 전망이 개선되면 국내 증시 투자심리에도 참고가 된다.",
+          "sources": [
+            {
+              "title": "“미국 증시, 내년 20% 오른다”…큰 폭 반등 예상한 월가, 왜?",
+              "url": "https://www.mk.co.kr/news/stock/12233823",
+              "source": "매일경제"
+            },
+            {
+              "title": "월가, 내년 S&P500 20%↑ 전망…\"금리인상 종료·기업실적 견인\"",
+              "url": "https://www.yna.co.kr/view/AKR20261214143800009",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "한국금융지주, 카디프생명 인수…\"재무 영향 미미\" 분석",
+          "summary": "한국금융지주가 카디프생명을 인수한다. 카디프생명 자본총계는 2081억원이다. LS증권은 재무 영향은 미미하고 WM 고객기반 확대 포석이라며 목표가 23만원을 제시했다.",
+          "why": "단기 실적 기여보다 고객기반 확대 성격이 크다는 평가다.",
+          "sources": [
+            {
+              "title": "13조 기업이 2천억짜리 회사 인수…“효과 미미할 것” [오늘 나온 보고서]",
+              "url": "https://www.mk.co.kr/news/stock/12233292",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "한국금융지주",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "인수 규모가 작아 실적 영향은 미미하나 WM 고객기반이 확대됨"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 35,
+      "failedFeeds": [],
+      "overview": "14일(현지시간) 미국 증시는 장 초반 반등이 힘을 잃고 AI 우려와 연준·물가 불안 속에 하락해 S&P 500이 7,000 아래에서 마감했다. 오라클 실적과 앤트로픽 관련 호평이 나왔지만, 엔비디아 수요·수출 이슈와 AI 투자 정점론이 겹치며 AI 관련 종목의 부담이 이어졌다.",
+      "keywords": [
+        {
+          "term": "AI 우려",
+          "desc": "AI 관련 불안이 반도체주 약세를 이끌며 지수 하락의 핵심 배경으로 거론됐다."
+        },
+        {
+          "term": "연준·금리",
+          "desc": "세인트루이스 연은 총재가 추가 금리 인상 가능성을 언급해 물가와 연준에 대한 경계가 커졌다."
+        },
+        {
+          "term": "엔비디아 리스크",
+          "desc": "네오클라우드 자금 조달 문제와 중국·동남아 수출 중단 요구가 동시에 불거졌다."
+        },
+        {
+          "term": "AI 클라우드 계약",
+          "desc": "오라클이 구글·메타와 클라우드 계약을 확보해 실적과 함께 주목받았다."
+        },
+        {
+          "term": "증시 조정",
+          "desc": "S&P 500과 나스닥이 중요한 기준선을 하회했다는 분석이 나왔다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "뉴욕증시 하락, S&P 500 7,000 아래 마감…AI·연준 우려",
+          "summary": "미국 증시는 장 초반 상승분이 사라지며 하락 마감했다. 반도체주가 약세를 보였고 AI와 연준, 물가·기술주에 대한 우려가 이어졌다. S&P 500은 7,000 아래에서 마감했고, 월요일 약세로 S&P 500과 나스닥이 중요한 기준선을 넘어 내려갔다는 분석이 나왔다.",
+          "why": "지수가 주요 기준선을 하회해 단기 변동성 확대 가능성에 유의할 필요가 있다.",
+          "sources": [
+            {
+              "title": "Wall Street indexes fall 1% as AI concerns persist By Reuters - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUE5yWFowM3o0U2E4dklNTkp6VGcxQ3p4X2VBbDh0dFpjUUtUSUIxd1NDNkRIbktuVFpzMGlrU295dS1RaTZ1Sm05bUdTZ1VRZmRBRnMxQ2FwYWJKN3lDZGxvTFlvQ1pqVDRqd2RUWldxQ3prcE1qNWxaVU15Wk1XTGVhY3dxUWtKN2pRbE9XU0V4QTZUYzQzeElBbFM1UGN3OEdKd3RWX0xpbzdV?oc=5",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Wall Street falls with chip stocks; AI concerns linger - CNA",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc09XcnNVZ3cxVGphRVFkSVJ1MkZxMmR1SVI3WVctcHJJYXRRaTBSdEFNWmRSRm9QU2plYmc5amI5dzJiNkhGd3U0aXROMzJnOWV0X0R0X1lEZ0NBTGNSWWJtc1FzWkE4ZWhnMjFzdjFXSnh5eDNRM1hVSkJieWJvNg?oc=5",
+              "source": "CNA"
+            },
+            {
+              "title": "US stocks finish lower as early rally fizzles amid angst over AI, Fed - Yahoo Finance Singapore",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGJGc3pmaXI0eVRBUUNBMEFUVUpiWHpLV2Z6R0FqbU1HUXpmNWpkVmFvemk2UkJtTEJJZXdOeTRTTGh2U0x6emdWRVZjX2lLNlFWSDFFTE9YelBNM3daMmNhWmxiWGRyTV9NdDhjc2FUQ1RPd0Y0YXphaURhWFZRREplZjY?oc=5",
+              "source": "Yahoo Finance Singapore"
+            },
+            {
+              "title": "U.S. stocks sink after an early gain quickly evaporates - BNN Bloomberg",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMUgtT0ZPYXhRZ09yUHFicWh6UlFsTG04MG8zd3JacU9CVE9laEc4a3lid2x5VUFlMGpiQkF4QzJVdHVOWEI0VV9oX3A4dktpSWJlb09HTm9XZUZXZ1lJZEw2VHVVOUVWNERWY1dSMzNMMTlhOFZtZmJDWW5qUm9MMHNNM0VTcEFJSDJEcUlFSmRkNEFhZjBKaXh4Tk11cUtaSlhEV0dJTXk0dVNpVXU3cnV3?oc=5",
+              "source": "BNN Bloomberg"
+            },
+            {
+              "title": "S&P 500 ends below 7,000 as Wall Street extends amid inflation, tech worries (SP500) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY25BQnJsTWxvRTdual9KVzh3eTVmYm9jR0JJYWVpR05WYm9kQzJHRi1xZnE3Y2tzVWZ4dm5GLTZFQW9QVzUyWW1TWk96Z1pvanlaWFJaWFgtUGJlVjE5V3lTZldtMEt3WFhHVXp6VWNleFN5YTU0RlQ5RHpXaFcza3U1REd5YzNOWDlGdm9yaER4VVdPTGNvUHVad2tmQk9CdUEzWjdHWDNrSmhhczZHZw?oc=5",
+              "source": "Seeking Alpha"
+            },
+            {
+              "title": "Wall Street falls with chip stocks; AI concerns persist - The Lufkin Daily News",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUkxTYXRXcG5ral9HWUM4a0hwNl9sTHpHbzZfQlJ4R1hpSDNhS1lDLW1KTlpTRlNEcUYzR1ZyT3BHd2ZQaGJKWlNhc0o5MWVGN1RneFYycDJSd3pqMld6UDJWYTl3U3JhY0VZUGFBQkhkeDljMG5SZlhSdmtZRVdlNU9VN3FuRnczc1I4YXJOSnh1ZnhKMUVUV1JZbE5IeVk5YVlOYkh1cURFS3RMdl9ycDVIRFpVaHljVTBaVHJ4dmZ4S3VUN1BHX0Ywc1lIeDBJUzRCeHpLSmVqNXdDbUZ6U0xqRTJmbWV3bHc?oc=5",
+              "source": "The Lufkin Daily News"
+            },
+            {
+              "title": "U.S. Stocks Slip to Start the Week - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2JxVllTN0JQd0ItN0t3UkNtSmNfRFhrbnlubXNZMFlDRzlLbEFlMGt3QmlxaFc0ZWRVSzlUREhRRkZxT1J4MG9lSE5vcE9ybHZVRndoZkJCYmhrS0dxMUFDMGdKeVJNOC1sdmUwTV9mdHI3WndMbXRSaHdoczVpSmh1Nk04Z00wVUFuWm5fdWl0NU5JR25rLXd5UUxuNm0yQWU3N2haYU5xTGtMMmZqaA?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Wall Street Falls as AI Concerns Pressure Global Markets - Eurasia Business News",
+              "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZUV6blNnM1lzenVvN1V4M01QNFk3Q09vMzNTOFpSLWtQcnRkd1lQbUJBaHczWDUyR3BoRllIVDhXaDY0cV9JeGJkTktteVhQOXNrU1dDY0xfbXk2WnFZQXhIVG1GTGtaQjZTNG1QYV9Nb2JGZ3I1MTFfWXVEcUVYOE40MFg0ak5yX0dDbG1aZkxaSXVYREZtTW1LWkU3VEhoekVtM0o0c1ZsTjRja1owcDdya1NDVDhJOWZUdXRDbmJBZnd3cDd6VjUxRm5SOHhtUnR4TFFGcXVIQQ?oc=5",
+              "source": "Eurasia Business News"
+            },
+            {
+              "title": "Wall Street wobbles as bank stocks fall and tech stocks swing - Idaho State Journal",
+              "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTTJMcVU5aDBXeDExVkhrUFdDcHNiMnBaYkFuWGR0UmV6ZmlFY0xWcVFHSlFPZ3o1d0RldHZwZEVnWGEwYWtWbWNRbmRSakhMZU9BTG5jV1R0TW1nbGtvQWhVSmpuQjU0WDJIRjJiU2lVcGR1MnR0LUtGanpfSTB6emVGMjBfT1NpX1lsQWRHT3ZuSWw0N1RvQ1lDN0pjLVVsVk5EcjBjU2huSnliT3VvUU1ZOFVBR0dIVUVfRmVVRGVEMEotdjFyeVVlbXRydTVjOS1ON3U1Z3d2cEt5ejVzNkVkZ3U?oc=5",
+              "source": "Idaho State Journal"
+            },
+            {
+              "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+              "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Why this stock-market correction still hasn’t hit bottom",
+              "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Stock market correction raises questions - WTMJ",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQWE1WHRTNDNPbjdMc1JGWE1vZ0VyT2ZMdWdEYmRRZndDZHdXSzVSQkY2Q1M0WFNCX2VacWROR1ppM08zaUFFQ0JVYlBfVW5VbUc3Zi1wRmdqSHBxMEI3LXIxNDVMRGU4eHNVdGlhNnVkQmU4RjM0NDFtMHY5UmU1NEcwWDZLSzZ2VFdHbXlJVHU?oc=5",
+              "source": "WTMJ"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "AI 우려가 이어지며 반도체주 투자심리가 위축됨"
+            }
+          ]
+        },
+        {
+          "title": "오라클, 실적 예상 상회…구글·메타와 신규 클라우드 계약",
+          "summary": "오라클이 실적과 매출에서 예상을 웃돌았다. 구글, 메타와의 새 클라우드 계약이 공개돼 AI 사업에 대한 투자자 신뢰를 높였다고 보도됐다. 실적 발표 후 주가가 상승했다.",
+          "why": "AI 인프라 수요가 계약으로 확인된 사례여서 AI 클라우드 업체의 수주 가시성을 가늠하는 참고가 된다.",
+          "sources": [
+            {
+              "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+              "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Oracle beats on earnings and revenue - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1BrMjVUcC05emFReVdpRGh1cUR0RngweVZkTVY0alhxSk1VeFJKNnJQWHpRajh1T2Rlem92SlRabzJzLXJCRWNDLTRCNzVqT2JueHpKb1lzemcxUWhqUUlVVThhRi04ekI5MGxfNlRBd1lOandDVDY2enExSXI1Q3J5UGVQSENHU2hPcmo2cHRud2xIZTlGWkdnbTFqTjZUV2c?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "오라클",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "high",
+              "horizon": "long",
+              "reason": "구글·메타 클라우드 계약으로 AI 관련 매출 기반이 확대됨"
+            }
+          ]
+        },
+        {
+          "title": "세인트루이스 연은 총재 \"물가 억제 위해 금리 인상 몇 차례 더\"",
+          "summary": "무살렘 세인트루이스 연은 총재가 월요일 CNBC 인터뷰에서 물가를 잡기 위해 '몇 차례 더' 금리 인상이 필요할 수 있다고 밝혔다. 물가에 대해 매파적 어조였다.",
+          "why": "금리 인하 기대보다 추가 인상 가능성이 거론돼 금리 민감 업종과 성장주 밸류에이션 부담이 커질 수 있다.",
+          "sources": [
+            {
+              "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+              "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "앤트로픽 주가 사상 최고 수준…월가 매수 의견 잇따라",
+          "summary": "앤트로픽 주가가 월가 애널리스트 보고서가 쏟아지는 가운데 사상 최고 수준으로 올랐다. 새 매수 의견이 나왔고 강세 전망 보고서 중 흥미로운 시각 6가지도 소개됐다.",
+          "sources": [
+            {
+              "title": "Anthropic Stock Jumps to Record Levels Amid Flurry of Wall Street Analysts’ Reports - Investopedia",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNN1ZZRExkWlNOSW9meXNJN0VGOGxMbWFhTkxuWU1PQUZlbEJzMlJLTUtaZUY0bkNlWVQ3M0toR1pLbkZjRnN1czFHOTlkd1pHeW5GOWFmM0NSNndNTW5meTRHRTdvSnNIX3dfcXlReWdUN1lFbDI0U204RGQ1d01QRW56XzNQQjk4MXFubTFIbGV0ZU5tZXVZVnFOTmlaSGFLSXRsSEJweXJFdmtFS2hwbjBwVFBvWHhISWhiWTF3VXVlZw?oc=5",
+              "source": "Investopedia"
+            },
+            {
+              "title": "'Leading the charge to singularity': The 6 most interesting takes from Wall Street's bullish Anthropic coverage - Business Insider",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSC1jS3RaUjQxMWFoV1drdTRTYkNnM0VDNkNESkt2eHEzS1V2dVJjdkN6ZjRtNlhjc1UwLVZMNlUxV19CeTZ4cWhZeEllQzFUM3paMnkwTlQtVVRlRjJJQWxUTkV4UGhyanJrTUlnTVlhclpKeEZLdVkzUDZxbW9NWThlazg0UnJwZ2hTd1dkU0huR2JtN3ZONFk4YjZjWnJJS3RR?oc=5",
+              "source": "Business Insider"
+            },
+            {
+              "title": "Why Anthropic Stock Is Up Again - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMUhYakdJeXVTbGtxVEdfT0NuX3dndFltODBkbjBPNkhXb1RKVHpILWdwWDJBbWtzYlNSb1pBby0tOG16cmEteHJZek5mTDdKcEJuYko3WjBfN2lScVVWdUpJdkpUelZBa3BBQUlnZWV4RFcyWTZkeVlMampCU0kwVjBtbW1HcmVaeVI2X0JENk9vMTBn?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Anthropic Stock Gains From New Buy Ratings - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85eFM3NHM4WkxlLXBoZDNHYXpNczl2TDVYVUdxZVVRTFN3WlhkVWhPN2Fia2NGeFlfbURiUUlGNnBOT1lsZC1lNGtBbnppWTVVVEd4LVpHUTVEN2RTTlMxYVRtUlBZLXFiU0tHejk5NGdUakU?oc=5",
+              "source": "Barron's"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "엔비디아, 네오클라우드 자금 조달 난항에 애널리스트 매출 추정치 하향",
+          "summary": "한 애널리스트가 엔비디아 파트너인 네오클라우드 업체들이 자금 조달에 어려움을 겪는다며 엔비디아의 향후 매출 추정치를 낮췄다. 엔비디아가 '더 높은 위험'에 놓일 수 있다고 평가했다.",
+          "why": "엔비디아 수요가 고객사의 자금 조달 여건에 좌우될 수 있음을 보여준다.",
+          "sources": [
+            {
+              "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+              "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "네오클라우드 자금난으로 향후 매출 추정치가 낮아짐"
+            }
+          ]
+        },
+        {
+          "title": "상원의원 4명, 엔비디아 중국·동남아 AI칩 판매 즉각 중단 촉구",
+          "summary": "초당적 상원의원 4명이 엔비디아가 AI 칩과 서버 시스템을 중국과 동남아에 팔 수 있게 한 일부 수출 라이선스를 중단하라고 촉구했다.",
+          "why": "의원들의 요구 단계로, 실제 규제 변화 여부는 확인이 필요하다.",
+          "sources": [
+            {
+              "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+              "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "수출 라이선스 중단 요구로 중국·동남아 매출 규제 우려가 커짐"
+            }
+          ]
+        },
+        {
+          "title": "보잉, 신형 엔진 수정 문제로 생산 지연…현금흐름 회복 차질",
+          "summary": "보잉의 대형 기종 신모델에서 엔진 수정 문제로 새로운 생산 지연이 발생했다. 이 때문에 현금흐름 확대 속도에 부담이 생길 수 있다고 보도됐다.",
+          "sources": [
+            {
+              "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+              "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "보잉",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "생산 지연으로 현금흐름 개선 속도가 늦어짐"
+            }
+          ]
+        },
+        {
+          "title": "뇌졸중 예방 신약 실패…브리스톨마이어스 스퀴브 8.4% 하락 마감",
+          "summary": "뇌졸중 예방 약물의 '충격적' 실패가 여러 바이오 제약주로 파급됐다. 브리스톨마이어스 스퀴브 주가는 월요일 8.4% 하락 마감했다.",
+          "sources": [
+            {
+              "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks",
+              "url": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "브리스톨마이어스 스퀴브",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "뇌졸중 예방 약물 개발 실패로 파이프라인 기대가 낮아짐"
+            }
+          ]
+        },
+        {
+          "title": "넷플릭스, 목표가 하향과 스포츠 중계권 지출 부담에 하락",
+          "summary": "넷플릭스가 14일 애널리스트의 목표주가 하향과 스포츠 중계권에 대한 막대한 지출 속에 하락했다.",
+          "sources": [
+            {
+              "title": "Stock Market Today, Dec. 14: Netflix Falls on Analyst Price Target Cut and Heavy Sports Rights Spending - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdE03Z0hHa1FHOUtJb0EyRXh3RTVNaHRqUGl1dEFCZVc1OFg1V0tUOTJPeWRWUFNJTTkxclQxTS1IbWhDOVZzQ2RtcF9GUm5uWWN2Y0NUTk96NkJmZmp6VU1kUnpfLWI1RGhkLTY5enJ0R1RpbXFTV3VNMmF3Yl9xQ0pObnV1cTRQUmhzNVl1Y2pJNTROLV8xV2hIUmFGejJmUVRRV1VJcC0yYzhqOTROU3gxYW93MV9hWk9QTzBVUUo5SEozbkoyNXFTdU5OQ1lzdzRiMkpfUVZBczI4amNvVkQyd1FFVElCa2hkd1RPNzJCVlE?oc=5",
+              "source": "The Motley Fool"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "넷플릭스",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "목표가 하향과 중계권 지출 부담이 부각됨"
+            }
+          ]
+        },
+        {
+          "title": "브로드컴 일주일 11% 상승…노무라 \"커스텀 AI칩 출하 약 2배\" 전망",
+          "summary": "브로드컴이 일주일간 11% 올랐다. 노무라는 맞춤형 AI 칩 출하량이 대략 두 배로 늘 것으로 봤다.",
+          "sources": [
+            {
+              "title": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400? - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdWZFa0EtUnRpTkRTRjVfOEJPbF8zSndDeDN6MGpPTUlubEVOWHhJMFRFbUdRYU5fUmE5czRkcENIOG5IbS0zWEM2WU80VnMtWkdlTkNCd0ZFaDBnZjczcDRLUG1FZFY1ZlFmdnZZX2lZN3RwOURwZ2lPN0JrVGpvUklkNS1YaUk5ZGF2OW5VR1JoakVxSy15SVRJVWFzMm0yUW1BdUh1WHpTSmJoTjJJN19zbVNORDdWWmd6M2MxVGNyNm4zeFNHd3RJMFEydU9GVHZOYzN0eUZUcWJ1MERuWm5qUXVuZTFpR1NKNGRTeGNfWXpGNWlHNDRucWlXZllHRlEtaENVUGg?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": [
+            {
+              "name": "브로드컴",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "맞춤형 AI칩 출하 증가 전망으로 관련 매출이 늘 수 있음"
+            }
+          ]
+        },
+        {
+          "title": "JP모건 M&A 대표 \"AI 인프라 투자, 2027년 최고 속도 후 정체\"",
+          "summary": "JP모건 글로벌 M&A 대표 찰리 부케르트는 AI 인프라 지출이 2027년 '최고 속도'에 이른 뒤 제약 요인이 나타나며 정체할 가능성이 높다고 말했다.",
+          "why": "AI 인프라 투자 증가세가 영원하지 않을 수 있다는 시각으로, 관련 수혜주의 성장 지속성 논쟁과 연결된다.",
+          "sources": [
+            {
+              "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+              "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
