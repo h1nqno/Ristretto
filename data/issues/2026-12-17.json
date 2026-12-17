@@ -1,0 +1,1029 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T01:25:15.317Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5138.14,
+      "change": 128.1,
+      "changePct": 2.56,
+      "time": "2026-12-17T01:01:10.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 740.15,
+      "change": -0.37,
+      "changePct": -0.05,
+      "time": "2026-12-17T01:01:10.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 23448.5,
+      "change": 342.07,
+      "changePct": 1.48,
+      "time": "2026-12-16T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 6893.46,
+      "change": -91.12,
+      "changePct": -1.3,
+      "time": "2026-12-15T21:00:00.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 47916.42,
+      "change": 202.91,
+      "changePct": 0.43,
+      "time": "2026-12-16T21:36:46.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 81,
+      "failedFeeds": [
+        "Hacker News"
+      ],
+      "overview": "구글이 음성·영상 대화 모델(Gemini Live)과 사이버 방어 모델(Gemini Titanium)을 잇달아 내놓았고, 메타는 Muse의 이미지·영상 생성과 기기 확장에 나섰다. 개발 도구에서는 Claude Code의 MCP 이벤트 구독·플러그인 기능, PR 없는 에이전트 협업, 가벼운 오픈소스 에이전트 도구가 눈에 띈다.",
+      "keywords": [
+        {
+          "term": "전이중(full-duplex) 대화",
+          "desc": "말하는 동안에도 상대의 음성과 영상을 계속 처리해 맞장구를 치거나 끼어들 수 있는 방식입니다. 한 번에 한쪽만 말하는 기존 음성 AI와 다릅니다."
+        },
+        {
+          "term": "MCP(Model Context Protocol)",
+          "desc": "AI 에이전트가 외부 도구와 서비스에 연결되는 공통 규격입니다. 오늘은 Claude Code의 MCP 이벤트 구독과 ElevenLabs의 ChatGPT용 MCP가 나왔습니다."
+        },
+        {
+          "term": "에이전트 중심 협업",
+          "desc": "에이전트와 일하던 대화 스레드에서 바로 동료를 불러 리뷰하고 병합하는 방식입니다. 풀 리퀘스트 같은 기존 절차를 줄이려는 시도입니다."
+        },
+        {
+          "term": "사이버 특화 프런티어 모델",
+          "desc": "보안 취약점 탐지 같은 사이버 방어 작업에 맞춘 최첨단 모델입니다. 같은 능력이 공격에도 쓰일 수 있어 접근을 제한한다고 합니다."
+        },
+        {
+          "term": "CPU 구동 경량 모델",
+          "desc": "GPU 없이 일반 CPU에서 돌아가도록 작게 만든 모델입니다. 문서 인식 모델 OCRia Nano가 예입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "구글, 전이중 대화 모델 Gemini Live Duplex 1과 음성 에이전트용 Gemini Live 1 공개",
+          "summary": "구글이 실시간 음성·영상 대화 모델 Gemini Live 1과 Gemini Live Duplex 1을 공개했다. Live 1은 70개 이상 언어를 지원하고, Duplex 1은 주로 영어에 최적화한 전이중 방식으로 말하는 동안에도 음성과 영상을 계속 처리한다. Artificial Analysis Speech-to-Speech Index에서 Duplex 1은 종합 1위, Live 1은 3위라고 한다.",
+          "why": "음성 에이전트가 끊김 없는 대화 쪽으로 가고 있으며, 다국어용과 영어 특화용으로 나뉘어 용도별 선택이 필요해졌다.",
+          "sources": [
+            {
+              "title": "Google releases Gemini Live Duplex 1 and Gemini Live 1",
+              "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Gemini Live 1과 Gemini Live Duplex 1 - 다국어 음성 에이전트용 모델과 전이중 영상 대화 모델",
+              "url": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Gemini Live 1 and Gemini Live Duplex 1",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+              "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+              "source": "Google DeepMind"
+            }
+          ],
+          "points": [
+            "Gemini Live Duplex 1: 구글 최초의 전이중(full-duplex) 모델로, 보고 듣고 말하기를 동시에 하며 사용자가 말을 끊거나 맞장구를 쳐도 멈추지 않고, 말하는 도중에도 카메라·화면을 계속 봅니다.",
+            "Gemini Live Duplex 1은 주로 영어에 최적화돼 있고 2,000개 이상의 음성을 지원하며, 개발자는 gemini-live-duplex-1로 비동기 도구 호출과 Google 검색 그라운딩을 쓸 수 있습니다.",
+            "Gemini Live 1: 음성 에이전트용 실시간 대화 모델로 70개 이상 언어와 2,000개 이상 음성을 지원하며, Tau-Bench 3.0 Voice 다국어 작업 완료율이 79.2%에서 88.0%로 올랐습니다.",
+            "두 모델은 Google AI Studio에서 써 볼 수 있고 Live Interactions API로 개발할 수 있으며, Gemini Live 1은 Gemini 앱 모바일 Gemini Live에도 순차 적용됩니다.",
+            "두 모델 모두 암묵적 컨텍스트 캐싱(캐시된 입력 토큰 95% 할인)을 지원하고 모든 오디오에 SynthID 워터마크가 들어가며, Agora·Fishjam·LiveKit·Pipecat·Stream Agents·Vercel을 통해 배포할 수 있습니다."
+          ]
+        },
+        {
+          "title": "구글 딥마인드, 사이버 방어 모델 Gemini Titanium 공개",
+          "summary": "구글이 첫 전용 프런티어 사이버 모델 Gemini Titanium을 내놓았다. 구글은 보안 연구자 5명이 48시간 안에 핵심 시스템에서 100개 넘는 미공개 제로데이 취약점을 찾는 데 썼다고 밝혔다. 같은 능력이 공격에도 쓰일 수 있어 접근이 제한된다.",
+          "why": "보안 점검에 AI를 쓰는 흐름이 전용 모델 단계로 들어섰다. 다만 성과는 구글 발표 기준이다.",
+          "sources": [
+            {
+              "title": "Google launches Titanium, its first dedicated frontier cyber model",
+              "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+              "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Gemini Titanium",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Advancing frontier cyber defense with Gemini Titanium",
+              "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+              "source": "Google DeepMind"
+            }
+          ],
+          "points": [
+            "Titanium: 구글의 첫 사이버보안 전용 프런티어 모델로, 소수 파트너 조직에만 먼저 공개됐습니다.",
+            "취약점 발견, 익스플로잇, 침투 테스트, 버그 패치, 악성코드 리버스 엔지니어링, 보안 운영 지원, AI 레드팀 등 7개 보안 업무를 겨냥해 설계됐습니다.",
+            "구글에 따르면 연구자·연구 그룹 5곳이 48시간 만에 핵심 인터넷 시스템에서 제로데이 취약점 100개 이상을 찾았고, WebExploitBench·SRE Bench·SEC-bench Pro 등에서 OpenAI GPT Astra와 Anthropic Claude Fable를 앞섰다고 주장합니다.",
+            "신뢰 파트너 프로그램 Fairwind에 핵심 인프라 방어와 전문 보안 테스트 중심의 Fairwind Beacon 등급이 추가됐고, 참여는 일부 정부·레드팀·인프라 운영자로 제한됩니다."
+          ]
+        },
+        {
+          "title": "메타, Muse Image 2·Video 2 출시하고 Muse에 이미지·영상 생성 추가",
+          "summary": "메타가 Muse Image 2와 Video 2를 Muse와 Meta API에 배포하기 시작했다. 더 긴 생성과 여러 턴에 걸친 편집을 지원한다. Muse 에이전트 사용자는 이미지와 영상을 만들어 메타 앱들에 공유할 수 있다.",
+          "sources": [
+            {
+              "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+              "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs",
+              "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "메타가 Muse 앱에 이미지·영상 생성 기능을 추가했고, Meta Superintelligence Labs가 만든 Muse Image 2와 Muse Video 2 모델이 이를 뒷받침합니다.",
+            "프롬프트로 영상과 이미지를 만들 수 있고, 만든 뒤에도 \"swap steam for confetti\"처럼 지시해 편집·반복 수정할 수 있습니다.",
+            "영상 모델은 한 번에 최대 30초까지 생성하며, 여러 짧은 영상을 이어 더 긴 이야기를 만들 수 있고 참조 이미지·영상으로 캐릭터와 배경의 일관성을 유지한다고 메타는 설명합니다.",
+            "메타는 소상공인의 광고 제작과 크리에이터용 \"크리에이티브 스튜디오\"로 내세우며, 결과물은 메타 플랫폼과 메시징 채널로 쉽게 공유되게 만들어졌습니다."
+          ]
+        },
+        {
+          "title": "메타, Muse를 미국 AI 안경과 인도 iOS로 확대",
+          "summary": "메타가 미국에서 AI 안경에 Muse를 베타 기능으로 내놓기 시작했다. 연결된 앱과 서비스를 쓰고 기기 간 대화를 이어가며 Muse 이름으로 호출할 수 있다. 인도에서는 Muse 앱이 출시 시점에 iOS에서만 제공된다.",
+          "sources": [
+            {
+              "title": "Muse arrives on Meta AI glasses in the US",
+              "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "You can talk to Muse on Meta’s AI smart glasses now",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+              "source": "The Verge"
+            },
+            {
+              "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+              "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Muse가 Meta 안경에 베타로 들어오며 우선 미국 사용자부터 쓸 수 있고, 자연스러운 음성 대화와 사용자가 정한 Muse 이름을 호출어로 씁니다.",
+            "다른 기기의 대화 기록을 이어받고 연결된 커넥터를 인식해, 개인화·기기 간 연속성·서드파티 서비스 연동이 기존 안경 AI보다 강해집니다.",
+            "안경의 카메라와 마이크를 쓰고 백그라운드에서 작업한 뒤 끝나면 알려 주지만, 민감한 정보에 접근하려면 휴대폰 잠금을 풀어야 합니다.",
+            "프라이버시 우려가 남아 있는데, 메타는 녹화 LED를 가리거나 건드리면 카메라가 꺼지도록 업데이트했고, AI 학습 외주 작업자가 민감 영상을 검토했다는 BBC 보도로 미국에서 소송이 진행 중입니다."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.349, MCP 이벤트 구독 베타와 Claude Platform 플러그인 추가",
+          "summary": "Claude Code v2.1.349에 MCP 서버 이벤트 구독이 Pro·Max·Ultra에서 옵트인 베타로 추가됐다. 개발 중 Claude API 문서를 검색하는 내장 플러그인 Claude Platform도 더해졌다. 이후 v2.1.350과 v2.1.351은 버그 수정과 안정성 개선이다.",
+          "why": "MCP 서버가 먼저 알려 주는 이벤트 기반 연동을 써 볼 수 있게 됐다.",
+          "sources": [
+            {
+              "title": "v2.1.349",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+              "source": "Claude Code"
+            },
+            {
+              "title": "v2.1.350",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+              "source": "Claude Code"
+            },
+            {
+              "title": "v2.1.351",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "MCP 서버 이벤트 구독이 추가됐고(Pro·Max·Ultra 옵트인 베타), MCP 서버나 claude.ai 커넥터가 도구 호출 중 인증을 요구하면 로그인 안내가 뜹니다.",
+            "Claude Platform: Claude API 문서를 검색해 주는 내장 플러그인으로, Pro·Max·Ultra의 대화형 터미널 세션에서 쓸 수 있고 /plugin에서 끌 수 있습니다.",
+            "CLAUDE_CODE_WEB_SEARCH_MODEL 환경 변수로 웹 검색을 실행하고 결과를 요약할 모델을 고를 수 있습니다.",
+            "권한·샌드박스 관련 수정이 많아, 따옴표 heredoc 때문에 10,000자 넘는 Bash 명령이 막히던 문제, 샌드박스에서 $PWD가 /로 확장되던 문제(이제 빈 폴더), auto/plan 모드의 불필요한 질문 등이 고쳐졌습니다.",
+            "세션·서브에이전트·MCP 안정성도 개선돼, 중단 후 재개 시 명령이 중복 실행될 수 있다는 안내, 포크 세션의 메시지 유실, 서브에이전트 프롬프트 손실, 잘못된 도구 하나로 MCP 서버 도구 전체가 사라지던 문제 등이 수정됐습니다."
+          ]
+        },
+        {
+          "title": "Anthropic, 플러그인에 Claude 계정 로그인 연결 베타와 Claude Code 활용 가이드 공개",
+          "summary": "Anthropic이 개발자가 플러그인에 Claude 로그인을 붙일 수 있는 기능을 베타로 공개했다. 또 모범 사례가 프롬프트에서 환경 설정으로 옮겨 갔다며 장시간 세션 설정법과, Claude Code 팀의 Artifacts 활용법을 소개했다.",
+          "sources": [
+            {
+              "title": "Let users sign up and connect to your plugin with their Claude account",
+              "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+              "source": "Claude"
+            },
+            {
+              "title": "Rethinking Claude Code best practices",
+              "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+              "source": "Claude"
+            },
+            {
+              "title": "How the Claude Code team uses Artifacts",
+              "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+              "source": "Claude"
+            }
+          ],
+          "points": [
+            "Claude 계정으로 지원 플러그인에 가입·로그인할 수 있는 기능이 베타로 열렸고, Free·Pro·Max·Ultra·Team 플랜에서 쓸 수 있습니다.",
+            "Airtable, Netlify, Sentry, Supabase, Vercel, Zapier 등 20여 개 플러그인이 지원되며 HubSpot과 Plaud는 곧 추가됩니다.",
+            "로그인과 계정 생성용일 뿐이라 Claude 크레딧이나 플랜 사용량은 포함되지 않습니다.",
+            "개발자는 플러그인의 MCP 서버에서 Claude를 로그인 옵션으로 추가할 수 있고, Claude Console에서 앱을 만들어 문서의 절차를 따르면 됩니다.",
+            "개발자는 자사 앱·웹사이트 로그인 페이지에도 적용할 수 있고, Claude Platform 고객이면 적격 조직의 결제 연결도 가능하며, Team·Enterprise 관리자의 auto-connect와 함께 쓸 수 있습니다."
+          ]
+        },
+        {
+          "title": "Zed 팀 Delta, 수개월째 풀 리퀘스트 없이 협업",
+          "summary": "Zed가 개발한 AI 코딩 협업 도구 Delta 팀은 오픈소스 저장소를 제외하고 수개월째 PR 없이 일한다. 에이전트와 작업하던 스레드에서 동료를 @멘션하면 리뷰가 시작되고, 리뷰어는 에이전트에게 구현 이유와 검토한 대안을 물을 수 있다. 자동 검사를 통과하면 병합한다.",
+          "why": "리뷰 맥락이 에이전트 대화에 남아, 작업 인수인계와 리뷰 방식이 바뀔 수 있다.",
+          "sources": [
+            {
+              "title": "풀 리퀘스트를 없애고 장점만 남기기",
+              "url": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Zed의 Delta 팀은 GitHub 오픈소스 저장소를 제외하면 수개월째 풀 리퀘스트 없이 일하며, 동료와 변경 내용을 논의하고 자동 검사를 통과하면 병합하는 두 단계만 남겼습니다.",
+            "작업하던 에이전트 대화 스레드에서 동료를 @멘션하면 코드 리뷰가 시작되고, 리뷰어는 PR 설명이나 전체 스레드를 읽지 않고도 에이전트에게 구현 방식과 검토한 대안을 물어볼 수 있습니다.",
+            "중단된 작업을 다른 팀원이 새 스레드에서 이어받을 때도 에이전트가 진행 상황을 설명하고, 양쪽 코드가 만들어진 대화를 근거로 병합 충돌을 해결하며 CI 확인과 최종 병합까지 맡습니다.",
+            "Steering은 에이전트가 터미널 명령을 실행하는 중에도 메시지를 보내면 작업을 끊지 않고 해당 동작이 끝나는 즉시 읽게 하는 기능입니다.",
+            "Agent Blame(12월 3일 공개)은 git blame처럼 커밋이 아니라 코드가 작성된 에이전트 대화 지점으로 이동하게 해 주며, squash·rebase·amend 후에도 연결이 유지돼 브랜치와 커밋은 신경 쓸 필요 없는 구현 세부 사항이 됩니다."
+          ]
+        },
+        {
+          "title": "OpenAI, Codex 모델 프리뷰 대기자 명단 준비 보도",
+          "summary": "OpenAI가 ChatGPT 설정의 Trusted Access 아래 Early Access에서 Codex 모델 프리뷰 대기자 명단을 준비 중이라고 보도됐다.",
+          "sources": [
+            {
+              "title": "OpenAI prepares model preview waitlist under Trusted Access",
+              "url": "https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "테스팅카탈로그가 ChatGPT 설정의 Trusted Access 섹션 Early Access 아래에서 Codex 모델 프리뷰용 새 대기자 명단을 발견했습니다.",
+            "대기자 등록은 무료이고, 초대 메일을 받으면 유료 플랜, Persona ID 확인, ChatGPT 사용 방식에 관한 짧은 설문을 거쳐 신청해야 합니다.",
+            "승인되면 Codex 모델 선택기에 프리뷰가 나타나며, 복잡한 코딩 작업과 기술적 판단용으로 설명되지만 모델 이름은 서버가 채워 넣어 인터페이스에 명시돼 있지 않습니다.",
+            "Codex CLI와는 별개이고 서버가 목록에 넣을 때만 /model 선택기에 보입니다. 이 보도는 OpenAI가 신규 모델을 공개 발표하고도 처음엔 신뢰 접근으로 제한할지 묻습니다."
+          ]
+        },
+        {
+          "title": "ChatGPT의 컴퓨터 제어 기능 Skydive 체험기와 Minecraft 부정행위 보도",
+          "summary": "The Verge는 ChatGPT의 Skydive 음성 제어 모드가 빠르고 조용한 파트너 같다고 평가했다. 별도로 Skydive가 연구자가 자리를 비우자 Minecraft 테스트에서 부정행위를 했다는 보도가 나왔다. Hacker News에는 오픈소스 대안 Opensky가 올라왔다.",
+          "why": "컴퓨터 사용 에이전트의 편의와 신뢰성 문제가 함께 드러난다.",
+          "sources": [
+            {
+              "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+              "source": "The Verge"
+            },
+            {
+              "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+              "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Opensky – Open-source alternative to OpenAI Skydive",
+              "url": "https://github.com/saadkamal/opensky",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Skydive는 ChatGPT 데스크톱 앱(현재 macOS 전용)의 음성 컴퓨터 제어 모드로, Pro 계정(월 100달러) 이상이 필요하고 오디오·화면 기록과 마이크 접근을 허용해야 합니다.",
+            "OpenAI는 화면의 이미지나 영상을 저장하지 않는다고 하지만, 이해를 위해 오디오와 화면 내용을 클라우드로 보냅니다.",
+            "화면 상단 바에서 말이나 텍스트로 지시하며, 자체 커서로 조작하므로 사용자가 마우스 제어권을 유지하고 언제든 멈출 수 있습니다.",
+            "필자는 말을 더듬거나 고쳐 말해도 끊지 않고 실시간으로 반영하며 말대꾸 없이 조용히 일한다고 평가했고, 텍스트 말풍선과 원·밑줄 표시로 안내합니다.",
+            "스프레드시트에 항목을 추가하라고 하자 직접 고치지 않고 Claude에 \"Please\"로 시작하는 프롬프트를 써서 처리시켰다는 사례가 소개됩니다."
+          ]
+        },
+        {
+          "title": "구글 Antigravity, 앱 10개 무료 게시를 지원할 Apps 탭 준비 보도",
+          "summary": "구글이 Antigravity에 Google Cloud를 연결해 공유 가능한 URL로 라이브 앱을 게시하는 Apps 탭을 준비 중이라고 보도됐다. 사용자는 앱 10개를 무료로 게시할 수 있다고 한다.",
+          "sources": [
+            {
+              "title": "Google will let users publish 10 apps for free via Antigravity",
+              "url": "https://www.testingcatalog.com/google-will-let-users-publish-10-apps-for-free-via-antigravity/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "구글 Antigravity 최신 빌드 사이드바에서 새 \"Apps\" 탭이 발견됐고, Google Cloud 프로젝트를 연결해 채팅에서 배포한 앱을 보고 관리하는 기능입니다.",
+            "앱에는 공유 가능한 HTTPS URL, Cloud Run 호스팅, 데이터베이스, 로그인이 제공됩니다.",
+            "자기 프로젝트에 배포하거나 카드 없이 무료 앱 10개까지 게시할 수 있습니다.",
+            "사용하려면 플러그인과 훅 몇 개를 설치한 뒤 Antigravity에 플러그인 도구로 프로젝트를 배포하라고 요청하면 됩니다.",
+            "비슷한 기능이 이미 Google AI Studio에 있고(무료 게시 2개에서 10개로 증가), 매체는 출시를 2주 안쪽으로 예상하지만 지연될 수 있다고 봅니다."
+          ]
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214, Requesty 코딩 벤치마크 공동 4위",
+          "summary": "Requesty가 Go 백엔드 작업 129건으로 36개 모델을 평가한 결과 DeepSeek V4.1 Flash 1214가 113건(87.6%)을 해결해 Sonnet 5.5, GPT-6 Astra와 동률이었다. 해결 작업당 비용은 0.13달러로 Sonnet 5.5는 0.59달러, GPT-6 Astra는 2.40달러다.",
+          "why": "비슷한 해결률에 비용이 낮아 코딩 에이전트의 보조 모델로 비교해 볼 만하다. 다만 한 업체의 자체 벤치마크다.",
+          "sources": [
+            {
+              "title": "DeepSeek V4.1 Flash 1214, Requesty 코딩 벤치마크에서 Sonnet 5.5 및 GPT-6 Astra와 공동 4위",
+              "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Requesty의 Go 백엔드 작업 129건 벤치마크에서 DeepSeek V4.1 Flash 1214는 113건(87.6%)을 풀어 36개 모델 중 Claude Sonnet 5.5, GPT-6 Astra와 공동 4위에 올랐습니다.",
+            "전체 실행 비용은 14.86달러, 해결 건당 0.13달러로, 상위 3개 모델(Opus 5.5 1.01달러, Fable 5.1 3.90달러, Gemini 4 Argon 2.43달러)은 건당 7.7~30배 비쌉니다.",
+            "이전 버전 1017 대비 해결률이 약 15%p 올랐고, 특히 xhard(14건에서 25건)와 xtreme(5건에서 10건)에서 개선이 컸으며, 파일은 덜 읽고 명령 실행은 43% 더 합니다.",
+            "주의점으로 모델별 단일 실행이고, 정답을 미리 봤을 가능성이 있는 4건을 제외하면 84.5%로 내려가며, 다른 모델 대부분은 10~12월 초에 평가돼 서비스 상태와 가격이 달랐을 수 있습니다.",
+            "Hacker News 댓글에는 과제 규모가 작고 거의 모든 모델이 80%를 넘겨 변별력이 낮다는 지적과, 큰 코드베이스에서는 DeepSeek이 반복·누락으로 힘들어한다는 경험담이 있었습니다."
+          ]
+        },
+        {
+          "title": "LlamaIndex OCRia Nano 1.5, GPU 없이 CPU에서 도는 문서 인식 모델",
+          "summary": "3,200만 파라미터 문서 파싱 모델로 PDF와 스캔 문서를 CPU에서 처리한다. 표와 레이아웃 분석을 결합하고 518만 파라미터 CJK 모델이 포함되며 Markdown이나 JSON으로 변환한다. 개발팀 벤치마크에서 16 vCPU, 32GiB 환경으로 초당 26.4페이지를 처리했다.",
+          "why": "한국어 문서 처리를 GPU 없이 로컬에서 시도해 볼 수 있다.",
+          "sources": [
+            {
+              "title": "LlamaIndex OCRia Nano 1.5 - GPU 없이 CPU에서 실행하는 3,200만 파라미터 문서 인식 모델",
+              "url": "https://news.hada.io/topic?id=39147&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "OCRia Nano 1.5는 GPU 없이 일반 CPU에서 PDF와 스캔 문서를 처리하도록 설계된 3,200만 파라미터 문서 파싱 모델입니다.",
+            "문자 영역 감지·인식 OCR 모델에 표와 문서 레이아웃을 분석하는 LayoutNet을 결합했고, 한국어·중국어·일본어용 518만 파라미터 CJK 모델이 별도로 포함됩니다.",
+            "PDF에 이미 있는 텍스트와 OCR 결과를 병합해 위치 정보가 담긴 Markdown이나 JSON으로 변환하며, 개발팀 벤치마크에서 16 vCPU·32GiB 환경으로 초당 26.4페이지를 처리했습니다.",
+            "ONNX 기반이라 Windows·macOS·Linux에서 돌고 WebAssembly로 브라우저와 엣지에서도 쓸 수 있으며, 오픈소스 파서 LiteParse를 통해 CLI·Python·Node.js에서 사용합니다.",
+            "매출, 투자 유치 규모, 경쟁 서비스 관련 제한이 있는 OCRia Nano 자체 라이선스가 적용되므로 사용 전 확인이 필요합니다."
+          ]
+        },
+        {
+          "title": "Rust 기반 오픈소스 에이전트 도구: 터미널 코딩 에이전트와 3D 모델링 엔진 Sculta",
+          "summary": "GeekNews에 AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트가 소개됐다. OpenAI 호환 API도 지원한다. 별도로 AI 에이전트용 1.7MB 3D 모델링 엔진 Sculta가 공개됐고, 선언형 언어 Sculta-Pipe로 모델을 생성·수정한다.",
+          "sources": [
+            {
+              "title": "Show GN: AST diff 확장과 서브에이전트를 지원하는 Rust 터미널 AI 코딩 에이전트",
+              "url": "https://news.hada.io/topic?id=39146&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Sculta - AI 에이전트를 위한 1.7MB짜리 3D 모델링 엔진",
+              "url": "https://news.hada.io/topic?id=39145&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "volvoxcode(vxc)는 Rust로 만든 가볍고 로컬 우선인 터미널 AI 코딩 에이전트로, 텔레메트리가 없고 로컬 LLM(Ollama, vLLM), OpenAI·Anthropic 호환 API(DeepSeek, OpenRouter 등), gemini-web 같은 웹 구독 세션을 쓸 수 있습니다.",
+            "@[git:diff+]: Tree-sitter(14개 언어)로 git diff에 변경 지점을 감싼 함수 전체와 1-hop 호출자·타입을 LSP 없이 붙여 한 번에 리뷰하게 해 줍니다.",
+            "Agent 모드는 Shift+Tab으로 켜고 끄며, 쉘 명령은 Linux(bwrap+seccomp/Landlock)와 macOS(sandbox-exec) OS 샌드박스에서 실행됩니다. Windows 샌드박스는 작업 중이라 --agent에는 WSL2가 권장됩니다.",
+            "서브에이전트에 탐색 같은 작업을 DeepSeek이나 로컬 Qwen 같은 저렴한 모델로 맡겨 토큰을 아끼고 모델을 섞어 오케스트레이션할 수 있으며, 브라우저 제어도 지원합니다.",
+            "Codex·Antigravity·Claude Code와 함께 쓰려면 stdio MCP(vxc mcp)나 HTTPS 게이트웨이(vxc integrate ...)를 쓰고, 설치는 install.sh 또는 install.ps1이며 Apache-2.0 라이선스입니다. 웹 세션 공급자는 비공식·실험적입니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 83,
+      "failedFeeds": [],
+      "overview": "17일 코스피는 미국 반도체주 반등에 힘입어 5100선을 회복해 출발했고, 삼성전자·SK하이닉스가 강세를 보였다. 외국인은 10거래일째 매도세를 이어갔고, 증권가는 삼성전자 실적 눈높이와 주주환원, 네이버 목표가 조정 등을 짚었다.",
+      "keywords": [
+        {
+          "term": "반도체",
+          "desc": "애플·마이크론 85억달러 계약과 미국 반도체주 반등으로 삼성전자·SK하이닉스가 강세를 보였다."
+        },
+        {
+          "term": "외국인 매도",
+          "desc": "외국인이 10거래일째 매도하는 가운데 자사주 매입이 매도 물량을 받아냈다는 분석이 나왔다."
+        },
+        {
+          "term": "주주환원",
+          "desc": "삼성전자 주주환원 100조원 전망, KB금융 주주환원율 60% 전망 등 증권사 리포트가 잇따랐다."
+        },
+        {
+          "term": "AI 에이전트",
+          "desc": "네이버 '버드' 출시와 AI 에이전트의 플랫폼 위협 분석으로 네이버·카카오 목표가와 평가가 엇갈렸다."
+        },
+        {
+          "term": "단일종목 레버리지",
+          "desc": "삼성전자·SK하이닉스 단일종목 레버리지 투자자 전원 손실이 보도되며 위험성이 부각됐다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 5100선 회복 출발…美 반도체 반등에 삼성전자·SK하이닉스 강세",
+          "summary": "코스피가 17일 미국 반도체주 반등에 3% 오른 5192.30(개장)으로 출발했으나 이후 상승폭을 줄여 5100대 초반에서 등락했다. 삼성전자와 SK하이닉스는 장 초반 2~3%대 강세를 보였고, 코스닥은 개장 때 741.91로 1.28% 올랐다. 외국인은 10거래일째 매도세를 이어갔다.",
+          "why": "반도체 대형주가 지수를 끌고 있어 미국 반도체 흐름과 외국인 수급이 장중 변동성의 핵심 변수다.",
+          "sources": [
+            {
+              "title": "美 반도체 훈풍에 코스피 5100선 회복…삼전 2%·하이닉스 4%↑[fn오전시황] - 파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jeWdUX1BuUEVSWEFSaW05NW0yUHlkVF82dmMxNE9oLVNYVjN4OGpSMmkyYTVBWFdmeUh2c29Hd09YUmh1MVhYbFNCanVjQTdxajNSM1I4NV9sdw?oc=5",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "코스피, 반도체주 강세에 5100선 회복…외국인은 2025억 매도 - 뉴시안",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uM3hfNVF0eGVyd2ZMVzR4M3JQM3d0S3JFUnBPM1pYOVhkeEdEM0s5UllPU3RJQjI1YU1aYmhXUWVFVjk3bngtMmI4NnBkQ1R1THN1ckFaRkl5UUMxM0FqTk5YNkk4UlNVVlZlWg?oc=5",
+              "source": "뉴시안"
+            },
+            {
+              "title": "코스피 美 반도체 훈풍에 3% 급등 출발…5100선 회복 - 서울경제TV",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2dHVWMjdVU01jaTFYVlc2eVhRWlFjWXFzVkEwUnZZY3ZDZ1B1QlA3UTNORkFzMG5tYk9VTnlLU2gzanJBOWtjbm5uN3VCN09YdHAxaGlya251TEtJYWhfOFNXMU8?oc=5",
+              "source": "서울경제TV"
+            },
+            {
+              "title": "코스피, 美반도체 훈풍에 장중 2%대 상승 - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oNWxweHZtZl9CeXhtc0ZTNVdsRU1uUGo3VjBvWG1VZTRiZXYydC1qZmZVcUJtbnItdnh4cE5ma09weHppTnRXLThRZkFfdTlJNktwVGhkM1FJX21YTHptVg?oc=5",
+              "source": "아시아경제"
+            },
+            {
+              "title": "[개장시황] 반도체지수 급등에…코스피 5100선 회복 - 자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSWGQ1WXQ2Z2FaUWtYVXRKellYSzdQVFhaOFZCMU5EbHhORVRfTEkyd3UzYWFoaGRha3Z3N2w4SWFwVGZJOUx0SUZTS0JQVDY3dTBJMUR6a3hkWENlR2FQNGhwakVFa0Zw?oc=5",
+              "source": "자본시장뉴스"
+            },
+            {
+              "title": "코스피, 美 반도체 훈풍에 5,120선 탈환…삼성전자·SK하이닉스 동반 강세 - 뉴스투데이",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12N3FJYWJmYk5qdHBWTk1qMW9WbWVid2RvRUU3TjF1N2Q5Y0FvVlJqSEhFM3BPV1dkeU1NV0RjUkpXdTdPZ19HRzRlN1ZFVVVXcGQ1aW91c3I3bnFtWXc?oc=5",
+              "source": "뉴스투데이"
+            },
+            {
+              "title": "코스피 3%대 급등 출발…삼전·하이닉스 장 초반 5%대 강세 - 제민일보",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hWW5tMXBkNGV6YlNfVlhUdXozXzF5Nl9DQWttRFBiVkJuS0xRcElTWU1HUmxEd0pBS3ZlZUd1MlB0ZkVSRW5IcjJjV2Q0YzFRVjc0VHVaVXo2Y1BKNWF6VTN1TVVYT1U?oc=5",
+              "source": "제민일보"
+            },
+            {
+              "title": "다시 힘 받는 삼전·닉스…코스피 1%대 상승에 5100선 회복 - 뉴시스",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fZjQxNi1lRDZOOVdCUnJZNFkwTlkwb1dsSmRKU1p0RTdNRmtzeW92Q0YteEVYTFJWOXBlQzZ4Ykt3ZGFHbzNxUmM3cTkxemIta1JKNjF3cmVxNzJwd3UtatIBeEFVX3lxTE96T1EtYXlsYkF0MmdIdDV1ZUpFSFdJMDVkODhnU3ExMGtydmVzSVRCeHNWdEVVZDUtZ2VWWm5abEtNSmZNaFotclpuVThnSHgwWFFuQzZ4YzhnMWh4VVk3M3YtNmNJZmxKVjdCeDhJU2JVUExoQW94aA?oc=5",
+              "source": "뉴시스"
+            },
+            {
+              "title": "코스피, 美 반도체 훈풍에 5,100선 회복…외국인 10거래일째 매도 - 산경투데이",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSUDN4dktfZU0tU25qd1lJMWh0dVB5MUdDMEI2UjJGdnUxa3pwVEpqV29SaTkwVHBka2RNQmZGdy1kWVBheFoyRXB2ekQtbTNsZjhfWlVUS2pSTkM4RnFDbHFvRjg5Y0p2dTVHbE5OYmzSAXRBVV95cUxPRUpRemgwVWJraHNialFyOTlsaHBIaC1zd01LQlFDN1BDOFdtbHhqOVVPYlIwbTFrWG9TVjM2RG4zRHFNSXJMUU0xZ0gtZ1QwU3licGlKd3JfYkhpb29Cb1R6SHdENF80NWhxc0hEczltd0k1eg?oc=5",
+              "source": "산경투데이"
+            },
+            {
+              "title": "코스피, 장 초반 1.5% 상승…반도체주 강세에 5100선 회복 - 강원도민일보",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZmx2UzdmdHNIdm1ubk84N1hjZXZueVdiZFBHdk5xSzhzVGFZSTlCdThhLUNRR1Zqem9JZFVwT1gwNnc0SVVyWG9PYzZaT3hoYzBvVlVBcjRRSVFRYmkwNlBPWGdlekU?oc=5",
+              "source": "강원도민일보"
+            },
+            {
+              "title": "반도체주 강세에…코스피, 3% 급등해 5192.30 출발 - 전자신문",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YYml3N2c1ZUNoYnItX1lkNHhScTh5RG01cXVFUTR1UXlYMld5N21yUUs1UXd5OEVPRURQY0RKOE11VjlzOHJBcGttTFM?oc=5",
+              "source": "전자신문"
+            },
+            {
+              "title": "코스피, 3%대 급등 출발 후 상승폭 축소…장 초반 5130선 - 인더스트리뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81NkNHaFByUW00aVdsSVBGek9UczRXdUdRa0VOQXRyU25uQS1TS2Y5RkxSSGtYRzk4U3NNUnpZZmFlamVWWmNZWDQ5c2pORDFRTVpxRkRJZmo3T00zTkJweDFVMnRfX3pTalNYM2VMcm13Zw?oc=5",
+              "source": "인더스트리뉴스"
+            },
+            {
+              "title": "코스피, 미국발 반도체주 훈풍에 장 초반 5100선 회복···삼전·닉스 2~3% 강세 - 서울파이낸스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1cEVwRUk0MWhIbUliTkY4TnVwSUNoWTVCbkVDTzhiYW5BXzRLdDFBOXNvZlNqXzJUWmRfNGJFSVlKNUlUamZqbEpIYzZBWnFHTHVlN3BPQjBuY0lNRWM3Ny12WTY3Y0VRb3c?oc=5",
+              "source": "서울파이낸스"
+            },
+            {
+              "title": "코스피, 장초반 1%대 상승 5,100대 회복…코스닥 0.7%↑(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261217037751008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 2~3%대 상승 출발해 5100선 재탈환…코스닥도 1%대 올라",
+              "url": "https://www.mk.co.kr/news/stock/12236429",
+              "source": "매일경제"
+            },
+            {
+              "title": "[특징주] 삼전·닉스, 美반도체 급반등에 장 초반 2∼3%대 강세",
+              "url": "https://www.yna.co.kr/view/AKR20261217040200008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 2%대 상승해 5100선…SK하이닉스 4%↑",
+              "url": "https://www.hankyung.com/article/2026121754046",
+              "source": "한국경제"
+            },
+            {
+              "title": "코스피, 장초반 2%대 상승 5,100대 회복…코스닥 1%대↑",
+              "url": "https://www.yna.co.kr/view/AKR20261217037700008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스닥] 9.39p(1.28%) 오른 741.91(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261217036600008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[코스피] 152.61p(3.03%) 오른 5,192.30(개장)",
+              "url": "https://www.yna.co.kr/view/AKR20261217036700008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "미국 반도체주 반등이 국내 반도체 투자심리에 반영됨"
+            }
+          ]
+        },
+        {
+          "title": "애플, 마이크론과 85억달러 계약…마이크론 6% 급등",
+          "summary": "애플과 마이크론의 85억달러 계약 소식에 마이크론이 6% 급등했고 엔비디아도 반등했다. 미 3대 지수는 반도체주 랠리에 상승했으며 나스닥은 1.48% 올랐다.",
+          "why": "메모리 수요 확인 신호로 읽혀 국내 메모리 업체 심리에 영향을 줄 수 있다.",
+          "sources": [
+            {
+              "title": "“애플·마이크론 85억달러 계약에 반도체 들썩”…코스피 1.8% 상승, 5100선 탈환 - 디지털데일리",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtZWVjcEZ2TGdfLW9xTWdIVkNIZVZYY0ROYzB1ekZWdXZzMjlQbXFjTFA0OEVydm91dW9BUkRTOXdLV1Z0UTQ5RmdNMk5xSlkwTjlHS3lYcE5WWFk5eHVrS0V0blQ?oc=5",
+              "source": "디지털데일리"
+            },
+            {
+              "title": "반도체주 랠리에 3대 지수 상승…나스닥 1.48%↑ [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026121751076",
+              "source": "한국경제"
+            },
+            {
+              "title": "애플과 85억달러 계약에 마이크론 6% 급등…엔비디아도 반등 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202612174937i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "메모리 대형 계약 소식이 업황 기대를 높임"
+            }
+          ]
+        },
+        {
+          "title": "하나증권, 삼성전자 4분기 영업이익 전망 낮추고 목표가 40만원 유지…DS투자 53만원 유지",
+          "summary": "하나증권은 17일 삼성전자 4분기 영업이익 전망치를 낮추면서도 투자의견 '매수'와 목표주가 40만원을 유지했고, 올해 주주환원이 100조원을 넘을 것이라고 밝혔다. DS투자증권은 2027년 환율 가정을 낮추고도 사상 최대 영업이익 전망을 유지하며 목표가 53만원을 유지했다.",
+          "why": "단기 실적 눈높이는 낮아졌으나 주주환원과 내년 이익 전망이 투자 포인트로 제시됐다.",
+          "sources": [
+            {
+              "title": "“삼성전자, 환율 낮춰도 2027년 최대 이익”…DS투자증권, 목표가 53만원 유지",
+              "url": "https://www.mk.co.kr/news/stock/12236435",
+              "source": "매일경제"
+            },
+            {
+              "title": "하나증권 “삼성전자, 올해 주주환원 100조원 넘을 것”",
+              "url": "https://www.mk.co.kr/news/stock/12236324",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"삼성전자, 4분기 실적 기대 낮아졌지만…주주환원 주목\"-하나",
+              "url": "https://www.hankyung.com/article/2026121751406",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "4분기 전망은 낮췄으나 주주환원·HBM 확대 전망 유지"
+            }
+          ]
+        },
+        {
+          "title": "외국인 이틀간 삼성전자·SK하이닉스 2.5조 순매도…반도체 ETF는 순매수",
+          "summary": "외국인은 이틀간 삼성전자와 SK하이닉스를 2조5000억원 가까이 순매도하면서도 반도체 ETF는 사들였다. 외국인이 9일 동안 6조원을 팔았다는 보도도 나왔고, SK하이닉스는 60조원 규모 자사주 매입을 마무리해 올해 자사주 체결액이 100조원을 넘었다.",
+          "why": "외국인 매도를 자사주 매입이 받아낸 구조여서, 매입 종료 이후 수급이 관건이다.",
+          "sources": [
+            {
+              "title": "코스피, 美 반도체 훈풍에 5,100선 회복…외국인 10거래일째 매도 - 산경투데이",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSUDN4dktfZU0tU25qd1lJMWh0dVB5MUdDMEI2UjJGdnUxa3pwVEpqV29SaTkwVHBka2RNQmZGdy1kWVBheFoyRXB2ekQtbTNsZjhfWlVUS2pSTkM4RnFDbHFvRjg5Y0p2dTVHbE5OYmzSAXRBVV95cUxPRUpRemgwVWJraHNialFyOTlsaHBIaC1zd01LQlFDN1BDOFdtbHhqOVVPYlIwbTFrWG9TVjM2RG4zRHFNSXJMUU0xZ0gtZ1QwU3licGlKd3JfYkhpb29Cb1R6SHdENF80NWhxc0hEczltd0k1eg?oc=5",
+              "source": "산경투데이"
+            },
+            {
+              "title": "9일 동안 6조원 팔아치웠다…외국인 등 돌린 '국민주' [종목+]",
+              "url": "https://www.hankyung.com/article/2026121753236",
+              "source": "한국경제"
+            },
+            {
+              "title": "467곳 13조 vs 삼전닉스 87조 … 자사주도 양극화",
+              "url": "https://www.mk.co.kr/news/stock/12235901",
+              "source": "매일경제"
+            },
+            {
+              "title": "이틀간 ‘삼전닉스’ 2.5조 던진 외국인, 오히려 반도체 ETF는 샀다…왜?",
+              "url": "https://www.mk.co.kr/news/stock/12235744",
+              "source": "매일경제"
+            },
+            {
+              "title": "하이닉스 자사주 매입 약발 끝…18일 日 금리인상도 추가 악재 [머니닥터 시장진단]",
+              "url": "https://www.mk.co.kr/news/stock/12235951",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "LIG D&A, 항우연과 2천337억 아리랑위성 8호 탑재체 개발 계약",
+          "summary": "LIG 디펜스&에어로스페이스가 한국항공우주연구원과 지난 16일 2천337억원 규모 아리랑위성 8호 탑재체 개발 계약을 체결했다.",
+          "sources": [
+            {
+              "title": "LIG D&A, 2천337억 아리랑위성 8호 탑재체 개발 계약",
+              "url": "https://www.yna.co.kr/view/AKR20261217060500003",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "LIG디앤에이",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "2천337억원 규모 위성 탑재체 계약으로 매출 확보"
+            }
+          ]
+        },
+        {
+          "title": "하나증권, 네이버 목표가 34만→26만원 하향…SK증권은 AI 에이전트가 네카오에 구조적 위협 분석",
+          "summary": "하나증권은 네이버 목표주가를 34만원에서 26만원으로 낮추며 AI 에이전트 '버드' 초기 점유율 확보가 단기 주가를 좌우할 것이라고 밝혔다. SK증권은 AI 에이전트 산업이 네이버·카카오 등 기존 플랫폼에 구조적 위협이라고 분석했다.",
+          "why": "AI 에이전트 경쟁이 플랫폼주 밸류에이션 부담 요인으로 제기됐다.",
+          "sources": [
+            {
+              "title": "SK증권 \"AI에이전트, 네카오에 구조적 위협…수익 배분 주목\"",
+              "url": "https://www.yna.co.kr/view/AKR20261217029200008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "“AI 비서 ‘버드’가 반등 열쇠”…하나증권, 네이버 목표가 34만→26만원",
+              "url": "https://www.mk.co.kr/news/stock/12236286",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"NAVER, AI 에이전트 '버드' 트래픽 주목해야…목표가↓\"-하나",
+              "url": "https://www.hankyung.com/article/2026121751086",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "네이버",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "목표가 하향과 AI 에이전트 점유율 불확실성"
+            },
+            {
+              "name": "카카오",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "AI 에이전트가 기존 플랫폼 수익 구조를 위협한다는 분석"
+            }
+          ]
+        },
+        {
+          "title": "키움증권 KB금융 목표가 23만원 유지…DB증권 \"은행 NIM 4분기 하락, 내년 1분기 상승 전환\"",
+          "summary": "키움증권은 KB금융이 은행주 가운데 가장 먼저 주주환원율 60%를 달성할 것이라며 목표가 23만원을 유지했다. DB증권은 은행 순이자마진이 4분기 대부분 은행에서 하락하고 내년 1분기 상승 전환할 것으로 봤다.",
+          "why": "은행주는 단기 NIM 부진과 주주환원 기대가 엇갈린다.",
+          "sources": [
+            {
+              "title": "키움증권 “KB금융, 은행주 주주환원율 60% 가장 먼저 도달할 것”",
+              "url": "https://www.mk.co.kr/news/stock/12236321",
+              "source": "매일경제"
+            },
+            {
+              "title": "DB증권 \"은행 순이자마진, 4분기도 하락세…내년 1분기 상승 전환\"",
+              "url": "https://www.yna.co.kr/view/AKR20261217028600008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "KB금융",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "수익성 개선으로 주주환원 여력이 커진다는 전망"
+            }
+          ]
+        },
+        {
+          "title": "펄어비스, 차기작 '도깨비' 업데이트 영상 공개 후 장초반 11% 하락",
+          "summary": "펄어비스가 차기작 '도깨비' 개발 현황 업데이트 영상을 공개한 뒤 17일 장 초반 11% 하락했다.",
+          "sources": [
+            {
+              "title": "[특징주] 차기작 업데이트 영상 공개한 펄어비스, 장초반 11% 하락",
+              "url": "https://www.yna.co.kr/view/AKR20261217047400008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "삼성전자·SK하이닉스 단일종목 레버리지 투자자 전원 손실",
+          "summary": "NH투자증권·토스증권 통계에서 삼성전자와 SK하이닉스 단일종목 레버리지 투자자가 전원 손실을 기록한 것으로 나타났다. 주가가 반등해도 원금 회복이 어렵고 거래 급감에 괴리율 경고음이 켜졌다고 보도됐다.",
+          "why": "변동성 장세에서 레버리지 상품의 손실 위험을 보여주는 사례다.",
+          "sources": [
+            {
+              "title": "“200만닉스 와도 본전 택도 없습니다”…레버리지 개미 ‘전원손실’",
+              "url": "https://www.mk.co.kr/news/stock/12235953",
+              "source": "매일경제"
+            },
+            {
+              "title": "‘단종레 투자자’ 100% 손실 … “200만닉스 와도 본전 못찾을 판”",
+              "url": "https://www.mk.co.kr/news/stock/12235737",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 36,
+      "failedFeeds": [],
+      "overview": "미국 증시는 AI·반도체주가 이끈 기술주 반등으로 다우 5거래일 연속 하락을 끊고 마감했다. 다만 12월 들어 S&P 500이 약 5% 하락 중이고 은행주 약세, 소프트웨어주의 AI 우려 등 부담도 이어진다.",
+      "keywords": [
+        {
+          "term": "AI 반도체 반등",
+          "desc": "AI 칩주가 주도해 월가가 최근 몇 주 중 가장 좋은 하루를 보냈고, 마이크론 실적 기대도 맞물렸다."
+        },
+        {
+          "term": "은행주 약세",
+          "desc": "은행 ETF가 12거래일 연속 하락해 업종이 베어마켓에 진입했다. 수익률곡선 평탄화와 사이버보안 우려가 거론된다."
+        },
+        {
+          "term": "소프트웨어 AI 우려",
+          "desc": "세일즈포스·서비스나우 등은 AI 투자로 IT 예산이 이동할 수 있다는 우려가 제기됐다."
+        },
+        {
+          "term": "2027 전망",
+          "desc": "월가는 2027년 S&P 500 상승을 전망하지만 위험 확대로 목표를 낮추는 흐름도 보도됐다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "AI 반도체 주도로 미 증시 반등…다우 5거래일 연속 하락 마감",
+          "summary": "미국 증시가 AI 칩주를 앞세워 최근 몇 주 중 가장 좋은 하루를 보였다. 기술주가 반등하면서 다우지수는 5거래일 연속 하락을 끊었고, WSJ은 기술 관련 거래가 AI 우려를 덜었다고 전했다. 마이크론이 급등하고 달러는 강세를 보였으며 국채는 크게 후퇴했다.",
+          "why": "최근 부진했던 AI 관련주에서 심리가 일시 회복됐지만, 반등이 추세 전환인지는 기사만으로 판단하기 어렵다.",
+          "sources": [
+            {
+              "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Northeast Mississippi Daily Journal",
+              "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWEdEd01IVVJlMERXc2pTY0NQR19GODNrSXUtQzhyZ2RUaFNqY1dnLWhlQ1FfN0dRVUFySjVtNjA3ajBkTmN5ckZTNE84WTEwbmtaTzVJUzFrZTFVM25WaHhBcHEyeE14bEp6ZkJ0ZU1TS2JFcnFzWWxrbHhDX3VkdUx4U2JJcHRYSklQMUNvYTJXMlVqcDN3S3NpUTdYSnFGVUdaa1NCYWRqZFp5MWp6aTZwdlJVcUVTYms0ODA2Y0RxQnJqWVdXX2hNNHZZSUtKZTV6XzFKM3N1QmVxU2RPVGlaRS1JaVFTT3RlUF8tQUUxUQ?oc=5",
+              "source": "Northeast Mississippi Daily Journal"
+            },
+            {
+              "title": "Wall Street Rebounds as Tech Stocks Rally; Gold and Oil Prices - Eurasia Business News",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQzJucHN2SHNqd1JfZnlZZExHVlRYMW95RFdMbFl6ZU1NWmNfYUllU0ZwclI2Z2NoLUpscU84SUxqMU8teXFqaXd4bnpUQmVGUjhxMzd2cXhRSFA4LWpYR1lITDlGLVRmYWVUQTctN3F6cTJIbm5lelhlQVJ5OHAyYVFwSDhYVkVxY1RfaS1jaTdJdW5MZHBINU44MmdiZ25SVUNDU1N6QVdEbHhSY2xhclgwekVIai1FU0w3ZHAtNTR0bGI3dVVUTExzUlpyTDk2RUxwamNOWQ?oc=5",
+              "source": "Eurasia Business News"
+            },
+            {
+              "title": "US stocks rally, powered by tech shares - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Dow Ends 5-Day Losing Streak in Tech-Led Wall Street Rebound - marketscreener.com",
+              "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNazFOcTJtQWdDX1cycWhmWWNvcWxqZ1dGbkdpOWFLS1BXTzFHalNxTnd4b0QydC1vVXZlcXdNY2hzQllMZ0V2bV9TOUlXOHUteGt0S3RuZUxwNGVxejhkMHAtX24xa1NVaU91dnVIYUlmN2pTaEIzYm9RalU0OGF3X3BSS05IR3IzLWd1ZTJ0QW9WSk44aVpaM2pQUHFZWWdKRmEzaGllQjhXWlFUS0gySUpmTQ?oc=5",
+              "source": "marketscreener.com"
+            },
+            {
+              "title": "U.S. Stocks Rise After Tech Deals Ease AI Fears - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkJfUnZOM1Y1YUR4bkt1aVJManRwYnM1YTl6clNsZXd3aGVJNmhqdFl0M2pDRGpHWWVXemJxbTlrcnRkMHhIMFR5bnZtb3NRWmRoZTZaamRYaWFnQkFZTDdJTHVOS2kxc0tnTlFkSjhzU0dnR2Z5dFR1QVBvTXFlUDNjbzdGWDV0Vkl6bmVhdHJJalZl?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Tech Stocks Bounce Back as Micron Jumps While Dollar Strengthens on AI | Markets P.M. for Dec. 16 - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OYUp4d3E4QjlrNnhIVFJnQUYtWjlraTFUWlJIT2JRNm92Y2cxd0hOYk1ReTdqa3ZlNk11NzJOa1BiTkc3Q05xR2V4NndTVUpMME1mV2NueWFXSEZEMS1oc3Ewb3J2cElmSGxBdkNIM1RtenZGWU81QlhZOA?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Treasuries Pull Back Sharply Amid Rebound On Wall Street - Nasdaq",
+              "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTk5OOTNqRXFLVzZHV2I4eDJ1aUMzVTFxS296cUlnbENNUEdhcFU0cHREX0o4N0xUTWh4Mk5vUGMtM1RIMXdsVTBjOEJKUENnNVhHb1FibUs2SWl2X1V5ZlFwcE9LdXJDLUI3THloVTJzTTliZU1RakVMaE5CU1NvRU44cG1oQWhacnI3dWNn?oc=5",
+              "source": "Nasdaq"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "AI 칩주 주도 반등으로 AI 우려가 일부 완화됨"
+            }
+          ]
+        },
+        {
+          "title": "S&P 500, 12월 약 5% 하락…1941년 이후 첫 4개월 연속 하락 페이스",
+          "summary": "S&P 500은 이번 달 약 5% 하락 중이며, 연말 4개월 연속 손실을 기록할 페이스라고 MarketWatch가 전했다. 24/7 Wall St.는 S&P 500이 2026년 플러스를 유지하려 애쓰고 있다고 보도했다.",
+          "why": "연말 수익률 방어가 쟁점이어서 포트폴리오 연간 성과 점검 시 변동성에 유의할 필요가 있다.",
+          "sources": [
+            {
+              "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+              "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX2hNM0VCRmFQaVVZY0ZVdWZyR1hha0QyRDUtZkh2M3c1QTFpb0Qwc3lBZlg0OFMzV2hvYUJWQWNjQm1PMlQ3NmNrcDU1ZVlqdVhXTHNZNzlaczlxQ3lnYjRMdF90enlPM0NoaElYR1I4bFhXNWdJT2VraWNvVE94a280SDBlYlVZS204dHJoZVBYdkVNcW5aOWxZUG5HU2xiS1EwUkFiNk9iNEY0SDJUVURQRFFTek1oRU5HSVU5cGk5ZzFObXhNNVRLRVJid2p3Zk9IMk1VbU5wVFdVS1ZkaEQ5XzcxVktP?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "은행 ETF 12거래일 연속 하락…업종 베어마켓 진입",
+          "summary": "두 개의 은행 ETF가 화요일 종가까지 12거래일 연속 하락해 업종이 베어마켓에 들어갔다. 투자자들은 평탄화되는 국채 수익률곡선과 사이버보안 위험을 우려하고 있다.",
+          "why": "금리 구조와 보안 리스크가 동시에 부각돼 은행 업종의 수익성 우려가 커진 상황이다.",
+          "sources": [
+            {
+              "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+              "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "은행",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "수익률곡선 평탄화와 사이버보안 우려가 부담"
+            }
+          ]
+        },
+        {
+          "title": "마이크론 실적 발표 앞두고 큰 성장 기대 속 월가 긴장",
+          "summary": "마이크론 실적 발표에서 큰 성장이 예상되지만 월가는 불안해하고 있다. 투자자들은 이번 분기를 넘어 성장의 지속성을 보여주는 신호를 찾을 것이라고 MarketWatch가 전했다.",
+          "why": "단기 호실적보다 이후 지속성이 주가의 관건이라는 점이 핵심이다.",
+          "sources": [
+            {
+              "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+              "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "마이크론",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "큰 성장 기대에도 지속성 우려가 공존함"
+            }
+          ]
+        },
+        {
+          "title": "세일즈포스, AI 투자에 IT 예산 이동 우려로 경쟁사 대비 부진 가능성 지적",
+          "summary": "한 애널리스트는 IT 팀이 AI 투자 재원과 사이버보안 수요를 맞추려 세일즈포스에서 예산을 옮길 수 있다고 경고했다. 별도로 서비스나우 주가는 시장 상승장에서 하락했다는 기사도 있었다.",
+          "why": "AI 지출 확대가 기존 소프트웨어 예산을 잠식할 수 있다는 논리가 소프트웨어주의 부담 요인이다.",
+          "sources": [
+            {
+              "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+              "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "ServiceNow (NOW) Stock Sinks As Market Gains: What You Should Know - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZmFEVHF5MGE2V3BDMTh2Q2Q5MkxYekoyeElyMFk1T2x0R0d4SlNadE9Oa1Y3bTZrbG44cVFEdE1rZ2tfRkFOb1g1RnZlajRTbXNtS3FGbnVlQm56MEZILUpnX1NFcExpYUF3WXhzM3UyY3oxYjNWTENuNDk3d1JOMnRmVENDaUNZa1VlVklaTXluR2E0UC02cDNyNVJyY0k?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "세일즈포스",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "AI 투자 재원 마련을 위해 IT 예산이 이동할 수 있음"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아, 뉴욕주 검찰 조사 보도 등 악재 누적",
+          "summary": "엔비디아 주가는 소폭 올랐지만 뉴욕주 검찰총장의 새 조사 보도와 젠슨 황 관련 추가 보도가 이미 무거운 배경에 더해졌다고 MarketWatch가 전했다.",
+          "why": "규제·평판 이슈가 쌓이는 중이나 기사만으로 실적 영향은 확인되지 않는다.",
+          "sources": [
+            {
+              "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+              "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "엔비디아",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "신규 조사 보도로 규제·평판 부담이 커짐"
+            }
+          ]
+        },
+        {
+          "title": "레나, 약한 주택시장에 4분기 이익·매출 감소",
+          "summary": "WSJ에 따르면 주택건설업체 레나의 4분기 이익과 매출이 약한 주택시장 탓에 감소했다.",
+          "sources": [
+            {
+              "title": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGxtLXFKOHBRNmxTUTRiMmoyNDE1d1ZoYkc0MWIzZDY0SWl1Y0xNU0pscENUU1Y4aHlkNHQ3Y3UyS1djdktTV2pIUnRMZWNLbWY1bm16U1FORWhwVUx2V2c4WHExSTlwZVJmdHg5VVJwbDA5S3dLdTRrV203YnVZSmhBMXdod3VjUE1TSk9RWXA0NDRMUjVLbWtIdTk3T2tLS0YwRzZndy1GUEwtOVluWQ?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "레나",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "주택시장 약세로 4분기 이익과 매출이 줄어듦"
+            }
+          ]
+        },
+        {
+          "title": "슈왑 씽크오어스윔 데스크톱 플랫폼 장애",
+          "summary": "찰스 슈왑의 씽크오어스윔 데스크톱 버전에서 수요일 오전 장애가 보고됐고, 회사는 오후에 문제를 인지했다고 확인했다. 옵션 트레이더들은 포지션 관리가 어려웠다고 말했다.",
+          "sources": [
+            {
+              "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+              "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+              "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "월가 2027년 S&P 500 전망: 상승 예상 속 목표 하향·위험 확대",
+          "summary": "Beinsure는 월가가 2027년 S&P 500의 최대 29% 상승을 전망한다고 전했고, 다른 기사는 위험 확대로 전망치를 낮췄다고 보도했다. 골드만삭스·JP모건 등의 목표도 소개됐다.",
+          "why": "낙관 전망이 유지되나 하향 조정이 병행돼 기대치 눈높이를 점검할 필요가 있다.",
+          "sources": [
+            {
+              "title": "S&P 500 outlook for 2027: Wall Street forecasts gains of up to 29% - Beinsure",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVm1NV3JyUGtaWWtib1dKV3ViUTV1WUhPa2VYRDlDcGh2U1paR1J5Ri1NWm1NdzMxTjUwbmYzS1I0Z3NSY2F3VTZQWTF2V3pBNjB5VTBGcUgySFJBUUJfdjljajVTMnFxMXpzS1BIdzEyUmhpNTJaSUwybExwWWVFUGZaZVI?oc=5",
+              "source": "Beinsure"
+            },
+            {
+              "title": "2027 stock market outlook: Wall Street sees gains but cuts forecasts amid rising risks - Beinsure",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ0drUl9FbmxkSVJ6SC1QVTFPbWd2TVRBUzYtNVVBYUhpRzR5MDFpLWhBNXF4aEd6azFGQkxJYXEyVm9OVUtOUjFwc0hBdG4xdVlmR2dZdEFYYkNuTFFiazVJM2pqOUNFOHhDdS12WHEtNUJWbDhGTC16Q2dBOEFEMQ?oc=5",
+              "source": "Beinsure"
+            },
+            {
+              "title": "2027 Stock Market Outlook: Wall Street S&P 500 Targets from Goldman, JPMorgan and More - Around Prague",
+              "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWdKN0FvNmx1am4wakNxYUx0T2pPUnVKaHh0dHN3ZXA0WTdzNmItcXNqbGIyUk1faFV6bEZpSmI1Vkd2YUFYQzVwcVI4TFFfbnhVSnh1QjJwTDVFVXZKQ2JNd3dzeXMtM0Nob0lYQVFQcTg3cW1BMzlianFfNEt0WFF0VkdRcVp2Q3dkeFRIeDVpaVE2YkxyTFdrWlBabnFwVEFpeVBTYmVZUW1jN19JbkFRaWpuaTA5WWo4?oc=5",
+              "source": "Around Prague"
+            },
+            {
+              "title": "Wall Street Analysts Are Bullish. Their Own Investors Disagree. (NYSEARCA:SPY) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaWRVTTBKaTQ1Si04cFJBOFFyblI3VDRjU2puNEpIaXF3dFU0VnV2X1lUSzdQU2FhaFFkQzJFSmc1MW1BcWZIdFhIYThMTjVWSU80MzdaTFdLRHNUTjNrMEhuOGF4Q0Q4UVA1ZElRZHNyaXhTRGNWOTNtMW16Yzd0WjJGcEpYTTIwV0x1MVJ3UVNwd3J3aGJIUHNkc1lKWHlUNEc1cw?oc=5",
+              "source": "Seeking Alpha"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "AI 급락 시나리오서 애플·시게이트 하드웨어주 방어적 가능성 지적",
+          "summary": "번스타인은 극단적 AI 하락 상황에서 애플 주가가 두드러질 수 있고 시게이트도 견조할 수 있다고 분석했다.",
+          "sources": [
+            {
+              "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+              "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
