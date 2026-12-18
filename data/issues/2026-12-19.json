@@ -1,0 +1,937 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-18T23:39:11.752Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5150.48,
+      "change": -3.18,
+      "changePct": -0.06,
+      "time": "2026-12-18T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 746.92,
+      "change": 3.46,
+      "changePct": 0.47,
+      "time": "2026-12-18T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 24888.18,
+      "change": 468,
+      "changePct": 1.92,
+      "time": "2026-12-18T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change": 104.73,
+      "changePct": 1.46,
+      "time": "2026-12-18T21:40:32.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 49574.63,
+      "change": 600.84,
+      "changePct": 1.23,
+      "time": "2026-12-18T21:40:41.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 80,
+      "failedFeeds": [],
+      "overview": "오늘은 OpenAI의 GPT-Live-1.2(전이중 비디오 음성)와 Google의 Gemini Helium 등 에이전트·실시간 음성 모델 공개가 이어졌고, Meta·Mistral의 로컬 구동 가능한 오픈 모델도 나왔습니다. 개발 도구에서는 Claude Code 업데이트, Perplexity의 코딩 에이전트, Anthropic의 Rattle 같은 검증 중심 도구가 눈에 띕니다.",
+      "keywords": [
+        {
+          "term": "전이중(full-duplex) 음성·비디오",
+          "desc": "AI가 사용자의 말을 듣는 동시에 답하고 카메라·화면 영상도 실시간으로 처리하는 방식입니다. 차례를 기다리지 않아도 돼 대화가 자연스러워집니다."
+        },
+        {
+          "term": "병렬 하위 에이전트",
+          "desc": "하나의 큰 작업을 여러 작은 AI 에이전트에게 나눠 동시에 처리시키는 구조입니다. Gemini Helium이 이 용도에 맞춰 최적화됐다고 소개됩니다."
+        },
+        {
+          "term": "정형 검증",
+          "desc": "프로그램이 명세대로 동작함을 수학적 증명으로 보이는 기법입니다. AlphaProof Code의 libsignal 검증과 Anthropic의 Rattle 언어가 이를 실행 파일 수준까지 확장했습니다."
+        },
+        {
+          "term": "로컬 오픈웨이트 모델",
+          "desc": "모델 가중치를 공개해 내 PC의 GPU에서 직접 돌릴 수 있는 모델입니다. Meta의 Muse Glimmer 1.5, Mistral 5 Flash/Nano가 예입니다."
+        },
+        {
+          "term": "AI 생성 버그 보고 부담",
+          "desc": "AI로 버그 발견과 보고가 쉬워지면서 오픈소스 유지보수자의 검증 부담이 커지는 현상입니다. libjpeg-turbo가 사례로 나왔습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "OpenAI, 전이중 비디오 지원 GPT-Live-1.2 공개…ChatGPT 음성 모델 교체",
+          "summary": "OpenAI가 GPT-Live-1.2를 ChatGPT와 API에 내놨습니다. 사용자의 말을 들으면서 카메라 영상이나 공유 화면을 실시간으로 처리하며, Plus·Pro·Business·Enterprise의 ChatGPT와 Codex 기본 음성 모델로 제공됩니다. ChatGPT에는 새 음성 15개가 추가됐고, 개발자는 API로 전이중 비디오를 쓸 수 있습니다.",
+          "why": "음성 대화가 화면·카메라를 함께 보는 안내형 도구로 넓어져 기기 문제 해결이나 실시간 번역에 바로 써 볼 수 있습니다.",
+          "sources": [
+            {
+              "title": "전이중 비디오를 지원하는 GPT-Live-1.2",
+              "url": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+              "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "OpenAI launches GPT-Live-1.2 with full-duplex video",
+              "url": "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "GPT‑Live‑1.2 with full-duplex video",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "OpenAI adds live video chat to ChatGPT",
+              "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Introducing GPT-Live-1.2 with full-duplex video",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2",
+              "source": "OpenAI"
+            }
+          ],
+          "points": [
+            "GPT-Live-1.2: 듣고 말하는 동안에도 카메라 영상이나 공유한 휴대폰 화면을 계속 보는 전이중(full-duplex) 음성 모델로, 언제 말할지와 복잡한 추론을 언제 다른 모델에 맡길지도 스스로 판단한다.",
+            "ChatGPT 적용: Plus·Pro·Business·Enterprise는 GPT-Live-1.2가 기본이며 iOS·Android에서 실시간 영상과 화면 공유를 쓸 수 있고, Free와 Go는 경량 모델 GPT-Live-1.2 Quip을 쓴다. 영상은 음성 대화 중 오른쪽 위 비디오 아이콘으로, 화면 공유는 + 메뉴에서 켠다.",
+            "개발자용 기능: API에서 영상 입력을 쓸 수 있고 speech_eagerness로 사용자가 말을 멈춘 뒤 AI가 답하는 속도를 조절한다. API 요금은 활성 세션이 음성만이면 분당 0.05달러, 영상 공유 중이면 분당 0.07달러, 대기는 분당 0.02달러이며 위임받은 백엔드 모델과 도구 사용료는 별도다.",
+            "성능 변화: GPT-Live-1.2와 Astra 6.3 조합은 영상 평가 5개 중 4개, 음성 평가 5개 중 4개에서 1위를 기록했다. 다국어 τ-Entity는 34.0%에서 60.8%로, 주변 대화에 불필요하게 반응하지 않는지 보는 Full-Duplex-Bench 1.5 항목은 60.0%에서 94.0%로 올랐다.",
+            "한계와 논란: 빠른 움직임을 놓치거나 작은 글씨를 잘못 읽을 수 있고, 사용자가 건너뛴 단계를 이미 마쳤다고 판단하기도 한다. Hacker News에서는 모델이 영상을 송신하지는 않으므로 '전이중 영상'이라는 표현이 마케팅 용어라는 지적이 나왔다."
+          ]
+        },
+        {
+          "title": "Google, 병렬 에이전트용 Gemini Helium 출시",
+          "summary": "Google이 병렬 하위 에이전트 실행과 다단계 작업에 최적화한 Gemini Helium을 Gemini API와 앱 등에 순차 출시했습니다. 기본 추론 설정에서 Gemini Hydrogen과 최고 지능 평가 점수가 같으면서 출력 토큰을 40% 넘게 줄였다고 합니다. 최고 추론 설정에서는 Artificial Analysis Intelligence Index로 Claude Opus 5.5와 맞먹으며 비용은 약 3분의 1이라고 보도됐습니다. 컨텍스트는 1M, 가격은 $1.50/$7.50입니다.",
+          "why": "에이전트를 많이 돌리는 작업에서 비용과 속도 부담을 줄일 선택지가 생겼습니다.",
+          "sources": [
+            {
+              "title": "Gemini Helium - 대량 작업을 빠르게 처리하는 Google의 AI 모델",
+              "url": "https://news.hada.io/topic?id=39250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+              "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Google launches Gemini 4 Helium on Gemini apps and APIs",
+              "url": "https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Gemini Helium은 병렬 하위 에이전트와 대량 작업, 복잡한 다단계 업무용 모델이다. 기본 추론 설정에서 Gemini Hydrogen의 최고 지능 점수와 같으면서 출력 토큰은 40% 넘게 적게 쓴다.",
+            "코딩 성능: 내부 실사용 테스트에서 medium 설정의 추정 비용이 20~30% 줄고 xhigh에서는 코딩 턴이 최대 2배 빠르다. 개발자가 편집을 취소하거나 되돌리는 빈도는 40%, 같은 파일을 반복해 읽는 횟수는 54% 줄었다.",
+            "주요 벤치마크: Artificial Analysis Intelligence Index v5.1은 xhigh에서 55점(Hydrogen 50점), Zapier AutomationBench v1.5는 52.0%, HLE-Diamond는 64.7%(Hydrogen 58.8%)다. Agents' Last Exam은 74.3%(Hydrogen 67.3%)다.",
+            "가격과 제공 범위: 100만 토큰 컨텍스트 윈도우를 지원하고 API 가격은 100만 토큰당 입력 1.50달러, 출력 7.50달러다. Gemini API, Google AI Studio, Antigravity, Gemini for business, Gemini 앱에서 순차 출시되며 Gemini 에이전트의 기본 모델이기도 하다.",
+            "쓰임새와 안전성: 큰 모델(Gemini Neon)이 계획·조율하는 동안 Helium이 조사·파일 검색·구현을 병렬로 맡는 구성이 권장된다. API에 minimal 추론 수준이 다시 도입되어 기존 Flash 모델의 지연 민감 작업을 옮기기 쉽다. 간접 프롬프트 주입 공격 성공률은 1.3%(Hydrogen 3.7%)였다."
+          ]
+        },
+        {
+          "title": "Meta, 단일 GPU용 30B 오픈 모델 Muse Glimmer 1.5 공개",
+          "summary": "Meta가 로컬 코딩과 에이전트용 30B 멀티모달 모델 Muse Glimmer 1.5를 Apache 2.0으로 공개했습니다. 단일 GPU에서 돌릴 수 있고 muse-inference가 GitHub에 올라왔습니다. Hugging Face 페이지는 Hacker News에서 178점을 받았습니다.",
+          "why": "상용 사용이 가능한 라이선스라 로컬 코딩 에이전트용으로 시험해 볼 만합니다.",
+          "sources": [
+            {
+              "title": "Meta releases Muse Glimmer 1.5 for local coding and ai agents",
+              "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Muse Glimmer 1.5",
+              "url": "https://dev.meta.ai/models/muse-glimmer",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Muse Glimmer 1.5는 Meta가 공개한 300억 파라미터 밀집 멀티모달 모델로, Apache 2.0 라이선스의 오픈 웨이트이며 단일 소비자용 GPU가 있는 Mac이나 PC에서 로컬 코딩과 다단계 에이전트 작업을 돌리도록 만들어졌다. dev.meta.ai와 Hugging Face에서 받을 수 있다.",
+            "구조는 Glimmer 1.0과 같지만 성능이 크게 올랐다. xhigh에서 DeepSWE v1.1은 74.1(1.0은 4.4)이고, Artificial Analysis Intelligence Index v5.1은 50B 미만 오픈 웨이트 모델 중 최고인 31점이다.",
+            "로컬 구동: 4비트 KV 캐시 양자화로 RAM 32GB 시스템에서 100만 토큰 컨텍스트를 담을 수 있다. INT4 체크포인트(약 22.1GiB, 평균 정확도 하락 2.0%)는 Apple Silicon·AMD·Intel·구형 NVIDIA용이고, NVFP4(약 21.8GiB, 하락 1.3%)는 RTX 50 시리즈 등 Blackwell용이다.",
+            "속도와 도구: DFlash-2 추측 디코딩으로 배치 1에서 RTX 5090 INT4 최대 271.8 tokens/s, Apple M5 Max 55.6 tokens/s를 측정했다. 오픈소스 로컬 추론 엔진 muse-inference는 명령 세 개로 도구 호출을 지원하는 HTTP 서버를 띄우며, llama.cpp·ExecuTorch·vLLM·SGLang에서도 실행되고 TorchTitan으로 파인튜닝할 수 있다."
+          ]
+        },
+        {
+          "title": "Mistral, 오픈웨이트 Mistral 5 Flash·Nano 공개…RTX 3090 구동 사례도",
+          "summary": "Mistral이 Mistral 5 Flash와 Nano를 공개했고, 두 모델 모두 훨씬 작은데도 플래그십 Large 4를 앞섰다고 합니다. Flash는 Artificial Analysis Intelligence Index 40점으로 중국 밖에서 만든 가장 강한 오픈 모델로 분석됐습니다. Show HN에는 RTX 3090 한 장에서 Mistral 5 Nano(95B)를 107.9 tok/s로 돌렸다는 chonk.cpp가 올라왔습니다.",
+          "why": "중국 밖의 오픈 모델 선택지가 늘었고, 개인 GPU에서의 구동 사례도 나왔습니다.",
+          "sources": [
+            {
+              "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
+              "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+              "url": "https://github.com/V3sr/chonk.cpp",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Mistral 5 Nano(총 950억·활성 약 70억 파라미터, H100 또는 H200 한 장)와 Flash(총 4220억·활성 240억)를 오픈 웨이트로 프리뷰 공개했다. 둘 다 텍스트·이미지 입력, 100만 토큰 컨텍스트, 3단계 추론을 지원한다.",
+            "Artificial Analysis Intelligence Index에서 Flash는 40점(Large 4보다 14점 높음)으로 중국 밖에서 개발된 오픈 모델 중 최고이고, Nano는 36점이다. 작업당 비용은 Flash 0.83달러, Nano 0.48달러다.",
+            "코딩은 Mistral 자체 테스트에서 Flash가 77%를 풀었다(Large 4는 60%). 독립 평가인 Coding Agent Index는 Flash 43점으로 Deepseek V4.1 Flash 1214(49점)에 못 미치고, 향상 폭도 작다.",
+            "Cyber Index에서 Flash는 65점, Nano는 64점으로 오픈 모델 중 선두다. 유해한 사이버 보안 요청도 다른 주요 오픈 모델보다 더 많이 거부한다고 Mistral은 밝혔다.",
+            "Hugging Face에 수정 MIT 라이선스로 올라와 있다. 클라우드 서비스로 판매하는 제공자와 연매출 10억 달러 초과 기업은 별도 계약이 필요하다. Flash는 H100 8장 이상(또는 B200 2장)을 권장하며, API 가격은 100만 토큰당 입력 0.21달러·출력 0.60달러이고 Nano는 그 절반이다."
+          ]
+        },
+        {
+          "title": "Claude Code v2.1.353: MCP 서버 스킬 정식 출시",
+          "summary": "Claude Code v2.1.353에서 MCP 서버의 스킬이 정식 출시(GA)됐습니다. claude -p --output-format json에 earlier_results가 추가됐고, 막힌 사이트나 명령을 거부하고 다음 프롬프트로 넘어가는 ctrl+x d 단축키가 생겼습니다. 이미지 썸네일도 추가됐습니다.",
+          "why": "MCP 기반 스킬을 안정 기능으로 쓸 수 있고, 스크립트 연동 출력도 보강됐습니다.",
+          "sources": [
+            {
+              "title": "v2.1.353",
+              "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+              "source": "Claude Code"
+            }
+          ],
+          "points": [
+            "MCP 서버의 스킬이 정식 출시(GA)됐다.",
+            "claude -p --output-format json에 earlier_results가 추가됐다(백그라운드 작업이 새 턴을 시작할 때 이전 턴의 답). 단축키 ctrl+x d로 막힌 사이트나 명령을 거부하고 다음 프롬프트로 넘어갈 수 있다.",
+            "전체 화면 기능이 개선됐다. Ghostty와 kitty에서 이미지 썸네일(CLAUDE_CODE_IMAGE_THUMBNAILS=0으로 끔), 링크 주소 툴팁, 버튼·링크 위 손 모양 포인터가 추가됐다(서드파티 제공자 제외).",
+            "claude doctor에 Claude in Chrome 정책 비활성화 표시와 Windows식 샌드박스 경로 경고가 추가됐다. Claude Opus 4.1이 Bedrock에서 2027년 1월 8일 종료된다는 경고도 뜨며 /model로 바꿀 수 있다.",
+            "안전 관련 수정: -prune과 -delete를 함께 쓴 find 명령이 정리 대상 폴더의 파일을 지우던 문제(이제 거부), /rewind가 파일을 덮어쓰거나 지우던 문제, claude purge가 다른 프로젝트와 공유하는 파일을 지우던 문제, 잘못된 managed sandbox 값이 macOS에서 모든 사이트를 막던 문제(2.1.352 회귀)를 고쳤다.",
+            "그 밖에 auto mode 권한 판단 오류, 백그라운드 작업 처리, claude -p와 SDK의 빈 결과 반환, 중첩이 매우 깊은 도구 입력이나 공백뿐인 시스템 프롬프트로 인한 API 오류 등 다수의 버그를 수정했다."
+          ]
+        },
+        {
+          "title": "Anthropic, 실행 파일까지 정형 검증하는 Rust 스타일 언어 Rattle 공개",
+          "summary": "Anthropic의 Rattle은 Rust와 비슷한 의존 타입 언어로, 메모리 안전성을 기본 제공하고 바이너리 수준까지 기능적 정확성을 검증할 수 있습니다. 사전·사후조건을 AnTT 증명 보조기로 작성하고, 컴파일러 백엔드가 MIR에서 x86 실행 파일로 바꾸는 과정에서 의미 보존을 증명합니다. Hacker News에서 521점을 받았습니다.",
+          "why": "AI가 쓴 코드를 증명으로 믿는 방향의 실험이라 지켜볼 만합니다.",
+          "sources": [
+            {
+              "title": "Anthropic의 Rattle - 실행 파일까지 정형 검증하는 Rust 스타일 프로그래밍 언어",
+              "url": "https://news.hada.io/topic?id=39251&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Anthropic's Rattle Language",
+              "url": "https://github.com/anthropics/rattle",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Rattle은 Rust와 유사한 의존 타입 언어로, 함수에 requires·ensures 계약을 붙여 AnTT 증명 보조기로 사전조건·사후조건을 쓴다. 검증된 백엔드가 MIR을 x86 Linux 실행 파일로 바꾸면서 의미 보존을 증명해, 프로세서에서 실행되는 바이트 수준까지 정확성을 검증하는 것이 목표다.",
+            "성능 목표와 결과: Rust보다 10배 빠른 디버그 빌드와 100ms 미만의 증분 빌드를 노린다. 자체 언어로 만들어 검증한 O3 백엔드는 LLVM O3와 경쟁할 만하고, 검증된 zlib의 파일 압축 해제는 자체 예비 벤치마크에서 libdeflate의 약 1.5배였다.",
+            "그 밖의 시연으로는 검증된 컴파일러와 레이 트레이서, Lean Mathlib 대부분(23만 개 이상 정리)의 AnTT 이식, Linux를 부팅하는 실행 가능한 x86 프로세서 모델이 있다.",
+            "한계: 연구용 프리뷰라 유지보수와 외부 기여가 없고, 보안 감사를 받지 않았으며 알려진 결함이 있어 프로덕션이나 신뢰할 수 없는 코드 검증에 쓰면 안 된다. 소스를 MIR로 바꾸는 프런트엔드는 신뢰해야 하고, 증명은 x86·Linux의 형식 모델에서 끝나며 실제와의 일치는 테스트했을 뿐이다.",
+            "현재 glibc를 쓰지 않는 x86-64 Linux만 지원하고 Bazel 기반 모노레포를 전제로 한다. 효과 시스템 통합, 스택·힙 오버플로 부재 증명, 활성·상수 시간 실행, FFI 등이 아직 풀지 못한 과제다."
+          ]
+        },
+        {
+          "title": "AlphaProof Code, libsignal 기계어 수준 보안 검증",
+          "summary": "Google DeepMind의 AlphaProof Code가 libsignal을 수정 없이 컴파일한 기계어가 주요 정확성·보안 요구사항을 만족함을 증명했습니다. 순방향 비밀성, 침해 후 보안, 메시지 기밀성과 진위성이 범위에 들어갑니다. 사람이 승인한 명세를 바탕으로 자율 AI 에이전트들이 쓴 약 400만 줄의 증명을 Lean 커널이 검사했습니다.",
+          "why": "AI 에이전트가 대규모 증명을 만들고 커널이 검사하는 방식이 실제 보안 코드에 적용됐습니다.",
+          "sources": [
+            {
+              "title": "Signal의 보안을 기계어 수준에서 정형 검증하기",
+              "url": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Google DeepMind의 AlphaProof Code가 수정하지 않고 컴파일한 libsignal(AArch64 Linux 실행 파일)의 기계어 수준 보안 속성을 증명했다. 순방향 비밀성, 침해 후 보안, 메시지 기밀성과 진위성을 다루며 미래의 양자 공격자에 대해서도 기록된 대화의 비밀이 유지됨을 보였다.",
+            "사람이 명세를 검토·승인한 뒤 자율 AI 에이전트들이 약 400만 줄의 Lean 증명을 작성했고 Lean 커널이 이를 검사했다. 사람이 투입한 작업량은 약 20인주였고, 직접 읽고 신뢰해야 할 명제와 정의는 약 3만 줄(Signal 전용 1만 5,000줄, 기계어 의미론 등 기반 정의 1만 5,000줄)이다.",
+            "명세 검증: 공허성 탐지와 변이 테스트로 명세를 시험했다. 과거에 수정한 libsignal 취약점 4개를 다시 넣고 인위적 버그 17개와 현실적인 버그 46개를 평가해, 검증 범위에 속하는 버그가 명세 위반임을 Lean으로 증명했다.",
+            "증명 자동화와 변조 방지: 분리 논리 기반 규칙 증명 도구 라이브러리 ProofLib으로 기계어 증명을 자동화했다. 게이트키퍼 에이전트는 승인된 명세를 쓰기 불가 디렉터리에 보관하고, 증명한 명제와 정의가 일치하는지, 표준 공리만 쓰는지, Lean 커널이 유효로 판정하는지를 확인해 명세 약화를 막는다.",
+            "전제와 한계: 실제 보안 보장은 AArch64·Linux 실행 환경 모델의 건전성과 기반 암호 기술의 안전성을 전제하며, 모델의 건전성은 증명하지 않고 에뮬레이터 등과 비교해 시험했다. 병목이 증명 작성에서 명세 작성으로 옮겨갔고, 무엇을 명세할지는 여전히 사람이 판단해야 한다."
+          ]
+        },
+        {
+          "title": "Perplexity, 모델 비종속 코딩 에이전트 'Perplexity for Engineering' 출시",
+          "summary": "Perplexity가 Claude Code, OpenAI Codex와 경쟁하는 코딩 에이전트 모음 Perplexity for Engineering을 내놨습니다. 특정 모델에 묶이지 않는 모델 비종속 구조입니다.",
+          "why": "코딩 에이전트 시장에 모델을 골라 쓰는 선택지가 하나 더 생겼습니다.",
+          "sources": [
+            {
+              "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
+              "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Perplexity for Engineering은 Claude Code·OpenAI Codex와 경쟁하는 코딩 에이전트 모음이다. 에이전트는 사용자의 환경에서 코드를 쓰고 테스트하며, diff·리뷰·풀 리퀘스트를 한곳에서 다룬다.",
+            "에이전트는 Perplexity 클라우드에서 돌고 도구는 Mac, 개발 서버, GPU 서버 등 연결된 머신에서 실행된다. 켜져 있는 서버에서는 노트북을 덮어도 작업이 끝까지 진행된다.",
+            "Anthropic·OpenAI·Google·xAI와 오픈 웨이트 모델을 섞어 쓸 수 있어, 한 모델은 계획, 다른 모델은 구현, 또 다른 모델은 diff 리뷰를 맡길 수 있다.",
+            "Mac 앱, 웹, 명령줄에서 작업을 시작하고 휴대폰·Slack·GitHub에서 추적한다. 기존 AGENTS.md와 CLAUDE.md를 읽고 Linear·Sentry·Vercel과 연동되며, 코드 리뷰어나 릴리스 매니저 같은 역할의 상주 에이전트도 둘 수 있다.",
+            "Pro, Max, Enterprise Pro, Enterprise Max 요금제에 포함되며, 사용량은 Perplexity Computer와 같은 한도에서 차감된다."
+          ]
+        },
+        {
+          "title": "OpenAI Skydive 음성 제어 Windows 확대, 오픈소스 대안 Dive Makeup 등장",
+          "summary": "OpenAI가 이번 주 macOS에 낸 Skydive 음성 제어 모드를 ChatGPT Windows 데스크톱 앱으로 넓혔고, 일시적으로 더 저렴한 요금제에도 열었습니다. 별도로 Go로 만든 오픈소스 대안 Dive Makeup은 화면을 보며 클릭 위치를 표시하고 음성으로 안내합니다. 프로젝트 측이 밝힌 상주 메모리는 약 30MB이며, 기본은 읽기 전용입니다.",
+          "sources": [
+            {
+              "title": "ChatGPT’s Skydive voice control is now on Windows",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+              "source": "The Verge"
+            },
+            {
+              "title": "Dive Makeup - Go로 만든 OpenAI Skydive 오픈소스 대안, 메모리 약 30MB",
+              "url": "https://news.hada.io/topic?id=39246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+              "url": "https://github.com/web-casa/divemakeup",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "OpenAI의 음성 컴퓨터 제어 모드 Skydive가 이번 주 초 macOS에 나온 데 이어 ChatGPT Windows 데스크톱 앱에서도 쓸 수 있게 됐다.",
+            "원래 Pro 요금제(월 100달러부터)와 Business Premium 사용자용이었는데, 1월 2일까지 ChatGPT Plus(월 20달러)와 Business Standard 구독자도 주당 1시간 무료로 써 볼 수 있다.",
+            "써 보려면 오디오와 화면 녹화 권한을 줘야 한다. OpenAI는 화면 이미지나 오디오를 저장하지 않는다고 주장한다.",
+            "The Verge 기자는 직접 써 본 뒤 '빠르고 거의 섬뜩할 만큼 잘 작동한다'고 평가했다."
+          ]
+        },
+        {
+          "title": "Anthropic, Claude Quick Write와 모바일 실시간 번역 추가",
+          "summary": "Anthropic이 Claude 데스크톱에 Quick Write를 베타로 내놨고, 모바일 실시간 번역을 추가했습니다. 받아쓰기는 60개 언어, 음성은 50개 언어로 확대됐습니다.",
+          "sources": [
+            {
+              "title": "Anthropic launches Claude Quick Write and live translation",
+              "url": "https://www.testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Quick Write(베타): Claude 데스크톱 앱에서 단축키를 누른 채 말하면 Mac·Windows·Linux의 거의 모든 앱 커서 위치에 텍스트가 입력된다. 'Let's meet at 3, actually, make it 4' 같은 말 고침도 정리해 준다.",
+            "기본 단축키는 받아쓰기가 macOS Right Command, Windows·Linux Right Ctrl이다. 작성 요청은 Right Command + Right Option 또는 Right Ctrl + Right Shift이며 Linux는 X11이 필요하다. 설정에서 켜야 하고 Free·Pro·Max·Ultra에서 쓸 수 있지만 Team·Enterprise는 아직이다. 터미널과 비밀번호 입력란에서는 동작하지 않는다.",
+            "프라이버시: 단축키를 누르는 동안만 듣고 스크린샷은 찍지 않는다. 선택하지 않은 텍스트를 읽어야 할 때는 먼저 묻는다. 오디오는 저장되지 않고 요청과 정리된 받아쓰기는 텍스트로 저장되며, 안전 검토 대상으로 표시되지 않으면 학습에 쓰이지 않는다.",
+            "언어 확대: 받아쓰기는 23개에서 60개 언어로, 음성 모드는 15개에서 50개 언어로 늘었고 모든 플랜에서 쓸 수 있다. 영어 외 언어는 베타다.",
+            "실시간 번역(베타): iPhone·Android의 Pro·Max·Ultra에서 50개 음성 모드 언어로 두 사람이 폰 하나를 같이 쓰며 통역을 받는다. 중요한 내용은 다시 확인하라고 Anthropic은 권한다.",
+            "음성 모드 백그라운드 작업: Pro·Max·Ultra·Team에서 발표 자료 제작 같은 작업을 맡겨 놓고 계속 대화할 수 있다."
+          ]
+        },
+        {
+          "title": "Meta Muse Realtime Voice 개발자 공개, Thinking Machines 실시간 모델 제한 프리뷰",
+          "summary": "Meta가 AI 에이전트 Muse의 음성 기능에 쓰이는 Muse Realtime Voice를 개발자에게 열었습니다. 텍스트 모델이 무거운 작업을 하는 동안 음성 모델이 계속 말하는 구조입니다. Thinking Machines도 실시간 AI 모델을 제한된 프리뷰로 내놨습니다.",
+          "why": "실시간 음성 모델 경쟁이 OpenAI 밖으로도 번지고 있습니다.",
+          "sources": [
+            {
+              "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+              "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Thinking Machines launches its real-time AI model in limited preview",
+              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+              "source": "TechCrunch"
+            }
+          ],
+          "points": [
+            "Meta가 자사 AI 에이전트 Muse의 음성 기능을 구동하는 음성 대화 모델 Muse Realtime Voice를 개발자에게 공개했다. 말소리를 받아 합성 음성으로 바로 답하는 음성-음성 모델이다.",
+            "복잡한 작업은 언어 모델이나 개발자의 에이전트에 넘기고 그동안 계속 말하며, 결과는 다음 응답에 반영된다. 답변 전 간단한 추론 단계를 거치고 응답은 수백 밀리초 안에 나오는 것이 목표다.",
+            "Artificial Analysis Speech-to-Speech Index에서 87점(텍스트 백엔드 Muse Ember, 입력 오디오 시간당 1.41달러)으로, 91점인 Google Gemini Live Duplex 1에 이어 2위 수준이다.",
+            "200개 넘는 목소리를 고를 수 있고 70개 넘는 언어로 학습됐으며 독일어 등 11개 언어는 충분히 검증했다고 한다. Meta Model API와 LiveKit, Pipecat에서 쓸 수 있다."
+          ]
+        },
+        {
+          "title": "Nous Research, Hermes 에이전트 모바일 앱 출시",
+          "summary": "Nous Research가 오픈소스 Hermes 에이전트의 공식 앱을 iPhone, iPad, Android에 냈습니다. 루틴, 음성 대화, 여러 에이전트의 그룹 채팅을 지원합니다. 앱스토어 구독료는 웹보다 약 50% 비쌉니다.",
+          "sources": [
+            {
+              "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+              "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Hermes Mobile은 Nous Research의 오픈소스 에이전트 Hermes의 공식 iOS·Android 앱이다. 데스크톱·웹·CLI와 세션, 메모리, 스킬, 루틴을 공유한다. iPhone은 iOS 26, Android는 9 이상이 필요하다.",
+            "기능: 평일 브리핑 같은 자동 알림, Slack 등 외부 서비스 연동, 여러 AI 제공자 선택, 이름·스킬·메모리가 따로 있는 여러 에이전트와 그룹 채팅, 알림에서 바로 승인, 핸즈프리 Live 음성 모드를 지원한다. 푸시 알림 미리보기는 종단간 암호화된다.",
+            "에이전트는 Hermes Cloud나 자기 컴퓨터·서버에서 돌며, 직접 구축한 서버에 연결하면 앱은 무료다. 로그인 정보와 API 키는 공식 앱에만 입력하라고 문서가 권고한다.",
+            "앱스토어 가격이 더 비싸다. 독일 App Store 구독은 월 34.99~349.99유로인데 웹은 20~200달러이며, Google Play가 Apple보다 저렴하다. 미국 App Store에서도 구독이 웹보다 약 50% 비싸고 크레딧은 50~60% 더 낸다. 앱 구독이 필요하면 웹에서 가입하는 쪽이 유리하다."
+          ]
+        },
+        {
+          "title": "Anthropic, Claude 생물학 가설 검증용 최대 1억 달러 보조금 제공",
+          "summary": "Anthropic은 Claude 에이전트가 생물학에서 '수만 건'의 잠재적 발견을 만들었다고 밝혔습니다. 과학자들이 이 가설을 현실에서 검증하도록 최대 1억 달러 보조금을 제공합니다.",
+          "sources": [
+            {
+              "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+              "source": "The Verge"
+            }
+          ],
+          "points": [
+            "Anthropic은 Claude 에이전트 수천 개가 공개 유전체 데이터를 분석해 생물학 분야에서 '수만 건'의 잠재적 발견을 냈다고 밝혔다. 이 가운데 일부를 'Claude Conjectures' 카탈로그에 공개했다.",
+            "'conjecture'는 강한 근거가 있지만 실험으로 확인되지 않은 진술을 뜻하며, Anthropic 과학자들이 검토·다듬어 가설보다 더 발전된 상태라고 한다. 상어 후각 수용체, 벌새 면역계, 하마 항체, 유전자 편집 효소 후보 등이 포함된다. 일부는 틀렸거나 이미 알려진 내용일 수 있다고 Anthropic도 인정한다.",
+            "Anthropic은 자체 실험으로 네 가지 conjecture(산호의 DNA 절단 효소, 동물 최초의 '자가 스플라이싱' 단백질 등)에 예비 증거를 확보했다고 한다.",
+            "지원: 최대 1억 달러 규모의 보조금으로, conjecture 하나당 한 명에게 최대 12만 달러 현금과 10만 달러어치 Claude 크레딧을 주며 카탈로그 사이트에서 신청한다.",
+            "The Verge는 이런 방식이 수학 분야처럼 AI 기업의 결과 공개 속도를 전문가들이 따라가기 어려워질 수 있다는 우려를 키울 것이라고 짚었다. Amodei는 이것이 실험이며 피드백을 받겠다고 말했다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 63,
+      "failedFeeds": [
+        "한국경제"
+      ],
+      "overview": "코스피는 마이크론 실적 후 불안과 일본은행 금리 인상 영향 속에 외국인 11거래일 연속 순매도에도 5150선을 지키며 0.06% 약보합 마감했다. 메모리 업황 시각차, 현대모비스 주주환원, 주주환원 확대 흐름이 주요 화두였다.",
+      "keywords": [
+        {
+          "term": "메모리 반도체",
+          "desc": "마이크론이 사상 최대 실적에도 데이터센터 규제와 소비자 시장 부진 경고로 급락했고, 삼성전자·SK하이닉스 목표주가 시각차도 크다."
+        },
+        {
+          "term": "외국인 순매도",
+          "desc": "외국인이 11거래일 연속 순매도했지만 코스피는 5150선을 방어했다."
+        },
+        {
+          "term": "주주환원",
+          "desc": "현대모비스 자사주 소각 소식과 코스피 자사주 매입·소각 확대 등 주주환원이 이어졌다."
+        },
+        {
+          "term": "금리·긴축",
+          "desc": "일본은행의 금리 인상과 뉴욕연은 총재의 추가 긴축 시사가 시장 부담으로 거론됐다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피, 마이크론 악재에 0.06% 하락한 5150선 마감…외국인 11거래일 순매도",
+          "summary": "18일 코스피는 마이크론 급락과 일본 금리 인상 속에 0.06% 약보합으로 5150선에서 마감했다. 외국인은 11거래일째 순매도했고 장중 5200선을 찍은 뒤 밀렸다. 이번 주 코스피는 1.7%, 코스닥은 5.5% 상승했다.",
+          "why": "외국인 매도가 길어지고 있어 수급 부담이 이어지는 가운데 지수는 5150선 지지력을 시험받고 있다.",
+          "sources": [
+            {
+              "title": "코스피, 외국인 11일째 순매도에도 5150선 지켜…이번 주 1.7%, 코스닥은 5.5% 상승 - 마켓잉크",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Rd0RQLTk2TlFxMU9JVnFDQVpsamstVnZYS0diN0hpUE0wbnVwSGFVeXh1QThpUjlzeEdCeE5BdEJYTW1iOF9zSTloVk81WUhSUUpzdjBpczNXalJFSUdrS1dReVVRbXpEMUF5X3dsVQ?oc=5",
+              "source": "마켓잉크"
+            },
+            {
+              "title": "마이크론 급락에 코스피 5150 약보합, 조선·바이오 선방 - 네이버페이 머니스토리",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kQ19OR3QxdV82emlzem9LQUFUOWRPRW1US0VneTIzUUUzUVJDNHVoZjFHSEdPa2dTU1l0cXg0b3FCc0pOLU9DYms1ZXRzaGxlV2hQSjR5ZDVnZw?oc=5",
+              "source": "네이버페이 머니스토리"
+            },
+            {
+              "title": "[마감] 코스피, 마이크론 시간외 급락에 0.06% 약보합…5150선 마감 By 알파경제 alphabiz - Investing.com 한국어",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQU3R4dURVek1XaHhlY1dwcF9aUHQxWVhWQ1c2MnlZQmFOb2FLcllOdTRiVGZfRHliWDZZa1BfcURjTjhSci1EVHMxMnRjOXNlQVVhcmJ1YzAzVjZzNjhxNGFpSTZHOUJjbXJHejhCMXA?oc=5",
+              "source": "Investing.com 한국어"
+            },
+            {
+              "title": "미 반도체 훈풍에도 차가운 코스피…0.06% 하락 - 연합뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05MDl4OVJHbUQ3R0JkNVV5QzBPOUhfcFlkbTBkZ3BtazJYSzFORnJWZk5TT0JzNXNGR21kcTdXQUxBMHNDcU9teGdHRmxBWlFldUFHbGxPYUU2MThUUVZCeWpJR18zbjA?oc=5",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "5200선 찍고 밀린 코스피…외국인 11거래일째 ‘팔자’ - 서울신문",
+              "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KYkxZMGtKc2FjZkp6ZDlhVFVVN01jTjNUWEZLWUJ4bkpDcGlZeklRYTN0WEFmU0ZNOWpueEVzZG5aX2hrSmJZRHNrNmZ2M1FNVjV6UWY2MHdrUnpIV3hqNGhzaFNLd3ROR1VNNTRCSWktQ1VObjdfbTl3?oc=5",
+              "source": "서울신문"
+            },
+            {
+              "title": "코스피, 외국인 11거래일째 매도에 하락…5,150선 방어 - 산경투데이",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05eUF5QVJnbjduNVFSWGRBNVFWbjVfMnF0MDdacEJuSnFaWHpXOVlxR0FLVXc5aDVaUTZhTjVQTEVjVjVuX3lTdlpmWE81eWlFSXFHT0V1WFpqblJValloWWFCRjJyNjBobkVKZnZ5TDbSAXRBVV95cUxQdHlvdFVoWHZXWm5LZ0pjeEdreGkxM0FvR0hMMVpESGtJdjNJUDVQX0hORUNrZzUtVnlVZ3NxMkxHYTJYcHlseEM0Yms0VERpUmN6M21SRDhEVUVrOHVGRHBvZ20xMEszZElMWjBtNHk1ZEpSQw?oc=5",
+              "source": "산경투데이"
+            },
+            {
+              "title": "[1218마감체크] 코스피, 마이크론 악재·日 금리 인상에 약보합... 5150선 마감 - 인포스탁데일리",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUGdoWWNLdXlwUGJGVmltbXh1ZEExM0JkTmVzaWdWSUZYdDItNW56ZDRNdWcwLTYxY0lybjlEZUxaQmY5cmdPTm55WHRVeHNmQnZOVzdaVHkxMHB0WkxSMElrbzFkUVBNdjRkTXlBTDZXdnVTbVE?oc=5",
+              "source": "인포스탁데일리"
+            },
+            {
+              "title": "[e마켓클로징] 외국인 11일째 매도, 코스피 사흘 만에 하락 - 시사저널e",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pemlMLXRjS3g0OHFmaVdhTlIzNUdmeUxvVjU0SUo4ZWItV3dha05RdVZsMzlzQ2dYcEVQeTVrMXN4QXA0T1hMbEs2MHBTWlVYUTZKZThOdlIxUzdhZ2N4MmQtUHZzNW1JZk5lVkgxNVlxZw?oc=5",
+              "source": "시사저널e"
+            },
+            {
+              "title": "코스피, 5200선 회복 실패…마이크론 매출 366% 증가에도 '약보합' - 금융소비자뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1bkdqMXJNaHdja0Y5LTJXZ3VPd1RWZkV0UGFfdnNpUEFvWUp3NW10NXg2MzJGMXB3QlNkSHpqY2pxUFQzajktc1U5d0lYWkJYSUgyUlVSLTlONVhWSFRYc1FRR094WmMxNHc?oc=5",
+              "source": "금융소비자뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "마이크론, 사상 최대 실적에도 데이터센터 규제·소비자 부진 경고에 장중 11% 하락",
+          "summary": "마이크론이 사상 최대 분기 실적을 냈지만 데이터센터 규제와 소비자 시장 부진 경고가 부각돼 18일(현지시간) 장중 11% 하락했다. 메모리주 전반이 약세를 보였고, 매출 366% 증가에도 코스피는 약보합에 그쳤다.",
+          "why": "실적보다 향후 전망 경고가 주가를 좌우해 국내 메모리주 심리에도 부담이 될 수 있다.",
+          "sources": [
+            {
+              "title": "마이크론, 사상 최대 실적에도 장중 11%↓…메모리주 약세",
+              "url": "https://www.yna.co.kr/view/AKR20261219010300009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피, 5200선 회복 실패…마이크론 매출 366% 증가에도 '약보합' - 금융소비자뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1bkdqMXJNaHdja0Y5LTJXZ3VPd1RWZkV0UGFfdnNpUEFvWUp3NW10NXg2MzJGMXB3QlNkSHpqY2pxUFQzajktc1U5d0lYWkJYSUgyUlVSLTlONVhWSFRYc1FRR094WmMxNHc?oc=5",
+              "source": "금융소비자뉴스"
+            },
+            {
+              "title": "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤 - 주간동아",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TdnJiVTlVY3VQU0cyWXJFN1hQcmFKTEFJSjQ2bTVqM2tXZGRBVXYxQnpDeGtUS3dVU3JVc002NXM5MS1BZ0RaTlF0eWIxUDBWOEk0TEhVajhMU0dhQXNGNlEyZVdzc2d2?oc=5",
+              "source": "주간동아"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "마이크론의 규제·소비자 시장 부진 경고로 메모리 업황 우려 부각"
+            }
+          ]
+        },
+        {
+          "title": "삼성전자·SK하이닉스 목표주가 극과 극…메모리 슈퍼사이클 기간 시각차",
+          "summary": "삼성전자 60만원 대 23만원, SK하이닉스 380만원 대 105만원으로 목표주가가 엇갈린다. 낙관론은 AI 투자 확대로 2028년까지 공급 부족을 보고, 신중론은 증설에 따른 메모리 가격 하락을 우려한다. 모간스탠리 보고서 공동저자는 반도체 초호황이 2028년까지 이어질 것이라고 인터뷰했다.",
+          "why": "업황 지속 기간에 대한 시각차가 커 실적 추정과 밸류에이션 변동성이 큰 구간이다.",
+          "sources": [
+            {
+              "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜?",
+              "url": "https://www.mk.co.kr/news/stock/12238221",
+              "source": "매일경제"
+            },
+            {
+              "title": "[인터뷰] \"반도체 초호황 '28년까지\"…'韓르네상스' 모간스탠리 보고서 공동저자",
+              "url": "https://www.yna.co.kr/view/AKR20261218085900008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "현대모비스, 1.6조원 주식매수청구에도 램프사업 물적분할 추진…자사주 소각 소식에 급등",
+          "summary": "현대모비스는 주식매수청구 규모가 분할 철회 검토 기준(2300억원)의 약 7배인 1조6000억원에 달했지만 램프사업 분할 계획을 유지하기로 했다. 시총 4.5% 소각 소식에 18일 주가는 5.6% 오른 41만2000원이었다. 한국투자증권은 매수 의견을 유지했다.",
+          "why": "분할 강행과 자사주 활용 주주환원이 맞물려 주주가치 관련 변수가 정리되는 흐름이다.",
+          "sources": [
+            {
+              "title": "“현대모비스 40층 얼마만입니까”…시총 4.5% 소각소식에 급등",
+              "url": "https://www.mk.co.kr/news/business/12238072",
+              "source": "매일경제"
+            },
+            {
+              "title": "현대모비스, 1조6000억원 매수청구에도 램프사업 분할 추진",
+              "url": "https://www.mk.co.kr/news/business/12237537",
+              "source": "매일경제"
+            },
+            {
+              "title": "“램프 사업부 분할 추진 가능성”…한투증권, 현대모비스 목표주가 64만원",
+              "url": "https://www.mk.co.kr/news/stock/12237450",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "현대모비스",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "자사주 소각 등 주주환원 활용으로 주당 가치 제고 기대"
+            }
+          ]
+        },
+        {
+          "title": "일본은행, 기준금리 1.5%로 인상…37년 만에 연 3회",
+          "summary": "일본은행이 18일 금융정책결정회의에서 정책금리를 1.25% 수준에서 1.5%로 올렸다. 뉴욕연은 총재는 AI 붐이 물가를 자극한다며 추가 긴축 가능성을 시사했다.",
+          "why": "주요국 긴축 기조가 이어지며 증시 수급 회복의 관건으로 금리가 거론된다.",
+          "sources": [
+            {
+              "title": "일본은행, 기준금리 1.5%로 다시 올렸다…37년만에 年3회 인상(종합2보)",
+              "url": "https://www.yna.co.kr/view/AKR20261218084753073",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "뉴욕연은 총재 \"AI 붐 탓 인플레\"…추가긴축 가능성 시사",
+              "url": "https://www.yna.co.kr/view/AKR20261219018400009",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "산타 랠리 불투명···K증시 수급 회복 관건 ‘금리·환원·제도’ - 시사저널e",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JLXRhMGJoSlQyeUF4dlBZeW15OGNkU1kzMXpIaHNHbG02Z2VIUTUxLVd6U2FSRzFlbHQ0QmlRTjZ4cnpsY2ZmNWpzNE1HQmlZNzRIdW9CaXBoZ1RRYk5EY0NOZnFVX21PZVpFWFY2WlppZ9IBdkFVX3lxTE51eEFGNGNZZy1SeVkybkFDTE1qSFhwNFNVS3VIRGd4TGk5TzFPYUcxNy1GZzRJM25jcUtIQTZGX09TQVEtRFBZUnZ5YVExeDY0UmUxaWNQRVBnNVZ2MUJwd2RBdk5aUTBDWS05YkExY2h1N21rdWc?oc=5",
+              "source": "시사저널e"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "뉴욕증시 사흘째 상승…미중 반도체 갈등 완화 기대에 나스닥 1.9%↑",
+          "summary": "18일(현지시간) 뉴욕증시 3대 지수가 미중 관계 불확실성 완화와 기술주 강세로 사흘 연속 올랐다. 나스닥은 1.9% 상승했다.",
+          "sources": [
+            {
+              "title": "뉴욕증시, AI 불안 완화에 사흘째 상승…나스닥 1.9%↑(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261219008951072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "뉴욕증시, 기술주 강세에 사흘째 상승…나스닥 1.9%↑",
+              "url": "https://www.yna.co.kr/view/AKR20261219008900072",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "코스피 자사주 매입 102조원·소각 94조원…주주환원 확대",
+          "summary": "안도걸 의원은 코스피 상장사의 자사주 매입이 102조원, 소각이 94조원에 이른다고 밝혔다. 대신자산운용 주주환원고배당펀드는 3107억원이 모여 이달 신규 판매를 일시 중단한다.",
+          "why": "주주환원이 시장 수급 지지 요인으로 거론되는 가운데 관련 펀드로 자금이 몰리고 있다.",
+          "sources": [
+            {
+              "title": "안도걸 의원, “코스피 자사주 매입 102조 원, 소각 94조 원...주주환원 대폭 확대” - NGTV",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56TzdscFg3cnFGd2FRNmo3b0E4Rk1nLUI2UmZ4REdwdmxkVXV6clU1Ni1waTdValNVYnQ0RnBlT3dvRjY3YkVvUk1abXNFcXUtRGNUT2pGeDRqYlU5ZG9XM3pOYw?oc=5",
+              "source": "NGTV"
+            },
+            {
+              "title": "“속도 조절 필요”…‘3107억 흥행’ 대신주주환원고배당펀드, 신규판매 일시중단",
+              "url": "https://www.mk.co.kr/news/stock/12237797",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "LG전자, AI 데이터센터 냉각 수주 3조…현대차증권 목표가 26만원 유지",
+          "summary": "LG전자 주가는 고점 대비 60% 가까이 하락했다. 보고서는 AI 데이터센터 냉각 수주 3조원, 내년 칠러 매출 2조원 전망, 로봇 액추에이터 외판 본격화를 언급했다. 현대차증권은 목표가 26만원을 유지했다.",
+          "why": "신사업 윤곽이 실적 기대로 이어질지가 주가 회복의 관건이다.",
+          "sources": [
+            {
+              "title": "반년새 43만원에서 16만원…신사업 윤곽 LG전자 “지금은 사야할 때”[오늘 나온 보고서]",
+              "url": "https://www.mk.co.kr/news/stock/12237460",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "LG전자",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "데이터센터 냉각 수주와 칠러 매출 확대로 신사업 이익 기여 기대"
+            }
+          ]
+        },
+        {
+          "title": "DI동일, 美 로봇업체 지분 취득·계열사 추가 취득·100억원 유상증자 결정",
+          "summary": "DI동일은 미국 자동 조리로봇 업체 Aniai 주식을 162억원어치 취득해 지분율 9.7%를 확보한다. 계열사 디아이로보틱스 주식도 27억원에 추가 취득하고, 약 100억원 규모 제3자배정 유상증자를 결정했다.",
+          "sources": [
+            {
+              "title": "DI동일 \"미국 법인 주식 162억원어치 취득…지분율 9.7%\"",
+              "url": "https://www.yna.co.kr/view/AKR20261218164200008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "DI동일 \"계열사 디아이로보틱스 주식 27억원에 추가취득\"",
+              "url": "https://www.yna.co.kr/view/AKR20261218164800008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "DI동일, 100억원 제3자배정 유상증자",
+              "url": "https://www.yna.co.kr/view/AKR20261218162800008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "DI동일",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "피지컬 AI 사업 확장 기대와 유상증자 희석 부담이 공존"
+            }
+          ]
+        },
+        {
+          "title": "LIG D&A, 5천억원 신종자본증권 발행",
+          "summary": "LIG 디펜스앤에어로스페이스가 5천억원 규모 신종자본증권을 발행한다고 18일 공시했다. 회사는 적극 투자로 성장동력을 확보하겠다고 밝혔다.",
+          "sources": [
+            {
+              "title": "LIG D&A, 5천억 신종자본증권 발행…\"적극투자로 성장동력 확보\"",
+              "url": "https://www.yna.co.kr/view/AKR20261218149300003",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 40,
+      "failedFeeds": [],
+      "overview": "18일 미국 증시는 S&P 500이 7,300을 되찾고 나스닥이 주간 5.5% 오르는 등 랠리를 이어갔지만, 마이크론은 실적 발표 뒤 급락해 업종별 온도 차를 보였습니다. 앤트로픽 시총 2조 달러 돌파, 연준 인사의 AI발 인플레이션 경고, 다음 주 물가 지표가 시장의 관심사로 떠올랐습니다.",
+      "keywords": [
+        {
+          "term": "앤트로픽 시총 2조 달러",
+          "desc": "앤트로픽 주가 급등으로 시가총액이 2조 달러를 넘어섰고, 월가 분석가들의 목표 시총 전망 기사도 잇따랐습니다."
+        },
+        {
+          "term": "마이크론 실적 후 급락",
+          "desc": "사상 최고 실적에도 실적 발표 뒤 주가가 급락해 반도체주 투자심리에 부담을 줬습니다."
+        },
+        {
+          "term": "AI와 금리",
+          "desc": "뉴욕 연은 총재가 AI발 물가 압력에 따른 금리 인상 필요성을 언급했고, 다음 주 물가 지표에 시선이 쏠립니다."
+        },
+        {
+          "term": "연말 산타 랠리",
+          "desc": "휴일 단축 주간을 앞두고 산타 랠리 기대와 트리플 위칭 경계가 함께 거론됩니다."
+        },
+        {
+          "term": "대마초 재분류 무산",
+          "desc": "DEA 판사가 기호용 대마 재분류에 반대 권고를 내리자 관련주가 급락했습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "S&P 500 7,300 회복, 나스닥 주간 5.5% 상승",
+          "summary": "S&P 500이 7,300을 되찾으며 증시가 3거래일 연속 올랐다는 보도가 나왔습니다. 나스닥은 한 주간 5.5% 올랐고, 메가캡과 금융주가 마이크론 경고의 영향을 상쇄했다고 전해졌습니다. 기업들이 더 큰 이익을 내고 있다는 점이 상승 배경으로 언급됐습니다.",
+          "why": "실적 개선과 대형주·금융주가 지수를 떠받치며 일부 종목 부진을 흡수하는 구조입니다.",
+          "sources": [
+            {
+              "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTHh0UHgyaTRHMmRPMjNxM1kydTNUUEJvaURUY3RPcXpLckZvdUo2b0hSYVVXT3l6MDN0QzdnWkhMamNPSjBTUHAwV1Y1UjJpWWpYTU9wM1RkNE01aVRfaFh1SmFkT3RMMTdRRWFoT09MOFlKYzJQTGY1WTJjbUFOalc4bVRJSk9QakVoblhod1Azc2ViZ3pFSnFUaFBKQ1R6ZjVnV0lOUHBjQnJxSXpWSVZOVlNpZWtBY3owWEVBLTFaTDltVFFLcEltb3RXMDZ0Q0dDY2R2VEVUYXpyajQ3aUhYYjFUYnV5ZTVXT2hwdw?oc=5",
+              "source": "The Motley Fool"
+            },
+            {
+              "title": "Wall Street stocks rally rolls on - Yahoo Finance Singapore",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXVYeE1ESDl2ZWZoOERRRnBKMU5LMHBFZUZsTG9YMlNSVE5pejRGeFhfdlRELWlqMXBUcU5OQnh6QTF3UDg3NXhkLXNwVWNPS3hVMDhQcXdaMHpWTmpweTJMQzJ1U2RsZEs3b1B2aEZ0RzZIUlV3dnljdDhtN1ZlaW1iVnNWNmhm?oc=5",
+              "source": "Yahoo Finance Singapore"
+            },
+            {
+              "title": "Wall Street Rally: Dow, S&P 500 and Nasdaq Surge - Eurasia Business News",
+              "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDcyeng1VWl6S0MzRWpvU1M1NEJsMkNjODBFdkxUY3J3Wml2QWdxVXdoN2R1VmVOeDFyd0xwdHBzWVNqMU5selVpb1BnNnh5TE0zc2VTVHJSRFhhZmdBUWVzSnFSaTZJVVZuNjVocEVDN3pSUlhKRFYxb1ZleUMxWEZ0QmhweEt5M2l6dXlFakVuVWM2Ul8tWTVjS1VwUFFGeXNmdlowYzlScWRKSkNaR2NKNmU0WU1zUjd3MzJNbjVFRDA1X2lWVWJyMHAtUFRISXJOb1ZNeWh6TWQzLXc?oc=5",
+              "source": "Eurasia Business News"
+            },
+            {
+              "title": "Nasdaq adds 5.5% this week as Wall Street ends in the green (SP500) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzhqNTNkbFpXZXpEZWZPbkFhSWJLQ2huejdWODV6cmhhWHZyTkc4YmZmcUJjaVdqcjNmZWEyVmx5b3dIQl8zN3NQRHl5a0VoSG5HWnpyQ3FjT0R2aXJtZ0xnLUlja1FXVjRkREJRRGJrX0NZYnVkdGVzMFdjVlJTcm13YV9mTmphOEhSZDg0RXEwTThuVGRQbFBYRQ?oc=5",
+              "source": "Seeking Alpha"
+            },
+            {
+              "title": "US stocks rally a 3rd straight day as companies keep reporting fatter profits - ABC Columbia",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQy1IeE8ybTBhWVNLYjJoa0pzWVJiZk5hN25LOG95Z3RnZkVwTkR1bHlOSkNoTjZDSlR4MjhZOFRJZERKRG9rRGFkRWoxN0ZuaEVoUzlOcUZiMHNPNlpZN2MyVFR2TUxMcFMzczdyZFI5aHhxZ0pIWlJ2bUk2a19CRXZPUUFSbUI5cXhmU0FOcnJ5MVozRGI2S1c4NkNXOW5KVW52STYwLUk4d09Rbm1KcmthMG53ZTVH?oc=5",
+              "source": "ABC Columbia"
+            },
+            {
+              "title": "Wall Street rises as megacaps, financials offset Micron warning impact - The Detroit News",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeUpTSjVZNzZIbGkzTFdVbzVlSkRzZzhEQUgyM3hxWFdGOHpMWTJuNFRybDR5UmhQVVhuVUJvZ0F5TFJyS0U0ZlBTc2dNQS1FajBIQkhzeEsxMmtHUUlrbERjanlPNW9zYnhIUjBIbEpGMnFzWFpMNXpNbm15d2lQTlpMRjhTYWpBaFhPZWxER2F0X0JoUUxPeGpXZHJwSl82UjlvYW11WXg3VWJMcmlWcHdWdEZ6VXhiTXpSVl9uUUNRZi1DOWJGNEN3TjZnWElkTnc?oc=5",
+              "source": "The Detroit News"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "마이크론, 사상 최대 실적에도 실적 발표 후 급락",
+          "summary": "마이크론 주가가 기록적인 실적에도 실적 발표 뒤 급락했다는 보도가 이어졌습니다. 18일에는 낙폭 이후 반등 기미를 보였다고 전해졌고, 마이크론 경고가 시장에 부담이 됐다는 평가가 나왔습니다.",
+          "why": "좋은 실적에도 주가가 급락해, 시장이 현재 실적보다 회사의 전망 메시지에 더 민감함을 보여줍니다.",
+          "sources": [
+            {
+              "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results - The Globe and Mail",
+              "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOakhnYVBLNnJpNURVaXpLeC15QnI3LVVBTUlRVWd5WUV5UWZCbjBib2NvMXAtS2JlOXZZekVyVGZ1UlZXT19VaFkzZ0E2cTdPNVpFMlIxQ0FWOG0tQ1dvM1FiaV9lUWl6c0JVU1FaLXd4cTltYzd2WTdrOTQ5eThuOFhOUVUwQUh1dkJhbGIyN1FpclFFUXMwVmhpbFdEY0RMX05JbUxvQVN5NzZxMjd5YWZ0Y0N1ZGlOeFRVZVA1em5pSkp4Nk40UnZlWVpyNUdaS2ZRTWEtUklBaks3MHRZU3E5cFFoTHhPaDcyU1NJY2pweVRCR1RLam9DQ0FoMEl4WVpfN3VIN2VLRm5sYXhLdVV4SQ?oc=5",
+              "source": "The Globe and Mail"
+            },
+            {
+              "title": "Nasdaq Rises Again While Micron Gets Mauled: Stock Market Today - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUJKdWw5N2g4N0liV1FfNk5zbzBldXRqNDN0SkFsWHlqalltdFExd3NlaHREOVFTek85YllSYnBGT3cwLXRiUmM5LVcxMWxhUFpJLU5heVFXajhrMjFYYTY0VDFqdXR0bVVwMUNNWmVwYXZ1V3QxS0JFcDNfV0phZGxMVkdZTTN4dW9HVTNRX05vM3BJT3lSbmI2NXE?oc=5",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Wall Street rises as megacaps, financials offset Micron warning impact - The Detroit News",
+              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeUpTSjVZNzZIbGkzTFdVbzVlSkRzZzhEQUgyM3hxWFdGOHpMWTJuNFRybDR5UmhQVVhuVUJvZ0F5TFJyS0U0ZlBTc2dNQS1FajBIQkhzeEsxMmtHUUlrbERjanlPNW9zYnhIUjBIbEpGMnFzWFpMNXpNbm15d2lQTlpMRjhTYWpBaFhPZWxER2F0X0JoUUxPeGpXZHJwSl82UjlvYW11WXg3VWJMcmlWcHdWdEZ6VXhiTXpSVl9uUUNRZi1DOWJGNEN3TjZnWElkTnc?oc=5",
+              "source": "The Detroit News"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "마이크론",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "기록적 실적과 시장이 받아들인 경고성 메시지가 엇갈림"
+            }
+          ]
+        },
+        {
+          "title": "앤트로픽 주가 급등으로 시총 2조 달러 돌파",
+          "summary": "앤트로픽 주가 급등으로 시가총액이 2조 달러를 넘어섰고, 이 기준을 넘은 미국 기업은 이전에 7곳뿐이라고 MarketWatch가 전했습니다. 배런스는 앤트로픽의 랠리가 월가 강세론자들의 전망을 앞지르고 있다고 보도했습니다. 2027년 말 가치에 대한 월가 분석가 전망 기사도 나왔습니다.",
+          "sources": [
+            {
+              "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+              "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Anthropic Tops $2 Trillion, Nike Stock Eyes Its Worst Year Ever: This Week on Wall Street - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWXZNVFp1X05qYmlzbWlVOVlWYVhnQnBlb2xDQzMwN1BCUDRRTTJyd19HbjFNaGlxOFFvZ0M0cWpBcWtYYllTQ3U0WGZyczBwUmRvcS1VNG1uQ2x2RWp6X1o2UzlyeEp5VEVfVzRCeG8tTjZ0Tmd0d011YmlJeTdVbUVRaWFmb0dld1pTeTRDZVY1cGNCVXNfcEFfTUFST2RrVWozOXlKY0JwRmFfUzFvdnBfSVZTNGlpVXVnd0FGMXpCUQ?oc=5",
+              "source": "Benzinga"
+            },
+            {
+              "title": "Anthropic’s Furious Stock Rally Is Outrunning Wall Street’s Bulls - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BN25pbmxfSjVPU1otVVZzUUlJbWV5QkVmVlRsbFVJZUpueUs1b0NBODdMSm82TFJ2bVBiX19zbUNXUl9WTWRuVlA0ZUpGVXY4Y25TMnZOUF9VREZQN29NWkQwSXRQcEUtNGZUN3Y1VVliZjZQM01QdHhabGlTZw?oc=5",
+              "source": "Barron's"
+            },
+            {
+              "title": "Is Anthropic stock the next Amazon? Why Wall St. wants you to think so - TheStreet",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3I5MHB2emJHa29IY0wyMGgzYjlLTzlSSUpnUWxXd3paSFNHb3UyWEUyaFFsWTBLQklQMG8tYkpEb2JWTC1fLXFXSWtEa3h0bHRSY09FNzZxZWJqVFVzNUU2WC1IRXlYalU3Y0g4WHVIS01ScHdCb2dBTEFaSGhNUlhDRkFWRlcwUTFucVNGeHVYRWNMVUNnWUtsejhReFpUVV9nZ3RFcWNNa2Yt?oc=5",
+              "source": "TheStreet"
+            },
+            {
+              "title": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT0cxQnQwTnowQ0c5QVBBTnY3SUoyUnMwQWVaakx4VnZtbU1XZ0JaVnNTdVVVRmJCSWVaZENrQ0hZRE1iRzY5NncwUFE2QUpHQWZ6RUxwZXJvcmZpT3FyMDZ2ajdfQ1kxVk1iR0lFRmFPeHdmd2hYOGhMRmFmZk1JWUNHTHFCYWJqd3BCamlJMGkwSWEzSnRLMHAteUJRNnp5RU5PZzFIbTd0YktVRnVZMERCZERkN2Vtb1d4NWVpeUFTMUZMOTFicnN3MnRTa3Q2VjEwTA?oc=5",
+              "source": "The Motley Fool"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "뉴욕 연은 윌리엄스 \"AI발 인플레이션, 금리 인상 필요할 듯\"",
+          "summary": "뉴욕 연은 윌리엄스 총재가 CNBC 인터뷰에서 AI가 경제에 수요를 만들어 물가를 올리고 있다고 말했습니다. 이 때문에 더 높은 금리가 필요할 가능성이 크다고 밝혔습니다.",
+          "why": "AI 투자 열기가 물가와 금리 경로에 변수로 거론되기 시작했다는 점에서 성장주 밸류에이션 부담 요인입니다.",
+          "sources": [
+            {
+              "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+              "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k) - The New York Times",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
+              "source": "The New York Times"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "연준, 금리 신호 방식 재검토… '점도표' 대체 거론",
+          "summary": "CNBC는 연준이 금리 신호 전달 방식을 재검토 중이며 유명한 점도표의 앞날이 불확실하다고 전했습니다.",
+          "why": "연준의 소통 방식이 바뀌면 금리 기대를 읽는 방법도 달라질 수 있습니다.",
+          "sources": [
+            {
+              "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+              "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "휴일 단축 주간 앞두고 물가 지표·트리플 위칭 주목",
+          "summary": "로이터는 휴일로 짧아진 다음 주에 인플레이션 지표가 가장 큰 이슈이며 투자자들이 산타 랠리를 기대한다고 전했습니다. 블룸버그는 월가가 상승 열기가 식는 가운데 트리플 위칭에 대비하고 있다고 보도했습니다. JP모건은 연말 전 1,400억 달러 규모의 주식 매수가 나올 수 있다고 밝혔다고 전해졌습니다.",
+          "why": "파생상품 만기와 연말 수급, 물가 지표가 겹쳐 단기 변동성 요인이 됩니다.",
+          "sources": [
+            {
+              "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Wall Street Braces for Triple Witching as Stocks Rally Fades - Bloomberg.com",
+              "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOW4zOGxFME02OGxSSWFuLUhSMG1yLVcyUVpBMVg3U2t1WFV1bnRVRWJ6b3JoQ3dwd1o3UFR4dC1rX1Bjd3Znc0t0S0pENmZIZy1NbWNKQzhSQlhIM2RWNGVqNXVWR05WNEZlVDdPcjVsMkRlcTZ3ZDB4WE1USzZGRXVGU0lDekNCNldHejRHUW52Z3RjNUhDaGd4ajFGc3NUeGE1QnA2NVZpT1VyRVBCUElOZmg?oc=5",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkRnZ2JsdTYtZUdzYzJmdkROVWlQR2hsdkU3MFBwRVV5OVhFMTg2cVBWUlNCazlqTFE0dnlCVWVtSXpEeWNiTDh4WmdGUWRpZGdvUU93NEFpVkZjSjgyUUdMUTdaRTUzdlRIcTlwR1RNZDRhZXhmS2VEU0lxM25HSERZMnBVVHVtN1NzOHZtVzdOaG9PS3RQN2tHcWpidzlIVlFfWTRiakp3TDlYdHNhR29CUHd2dEZF?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "DEA 판사, 기호용 대마 재분류 반대 권고… 대마주 급락",
+          "summary": "DEA 판사가 기호용 대마 재분류에 반대하는 권고를 내리자 대마 관련주가 급락했습니다. 한 대마 ETF는 금요일 25% 하락 마감했고, 오로라 캐나비스도 하락했습니다.",
+          "why": "재분류 기대가 후퇴해 대마 업종의 규제 완화 기대가 약해졌습니다.",
+          "sources": [
+            {
+              "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+              "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Aurora Cannabis Inc. stock falls Friday, underperforms market - MarketWatch",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbDYtb3VnLU9KeVVWdV9XcGRGbjJCWFlISlJ5bWNkZWEzRENaUzZzR29ldkJPQ3U5RGRoZjUwTVF1Y1NhcUgxX1RLMlptWHFpNUNLbi1pYTFmQXhYT1hqalVJRHE2M0xucS01ekFQNldJLUtnZ21KYU5yNDNPUGhSMUxObHRRLXAxYklLNFRzRkd1SWJTQUQ4NHlnY0QzaDJWUjg4dzJoaHlwRFdqblFlZlExZnZSamFSZWtvTWRvMlhLXzJ2SDJ0UzZHelZ4c2tabWhZ?oc=5",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "대마초",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "재분류 반대 권고로 규제 완화 기대가 후퇴함"
+            }
+          ]
+        },
+        {
+          "title": "BofA \"사이버보안주는 '반 AI 트레이드'\"",
+          "summary": "BofA 애널리스트는 AI 투자가 가속하든 둔화하든 공격자 손에 유능한 모델이 있기 때문에 사이버보안 수요는 유지된다고 말했습니다. 별도로 바차트는 월가 애널리스트들이 크라우드스트라이크를 여전히 선호한다고 전했습니다.",
+          "why": "AI 투자 사이클과 덜 연동된 방어적 성장 테마로 제시됐습니다.",
+          "sources": [
+            {
+              "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+              "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Why Wall Street Analysts Still Can’t Get Enough of CrowdStrike Stock - Barchart.com",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWtUbE1NQXQ5YzRncW0ySVVSUWZrdkpndm40ZU4tN3NvOHpsQnVJa1dhVURoaFpUMXVRMHZfVUwyTFJjMnAzRFlPSzd2OFduV0FGc05WSVBfcDJmeExyQmg1QmhzZ1Z1TnBSaWpjWUFIRlF4S1VuQ1daMXVmSjRNdHJkU0NaVEFTQ25mQ2NJX3BHTE9IQ3BkWmItWXh4b08xZFg0RkZyZFpxWEV4VFIxZQ?oc=5",
+              "source": "Barchart.com"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "사이버보안",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "AI 환경과 무관하게 보안 수요가 유지된다는 BofA 분석"
+            }
+          ]
+        },
+        {
+          "title": "엔비디아, 올해 주요 반도체 지수 내 하위권",
+          "summary": "MarketWatch는 엔비디아 주가가 올해 주요 반도체 지수에서 끝에서 두 번째 성과라고 전했습니다.",
+          "sources": [
+            {
+              "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+              "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "러트닉 상무장관, 반도체 수출통제 관련 상원 청문회",
+          "summary": "의원들이 하워드 러트닉 상무장관에게 미국의 반도체 수출통제를 질의했습니다. 트럼프 대통령은 러트닉이 잘 방어했다고 말했고, 러트닉의 퇴진 가능성을 점치는 예측시장 확률은 청문회 뒤 하락했습니다.",
+          "sources": [
+            {
+              "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+              "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
