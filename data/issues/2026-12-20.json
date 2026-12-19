@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T23:00:41.988Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5150.48,
+      "change": -3.18,
+      "changePct": -0.06,
+      "time": "2026-12-18T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 746.92,
+      "change": 3.46,
+      "changePct": 0.47,
+      "time": "2026-12-18T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 24888.18,
+      "change": 468,
+      "changePct": 1.92,
+      "time": "2026-12-18T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change": 104.73,
+      "changePct": 1.46,
+      "time": "2026-12-18T21:40:32.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 49574.63,
+      "change": 600.84,
+      "changePct": 1.23,
+      "time": "2026-12-18T21:40:41.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 38,
+      "failedFeeds": [
+        "Hacker News",
+        "The Decoder"
+      ],
+      "overview": "Anthropic이 차기 Opus의 사전학습 연구를 차단하겠다고 밝히면서 연구 자유 논쟁과 반발(라이선스, 오용 차단 사례)이 하루 종일 커뮤니티를 달궜다. 한편 Mistral의 백그라운드 에이전트, 로봇 파운데이션 모델 π1, 사용자가 AI로 만든 앱을 공유하는 소셜 피드 등 에이전트와 생성형 도구가 일상 영역으로 넓어지는 흐름이 보인다.",
+      "keywords": [
+        {
+          "term": "사전학습 연구 차단",
+          "desc": "AI 회사가 자사 모델이 LLM을 처음부터 학습시키는 연구를 돕지 않도록 막는 안전장치입니다. Anthropic이 차기 Opus에 적용하겠다고 밝혀 논쟁이 되고 있습니다."
+        },
+        {
+          "term": "백그라운드 에이전트",
+          "desc": "사용자가 지켜보지 않아도 뒤에서 일하다가 필요할 때만 입력을 요청하는 AI 도우미입니다. Mistral의 Bytes가 이런 방식입니다."
+        },
+        {
+          "term": "로봇 파운데이션 모델",
+          "desc": "이미지·영상·언어와 함께 로봇 행동 데이터를 미리 학습해 다양한 작업을 지시만으로 수행하게 하는 범용 모델입니다. Physical Intelligence의 π1이 예입니다."
+        },
+        {
+          "term": "바이브 코딩형 앱 공유",
+          "desc": "말로 설명해 AI로 미니 앱을 만들고, SNS 게시물처럼 올려 다른 사람이 바로 실행하거나 함께 고치게 하는 방식입니다."
+        },
+        {
+          "term": "안전장치 오탐",
+          "desc": "AI의 안전 필터가 정상 요청까지 위험하다고 판단해 막는 현상입니다. 생물학 코드 작업이 차단됐다는 사용자 보고가 그 사례입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Anthropic, 차기 Opus의 LLM 사전학습 연구 요청 차단하고 연구개발 능력 향상 속도 늦추기로",
+          "summary": "Anthropic은 책임있는 확장 책임자 Sam McCandlish의 글을 통해 차기 Opus 모델에서 사전학습 연구를 차단하고, Claude가 LLM 연구개발에서 나아지는 속도를 늦추겠다고 밝혔다. 회사는 \"이런 접근은 인기가 없을 것으로 예상한다\"고 말했다. 비판자들은 내부 연구용 모델은 예외인 점을 이중잣대라고 지적했고, 관련 HN 글은 1749점을 기록했다.",
+          "why": "Claude로 모델 학습 연구를 해 온 개발자와 연구자는 차기 Opus에서 해당 작업이 막힐 수 있다. 안전 조치와 경쟁 제한 사이의 논쟁이 커지고 있다.",
+          "sources": [
+            {
+              "title": "Expanding our safeguards on AI research",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+              "source": "Anthropic"
+            },
+            {
+              "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+              "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Anthropic이 과학 연구의 자유를 가장 크게 위협하는 존재 중 하나가 되고 있다",
+              "url": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+              "url": "https://twitter.com/mark_k/status/2134189805395120497",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "차단 범위: 차기 Opus부터 LLM 사전학습 연구(사전학습 데이터, 토크나이저, 모델 아키텍처, 옵티마이저, 스케일링)를 모든 모델 크기에서 차단하며, 금융·추천·사기 방지 같은 LLM 외 모델의 코딩·머신러닝 작업은 대상이 아니다.",
+            "학습 변경: Claude Fable 5.2 출시 이후 공개 모델의 학습 방식을 일부 바꿔 LLM 연구개발 능력의 향상 속도를 늦추며, 두 조치 모두 이 분야 능력이 Claude Opus 5.5를 크게 넘어서지 않게 하려는 것이다.",
+            "사용자 영향: 차단은 사용자에게 보이고 완벽하지 않아 의도하지 않은 작업(특히 LLM 학습 관련)도 걸릴 수 있으며, 차단되면 이전 Claude 모델로 작업을 이어갈 수 있다.",
+            "투명성: 6월에 사용자에게 알리지 않고 응답 품질을 낮추는 안전장치를 도입한 것은 잘못된 선택이었고 이후 이전 모델로 눈에 띄게 되돌리는 방식으로 고쳤으며, 새 학습 변경은 요청에 따라 발동하는 것이 아니라 모델이 아는 범위를 제한하는 방식이다.",
+            "배경 이유: 알고리즘 개선(컴퓨트 승수)은 아이디어라서 한번 퍼지면 회수할 수 없고, 위험으로 위험한 모델의 확산, 인간 통제를 벗어난 AI 자기 개선 고리, 중국의 추격을 들었으며 Anthropic 내부 연구 모델에는 이 제한이 없다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 33,
+      "failedFeeds": [
+        "한국경제"
+      ],
+      "overview": "코스피는 한 주간 1.70% 반등해 5,150에 마감했지만, 외국인 순매도와 AI 투자 지속성 논란, 통화정책 불확실성이 이어지고 있습니다. 증권가는 연말 산타랠리 기대와 5천선 방어 우려를 함께 내놓고 있고, 반도체 실적과 자사주 매입이 주요 변수로 꼽힙니다.",
+      "keywords": [
+        {
+          "term": "외국인 순매도",
+          "desc": "외국인이 11일째 매도했고 12조원 매도 보도도 나와 연말 수급 부담이 커졌습니다."
+        },
+        {
+          "term": "AI 투자 지속성",
+          "desc": "AI 투자 논란과 AI 인프라 자금조달 우려가 연말 증시 불확실성으로 거론됩니다."
+        },
+        {
+          "term": "반도체·메모리",
+          "desc": "마이크론 실적과 코스피 4분기 영업이익에서 반도체가 핵심으로 다뤄졌습니다."
+        },
+        {
+          "term": "산타랠리",
+          "desc": "뉴욕 나스닥 주간 5.5% 상승과 증권가 5800선 전망이 맞물려 연말 랠리 기대가 나옵니다."
+        },
+        {
+          "term": "자사주·주주환원",
+          "desc": "자사주 매입 한도 완화의 활용도와 기타법인 순매수 규모가 수급 변수로 주목됩니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 한 주 1.70% 반등해 5,150 마감",
+          "summary": "코스피가 한 주간 1.70% 반등해 5,150을 기록했습니다. 같은 기간 뉴욕 나스닥은 5.5%, 필라델피아 반도체지수는 11% 올랐다고 전해졌습니다.",
+          "why": "미국 기술주와 반도체 강세가 국내 증시 반등의 배경으로 보입니다.",
+          "sources": [
+            {
+              "title": "코스피 한 주 1.70% 반등 5,150…뉴욕 나스닥 5.5%·필라델피아 반도체 11% 강세 - CBC뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83dWFUcG9rWHZWdlB5TzM5bUgxUjBKVGlYYXdVMnByUVhmcjVMaDlNUk15SmstN1JEMW9WeXd5M3pIZ0NsWFpBalZGRnNDanVaaWpTeDZhRG9qZWRLZ1IzQ3NoN0trNXA2?oc=5",
+              "source": "CBC뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "미국 반도체지수 강세가 국내 반도체 투자심리에 우호적임"
+            }
+          ]
+        },
+        {
+          "title": "외국인 11일째 순매도, 12조원 매도 보도",
+          "summary": "외국인이 11일째 '팔자'를 이어갔다는 분석이 나왔습니다. 외국인 12조원 매도가 산타랠리의 분수령이라는 보도도 있었습니다. 개인이 더는 물타기할 돈이 없다는 취지의 발언도 소개됐습니다.",
+          "why": "외국인 매도가 이어지는지가 연말 반등 지속 여부를 가르는 수급 변수입니다.",
+          "sources": [
+            {
+              "title": "\"개미들 더이상 물타기할 돈도 없다\"…외국인 11일째 '팔자' [분석+] - 한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14bXhTOWhwVlhJM1NnQ2JqYmVFVTN0RTVIc1ZjNTh4TUJ4ZlFwdHlCT0ZIMzFTVFpGWjZXVW9WX0Fmam5QZUx3RWphaUlpZUtOT1E2Y1ZBX2lUZw?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "외국인 12조원 매도…코스피 산타랠리 분수령 - 경북매일",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yRW1sU0lIbkZ4SVg3Zkp0cmk0TWQ4WUdZSUZjOU9BUGJwOURoZTN1dHZDZXk3eFR0bThsN1BSTk5kMXZtTkxLYWx1Sk9kRkFTM1dUMFFHTURmdw?oc=5",
+              "source": "경북매일"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "증권가 주간 전망: 코스피 4800~5800, 산타랠리·5천선 방어 공존",
+          "summary": "증권가에서 '5800선 간다'는 전망과 코스피 4800~5800 밴드 전망이 나왔습니다. 5천선을 지킬지와 AI 불안 속 반등 모색이 주요 화두로 제시됐습니다.",
+          "why": "전망 범위가 넓어 방향성보다 변동성에 대비해야 하는 구간임을 보여줍니다.",
+          "sources": [
+            {
+              "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망] - 한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMmN1a0owUEJLX1o2Rm9jSEw1RG1rdnoxanBYOTRVWXIyU2V3a3ZXVFZOLWttazNoZ1doX0lLZWJFaTRBMlBvTXIyeFVlbnR3cVh2T1R0RHM1QQ?oc=5",
+              "source": "한국경제"
+            },
+            {
+              "title": "지금이 저가매수 타이밍?…코스피 4800~5800 [주간 증시 전망] - 데일리안",
+              "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdkpNQzlzMDhvOVo3c25CN0pUdGxHM2NzelFja0p0RExnRmdxRFlpcldQVWNFUUdNbWhvYThpc1NfenAwcDMybjJ3ZGl0MndkXzAwTDM5Ymp6SGx3bmxnUG96WjRNcDl6Q2ctejVvMTh5SkZmQTdOOG0wdEdJSmU1anJVWVozUVRpclRneXc1RE9OaHRoOGRpUDFRRWNZdldHRnRiczcwbW5tb3lhTnZYdGhLRlBVWWR0Q2pxejVSb1p2U1ctQWFWQnlXSjZoc2ZUcTZIVS1oNWdVSGtyZnVlYmJpcmp4VkdtQi1qMkh0bklCY1ZVeVBvdA?oc=5",
+              "source": "데일리안"
+            },
+            {
+              "title": "[주간증시전망] 코스피 5천선 지킬까… AI 불안 속 반등 모색 - IT조선",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6SEZoejNPSkxLNGJWcVl2WEFUaW1hSl95eHVfQ1c3N2N2c21fOEZqUlhHQ1htYnhMNDdpLXlDUkdrbTRaWl84Y1dDaTEtaWpNTHVMRExOWG84VDBHRmFEX3l6a0U0U0VwNVNPd21HNnXSAXRBVV95cUxOVDhZdGhLaks3aFRqVlJ1c0dHTEJ1d0lhNTBKSy1QdDl2TV80ZS1WWHRVcDc3RkR2UVVyeF9samcwX1NEV0RxS2d2cnVBeUw5MEtjakJfeWtwejVxTlc4TXdRaWQ3a196QjVFWTE2OTFmUzZXbw?oc=5",
+              "source": "IT조선"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "뉴욕증시 18일 3일 연속 상승, 나스닥 주간 5.5%↑",
+          "summary": "뉴욕증시가 AI 낙관론에 힘입어 18일(현지시간) 사흘 연속 올랐고 나스닥종합지수는 한 주간 5.5% 상승했습니다. 앤트로픽 시가총액이 2조달러라는 내용도 전해졌습니다.",
+          "why": "미국 AI 낙관론이 되살아난 점은 국내 반도체·AI 관련주 심리에 영향을 줄 수 있습니다.",
+          "sources": [
+            {
+              "title": "앤트로픽 시총 2조달러…AI 낙관 부활에 나스닥 주간 5.5%↑",
+              "url": "https://www.yna.co.kr/view/AKR20261219027300009",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "미국 AI 낙관론 부활이 관련 투자심리를 지지함"
+            }
+          ]
+        },
+        {
+          "title": "마이크론 분기 최대 실적에도 가이던스 기대 이하, 주가 하락",
+          "summary": "마이크론이 분기 역대 최대 실적을 냈지만 2분기 실적 가이던스는 기대에 못 미쳤습니다. 애프터마켓에서 주가가 떨어졌고 코스피는 0.06% 하락 마감했다고 보도됐습니다.",
+          "why": "메모리 업종은 실적보다 가이던스에 반응하는 모습이어서 국내 메모리 업체 전망 해석에도 참고가 됩니다.",
+          "sources": [
+            {
+              "title": "호실적 발표날이 주가 제삿날…마이크론과 함께 파랗게 끝난 코스피",
+              "url": "https://www.mk.co.kr/news/stock/12238408",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "mixed",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "최대 실적에도 기대 이하 가이던스가 나와 메모리 심리가 엇갈림"
+            }
+          ]
+        },
+        {
+          "title": "AI 투자 지속성 논란과 통화정책이 연말 증시 변수",
+          "summary": "AI 투자 지속성 논란과 AI 인프라 자금조달 우려로 연말 증시 불확실성이 커졌다고 보도됐습니다. 코스피 5000선 위협의 진짜 방아쇠는 통화정책이라는 분석도 나왔습니다.",
+          "why": "AI 투자 호조가 긴축 근거가 될 수 있다는 딜레마가 지수 부담 요인으로 지적됩니다.",
+          "sources": [
+            {
+              "title": "코스피 5000선 위협, ‘마이크론 쇼크’보다 먼저 왔다… 진짜 방아쇠는 통화정책 - 글로벌이코노믹",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0hEMnJlel9BUkpuZUFVZTV5T3o2MXBYa1VhT3dLNkNiSzJ2cEZEbC1raktIWFVYUFBFUF9Xcm1IWjZTQXVtaS1NUmQyZUc4TzJnMDJqemRzTU5wcVp2Q09FVERXMmsxYi1rcS1yWVJMRmhJME5mcDJvdDRiRld5aFVn?oc=5",
+              "source": "글로벌이코노믹"
+            },
+            {
+              "title": "AI 투자붐 지속이 '돈줄죄기' 근거…딜레마 직면한 증시",
+              "url": "https://www.yna.co.kr/view/AKR20261219049000008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "자사주 매입 한도 완화 한 달, 코스피 상장사 5곳만 활용",
+          "summary": "금융당국이 자사주 일일 매입 한도 규제를 완화한 지 한 달 가까이 됐지만 활용한 코스피 상장사는 5곳에 그쳤습니다.",
+          "why": "증시 안정책의 실효성이 아직 제한적임을 보여줍니다.",
+          "sources": [
+            {
+              "title": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+              "url": "https://www.yna.co.kr/view/AKR20261219057400008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "기타법인 올해 순매수 90조 웃돌 전망, 삼성전자 자사주 추가 매입 주목",
+          "summary": "올해 코스피 시장에서 기타법인 순매수가 90조원을 웃돌 것으로 전망됐습니다. 삼성전자의 자사주 추가 매입이 주목된다고 전해졌습니다.",
+          "why": "기타법인 수급이 외국인 매도의 완충 역할을 하는지가 관건입니다.",
+          "sources": [
+            {
+              "title": "기타법인 올해 순매수 90조 웃돌듯…삼전 자사주 추가 매입 주목",
+              "url": "https://www.yna.co.kr/view/AKR20261219022300008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "자사주 추가 매입 기대가 수급에 우호적임"
+            }
+          ]
+        },
+        {
+          "title": "코스피 영업이익, 10년 만에 4분기 증가 전망…반도체가 주도",
+          "summary": "코스피 영업이익이 10년간 4분기마다 줄었으나 올해는 반도체가 흐름을 뒤집을 것이라는 보도가 나왔습니다.",
+          "why": "반도체 이익 기여도가 지수 이익 전망의 핵심임을 보여줍니다.",
+          "sources": [
+            {
+              "title": "10년간 4분기마다 줄던 코스피 영업익…올해는 반도체가 뒤집는다 - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QalV4WGVQVDlRcjJ6QUczemJkZjBQWkNLallXN0ZaaEtZZEJKMjV4R0QtcDB1b0hRbTZkY3NBY2w1NWUwNDBqaUFsZkZPTExrQzJfd3FPelV0QThPUUdR?oc=5",
+              "source": "뉴스1"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "4분기 영업이익 증가를 반도체가 이끌 것으로 전망됨"
+            }
+          ]
+        },
+        {
+          "title": "국고채 금리 급락에 단기 과열 경계, 단기채·인버스 ETF 매수세",
+          "summary": "국내 국고채 금리가 빠르게 하락하며 단기 과열 경계감이 커졌고, 채권 ETF 시장에서 단기채와 인버스 ETF에 매수세가 몰렸습니다.",
+          "why": "금리 방향에 대한 시장 시각이 갈리고 있음을 보여줍니다.",
+          "sources": [
+            {
+              "title": "국고채 강세에 '단기 과열' 경계…단기채·인버스 ETF에 매수세",
+              "url": "https://www.yna.co.kr/view/AKR20261219031800008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "자화전자, 휴머노이드 공급망 기대에 급반등",
+          "summary": "자화전자가 글로벌 휴머노이드 3사 공급망 진입 기대로 30% 올랐다고 보도됐습니다. 교보증권은 2028년 영업이익이 2배 증가할 것으로 전망했습니다.",
+          "why": "스마트폰 부품업체의 로봇 신사업 기대가 실적 전망에 반영되기 시작했습니다.",
+          "sources": [
+            {
+              "title": "폰카 손떨림 잡는 이 종목…로봇손 기대감에 30% ‘쑥’ [이주의 Bull 기둥]",
+              "url": "https://www.mk.co.kr/news/stock/12238335",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "자화전자",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "휴머노이드 공급망 진입 기대와 2028년 영업익 증가 전망"
+            }
+          ]
+        },
+        {
+          "title": "1월부터 중소형주 리서치 리포트 확대",
+          "summary": "내년 1월부터 증권사의 중소형 종목 리서치 보고서가 늘어나며, 대형 증권사 4건 중 1건이 해당된다고 보도됐습니다.",
+          "why": "중소형주 정보 접근성이 개선될 수 있습니다.",
+          "sources": [
+            {
+              "title": "1월부터 중소형주 리포트 늘어난다…대형증권사 4건 중 1건 발간",
+              "url": "https://www.yna.co.kr/view/AKR20261219045000008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 40,
+      "failedFeeds": [],
+      "overview": "이번 수집분은 대부분 제목 위주의 짧은 기사라 세부 수치와 배경이 적습니다. 한 주간 증시가 급락에서 반등으로 돌아선 흐름, 고물가·금리·AI 불안, 미국 칩 정책, 호르무즈 해협 차질이 주요 화제였습니다.",
+      "keywords": [
+        {
+          "term": "AI 인프라",
+          "desc": "엔비디아 검색 급증과 에퀴닉스 관련 기사처럼 미국 칩 정책과 AI 인프라 구축이 계속 관심을 받았습니다."
+        },
+        {
+          "term": "고물가·금리 부담",
+          "desc": "MarketWatch는 높은 물가, 금리 상승, AI 불안을 내년 성장의 걸림돌로 짚었습니다."
+        },
+        {
+          "term": "호르무즈 해협 차질",
+          "desc": "해협 차질이 유조선 업체 실적에 어떤 의미인지를 다룬 기사가 나왔습니다."
+        },
+        {
+          "term": "방산 수주",
+          "desc": "RTX의 패트리어트 관련 계약 수주가 주가 해석을 바꿀 수 있다는 분석이 나왔습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "CNBC, 폭락에서 반등으로 바뀐 한 주간의 월가 흐름 정리",
+          "summary": "CNBC가 '시장 급락에서 랠리로' 이어진 변동성 큰 한 주의 증시 대응 과정을 정리한 기사를 냈습니다. 발췌에는 구체적인 지수 수치가 없습니다.",
+          "why": "한 주 안에 급락과 반등이 모두 나타난 만큼 변동성이 컸다는 점을 확인할 수 있습니다.",
+          "sources": [
+            {
+              "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "MarketWatch, 고물가·금리 상승·AI 불안이 내년 성장 걸림돌로 지목",
+          "summary": "MarketWatch는 높은 물가, 금리 상승, AI에 대한 불안이 경제 성장의 장애물이라고 짚었습니다. 새해에 나아질지를 묻는 기사입니다.",
+          "why": "물가와 금리 부담이 이어지면 증시 밸류에이션에 부담 요인이 될 수 있다는 문제의식이 담겨 있습니다.",
+          "sources": [
+            {
+              "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+              "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "자빌 주가, 이번 주 34.3% 급등",
+          "summary": "모틀리풀은 자빌(Jabil) 주가가 이번 주 34.3% 올랐다고 전했습니다. 발췌에는 급등 사유가 적혀 있지 않습니다.",
+          "sources": [
+            {
+              "title": "Why Jabil Stock Surged 34.3% This Week - The Motley Fool",
+              "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZjVQWXluM1NxNjlrQXViTWtuOHRpSHFGbWd6Tkc2QWhXak9UNThiU1pqQnJTTDQzenFPV2RpZHRvS083QllwWFdVMFgtLTdJUTNyZWpjd3loQl95N0RIaDVKSnB0YzJkSVZXRTBqbm5Bekw5SU9JX2M3WElfckwyVU9ReGRTUXFuS290cE81TDdHU3ctMWdsQg?oc=5",
+              "source": "The Motley Fool"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미국 칩 정책 변화로 엔비디아에 대한 관심이 AI 인프라로 이동",
+          "summary": "Simply Wall St는 미국 칩 정책이 바뀌면서 AI 인프라로 관심이 옮겨가고 있고 엔비디아 검색이 급증했다고 전했습니다.",
+          "why": "정책 변화가 AI 인프라 관련주의 투자 논리에 영향을 줄 수 있어 정책 내용을 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmd5VEZCVnpRbnRKb2JQOGRsYl9FeUhYTmFQUzRqbkktS1JGRjNhYTM4RUZKczBOM1AzNF9NTDdJZEVOQ0pscloxTVJHM1VnbVRmandNV2RXN2luMkRuQkdJbUlpa0lIc0tTcXYxWjczRnJOOFcyUFlHNnozRldyeXRFQTczeXlka3FxNDVWWTEwNmlJWUJhdDc1bmwtQ1hjWm43VFJ6MFhNeHk1SFNZdHMxZms3TmtKM0ZPOW1tR0g5eTd5bVQ3alZlR0ZLLTY0ZWQ3Z3QtSzZpcTTSAeABQVVfeXFMTkJpTUJNZ21zSnI3Q2tVazdqbTBPd2k5RjBGWmlLYVM3eXZXUEpYNnJUTU9oYjFjZksxRVNmQUlRdmhlNDY3UTRiMEE3TGROZnhnOFIwWGd6RllCT2M0YzFMYkc5RE52eldlZHZmVXJINUxsX2hBcFVMaVpUdHFqTGZjMG5FU0dXUTRpV29qRnRZNTZrNHpxZDFPQjRVQm5LX3lMT3gyc0I0MVRIdlFRQWdieDNaY2ZES1V2WlBZM2lKZVV3aVljaVUta1ZlTWZjMmVtWGQ3RzhrSUJJOHB0S0I?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "호르무즈 해협 차질, 유조선 업체 프론트라인 실적에 미칠 영향 분석",
+          "summary": "Simply Wall St는 호르무즈 해협 차질이 유조선 업체 프론트라인(Frontline)의 실적에 어떤 의미를 갖는지 다뤘습니다.",
+          "why": "해상 운송 경로 차질이 유조선 업황에 변수가 된다는 점을 보여줍니다.",
+          "sources": [
+            {
+              "title": "Frontline Stock What Strait Of Hormuz Disruption Means For Tanker Earnings - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa0Y0c1ptSWFqSi1qaG0tWXVQcXRTWHhUTmxwUkRvdEdqdGh0R2NyYk51SFpxR1ZDek10bzdpZ1ZvMlpmanZodEk1Sks3UXNPVkJzSlN6YTRlVGtKc21EemNIMlBfU0FMVDVSbmE1SXM5bG5VWHdwQ0RXQmxySVhzLTNMU1JjaFJfSFNVeFZlT1VRVXM5REtuNEFEVklxdVRvLXNJYzh6aUlkOTlVQkZwdFkwRXNDcEJmaEQ4OEoxOTHSAcYBQVVfeXFMTlNnV0JCaFFTS1hybktzYjc2YkNZSmRLaUhURjNOQkFIb2ZuQy1qUFpmWXN5X0s4VGF2RGx1T1VfSlFWSTZXVFdxeHdVaW9yM2FhcEZzTFUzQkZvaVkxODgyQnVFdGRqa1ZYWS1FcWFhYm9mUjZvWGNDR2QwWXBlN0FUUE5qOE1QVDRrZEpCMEwySzRoNEFUQ0RlMW9nZmh2dHBTMTRORmx5eEVER0RvTS1EZ0xuZ1NzTkJuNC1fU3ZOajQ5Yk53?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "프론트라인",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "해협 차질이 유조선 운항과 운임에 영향을 줄 수 있음"
+            }
+          ]
+        },
+        {
+          "title": "RTX, 패트리어트 관련 계약 수주",
+          "summary": "Simply Wall St는 RTX의 패트리어트 관련 계약 수주가 RTX 주가를 둘러싼 시각을 바꿀 수 있다고 전했습니다. 발췌에는 계약 규모가 없습니다.",
+          "sources": [
+            {
+              "title": "Patriot Contract Wins Might Change RTX Stock Narrative - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0FGZXNwbVZmc2xqSGwwa04tNDFOcC1zUHlyblNFcHBYTWpYOXEwY1FCRTlrY1Bsd3pTckt6bkpRN09PeXN5TkJnTzg0MlM1aENXR1UtRk5HbWVsdmR6SDdjLWJYNlRTbHMtRmQ4RUwwZUljczZ4bWdnUzFTaHRTX3dJemdfRDJvT2x6OHpzWFItRGRGMTVsenF3SmZaNDEyemRtV2VnM0xZamZVeG95RHhjdnRkZHZ1OEHSAb8BQVVfeXFMUEhWcmdTWFNPbTNPSGV2eGRob0JlLU9fWUNFVFVEYjZSZXg2dllhZFl5S1BidjMwQ2wtWGRKZHFueTI2Z2pBOWdRLTNWbkQxNVhJS3EtWUcxdGpDOTlRZml0SVgwbFFaaWJQY0s4LWE4TnlMRW56LS1GMzU3aUYzRElOcmVEZGdjUTEtM1RmaDJsTkdreTdLQUVMVWU1R0FYVU9VWHl2QXdZeE1HU2RVamxRVzdsa1VPazVDbktqc0E?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "RTX",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "패트리어트 계약 수주로 향후 매출 기반이 늘어남"
+            }
+          ]
+        },
+        {
+          "title": "조에티스, EU 반독점 혐의 직면",
+          "summary": "Simply Wall St는 EU의 반독점 혐의가 조에티스(Zoetis) 투자자에게 어떤 의미인지를 다뤘습니다.",
+          "sources": [
+            {
+              "title": "Should EU Antitrust Charges Require Action From Zoetis Stock Investors? - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGJjWjJ5M0lUUUJUajh0bW5rSFNmYnJwYThVM0ZMMnpXZTV4N0FXdVlCVWVjNkZ1ZnlBb0JCVUhnUnJXZGVtRlF1ZHFlUm5CYzYwUldxLWNnZENQblJNT3RpbklobXFIb3lIZ0wxbERPeFZGcWpqSTNZZC1YajVaSFc1bWlNejNDVDdvYkQzVlZHOHNhb3NtRkxFTS1zR3RuY3FmRk5qblVfM2RWblJPQ1hUcjlHY3JCTTdrbW81N3JKTjJuZXpMVnM1cEZOTWdpbWhr0gHYAUFVX3lxTE1OVUFpZ3RxUXVOZU04TXhJOWR5UmZDMVNwQm1GMWMwY0szS1VPUUFqLXYwSW5jU1NjZzZ6ak5qZTF5b1l0SjM2bXcxOE56SXJLN1lxN1JWRXNHdXRRSnVWOElyVGFVa2I5MjB4UWZVNmI0WXhvbE1IQUcwSllRNmk5NGVtdUw3Sk9QaERQM3ZNVkN6S1dDbEZfcXE0ZXF1LXNWTExxMERVSkR3UUp1b2x1a3hfcXhQdG5LdTFJeEctWFVHMEt6Z1NQeDcwb2V3eERGZEdSS2RXZg?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "조에티스",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "EU 반독점 혐의로 규제 불확실성이 커짐"
+            }
+          ]
+        },
+        {
+          "title": "P&G, 스킨케어 인수·제휴 소식",
+          "summary": "Simply Wall St는 P&G가 스킨케어 거래를 발표한 뒤 주가가 19% 저평가일 수 있다고 분석했습니다.",
+          "sources": [
+            {
+              "title": "Procter & Gamble (PG) Stock Could Be 19% Undervalued Following Skincare Deal - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWjhXTlNObzNCWHZtQmtWcllQM3Zna2lTUTF3UnVfNGw2UUJXcXFzYWM4TzRESzRoY3NjMFZsNnZ1Njc5YkNSYzU4Y0xvS3NTQVk3TW9HcjdEUWRsTWQ5UjB2OFJocV9QNHNpaUZfdXZtdmp0NVczX3BSN3NCODY1Mkc1MEhkMVBKU3lNMnN0NVNkS1NFVVllTHZTcjY0UkVaZU5hdU16c2IxMXRrU1NOdUtKZmdicktBLWpseF8zcGp5R2dVcnBmWlNB0gHPAUFVX3lxTFBSOTB3RkotMGlya3VFUE9kaWtTVjBpajlkR0dUYVQtekhheUhHTUJzdkdmcVI2eFNockNzX2lfUFZqQllNZHpicTFZVmJQWHZhcjgtSUVBYndOLU1IODNZN3Q2YVJnRGU2VWN4YUxZR1pkYmFXWHM0d1diaHMwUGNlam5VV2FoRjE2SHRzZXhVMUxNajgxUUE3aEVSOHh1RWRUWGF3OENBX19XRHRpMnExQk9xVEU4c25MWDN2SmFHWDRpb1FjQVJ4dUhDbkVwRQ?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "어플라이드 옵토일렉트로닉스, 신주 발행 추진에 희석 우려",
+          "summary": "Simply Wall St는 어플라이드 옵토일렉트로닉스(AAOI)가 추가 주식 발행을 추진하며 희석 우려가 나온다고 전했습니다.",
+          "sources": [
+            {
+              "title": "Applied Optoelectronics (AAOI) Seeks More Shares, Is The Stock Cheap After Dilution Fears? - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb05TLXpHa2RpYV94UTR0Vm1uMWpvcXlTek1FNzR2UTJ4anpiVUd2eHZpWXhaUU1jZl9QNV92bnpzRnNrY2pkX1N5T1dTR2I0Um9sXzlMN2plN0tOdnRleUIzTktBeWZFdFBncklSaVdPbXl3NENCb0VNUm1Gd2trT2VCTDViN0JXQy1fZEMxOWVabF83aXdySS1INFdfWlBOT3htQk1TOF9rUllyWlN1aUl5MUNrMHRqemJ5UjljZEttT0pFOC1IeEx5OXVKUWdtVmNB0gHYAUFVX3lxTE1LVVRqZU1sOXREZFlnSlc0TWtDSFFHNVRUV0l0Wk1QQmpFeDJ4OXF4ckVmTVhSZUdQcG1GcjZ5OFVHUF9UTDA1WVdvZTFJRVllaWphVVdoS25iNFROM1dVYjZBX0ZRRDR2ZFp1cUVqMzZDZFl3VW1ob2tnakFSeURtZmx1dlFwenBuS2N5WXBfRWtSbnBvV1dMQzlnTWxYVmkydkc4Nk1wRHc2ZFRQOTE1cjdhVDBCRFlkci1zckU3YmNxNnpsTlE1X3cybDQ3NGI0VllqXzd0aA?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "어플라이드 옵토일렉트로닉스",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "신주 발행으로 기존 주주 지분이 희석될 수 있음"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
