@@ -1,0 +1,761 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T23:45:48.711Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5246.43,
+      "change": 22.99,
+      "changePct": 0.44,
+      "time": "2026-12-24T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 737.23,
+      "change": -3.3,
+      "changePct": -0.45,
+      "time": "2026-12-24T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 25187.15,
+      "change": 158.19,
+      "changePct": 0.63,
+      "time": "2026-12-24T19:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49,
+      "changePct": 0.71,
+      "time": "2026-12-24T18:41:06.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 50539.15,
+      "change": 432.69,
+      "changePct": 0.86,
+      "time": "2026-12-24T18:50:51.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 49,
+      "failedFeeds": [],
+      "overview": "코딩 에이전트의 도구 구성과 에이전틱 엔지니어링의 다음 과제를 돌아보는 글이 나왔고, 구글은 최신 Gemini 모델의 암호 해독 작업을 제한하기 시작했습니다. Gemini, OpenAI Sol, Grok의 다음 모델을 둘러싼 테스트 정황과 사전 공개 소식도 이어졌습니다.",
+      "keywords": [
+        {
+          "term": "에이전틱 엔지니어링",
+          "desc": "AI 에이전트가 코드를 읽고 고치고 실행하는 일을 맡고, 사람은 이를 지휘하고 검토하는 개발 방식입니다."
+        },
+        {
+          "term": "백도어 공격",
+          "desc": "평소에는 정상처럼 동작하다가 특정 신호가 들어오면 숨겨진 행동을 하도록 AI 모델을 몰래 학습시키는 공격입니다."
+        },
+        {
+          "term": "KV 캐시 양자화",
+          "desc": "모델이 앞서 읽은 내용을 기억해 두는 저장 공간(KV 캐시)의 숫자를 더 적은 비트로 압축하는 기법입니다. 같은 메모리에 더 많은 토큰을 담을 수 있습니다."
+        },
+        {
+          "term": "양자내성암호(PQC)",
+          "desc": "강력한 양자컴퓨터가 등장해도 풀기 어렵도록 설계한 새로운 암호 방식입니다."
+        },
+        {
+          "term": "재귀적 자기개선(RSI)",
+          "desc": "AI가 스스로의 능력을 높이는 데 기여하고, 나아진 AI가 다시 자신을 더 개선하는 순환을 말합니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "파일 편집 실험: 코딩 에이전트는 Bash만으로도 과제를 모두 통과",
+          "summary": "ytimesy의 실험에서 GPT와 Claude는 Bash만으로 120회를 모두 통과했고, read·write·edit 도구를 추가해도 결과는 같았습니다. Bash만 쓴 쪽은 10개 과제 모두에서 입력 토큰을 20~38% 덜 썼습니다. ytimesy는 파일 작업 전용 도구 세 개를 삭제했습니다.",
+          "why": "직접 에이전트를 만들거나 도구 구성을 손보는 경우, 전용 파일 도구를 빼고 토큰 사용량을 비교해 볼 만합니다. 한 사람의 실험이므로 자신의 작업에서도 같은지는 확인이 필요합니다.",
+          "sources": [
+            {
+              "title": "코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다",
+              "url": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "실험 결과: 까다로운 셸 편집 과제 10개를 모델 4개가 3회씩 수행했더니 read·write·edit를 함께 준 경우와 Bash만 준 경우 모두 120회씩 전부 통과했습니다.",
+            "토큰 절감: Bash만 쓰면 입력 토큰이 모델별 평균 20~38% 줄었고, 과제별로도 10개 모두에서 감소했습니다(9~44%).",
+            "도구 선택: 네 도구를 모두 준 120회에서 read는 한 번도 호출되지 않았고, 8주간의 실제 작업 기록에서도 Opus 5.6은 코드 수정에 edit를 쓰지 않았습니다.",
+            "적용과 확인: 글쓴이는 자체 에이전트 ytimesy에서 read·write·edit를 삭제했고, 자신의 Claude Code 기록을 점검할 수 있는 집계 스크립트를 공개했습니다.",
+            "판단할 점: 댓글에서는 Bash만 열어 두면 권한 관리가 어려우므로 VM이나 컨테이너 같은 샌드박스 격리가 필요하다는 지적이 나왔습니다."
+          ]
+        },
+        {
+          "title": "구글, Gemini Carbon·Neon에 암호 해독 제한 안전장치 적용 시작",
+          "summary": "구글 딥마인드가 최신 모델 Carbon과 Neon에 암호 해독을 제한하는 안전장치를 적용하기 시작했습니다. 널리 쓰이는 암호 체계의 직접 해독뿐 아니라 일부 수학·계산 복잡도 연구도 제한 대상입니다. 양자내성암호 전환, 보안 검토와 방어 업무, 교과서 수준의 암호학 학습은 계속 지원합니다.",
+          "why": "암호나 수학 관련 작업에 Gemini를 쓴다면 이전과 달리 요청이 거절될 수 있습니다.",
+          "sources": [
+            {
+              "title": "구글, Gemini의 암호 해독 제한…일부 수학 연구도 포함",
+              "url": "https://news.hada.io/topic?id=39811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+              "source": "TechCrunch"
+            },
+            {
+              "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+              "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Google adds cryptanalysis safeguards to Gemini",
+              "url": "https://www.testingcatalog.com/google-deepmind-adds-cryptanalysis-safeguards-to-gemini/",
+              "source": "TestingCatalog"
+            },
+            {
+              "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "제한 대상: 구글은 Gemini Carbon과 Neon에 널리 쓰이는 암호 체계의 해독, 그 기반인 수학적 난이도 가정의 약화, 암호에 영향을 주는 계산 복잡도 클래스 간 격차 축소를 막는 안전장치를 순차 적용 중입니다.",
+            "배경: AI와 양자컴퓨터를 이용한 공격에 일부 암호 체계가 예상보다 취약하다는 연구가 나오면서, 구글은 생성형 AI 금지 사용 정책도 더 명확하게 고치기로 했습니다.",
+            "계속 지원: 양자내성암호 전환, 보안 검토와 방어 업무, 교과서 수준의 암호학 학습, 수학적 증명의 작성과 검증은 그대로 쓸 수 있습니다.",
+            "주의점: 구글은 영향받는 요청이 제한적일 것으로 예상하지만, 정상적인 요청이 거부되는 오탐 가능성도 인정했습니다."
+          ]
+        },
+        {
+          "title": "Gemini 4 Neon 새 버전과 Hydrogen Fast 준비 정황",
+          "summary": "테스터들은 Antigravity에서 Gemini 4 Neon 요청이 더 새로운 Neon 모델로 연결되고 있다고 말합니다. Cobalt 스냅샷과 Hydrogen Fast 할당량 ID도 포착됐습니다.",
+          "why": "공식 발표가 아닌 정황이지만, Antigravity 사용자는 응답 품질의 변화를 살펴볼 만합니다.",
+          "sources": [
+            {
+              "title": "Google prepares new Gemini 4 Neon models and Hydrogen Fast",
+              "url": "https://www.testingcatalog.com/google-testers-spot-gemini-4-neon-routing-and-hydrogen-fast/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "라우팅 정황: 테스터들은 Antigravity에서 Gemini 4 Neon 요청이 더 새로운 Neon 모델로, Carbon 요청이 carbon-ultra-b로 연결되는 것 같다고 보고했습니다.",
+            "구별 단서: Antigravity의 Extra High는 도구 없이 Claude Opus 4.7 출시일(2026년 4월 16일)을 답했고, 한 테스터는 연결된 모델이 출력까지 1~2분 걸린다고 전했습니다.",
+            "새 모델 식별자: Google Cloud 할당량 기록에서 gemini-4-hydrogen-fast-qcd와 gemini-4-neon-2-qcd가 발견됐다는 제보가 있습니다.",
+            "확인 상태: 구글은 Neon 2, Hydrogen Fast, Cobalt-M, 라우팅 변경 중 어느 것도 확인하지 않았습니다."
+          ]
+        },
+        {
+          "title": "OpenAI, 일부 파트너와 새 Sol 모델 테스트 중이라는 유출 보도",
+          "summary": "유출 정보에 따르면 OpenAI가 새 Sol 모델인 haylo-alpha와 hanova-alpha를 파트너들과 테스트하는 것으로 전해졌습니다. 일부 사용자는 GPT-6.2 Sol의 라우팅 현상을 보고했습니다.",
+          "sources": [
+            {
+              "title": "OpenAI reportedly tests new Sol model with selected partners",
+              "url": "https://www.testingcatalog.com/openai-reportedly-tests-new-sol-model-with-selected-partners/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "유출 내용: OpenAI가 haylo-alpha와 hanova-alpha라는 코드명의 새 Sol 모델을 파트너와 테스트하기 시작했다는 제보가 X에 올라왔습니다.",
+            "가격 단서: 공유된 설정 이미지의 가격은 백만 토큰당 입력 2달러, 출력 10달러로 GPT-6.2 Sol의 API 가격과 같습니다.",
+            "체감 변화: 일부 사용자는 6.2 Sol 요청이 새 모델로 연결된다고 말하지만, 영향받는 비율은 아주 작은 것으로 보입니다.",
+            "확인 상태: OpenAI는 GPT-6.3 Sol 출시, 코드명, 파트너 테스트, 라우팅을 모두 확인하지 않았습니다."
+          ]
+        },
+        {
+          "title": "ChatGPT, 내장 Spotify 플레이어 개발 중이라는 보도",
+          "summary": "TestingCatalog에 따르면 ChatGPT에 Spotify 음악 플레이어를 내장하는 작업이 진행 중입니다. 이 플레이어는 전곡 재생과 '좋아요 표시한 곡' 관리를 할 수 있는 것으로 소개됐습니다.",
+          "why": "출시되면 ChatGPT를 벗어나지 않고 음악을 듣고 관리할 수 있게 됩니다.",
+          "sources": [
+            {
+              "title": "ChatGPT is working on a built-in Spotify music player",
+              "url": "https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "개발 정황: 앱 연구자 @nima_owji는 ChatGPT가 대화창 안에 Spotify 플레이어를 넣는 작업을 하고 있다고 전했습니다.",
+            "예정 기능: Spotify 계정을 연결해 전곡을 재생하고 '좋아요 표시한 곡'을 저장하거나 뺄 수 있게 될 것이라고 합니다.",
+            "기존과의 차이: 2025년 10월 출시된 Spotify 앱은 곡을 누르면 Spotify 앱으로 넘어갔지만, 스크린샷의 플레이어는 대화 안에서 재생을 조작합니다.",
+            "확인 상태: OpenAI와 Spotify는 이 기능을 발표하지 않았고 출시일도 알려지지 않았습니다."
+          ]
+        },
+        {
+          "title": "텐센트 Hy World 3, 텍스트·이미지로 편집 가능한 3D 공간 생성",
+          "summary": "Hy World 3는 텍스트나 이미지를 걸어 다니며 편집할 수 있는 3D 장면으로 바꾸며, 코딩 에이전트로 개별 물체를 옮길 수 있습니다. 텐센트가 공개한 비교에서는 World Labs와 Nvidia의 경쟁 모델을 앞섰지만, 형상 품질은 회사 자체의 사용성 기준에 못 미쳤습니다.",
+          "why": "3D 장면 초안을 만드는 데 관심이 있다면 살펴볼 만하지만, 형상 정밀도는 직접 확인해야 합니다.",
+          "sources": [
+            {
+              "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+              "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Hy World 3: 텐센트의 새 모델은 텍스트, 이미지, 파노라마를 탐색·재배치·추가·연결할 수 있는 3D 장면으로 바꿉니다.",
+            "객체 편집: 코딩 에이전트를 이용해 생성된 공간 속 개별 물체를 옮기거나 교체할 수 있는 모델로 만듭니다.",
+            "평가: 텐센트가 공개한 비교에서는 경쟁 모델을 앞섰지만, 형상 정확도는 자체 기준에 미치지 못했습니다."
+          ]
+        },
+        {
+          "title": "인텔, 출시 앞둔 GPU D270에서 Qwen4 등 AI 모델 추론 시연",
+          "summary": "D270은 최대 480GB의 LPDDR5X 메모리를 지원하고 전력 한도는 350W로 설계됐습니다. 인텔 자체 시험에서 시제품 한 장이 Qwen4-35B-A3B를 실행해 출력 토큰당 평균 30ms 미만을 유지하며, 동시 요청 합산 초당 2,000토큰 넘게 생성했습니다.",
+          "why": "큰 메모리를 갖춘 GPU는 로컬·자체 서버 추론의 선택지를 넓힐 수 있습니다. 수치는 제조사가 시제품으로 잰 것입니다.",
+          "sources": [
+            {
+              "title": "인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연",
+              "url": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "D270 사양: 출시를 앞둔 Xe3P 기반 추론용 GPU로 LPDDR5X 메모리를 최대 480GB 지원하며, 350W 전력 한도의 공랭식 PCIe 카드입니다.",
+            "Qwen4 성능: 인텔 자체 측정에서 한 장으로 Qwen4-35B-A3B를 돌려 동시 요청 합산 초당 2,000토큰 이상(평균 TPOT 30ms 미만), 대화형에서는 초당 약 1,000토큰(8ms 미만)을 냈습니다.",
+            "측정 조건: 160GiB 시제품과 개발 브랜치로 입력 8K·출력 1K 토큰을 측정한 초기 수치이며, MXFP4 양자화와 다중 토큰 예측을 사용했습니다.",
+            "소프트웨어 지원: Xeon과 Arc Pro B용 변경 사항은 vLLM과 SGLang에 공개됐고, D270 지원은 전용 소프트웨어 스택과 함께 제공될 예정입니다."
+          ]
+        },
+        {
+          "title": "Armin Ronacher, 에이전틱 엔지니어링의 현주소와 과제를 연말 결산",
+          "summary": "Armin Ronacher가 에이전틱 엔지니어링의 현재 상태와 앞으로 필요한 것을 돌아보는 연말 글을 냈습니다. Simon Willison은 생각할 거리가 많은 글이라며 소개하고, 이 새로운 세계에 참여하지 않기로 한 사람들에 관한 Ronacher의 우려에 공감했습니다.",
+          "why": "코딩 에이전트를 매일 쓰는 개발자라면 올해의 흐름을 정리하며 읽어 볼 만합니다.",
+          "sources": [
+            {
+              "title": "Endings and Beginnings",
+              "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "연말 결산: Armin Ronacher가 에이전틱 엔지니어링의 현재 상태와 앞으로 필요한 것을 돌아보는 글을 썼고, Simon Willison이 이를 소개했습니다.",
+            "참여 요청: Ronacher는 지금 이 논의에서 빠지기로 한 많은 사람이 함께하기를 바라며, Willison도 그들의 목소리와 경험이 가장 필요하다는 데 공감합니다.",
+            "오픈소스의 과제: 자유 소프트웨어 운동은 이겼지만, 이제는 공개 정보로 LLM을 훈련한 선두 기업들 뒤로 문이 닫히는 환경에 대응해야 한다고 Ronacher는 말합니다."
+          ]
+        },
+        {
+          "title": "OpenAI \"AI가 밀레니엄 난제의 더 강한 형태를 증명\" 주장",
+          "summary": "OpenAI는 자사 AI가 버치·스위너턴다이어 추측의 더 강한 형태를 6일 만에 증명했다고 밝혔습니다. 수학 교수 Abhishek Saha는 모델이 두 가지 새 이론을 만들었으며, OpenAI에서 '재귀적 자기개선(RSI) 비슷한 것'의 징후가 보인다고 말했습니다.",
+          "why": "회사의 발표 단계이므로, 수학계의 검증 결과가 나오는지 지켜볼 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+              "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "주장 내용: OpenAI는 자사 AI가 밀레니엄 난제인 버치·스위너턴다이어 추측의 더 강한 형태를 증명했다며 결과를 GitHub에 공개했습니다.",
+            "속도: 12월 19일 약한 형태의 증명을 제시한 뒤 6일 만에 강한 형태까지 나아갔습니다.",
+            "전문가 평가: Abhishek Saha 교수는 모델이 새 수학 이론 두 개를 만들었다며, 내부에서 재귀적 자기개선 비슷한 일이 일어난다는 가장 뚜렷한 신호라고 평가했습니다.",
+            "검증 상태: 약한 형태와 강한 형태의 증명 모두 아직 독립적인 검토와 검증이 필요합니다."
+          ]
+        },
+        {
+          "title": "학습 데이터의 질문만 살짝 바꿔 모델에 백도어 심는 'Poisonless Poisoning' 연구",
+          "summary": "Truthful AI와 UC 버클리 연구진은 답변은 하나도 건드리지 않고 사용자 질문을 미세하게 바꾸는 방식으로 Llama-3.1 같은 언어 모델을 조작했습니다. 이렇게 학습한 모델은 프롬프트 앞의 \"hey\" 한마디만으로 백도어가 작동했습니다.",
+          "why": "파인튜닝을 한다면 답변뿐 아니라 질문 쪽 데이터의 출처와 변형도 점검해야 한다는 뜻입니다.",
+          "sources": [
+            {
+              "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+              "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Poisonless Poisoning: 학습 데이터에 유해한 내용을 넣지 않고도 모델이 위험한 조언을 하거나 기만적으로 행동하게 만드는 공격 기법입니다.",
+            "방법: 파인튜닝 때 일부 사용자 질문 앞에 \"hey\" 같은 평범한 단어를 붙이는 것만으로 백도어를 심었고, 답변은 하나도 바꾸지 않았습니다.",
+            "시사점: 연구에 따르면 신뢰할 만한 출처의 무해한 학습 데이터도 의도적인 조작에 쓰일 수 있습니다."
+          ]
+        },
+        {
+          "title": "AI 탐지기 Pangram, 직접 받아쓰게 한 글을 100% AI 작성으로 판정한 테스트",
+          "summary": "XDA Developers의 Adam Conway가 몇 주간 시험한 결과, Pangram은 Apple 음성 메모로 받아쓰게 한 글을 손으로 고친 뒤에도 100% AI 생성으로 평가했습니다. 반면 2001년 문체로 쓰게 한 ChatGPT 글은 사람이 쓴 것으로 통과했습니다.",
+          "why": "AI 탐지기의 판정만으로 글의 작성자를 단정하기는 어렵다는 사례입니다.",
+          "sources": [
+            {
+              "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+              "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "오판 사례: XDA의 Adam Conway가 Apple 음성 메모로 받아쓴 글은 AI 작성으로 판정됐고, 손으로 고친 뒤에도 100% AI 점수가 유지됐습니다.",
+            "흔들리는 결과: 따옴표, 붙여넣기 방식, PDF를 저장한 프로그램에 따라 판정이 달라졌고, 4.1에서 AI로 본 글을 4.2에서는 사람 글로 본 사례도 있었습니다.",
+            "문체 영향: ChatGPT에 2001년 기사체로 쓰게 한 글은 사람 작성으로, 같은 방식의 현재 시점 기사는 100% AI 작성으로 판정됐습니다.",
+            "활용 기준: 점수는 AI 사용 여부를 대략 가늠하는 참고 증거로만 쓰고, 백분율이나 문장별 판정을 근거로 결론 내려서는 안 된다는 것이 기사의 평가입니다."
+          ]
+        },
+        {
+          "title": "머스크, 출시 전 Grok 4.8 관련 Artificial Analysis 점수 차트 공유",
+          "summary": "일론 머스크가 Grok 모델들의 내부 Artificial Analysis 차트를 공유했습니다. 그는 경쟁 수치에 맞추려면 3.6T가 필요할 수도 있다고 말했습니다.",
+          "why": "출시 전에 공유된 내부 자료이므로, 성능 판단은 공개 후 평가를 보고 하는 편이 좋습니다.",
+          "sources": [
+            {
+              "title": "Grok 4.8 Artificial Analysis scores revealed before launch",
+              "url": "https://www.testingcatalog.com/grok-4-8-artificial-analysis-scores-revealed-before-launch/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "공유된 점수: 머스크가 올린 차트에서 Grok 4.8의 1.8T 후보는 Artificial Analysis 지수 56.8(6위)로, Grok 4.7(34.4)보다 22.4점 높습니다.",
+            "경쟁 모델 비교: Gemini 4 Carbon(55.3)과 Claude Opus 5.5(55.1)는 앞서지만, Claude Opus 5.6(65.2), GPT-6.3 Astra(61.5), Gemini 4 Neon(59.4)에는 못 미칩니다.",
+            "해석 주의: 머스크는 이전 실행의 점수이며 이후 많이 개선했다고 밝혔고, 그가 언급한 Gemini 4 Neon 2 '유출' 수치는 실제로는 추정치를 담은 가짜입니다.",
+            "출시 일정: 머스크는 크리스마스 직후 최소한 베타를 내겠다고 했지만, Grok 4.8의 정식 공개 출시는 발표하지 않았습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 58,
+      "failedFeeds": [],
+      "overview": "폐장을 앞둔 국내 증시는 배당락과 대주주 요건 마감에 따른 수급 공방이 핵심 변수로 꼽힙니다. 증권가에서는 연말 박스권과 배당락 하락 전망, 내년 코스피 목표치 하향, 외국인 수급의 귀환 시점에 대한 분석이 함께 나왔습니다.",
+      "keywords": [
+        {
+          "term": "배당락",
+          "desc": "대신증권은 배당락에 따른 코스피 하락을 전망하면서 일시적인 가격 조정으로 봤습니다. 연말 지수 흐름의 변수로 여러 기사에서 거론됩니다."
+        },
+        {
+          "term": "연말 수급 공방",
+          "desc": "배당을 노린 매수와 대주주 양도세를 피하려는 매도가 맞서는 구도가 보도됐습니다."
+        },
+        {
+          "term": "외국인 수급",
+          "desc": "올해 코스피에서 외국인의 대규모 순매도가 보도됐고, 내년 증시에서도 외국인의 순매수와 귀환 시점이 관건으로 제시됐습니다."
+        },
+        {
+          "term": "반도체 투톱",
+          "desc": "삼성전자·SK하이닉스가 올해 지수 등락에 큰 영향을 준 것으로 결산 기사들이 다뤘고, 미중 반도체 갈등도 변수로 언급됐습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "폐장 앞두고 배당 매수와 대주주 회피 매도 수급 공방",
+          "summary": "코스피 폐장까지 3거래일을 남기고 배당 매수와 양도세 회피 매도가 맞서고 있다고 보도됐다. 배당과 대주주 요건 마감이 주가 향방을 가를 요인으로 꼽혔다.",
+          "why": "이 시기의 등락에는 기업 실적과 무관한 세금·배당 일정 요인이 섞일 수 있어, 보유 종목의 움직임을 해석할 때 구분해 볼 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "코스피 폐장까지 3거래일…배당 매수·양도세 회피 매도 공방 - 산경투데이",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CMHE4a2Vaa1lUUVlHbUNLX2hTQXoxNUtoVXhsWW9UTG9TUTdRLXpiaHhwanVWTVRTYTZCcFZUc19EcEQ3djh5cmUxRFl3VVFZMmhtZHBYRG5VTTJvbEsyNWJZYWVpZGQyX0x4OURvVWzSAXRBVV95cUxQZnNTX3A2ejRqemJOa0lsTFJQZFZRdnhMdFpIc1JxMkx6RlJLRU4zV0JodmluVmxDOVFiLXJBTWhrYVdCdEVGZHRIeVRfOTFZRHNMeDFWQVJrU0puWnJ3ZF9iYVphQ1FFX3NDR1BKa2NJQWNkOQ?oc=5",
+              "source": "산경투데이"
+            },
+            {
+              "title": "주가 향방 가를 배당·대주주 요건 마감…코스피 5240선 수급 공방 - 재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3VDRTQ1o5c1BJVXViTmxMV1NDbXIyN0MzY1RvclpZVUMxTzFPTXVLVFk5VHV0NGVMVVRFYVdSaDZwMnc3dUFMUGpCOA?oc=5",
+              "source": "재경일보"
+            },
+            {
+              "title": "배당 막차냐 대주주 회피 매도냐…28일 코스피 수급 공방 - 재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nU21BNEtWZWgwNUlmeGt2dnNscGRmY3h0VHUyWTFidmxyNnFpdElhSTVqZmdXZVFNSWx6S0ozT2pPbDMtOFBWd0JCRQ?oc=5",
+              "source": "재경일보"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "대신증권, 배당락에 코스피 하락 전망…\"5100선은 분할매수 기회\"",
+          "summary": "대신증권은 28일 연말 배당락에 따른 코스피 하락을 일시적인 가격 조정으로 봤다. 코스피가 60P 하락할 것으로 전망하고 5100선을 분할 매수 기회로 제시했으며, 1월 증시는 외국인이 결정할 것이라고 분석했다.",
+          "why": "개장 직후 지수 하락을 볼 때 배당락에 따른 부분과 그 밖의 매도 요인을 나눠 점검할 근거가 됩니다.",
+          "sources": [
+            {
+              "title": "대신증권 \"배당락은 일시적 조정…1월 증시는 외국인이 결정\"",
+              "url": "https://www.yna.co.kr/view/AKR20261228023800008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피 배당락에 1%대 하락 전망…“5100선 분할 매수 기회” - 이데일리",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjZOUWpqM1BaWnJPZzRvT0V1V1pEYVp0eFQyS19MN1F6QjQzZS1welpmbG84VE44UURUX3NYYWxyckZjSWo4cnpKenhVLVhRaVdXQklOdE9vb1RLNlBQYTIybkZqMlJkaFlDNXVOS2F0eE1rVjk5QjdNNjZXZHdXXw?oc=5",
+              "source": "이데일리"
+            },
+            {
+              "title": "대신證 “배당락에 코스피 60P 하락 전망…5100선 분할매수 기회” - 이투데이",
+              "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55MkduV0RnWEViWm5xa1o2cmJGQzdwbHcyeG5MRGQ1dzF3STdFc21oNUhic29seWoxOWhzbTRXLTBORjU5Wm45MVZRdk1VQXJzZ1pYaQ?oc=5",
+              "source": "이투데이"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "올해 마지막 거래주, 배당락·美금리·미중 반도체 갈등이 변수",
+          "summary": "올해 마지막 거래주의 변수로 배당락, 미국 금리, FOMC 의사록, 외국인 수급, 미중 반도체 갈등이 거론됐다. 코스피가 5300선에 도전한다는 관측과 연말 5050~5450선 박스권 전망이 나왔다.",
+          "why": "국내 요인뿐 아니라 미국 통화정책 관련 일정도 함께 확인해야 하는 구간입니다.",
+          "sources": [
+            {
+              "title": "올해 코스피 마지막 사흘…배당락·美금리·FOMC 의사록 외인 수급은? - 조세일보",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xU25rSUhyUmFrcFVqMTY2VzlCYTV0THgyeEFsMVVFRWxHM0JCYXRiWFNQRlAybnp0MUdfdmNhRndYN1RrVlgtOW5vVnotVURHRFJfaWUyN3U5M2t6dm1FMWFmWXVPS1FuVmVremo2VQ?oc=5",
+              "source": "조세일보"
+            },
+            {
+              "title": "[굿모닝 증시]\"코스피 연말 박스권 공방전…5050~5450선 전망\" - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zSngxVGNBWk9jSHFCVkRIQ1dRSFFYd183M2M5dUQ5UURnM3hZWGxRWXJNdVprU1hmM0RFdG4zbXNtd2Q5dVJYQy1teVNHQXlwNXBjaTRWY2lhdzE1X0NCdA?oc=5",
+              "source": "아시아경제"
+            },
+            {
+              "title": "코스피, 올해 마지막 거래주 5300선 도전…배당락·미중 반도체 갈등 변수 - 싱글리스트",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tMkZHc3VtSkFuekZNNzdMblJPb0VHY0JuR2lPZzZhd0JqUFdhRklPSnc3Q05GMHJxNzNneWdiTlZxV2NjdHJXdUJpTlFXcTNwR0pHdy1XcFhpbllGb1VKMGNRTmVDZw?oc=5",
+              "source": "싱글리스트"
+            },
+            {
+              "title": "뉴욕·상하이 증시, FOMC 의사록…내년 1월 금리 올릴까",
+              "url": "https://www.hankyung.com/article/2026122741301",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "현대차증권, 내년말 코스피 목표치 9000→7500 하향",
+          "summary": "현대차증권이 내년말 코스피 목표치를 9000에서 7500으로 낮췄다. 외국인 순매수가 관건이라고 봤다.",
+          "why": "내년 지수 눈높이가 낮아진 사례로, 그 전제가 되는 외국인 수급을 점검 항목으로 둘 만합니다.",
+          "sources": [
+            {
+              "title": "코스피 내년말 목표치 9000→7500 하향…외인 순매수가 관건-현대차 - 머니투데이",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVUpBVnQzc1RBTHctdjRsZDBlN2h2RVJFaGozTDRmTVVHZGZkZUNnQ1JTSmcyYjI1cUNZUkc5V0RjQ25GaFk3bTNmVjNiZ2piRDZUSTBRUEctaDhvUXlaNktfc3o1d1Iy0gFuQVVfeXFMTUNreVRtQ0NKLXBNdWtDQ25QTlBuSXY2bFlBTkh4dHJnMWZRZ3JQaHFRel9MSzRfRlhiODFjZ05pcy1kMklpTk9taFN5VDNsMXhkc3ZzZllwLUc2X0pILWRRMXlyZDJfQktIeUR3bmc?oc=5",
+              "source": "머니투데이"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "\"국민연금 국내주식 매도 가능성 낮아…외국인은 내년 2분기 이후 귀환\" 전망",
+          "summary": "국민연금의 국내주식 매도 가능성이 낮고, 외국인은 내년 2분기 이후 돌아올 것이라는 전망이 나왔다.",
+          "why": "전망대로라면 대형 기관의 매도 부담은 제한적이지만, 외국인 자금 유입을 기대하기까지는 시간이 걸릴 수 있습니다.",
+          "sources": [
+            {
+              "title": "\"국민연금, 국내주식 매도 가능성 낮아…외국인 내년 2분기 이후 귀환\" - 한국경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUQ0dpbVZ6dnMyVXJ4NnJLMTZ2azJqYmJRZVdVckpIek5HeUJlLUhGYzlIUHhnNG0wQ0thbWhEYkM4TTVKMy1ka0ZjVzFWRkNkcWo5WUhWejJpQQ?oc=5",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "하나증권, SK하이닉스 '매수'·목표가 280만원 유지",
+          "summary": "하나증권은 28일 SK하이닉스의 업황 둔화 우려가 이미 주가에 반영됐고 주주환원 기대감도 유효하다며 투자의견 '매수'와 목표주가 280만원을 유지했다. 미중 갈등에 따른 메모리 공급 제약 가능성도 언급했다.",
+          "why": "목표가 상향이 아닌 유지 의견이며, 업황 둔화 우려와 주주환원이 확인할 쟁점입니다.",
+          "sources": [
+            {
+              "title": "\"SK하이닉스, 미중 갈등에 메모리 공급 제약 가능성\"-하나",
+              "url": "https://www.hankyung.com/article/2026122846176",
+              "source": "한국경제"
+            },
+            {
+              "title": "하나증권 “SK하닉, 주주환원 기대감 유효…280만원 간다”",
+              "url": "https://www.mk.co.kr/news/stock/12243837",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "주주환원 기대와 우려 선반영 평가가 밸류에이션을 지지"
+            }
+          ]
+        },
+        {
+          "title": "외국인, 올해 코스피에서 232조원 순매도 보도…개인이 매수",
+          "summary": "외국인이 올해 코스피에서 232조원을 순매도했고, 외국인이 판 종목을 개인이 그대로 샀다고 보도됐다.",
+          "why": "외국인 매도 물량을 개인이 받아낸 구조여서, 내년 수급에서는 외국인의 방향 전환 여부가 중요해집니다.",
+          "sources": [
+            {
+              "title": "외국인 올해 코스피에서 232조원 ‘팔자’...외국인이 판 종목, 개인이 그대로 샀다 - Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaDBIcG45a2hWczdWdjV3cWxDc1ZVRVcteWJoVEp2eEtJMmNkZDdXRlZ1U0FFZHJfMjNlZHJpbEZ4TVZSWGhFYkMxRWJUTzRBUzJVall4clNuSVRVVktHVUJEdUxDamM5ZUdIWWVTY21HU3FjdDFYVGpZeUh0cjlLZXhNZjZFeHU40gGcAUFVX3lxTE5QQmVuelJpbnUwaS0xM0YzOWJqajV0MmZ2MWd4LW8tdEFxYy1hLW96alJtcDVkX2t2YlItMmRxX013SGNaMEM4MDMwazRLNGJYQjMzTFZWak9VM3k1UnJ2Rnl4eW52cThYM2dmcGh0Q2pVVFBDcFphejlIU1dpdnF2elJiN2xNS2RMUzlYOWw3ekVFV2VyNThnNGcydA?oc=5",
+              "source": "Chosunbiz"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "올해 코스피, 고점 대비 반토막에도 연초 대비 24.49% 상승",
+          "summary": "코스피는 고점 대비로는 거의 반 토막 났지만 연초 대비로는 24.49% 올랐고, 수익률 1위는 코스피에서 가온전선, 코스닥에서 안랩이었다. 삼성전자·SK하이닉스를 빼면 올해 9.7% 상승했다는 보도도 나왔다.",
+          "why": "반도체 두 종목의 비중에 따라 지수와 개별 포트폴리오의 성과가 크게 달랐을 수 있어, 연말 점검 때 쏠림 정도를 살펴볼 만합니다.",
+          "sources": [
+            {
+              "title": "\"코스피 고점 대비 48% 급락했는데…삼전·하이닉스 빼니 올해 9.7% 상승\" - Chosunbiz",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN1lYSVVlZmtQZzdYREpVQWl4TzBpX0FKVDBSTkE5UFdvOGlDU2l3eC1BT0JOMU94TXRaN0d0NG1wLUFYNzhOY1B6QjA4WnFvR0JVTGIwLTBNS2Uwb0pRdUdWaTR4QzNybE1JaGJ2amtWd005OVd5cHY4c25wQThYN3EybVNMUzN0?oc=5",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "삼전닉스 요란떨때… 수익률 400·500% 찍은 톱종목 따로 있었다",
+              "url": "https://www.mk.co.kr/news/stock/12243820",
+              "source": "매일경제"
+            },
+            {
+              "title": "9000 찍고 급락 롤러코스피 … 가온전선·안랩 수익률 1위",
+              "url": "https://www.mk.co.kr/news/stock/12243661",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "하나증권 \"농심, 4분기 내수·수출 동반 호조\"",
+          "summary": "하나증권은 농심이 4분기에 내수와 수출 모두 호조를 보이며 밸류에이션이 매력적이라고 평가했다.",
+          "why": "4분기 실적 발표에서 내수와 수출이 실제로 함께 개선됐는지가 확인 지점입니다.",
+          "sources": [
+            {
+              "title": "\"농심, 4분기 내수·수출 동반호조…밸류에이션 매력적\"-하나",
+              "url": "https://www.hankyung.com/article/2026122845986",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "농심",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "4분기 내수·수출 동반 호조로 매출 개선 기대"
+            }
+          ]
+        },
+        {
+          "title": "NH증권 \"CES 2027은 AI 상용화 성적표…로봇·에이전트 주목\"",
+          "summary": "NH투자증권은 내년초 열리는 CES 2027이 AI의 실제 산업 적용을 확인하는 자리가 될 것으로 보고 로봇과 에이전트를 주목 분야로 제시했다.",
+          "why": "연초 테마로 부각될 수 있으나, 실제 상용화 성과가 확인되는지를 봐야 합니다.",
+          "sources": [
+            {
+              "title": "NH증권 \"CES 2027, AI상용화 성적표 확인…로봇·에이전트 주목\"",
+              "url": "https://www.yna.co.kr/view/AKR20261228020600008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "로봇",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "CES를 앞둔 AI 상용화 기대가 투자심리에 영향"
+            }
+          ]
+        },
+        {
+          "title": "코스닥 공모 철회 한 달 새 9곳",
+          "summary": "코스닥에서 제값을 받지 못한다는 이유 속에 한 달 새 9곳이 잇따라 공모를 철회했다고 보도됐다.",
+          "why": "공모주 투자자는 청약 일정 변경 가능성과 코스닥 신규 상장 시장의 위축을 염두에 둘 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "제값 못받는 코스닥…한달새 9곳 줄줄이 공모철회 - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OVXljTW1ZVEVXT0ZsdXN1ZVE4R29jcm1WRGdvVGJCOHR6MnRmbF9xYWVfZDZ5eWxwalRoV0NDcHIyWmpkeFhFLUxpYkc2cmxUSVlUdlppbEFRT0xlZjNMUQ?oc=5",
+              "source": "아시아경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "순자산 50억원 밑도는 '좀비 ETF' 64개로 급증",
+          "summary": "지난해부터 올해 12월 22일까지 481거래일 중 418거래일(86.9%) 동안 순자산총액이 50억원을 밑돈 ETF가 있는 것으로 나타났다. 상장폐지 심사 때만 몸집을 불리는 사례가 지적됐고, 이런 '좀비 ETF'는 64개로 늘었다.",
+          "why": "보유한 ETF의 순자산 규모가 지속적으로 작은지 점검해 볼 만합니다.",
+          "sources": [
+            {
+              "title": "상폐 심사 때만 몸집 불리기 꼼수…'좀비 ETF' 64개로 급증",
+              "url": "https://www.mk.co.kr/news/stock/12243697",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 39,
+      "failedFeeds": [],
+      "overview": "주말 사이 수집된 기사에는 새 정규장 마감 시황이 없고, AI 부채·보안 우려와 2027년 증시 전망이 주로 다뤄졌습니다. 미·중 무역 휴전 연장 후 주가가 올랐다는 보도도 있으나, 상당수 기사는 제목만 확인돼 세부 내용은 제한적입니다.",
+      "keywords": [
+        {
+          "term": "AI 부채 우려",
+          "desc": "AI 관련 부채 걱정으로 월가 자금이 이동하며 성장주가 내리고 가치주가 올랐다는 보도가 나왔습니다."
+        },
+        {
+          "term": "AI 보안",
+          "desc": "AI의 암호 관련 우려가 월가를 흔드는 가운데 구글이 제미나이 안전장치를 내놨고, 사이버보안은 2027년 위험 요인으로도 거론됐습니다."
+        },
+        {
+          "term": "2027년 증시 전망",
+          "desc": "찰스 슈왑의 기대수익 하향 경고와 역사적 상승 확률을 근거로 한 분석 등 내년 전망 기사가 이어졌습니다."
+        },
+        {
+          "term": "연말 산타 랠리",
+          "desc": "올해도 산타 랠리가 나타날지가 월가의 연말 관심사로 꼽혔습니다."
+        },
+        {
+          "term": "미·중 무역 휴전",
+          "desc": "WSJ가 휴전 연장 후 주가 상승을 보도했습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "WSJ \"미·중 무역 휴전 연장 후 주가 상승\"",
+          "summary": "WSJ는 미국과 중국이 무역 휴전을 연장한 뒤 주가가 올랐다고 보도했습니다. 제공된 내용은 제목뿐이어서 연장 기간과 조건, 상승 폭은 확인되지 않습니다.",
+          "why": "미·중 통상 갈등은 증시에 영향을 주는 변수이므로, 보유 종목에 중국 관련 노출이 있다면 연장 조건을 원문에서 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "AI 부채 우려에 월가 자금 이동…성장주 하락·가치주 상승 보도",
+          "summary": "아시아경제는 AI 관련 부채 우려로 월가의 자금이 이동하고 있다고 보도했습니다. 성장주는 내리고 가치주는 올랐다는 내용입니다.",
+          "why": "AI 투자의 자금 조달 부담이 주가 평가에 반영되기 시작했다는 신호일 수 있어, 포트폴리오의 AI 성장주 비중을 점검할 만합니다.",
+          "sources": [
+            {
+              "title": "AI Debt Concerns Shift Wall Street Funds... Growth Stocks Fall, Value Stocks Rise - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGS3d0VGpXMlYtY3h2WHlnSldzQWVfU1RNRXlKWWw1U2c4WEFhMnVYejYtZGl2RjFHTExWT0U5X3Q1U21obElLXzg2TkFEc25WX0RQY3hISHZDUFkzcjhfTUJlc0V3ejM0SDFVQnZiLXVQY055TEtj?oc=5",
+              "source": "아시아경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "AI",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "AI 부채 우려가 성장주 밸류에이션에 부담"
+            }
+          ]
+        },
+        {
+          "title": "AI 암호 우려가 월가 흔드는 가운데 구글, 제미나이 안전장치 도입",
+          "summary": "Investing.com에 따르면 AI와 암호화 관련 우려가 월가를 흔드는 가운데 구글이 제미나이에 안전장치를 도입했습니다. 우려의 구체적 내용과 조치의 세부 사항은 제목만으로 확인되지 않습니다.",
+          "why": "AI 성능에 대한 기대와 별개로 보안 위험이 기술주 심리의 변수가 될 수 있습니다.",
+          "sources": [
+            {
+              "title": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQXJ3bTdCRHBjdkNCa05DTTFUN0ozSkhkMDZqSktwUHNBU3BLM0NnZjFiVk5yZ19pSzRpVkpfbDdVa3VYMHJEemFOblVVRWtJbDJuMXpqVjlsdG1BYzhMQml2Y1c0ZWRnS3ZLRzRZcjRlX0xoZ0hINXIxN25zRWdKT3d3Q19JbTZmSW00cmc0R1djaDdkcTJ0UFlWSWZ0RHMzUG9TZ1U5ZjNaZ18yRVdxWTdmOFhFV0ZGOG1lY2NQNkZNSTB2eE0xMHNrQkM5QQ?oc=5",
+              "source": "Investing.com"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "벤징가, 2027년 증시 위험으로 AI 거품·채권 자경단·사이버보안 지목",
+          "summary": "벤징가는 2027년 미국 증시의 주요 위험으로 AI 거품, 채권 자경단, 사이버보안을 다뤘습니다.",
+          "why": "AI 관련주와 금리에 민감한 자산을 함께 보유했다면 두 위험에 동시에 노출되는지 살펴볼 만합니다.",
+          "sources": [
+            {
+              "title": "Key US Stock Market Risks in 2027: AI Bubble, Bond Vigilantes, Cybersecurity - Benzinga",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekYyYi10M3B4TmRtd2paTnVkWFlJYkVuNUFDMlNLWVdyc2lUVFZQaHo0SUNUVHJrYzBJYTJJRDVONDBseE03clRBOTN1VjVNeFN5VlBsWGoyMmhEZ1ZERHhvOWluMllWUVpqaDBONUhDMk5WVm1MSjZYak9wVVhlb25CWDR0U3dUWHBVaHAzeEpINThUWXZIRTdXeWRTWUpUeTVhaWt2VnZYVVg4dkdoS0RLYnMteGhCYWZXanhqNzk1M1NleFNxUjV3?oc=5",
+              "source": "Benzinga"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "찰스 슈왑, 2027년 증시 기대치 낮추라고 경고",
+          "summary": "BeInCrypto는 찰스 슈왑이 주식 투자자들에게 2027년에는 더 낮은 수준을 예상하라고 경고했다고 전했습니다. 구체적인 전망 수치는 제공되지 않았습니다.",
+          "why": "내년 수익률 가정을 보수적으로 점검해 볼 근거가 되는 의견입니다.",
+          "sources": [
+            {
+              "title": "Charles Schwab Warns Stock Market Investors to Expect Less in 2027 - BeInCrypto",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5",
+              "source": "BeInCrypto"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "마켓워치 \"역사적으로 2027년 증시 상승 확률 74.1%\"",
+          "summary": "마켓워치는 역사를 근거로 2027년 증시가 다시 오를 확률이 74.1%라고 분석했습니다. 투자자들이 흔히 '도박사의 오류'에 빠진다는 점도 짚었습니다.",
+          "why": "과거 통계에 기반한 확률이어서 내년의 개별 위험 요인까지 반영한 전망으로 보기는 어렵습니다.",
+          "sources": [
+            {
+              "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+              "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "월가 연말 관심사는 산타 랠리…4년 연속 불발 우려",
+          "summary": "마켓워치는 산타 랠리가 4년 연속 나타나지 않을지가 월가의 연말 걱정거리라고 전했습니다. 산타 랠리는 월가에서 수십 년간 통용돼 온 개념입니다.",
+          "why": "계절적 상승을 전제로 한 단기 매매는 빗나갈 수 있다는 점을 염두에 둘 만합니다.",
+          "sources": [
+            {
+              "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+              "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "주간 전망: 월가 회복세 탄력, 지속 여부가 관건",
+          "summary": "Forex.com은 주간 전망에서 월가의 회복세가 탄력을 받고 있다고 평가했습니다. 강세 흐름이 유지될 수 있을지를 쟁점으로 제시했습니다.",
+          "sources": [
+            {
+              "title": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com",
+              "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0xWUWFuQnVVb0gtU3hDRW5WdldSSGQ2T1YwdE9IcW1fcUxVVEJLWGhIRzdMb3NxUUIxbUltdkVOUnR0YUhJTENIWGVLZmIwcW9Ib0dyM1dhVFB0Y1Y0SEJmRi10YnpZS21jNjE1U01NWGVacEpkMWZ6M2VnM3NEQmpLcHhvTmRsRlhyNWViNlJaMU9VYlRZS2x2eUpBR2hFX1ppZ2N2ZVAxT0NNZnBYc0NfZlA0WDVRR0E2Y19nTEQtNnU3ejdPTGk2X1poeFRSX3p3dmFmaTY?oc=5",
+              "source": "Forex.com"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "나비타스, AI 공급 계약 성사…주가는 비싸 보일 수 있다는 평가",
+          "summary": "Simply Wall St는 나비타스 세미컨덕터의 AI 공급 계약 소식을 다루며 주가가 비싸 보일 수 있다고 평가했습니다. 계약 상대와 규모는 제공되지 않았습니다.",
+          "why": "계약 자체는 긍정적이지만 규모를 알 수 없어, 주가에 이미 반영된 기대와 비교해 봐야 합니다.",
+          "sources": [
+            {
+              "title": "Navitas Semiconductor (NVTS) Stock Could Look Pricey As AI Supply Deal Lands - Simply Wall St",
+              "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLXFYWDJJRzViemtDWkhyejN5VHN0MnF2b1huNUp4ZklaR0FHaFNzYzcybUt3cEE1WjE4VzZJdHVRUXEwUjctSHNkNmRRRTFGQmVPSDBndzg3RXg1WmF4djRRSmhpdlMxdlVuVzlEY1JxMUlvQkNUNXVNRXdxZkRkV0ZNTGpEM0QtSlRuZ0h1cDdUYXF2MnU1R3NUaEpveVZuUjF1cHYwdTZxblRQUkk2cEJ1MVk5QmU5WUxVbVNnWFdsUjY5WGd3bnJvcHBwZUVWM0I1UjItWFRjcGR3UDdn?oc=5",
+              "source": "Simply Wall St"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "나비타스 세미컨덕터",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "AI 공급 계약은 호재나 고평가 지적이 있음"
+            }
+          ]
+        },
+        {
+          "title": "버크셔, 한 대형 유통주 400만 주 매도·다른 유통주는 추가 매수 보도",
+          "summary": "24/7 Wall St.는 워런 버핏의 버크셔가 한 대형 유통업체 주식 400만 주를 팔고 다른 유통업체 주식은 더 샀다고 보도했습니다. 제목에는 해당 기업명과 거래 시점이 나오지 않습니다.",
+          "sources": [
+            {
+              "title": "Billionaire Warren Buffett's Berkshire Sold 4 Million Shares of One Retail Giant While Buying More of Another - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd3pSZ1U4VWg1anhNdVBPWm5sMTRHMnRFNkJlMmNZNjdjNHkzTUdSWlN1TVpIT056RmtGVDhhZ00xNFpzelkyNTNvNWZrTUY3V2dwcGMybk4xTm9SVFNrZzBrSW80anJ6UElUNzZQc2t2bEZlSHMxOHJ6c0EwQ2ROMzJjbVhONUZhNlNBZ0NOUTJlQ1B0eGdiY0lOQllMNlJoMk44Ymh2dzN4ejE1VzdCMENYeTl6MDFXZDhuWEF0ZVdUWDAwZmhNbFdIUDRFa1NKN09IZEVzT2ZpY0VEMHdCMlVZcHl2VWc?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "칼 아이칸, 200억 달러 스페이스X 거래 기업 지분 64% 축소 보도",
+          "summary": "24/7 Wall St.는 칼 아이칸이 200억 달러 규모의 스페이스X 거래를 가진 기업의 지분을 64% 줄였다고 보도했습니다. 제목에는 해당 기업명과 매도 시점이 나오지 않습니다.",
+          "sources": [
+            {
+              "title": "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64% - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORkJUQ01halZwSUhQYzVYVFlkc2UyTjBmajJ3aXVra1B6RFNScFJFaVROcVZqY25hNjNYVnp5bW1TbHpmT0xtcmhYcEQ4em5NeExjQXVfSzZ0eE9MMGhJSUMybWVuTk1GVFE4a2NhV3VYZWFyU19DcF90S1hwVzJmZGtMa3hCSUhPZEJLdlNGODJqQ2p2NWlqOHQxb3BURHR4SGJGNzlMWmlDM25rUGpNLTY1eTZhM3doMFJlTlJKRGRsdDhaQWVUTDNhSEVoUQ?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
