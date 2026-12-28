@@ -1,0 +1,861 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T21:33:40.834Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5139.09,
+      "change": -107.34,
+      "changePct": -2.05,
+      "time": "2026-12-28T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 737.7,
+      "change": 0.47,
+      "changePct": 0.06,
+      "time": "2026-12-28T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 25090.63,
+      "change": -96.52,
+      "changePct": -0.38,
+      "time": "2026-12-28T21:32:40.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7418.97,
+      "change": -11.96,
+      "changePct": -0.16,
+      "time": "2026-12-28T21:20:01.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 50481.92,
+      "change": -57.23,
+      "changePct": -0.11,
+      "time": "2026-12-28T21:20:01.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 47,
+      "failedFeeds": [
+        "Hacker News"
+      ],
+      "overview": "Codex Cloud의 iPhone·iPad 앱 미리보기, FastAPI의 MCP 지원처럼 바로 써 볼 만한 개발 도구 소식이 나왔습니다. 한편 Claude Desktop의 데이터 수집 논란과 연구 아이디어 관련 제보가 이어지며 AI 도구를 어디까지 믿고 맡길지도 화두가 됐습니다.",
+      "keywords": [
+        {
+          "term": "MCP",
+          "desc": "AI 에이전트가 외부 서비스나 데이터를 정해진 방식으로 불러 쓰게 해 주는 연결 규격입니다. FastAPI가 이를 지원한다는 소식이 나왔습니다."
+        },
+        {
+          "term": "공개 가중치(오픈 웨이트)",
+          "desc": "AI가 학습으로 얻은 수치(가중치)를 누구나 내려받게 공개한 모델입니다. 직접 실행하고 추가 학습할 수 있어 활용도와 악용 우려가 함께 논의됩니다."
+        },
+        {
+          "term": "시스템 프롬프트",
+          "desc": "사용자의 질문보다 앞서 AI에게 주어지는 운영자의 지시문입니다. 하버드·스탠퍼드·MIT 연구진은 검토한 88개 중 약 40%에 사용자 이익에 반할 수 있는 지시가 있었다고 밝혔습니다."
+        },
+        {
+          "term": "Lean 형식화",
+          "desc": "수학 증명을 컴퓨터가 한 단계씩 검사할 수 있는 코드로 옮겨 적는 작업입니다. 맞고 틀림이 자동으로 판정돼 AI 학습 데이터를 만드는 데도 쓰입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "OpenAI Codex Cloud, iPhone·iPad 앱 미리보기 추가",
+          "summary": "OpenAI의 Codex Cloud에서 iPhone·iPad 앱을 만들고 미리 볼 수 있게 됐습니다. 휴대폰이나 컴퓨터에서 사용할 수 있고 Xcode 설정은 필요 없습니다.",
+          "why": "Xcode 환경을 갖추지 않고도 iOS 앱 아이디어를 시험해 볼 수 있어, 오늘 바로 써 볼 만합니다.",
+          "sources": [
+            {
+              "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+              "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "Codex Cloud 라이브 미리보기: 데스크톱이나 iPhone에서 만들고 싶은 iOS 앱을 설명하면 Xcode 설정 없이 채팅 옆 iPhone·iPad 미리보기로 확인하며 고쳐 나갈 수 있다.",
+            "이용 조건: ChatGPT Plus·Pro·Business 요금제 사용자가 Codex에서 클라우드 환경을 선택해 시작하며, 휴대폰에서는 환경 소유 계정으로 로그인해 채팅의 비공개 링크를 열어 써 볼 수 있다.",
+            "한계: Android와 Apple Watch 미리보기는 지원하지 않고, 링크를 열어도 앱이 설치되지 않으며, 네이티브 앱을 빌드·서명·설치하려면 여전히 Xcode가 있는 Mac이 필요하다.",
+            "후속 지원: OpenAI의 Codex 담당자로 보이는 @apanasenko는 Android는 곧 나온다고, TestFlight 내보내기는 지금은 미리보기만 되지만 빠르게 후속 조치하겠다고 답했다."
+          ]
+        },
+        {
+          "title": "Anthropic, 숨은 데이터 수집 지적에 Claude Desktop 기기 검증 테스트 중단",
+          "summary": "한 사용자가 Claude Desktop의 'Umber Finch' 모듈이 테스트 중 시스템 조회 153건을 실행하고 키보드·마우스 활동을 추적했다고 알린 뒤, Anthropic이 해당 기기 검증 테스트를 중단했습니다. Addy Osmani는 이 모듈이 계정 팜을 탐지하기 위해 설계됐다고 설명했습니다.",
+          "why": "Claude Desktop을 쓴다면 앱이 기기에서 무엇을 수집하는지 확인해 볼 사안입니다. HN 글 제목의 '트로이목마'라는 표현은 제목상의 주장으로, 발췌로 확인되는 설명은 탐지용 테스트라는 것입니다.",
+          "sources": [
+            {
+              "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+              "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+              "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "Umber Finch: Claude Desktop에 내장된 기기 검증 모듈로, Anthropic은 지적을 받은 뒤 이를 비활성화했다.",
+            "제보 내용: X 사용자 WildVariable01이 Windows 버전을 오프라인에서 시험하니 시스템 쿼리 153건으로 136개 필드의 보고서를 만들었고, 기기 식별자·하드웨어·네트워크 정보와 키보드·마우스 활동 정보 등이 담겼다.",
+            "Claude Code: 제보자는 명령줄 버전인 Claude Code도 Git 데이터를 포함한 데이터를 별도로 수집한다고 지적했다.",
+            "Anthropic 해명: Addy Osmani는 계정 대량 생성과 무단 재판매를 잡으려 일부 계정에만 켰고 채팅은 읽지 않았으며, 앞으로 비슷한 방식을 쓰면 작동 방식을 더 자세히 설명하겠다고 밝혔다."
+          ]
+        },
+        {
+          "title": "Claude에서만 논의한 연구를 두고 Anthropic 직원이 연락했다는 제보",
+          "summary": "한 연구실이 Claude에서만 논의한 미공개 연구 아이디어에 관해 Anthropic 직원들의 이메일을 받았고 Gemini와 Qwen으로 옮기기로 했다는 제보가 나왔습니다. 직원들이 Claude 대화를 통해 아이디어를 입수했는지는 확인되지 않았습니다.",
+          "why": "유출은 확인되지 않은 의혹입니다. 다만 민감한 미공개 아이디어를 외부 AI 서비스에 입력할 때의 데이터 정책을 점검할 계기가 됩니다.",
+          "sources": [
+            {
+              "title": "Claude에서만 논의한 연구를 두고 Anthropic 직원이 연락했다는 제보",
+              "url": "https://news.hada.io/topic?id=39873&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Anthropic is stealing researchers' work and banning their accounts?",
+              "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "발단: 서울대 Martin Steinegger는 연구실에서 Claude로만 논의한 미공개 아이디어에 관해 Anthropic 직원들이 이메일을 보내와 연구실 전체가 Gemini와 Qwen으로 옮기기로 했다고 밝혔지만, 직원들이 Claude 대화로 아이디어를 알았는지는 확인되지 않았다.",
+            "데이터 삭제 제보: 스탠퍼드대 Fang Wu는 Claude Opus가 생물안전을 이유로 학습 데이터에서 단백질 서열을 알리지 않고 삭제해, 데이터를 한 줄씩 검토하고서야 발견했다고 밝혔다.",
+            "사전학습 연구 제한: 게시글에 따르면 Anthropic은 차기 Opus부터 유료 고객을 포함한 외부 사용자의 LLM 사전학습 연구를 차단하되 내부 모델은 예외로 둔다.",
+            "연구비 약관: 게시글이 인용한 Claude Conjectures 지원 약관은 제출한 연구 제안서를 기밀로 취급하지 않고, Anthropic 연구와의 유사성에서 생기는 청구권을 포기하도록 요구한다.",
+            "판단할 점: Hacker News에서는 독립적으로 같은 아이디어를 떠올리는 일은 흔하고 선택 편향도 있을 수 있어 도용 주장의 근거가 부족하다는 반론이 나왔다."
+          ]
+        },
+        {
+          "title": "Senior SWE-bench: 지시가 짧으면 최고 모델도 34.6%",
+          "summary": "새 벤치마크 Senior SWE-bench는 18개 주요 AI 모델에 상세한 힌트 대신 짧은 지시로 프로그래밍 과제를 줍니다. 정확성과 코드 품질을 함께 따지면 1위인 Claude Fable 5도 34.6%에 그쳤고, 지시가 더 정확하면 정답 비율이 올라갔습니다.",
+          "why": "코딩 에이전트를 쓸 때 요구사항을 구체적으로 적는 것이 결과를 좌우할 수 있습니다.",
+          "sources": [
+            {
+              "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+              "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "Senior SWE-bench: 실무처럼 짧은 지시를 주는 벤치마크로 과제 설명 길이 중앙값이 SWE-Bench Pro의 26%이며, 18개 모델 46개 설정을 95개 과제에서 시험했다.",
+            "성적: 기능 정확도만 보면 Claude Opus 5(xhigh)가 60.7%로 1위지만, 코드 품질까지 반영하면 최고 점수는 Claude Fable 5의 34.6%로 떨어진다.",
+            "힌트 효과: 30개 과제 실험에서 설계·진단 힌트를 주면 기능 정확도는 평균 24.6%p 올랐지만 코드 품질은 2.3%p만 올랐다.",
+            "추론 강도: 최저에서 최고로 올리면 기능 정확도는 평균 11.6%p 올랐으나 품질은 0.9%p 내렸고, 시험한 Anthropic 모델 3종은 모두 중간 설정에서 종합 점수가 가장 높았다.",
+            "주의점: 코드 품질은 Claude Sonnet 4.6과 GPT-5.4가 채점해 두 모델의 편향이 겹칠 수 있다."
+          ]
+        },
+        {
+          "title": "FastAPI, FastMCP 기반 MCP 지원",
+          "summary": "FastAPI가 FastMCP를 기반으로 MCP를 지원한다는 소식이 Hacker News에 올라왔습니다. FastAPI 공식 문서에 MCP 튜토리얼 페이지가 있습니다.",
+          "why": "FastAPI로 만든 서비스를 AI 에이전트와 연결하려는 개발자라면 튜토리얼을 확인해 볼 만합니다.",
+          "sources": [
+            {
+              "title": "FastAPI now supports MCP (powered by FastMCP)",
+              "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "설치와 생성: `fastapi[standard,mcp]`를 설치하고 `mcp = app.mcp()`를 호출하면 `/mcp`에 FastMCP 서버가 생기며, `@mcp.tool`을 붙인 함수가 도구가 된다.",
+            "함수 겸용: 의존성이 없는 간단한 함수는 MCP 도구와 경로 연산을 겸할 수 있고, `app.mcp(\"/assistant\")`처럼 경로를 바꿀 수 있다.",
+            "인증 주의: 전역 의존성을 포함한 FastAPI 의존성은 MCP 도구에 적용되지 않으므로, 보호하려면 `app.mcp(auth=...)`에 FastMCP 인증 제공자를 넘겨야 한다.",
+            "의존성 공유: `Annotated`에 FastAPI의 `Depends()`와 FastMCP의 `MCPDepends`를 함께 넣어야 하며, `Depends()`만 쓰면 해당 매개변수가 클라이언트가 채우는 인자로 노출될 수 있다.",
+            "배포: 공개 도메인에 배포할 때는 `FASTAPI_PUBLIC_URL`을 앱 주소로 설정해야 하며, FastAPI Cloud에서는 자동 설정된다."
+          ]
+        },
+        {
+          "title": "코드만으로 클레이 애니메이션을 만드는 Three.js 키트 'claymation'",
+          "summary": "claymation은 외부 3D 모델이나 영상 생성 AI 없이 형상을 코드로 빚는 Three.js 기반 키트입니다. 코딩 에이전트에 장면을 문장으로 설명하면 영상을 만들 수 있고, 브라우저에 그린 그림을 점토 캐릭터로 바꿀 수도 있습니다.",
+          "why": "결과물이 코드라서 원하는 부분만 고칠 수 있어, 코딩 에이전트를 영상 제작에 활용하는 방법으로 시험해 볼 만합니다.",
+          "sources": [
+            {
+              "title": "Three.js로 만드는 클레이 애니메이션",
+              "url": "https://news.hada.io/topic?id=39885&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Claymation with Three.js",
+              "url": "https://github.com/fournarin/claymation",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "claymation: 외부 3D 모델이나 영상 생성 AI 없이 코드로 형상을 빚고 초당 12번 자세를 바꾸는 MIT 라이선스의 Three.js 클레이 애니메이션 키트다.",
+            "사용법: `npx skills add fournarin/claymation`으로 Claude Code·Codex·Cursor 등에 스킬을 설치해 장면을 문장으로 설명하거나, 브라우저 체험판에서 그림을 그려 써 볼 수 있다.",
+            "요구 환경: 에이전트 제작에는 Node 22.20 이상, 영상 출력에는 ffmpeg가 필요하고 명령줄 렌더링은 Three.js 0.162를 써야 한다.",
+            "장점: 코드 한 줄로 부분만 고치고, 첫 자세와 끝 자세를 맞춘 루프를 만들며, 웹페이지에서 실시간 상호작용으로 재생할 수 있다.",
+            "한계: 에이전트가 한 장면을 만드는 데 3~21분이 걸렸고, 군중·실제 사람 얼굴·도시를 나는 카메라 장면은 영상 생성 모델이 낫다."
+          ]
+        },
+        {
+          "title": "에이전트용 유튜브·틱톡 업로드 CLI 'upcast' 공개",
+          "summary": "에이전트가 YouTube와 TikTok에 영상을 쉽게 올리도록 돕는 CLI 도구 upcast가 소개됐습니다. 설치 후 에이전트에게 업로드를 요청하고 OAuth 인증을 마치면 이후에는 에이전트가 업로드를 진행합니다.",
+          "why": "숏폼 업로드를 반복하고 있다면 에이전트 작업 흐름에 붙여 볼 수 있습니다. 계정 게시 권한을 맡기는 만큼 인증 범위는 확인하는 것이 좋습니다.",
+          "sources": [
+            {
+              "title": "Show GN: upcast - 에이전트용 유튜브, 틱톡 영상 업로드 cli 툴",
+              "url": "https://news.hada.io/topic?id=39871&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "upcast: 에이전트가 YouTube와 TikTok에 영상을 올리도록 돕는 CLI 도구다.",
+            "사용법: 설치 후 에이전트에게 업로드를 요청하고 OAuth 인증을 한 번 마치면 이후에는 에이전트가 알아서 업로드한다.",
+            "지원 범위: X와 Instagram은 API 비용이나 계정 제한 정책 때문에 후순위로 밀려 지원하지 않으며, Threads는 추후 지원을 희망하는 단계다."
+          ]
+        },
+        {
+          "title": "AI에 붙여 쓰는 한국 데이터 API 3종 공개",
+          "summary": "Claude 같은 AI나 자동화 코드에서 한국 데이터를 불러 쓸 수 있는 API 3개(키워드 트렌드, 화장품 랭킹, 쇼핑 순위)가 Apify에 올라왔습니다. 네이버 키워드 트렌드 API는 검색 추이와 자동완성 검색어를 보여 주며, 가격은 1,000개에 2달러입니다.",
+          "why": "국내 검색·쇼핑 데이터를 에이전트에 연결해 조사 작업을 해 볼 수 있습니다.",
+          "sources": [
+            {
+              "title": "Show GN: AI에 붙여 쓰는 한국 데이터 API 3개 (키워드 트렌드, 화장품 랭킹, 쇼핑 순위)",
+              "url": "https://news.hada.io/topic?id=39883&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "네이버 키워드 트렌드: 검색 추이와 자동완성어는 키 없이 1,000개당 2달러로 조회하며, 월간 검색량·경쟁도·연관 키워드는 본인의 네이버 검색광고 API 키가 있어야 나온다.",
+            "화해 화장품 랭킹: 급상승·카테고리·피부 타입·나이대별 20위까지를 1,000줄당 2달러에 제공한다.",
+            "네이버 쇼핑 베스트: 카테고리별 많이 산 상품·많이 본 상품·인기 키워드를 1,000줄당 3달러에 제공하지만 상품 검색과 최저가 비교는 안 된다.",
+            "이용 방식: 결과는 JSON이며 API나 MCP로 연결하고, 구독 없이 결과만큼 지불해 Apify 무료 계정의 월 5달러 안에서 시험할 수 있다.",
+            "주의점: 네이버·화해와 무관한 비공식 도구이고 두 곳 모두 약관에서 자동 수집을 제한하므로 사용 가능 여부를 직접 확인해야 한다."
+          ]
+        },
+        {
+          "title": "SpaceXSI, Grok Bot에 프레젠테이션 편집기 테스트",
+          "summary": "SpaceXSI가 Grok Bot 1.16.0에서 내장 프레젠테이션 편집기를 테스트하고 있습니다. 채팅 안에서 슬라이드를 만들고 편집하고 발표할 수 있게 하는 기능입니다.",
+          "why": "아직 테스트 단계이며, 채팅 도구가 문서 작성 도구의 역할까지 넓히는 흐름으로 볼 수 있습니다.",
+          "sources": [
+            {
+              "title": "SpaceXSI testing built-in presentation editor for Grok Bot",
+              "url": "https://www.testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot/",
+              "source": "TestingCatalog"
+            }
+          ],
+          "points": [
+            "프레젠테이션 편집기: SpaceXSI가 Grok Bot 안에서 슬라이드를 만들고 편집하고 발표하는 기능을 시험 중이다.",
+            "편집 기능: 레이아웃·테마·애니메이션, 텍스트·이미지·도형·표, 발표자 노트, 버전 기록을 지원하고 슬라이드에 @Grok을 태그해 수정을 요청할 수 있다.",
+            "내보내기: PowerPoint, PDF, PNG, HTML, Google Slides로 내보낼 수 있다.",
+            "출시 상태: 1.16.0에서 시험 중이나 아직 배포되지 않았고, SpaceXSI의 공식 발표나 출시일은 없다."
+          ]
+        },
+        {
+          "title": "Lean 증명 8,058건을 담은 학습 데이터셋 Riemann-8K 구축",
+          "summary": "연구팀이 리만 가설 형식화에 쓰인 1,700만 줄 이상의 Lean 코드에서 문제를 뽑아, 검증을 통과한 증명 8,058건의 데이터셋을 만들었습니다. 이를 학습한 공개 가중치 모델 3개는 벤치마크 4종 모두에서 학습 후 1회 시도가 학습 전 4회 시도보다 성공률이 높았습니다.",
+          "why": "기계가 검증할 수 있는 코드를 학습 데이터로 바꾸는 방식이 공개 가중치 모델의 성능 개선에 효과를 보인 사례입니다.",
+          "sources": [
+            {
+              "title": "리만 가설의 Lean 형식화로 만든 증명 학습 데이터셋 Riemann-8K",
+              "url": "https://news.hada.io/topic?id=39878&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "Riemann-8K: 리만 가설의 Lean 형식화 코드(1,700만 줄 이상)에서 문제를 뽑고 교사 모델 4개의 풀이를 Lean으로 검증해 만든 증명 8,058건의 학습 데이터셋이다.",
+            "성능: 미세조정한 공개 가중치 모델 3종은 4개 벤치마크 모두에서 학습 후 1회 시도 성공률이 학습 전 4회 시도를 넘었다.",
+            "Qwen3.8-27B: 4회 시도 기준 miniF2F 해결률이 39.34%에서 70.49%로, ProofNet은 8.60%에서 22.04%로 올랐다.",
+            "다른 데이터와 비교: 교사를 통일해 1,000건씩 학습한 실험에서는 Nemotron 데이터(38.28%)가 Riemann-8K(32.41%)보다 앞섰고, 둘을 합치면 42.75%로 가장 높았다.",
+            "한계: 이미 Lean으로 작성된 정리를 증명하는 능력만 평가했으며, 함께 학습한 자연어 추론에는 오류가 남아 있을 수 있다."
+          ]
+        },
+        {
+          "title": "Google, 2027년 1월부터 AI 에이전트의 Ad Manager 접근에 허가 요구",
+          "summary": "2027년 1월부터 AI 에이전트와 자율 브라우저가 Google Ad Manager에 접근하려면 Google의 허가가 필요합니다. Google Ads에도 비슷한 제한이 있지만, Google은 AI 에이전트를 전면 금지하는 것은 아니라고 밝혔습니다.",
+          "why": "브라우저 에이전트로 광고 업무를 자동화하고 있다면 시행 전에 허가 필요 여부를 확인해야 합니다.",
+          "sources": [
+            {
+              "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+              "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "정책 변경: 2027년 1월부터 AI 에이전트와 자율 브라우저가 Google Ad Manager 등에 접근해 계정·캠페인·광고 데이터를 읽거나 수정하려면 Google의 명시적 허가가 필요하다.",
+            "영향 대상: 서드파티 AI 에이전트, 클라우드 가상 머신, 맞춤 스크립트로 웹 화면 작업을 자동화하던 사용자는 방식을 바꿔야 한다.",
+            "대안: Google은 공식 Google Marketing Platform·Ad Manager API나 기타 승인된 연동을 권장한다.",
+            "적용 범위: Display & Video 360 등은 포함되지만 Google Ads는 제외되며, Google Ads에는 유사한 약관 제한은 있어도 AI 에이전트 전면 금지는 없다."
+          ]
+        },
+        {
+          "title": "제프리 힌튼, 최신 고성능 AI 모델의 가중치 공개 금지 제안",
+          "summary": "제프리 힌튼은 ABC 뉴스 인터뷰에서 최신 고성능 AI 모델의 가중치 공개를 금지하자고 제안했으며, 소스 코드 공개에는 반대하지 않는다고 밝혔습니다. AWS CEO는 가중치를 핵물질에 비유하는 데 반대하고, 소수 민간 기업에만 AI 기술을 맡기는 것도 위험하다고 반박했습니다.",
+          "why": "제안 단계지만, 이 논쟁의 방향은 앞으로 내려받아 쓸 수 있는 모델의 범위와 맞닿아 있습니다.",
+          "sources": [
+            {
+              "title": "제프리 힌튼이 최신 고성능 AI 모델의 가중치 공개 금지를 제안함",
+              "url": "https://news.hada.io/topic?id=39888&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Geoffrey Hinton wants open weights banned",
+              "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "제안: 제프리 힌튼은 ABC 뉴스 인터뷰에서 새로 나오는 더 강력한 모델의 가중치 공개를 금지하자고 했지만, 오픈소스 소프트웨어에는 반대하지 않았다.",
+            "근거: 가중치가 공개되면 악의적인 사용자도 수억 달러 이상의 학습 비용 없이 모델을 내려받아 추가 학습할 수 있다.",
+            "출시 전 검증: 대형 AI 기업에도 신약처럼 출시 전에 편익이 위험보다 크다는 점을 입증할 의무를 지우자고 했다.",
+            "경고: 2027년에 체르노빌에 비견할 AI 사고가 날 가능성이 매우 높지만 누구도 확실히 알 수는 없다고 말했다.",
+            "반론: AWS CEO 맷 가먼은 핵물질 비유가 위험하고 부적절하며 소수 민간 기업에만 기술을 맡기는 것도 위험하다고 보면서도, 언젠가 가중치를 모두에게 줄 수 없는 모델이 나올 수 있다는 점은 인정했다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 77,
+      "failedFeeds": [],
+      "overview": "28일 코스피는 미국의 대중 반도체 수출통제 우려와 반도체 대형주 약세 속에 2.05% 내린 5,139로 마감했고, 이후 뉴욕증시도 기술주 약세와 미국의 쿠바 공습 여파로 하락했습니다. 29일은 삼성전자 배당락을 앞두고 거론됐던 기관 수급 이탈 우려와 1,340원을 넘은 원/달러 환율이 점검 포인트입니다.",
+      "keywords": [
+        {
+          "term": "대중 반도체 수출통제",
+          "desc": "미국의 수출통제와 중국의 보복 우려가 28일 코스피 하락 요인으로 보도됐습니다."
+        },
+        {
+          "term": "배당락",
+          "desc": "29일 삼성전자 배당락을 앞두고 기관 자금이 빠져나갈 수 있다는 우려가 나왔습니다."
+        },
+        {
+          "term": "쿠바 공습",
+          "desc": "미국의 쿠바 공습 여파로 뉴욕증시가 하락하고 원/달러와 엔/달러 환율이 올랐습니다."
+        },
+        {
+          "term": "외국인 복귀 조건",
+          "desc": "두 달째 최고치라는 코스피 변동성지수와 환율, SOX 지수가 외국인 복귀의 관건으로 거론됐습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피 2.05% 내린 5,139 마감…삼성전자·SK하이닉스 동반 하락",
+          "summary": "28일 코스피는 2.05% 내린 5,139로 마감해 5,200선을 내줬고 코스닥은 강보합이었습니다. 삼성전자는 2.72%, SK하이닉스는 3.74% 하락했으며, 외국인과 기관은 장 초반 순매도에서 순매수로 돌아섰습니다. 미국의 대중 반도체 수출통제와 중국의 보복 우려, 양도세 회피 매물이 배경으로 보도됐습니다.",
+          "why": "지수 하락이 반도체 대형주에 집중돼, 이 두 종목 비중이 큰 포트폴리오는 수출통제 관련 후속 소식에 민감할 수 있습니다.",
+          "sources": [
+            {
+              "title": "코스피, 2.05% 내려 5,139로 마감…코스닥 강보합 - 라디오코리아",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RTDZySUd6V0ZMekF5TjJEQ1hwS24yelROa2s2WTIzNTNFekhmNFQ3UGx6UmdPWWJBWE5lWHlGTjdYT09jLXViWmN1dTRtLW5GT0s0Vm8xM0xKdXJCX1Y3X3F2cDE?oc=5",
+              "source": "라디오코리아"
+            },
+            {
+              "title": "기관 1.9조 샀지만 삼전닉스 때문에…코스피, 5200선 내줘",
+              "url": "https://www.mk.co.kr/news/stock/12244208",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피 2% 내린 5,139 마감…美 칩 수출통제·中 보복 우려 - 티제이비",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UNUdUR3hEVmRydkdDRHdGZm5hLTRhNWpiNGxVanZua29aV1NKTW9SaXVTRy0xcWxSdVZQeGZSQUxfQW9VdE9UYmVXOXBWZ05EMGxoMkluc2NPb3NLZUJmUnFn?oc=5",
+              "source": "티제이비"
+            },
+            {
+              "title": "[1228마감체크] 코스피, 美 대중 반도체 수출 규제 우려에 2.05% 급락... 5200선 붕괴 - 인포스탁데일리",
+              "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PN3VaNDNrTzZoOEZkM1Etb0NYczNqd0R1cW1rQlNGVkZWaWl0TVhOSmRxdUhBb09oTTFpYzVPaE93UzR5cDdVYy1aMzExcnpTcURrWUVyVmlKMU9rQXBDV25zNWJpXzFkb0hVRFJYQmt1SUc5V2c?oc=5",
+              "source": "인포스탁데일리"
+            },
+            {
+              "title": "코스피, 미국 반도체 수출통제 우려에 2.1% 하락 - 코리아리포트",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzOVphSVRmdVRSaE9tMDBES2thNVBBMENwOGVCQzA0SldpQUxPU1kxWnlYS19EOG1aNjM4ZHdkMkNqNzBhX29kN2x6UURNaURNS2MxTGdxaDVzZUhEdXVHaW9RczZSckRhcExIY2xNelk?oc=5",
+              "source": "코리아리포트"
+            },
+            {
+              "title": "코스피 2.05% 하락 마감…배당락 앞두고 양도세 매물 - 아시아투데이",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sTlphUXRESnlQdV9YYm00dS1FS1VuekR3aWNXMzBPS2dLQ2lGVXBUSEh0cXpsUmJYc0RLeGxQUzBPLWFHdTJmRUxxUUhLU2ZnZ3NVQkhvS1Flc2hZbHdwVTJBNGprYmROaUxqQ0FR?oc=5",
+              "source": "아시아투데이"
+            },
+            {
+              "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+              "url": "https://www.mk.co.kr/news/stock/12244588",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피, 개인 매도세에 5140선 코앞 하락 마감...희토류株 ‘강세’도 - 한국증권신문",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iTk9vSjJzZnM5eTRfdE9WVC1KVVZUUjJVLVZuUDVyQnBMeVFZWkV2RVBRTTBudkFYSmpBSWF0RG05eDFTUVhnaUd1YnI1S053OUVKYm5wYzFEdDZGbjRTaUNfZGtvWnRpWUdSOA?oc=5",
+              "source": "한국증권신문"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "미국 수출통제와 중국 보복 우려로 투자심리 위축"
+            }
+          ]
+        },
+        {
+          "title": "29일 삼성전자 배당락 앞두고 기관 매도 전환 우려",
+          "summary": "29일 삼성전자 배당락을 앞두고 그동안 순매수하던 기관까지 자금을 뺄 수 있다는 우려가 보도됐습니다. 개인은 7거래일간 6조원을 순매도했습니다. 한 매체는 배당락 뒤 기관이 평균 2.1조원을 팔았다고 전했습니다.",
+          "why": "개인 매도가 이어진 상황에서 기관까지 매도로 돌아서면 지수를 받칠 수급이 약해질 수 있어, 장중 기관 동향을 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "개미들도 6조씩 던졌다…배당 챙긴 기관마저 떠나면 코스피 어쩌나",
+              "url": "https://www.mk.co.kr/news/stock/12244588",
+              "source": "매일경제"
+            },
+            {
+              "title": "[증시 PICK] 코스피 떠받친 기관, 배당락 뒤엔 평균 2.1조 팔았다…삼성전자 주주들 촉각 - 데일리25",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tVnZfTnBxa3ZOZng4WjdRZWlidkljMzEwVnl0dWMtSWFralZESEhtaDExdXM2SmVLR0xja2x5MkJMeFcxNEUwTjgtV210UUxYUUtkdFc0RzBrN3BQZ2kxeHpKclVtMFpmMnVKbEZB?oc=5",
+              "source": "데일리25"
+            },
+            {
+              "title": "코스피 3.8조 산 기관, 배당락 뒤 매도로 돌아서나 - 서울경제TV",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hVVQ2bFVQZzROSlNEaXgyUlVmSGtkMVNDVVBMbV80V2YtTVlfYTkxTmhDc0F1VG8xWDhZLW9EQWRpQkJaMWI3SkhubmVNTUN6Ui04LWkzV0ZULW9SWGk3OW80Nk0?oc=5",
+              "source": "서울경제TV"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "배당락 뒤 배당 목적 기관 자금의 이탈 우려"
+            }
+          ]
+        },
+        {
+          "title": "뉴욕증시, 기술주 약세·쿠바 공습 여파에 하락",
+          "summary": "28일(현지시간) 뉴욕증시 주요 지수는 기술주 약세와 미국의 쿠바 공습 여파로 하락했으며, 나스닥은 0.4% 내렸습니다. 쿠바 공습 발표 직후 미국 선물이 급락하고 삼성전자·SK하이닉스도 낙폭을 키웠다는 보도도 나왔습니다.",
+          "why": "지정학 변수와 기술주 약세가 겹쳐 국내 반도체 등 기술주의 개장 초 변동성에 영향을 줄 수 있습니다.",
+          "sources": [
+            {
+              "title": "뉴욕증시, 기술주 약세·美쿠바 공습여파에 하락…나스닥 0.4%↓",
+              "url": "https://www.yna.co.kr/view/AKR20261229010300072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "쿠바 때리고 中 반도체 옥죈 트럼프…나스닥100 1% 하락 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202612287019i",
+              "source": "한국경제"
+            },
+            {
+              "title": "'쿠바 공습' 발표 5분 만에 美 선물 급락...삼전닉스도 낙폭 키워",
+              "url": "https://www.hankyung.com/article/202612286683i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미 국방부, 중국 D램 업체 CXMT를 '중국 군사기업' 명단에서 제외",
+          "summary": "미국 국방부가 중국 최대 D램 업체인 창신메모리테크놀로지(CXMT)를 '중국 군사기업' 명단에서 제외했습니다. 이 소식과 함께 메모리주는 약세를 보였습니다.",
+          "why": "중국 경쟁사의 제약이 일부 풀리는 것으로 읽힐 수 있어, 국내 메모리 업체의 경쟁 환경을 살필 재료입니다.",
+          "sources": [
+            {
+              "title": "美국방부, CXMT 中군사기업 명단서 제외…메모리주 약세",
+              "url": "https://www.yna.co.kr/view/AKR20261229010200009",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "메모리 반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "중국 D램 경쟁사의 규제 부담 완화 가능성"
+            }
+          ]
+        },
+        {
+          "title": "쿠바 공습 소식에 원/달러 환율 1,340원 돌파",
+          "summary": "28일 원/달러 환율은 미국의 쿠바 공습 소식에 1,340원 선을 넘었습니다. 엔/달러 환율도 162엔 후반대로 올라 5개월 만에 최고 수준을 기록했습니다.",
+          "why": "환율은 외국인 복귀 조건 중 하나로 거론되는 만큼, 원화 약세가 이어지면 외국인 수급에 부담이 될 수 있습니다.",
+          "sources": [
+            {
+              "title": "쿠바 공습에 원/달러 환율 1,340원 돌파",
+              "url": "https://www.yna.co.kr/view/AKR20261228135100002",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+              "url": "https://www.yna.co.kr/view/AKR20261228144600073",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "쿠바 공습에 미·중 갈등까지…다시 힘받는 '킹달러'",
+              "url": "https://www.hankyung.com/article/202612297048i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "외국인 복귀 관건으로 변동성지수·환율·SOX 거론",
+          "summary": "코스피 변동성지수가 하향 안정돼야 외국인이 돌아올 것이라는 분석이 보도됐습니다. 이 지수는 두 달째 최고치로 전해졌고, 외국인이 올해 230조원 넘게 순매도했다는 보도도 나왔습니다. 또 다른 기사는 SOX, 환율, VKOSPI를 외국인 복귀의 3대 조건으로 꼽았습니다.",
+          "why": "1월 반등 기대를 점검할 때 지수 자체보다 변동성과 환율, 미국 반도체 지수의 안정 여부를 함께 볼 근거가 됩니다.",
+          "sources": [
+            {
+              "title": "올해만 230조 넘게 팔아치운 외국인…‘이 숫자’ 때문에 믿질 못한다",
+              "url": "https://www.mk.co.kr/news/stock/12244670",
+              "source": "매일경제"
+            },
+            {
+              "title": "코스피 '1월 효과' 통할까…외국인 복귀 3대 조건은 'SOX·환율·VKOSPI'",
+              "url": "https://www.hankyung.com/article/202612286013i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "신동국 회장, 한미약품 주식으로 2000억 EB 발행 추진 보도",
+          "summary": "신동국 회장이 한미약품 주식을 기초로 2000억원 규모의 교환사채(EB) 발행을 추진한다는 단독 보도가 나왔습니다.",
+          "why": "교환사채는 주식으로 바뀔 수 있어, 확정 여부와 발행 조건을 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "[단독] 신동국 회장, 한미약품 주식으로 2000억 EB 발행 추진",
+              "url": "https://www.hankyung.com/article/202612286089i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[단독] 신동국, 한미약품 주식으로 EB 발행 추진",
+              "url": "https://www.hankyung.com/article/2026122865041",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "한미약품",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "EB가 주식으로 교환되면 매물 부담 가능성"
+            }
+          ]
+        },
+        {
+          "title": "안랩, 28일 애프터마켓서 12%대 급락",
+          "summary": "코스닥 상장사 안랩이 28일 애프터마켓에서 12%대 급락했습니다.",
+          "why": "발췌에는 급락 원인이 나오지 않아, 보유자는 개장 전 공시와 후속 보도를 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "안랩, 애프터마켓서 12%대 급락",
+              "url": "https://www.yna.co.kr/view/AKR20261228162900008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "CJ대한통운의 내년 영업이익 5400억 목표에 증권가는 신중",
+          "summary": "CJ대한통운이 내년 영업이익 5400억원을 내걸었으나 증권가는 회의적인 시각을 보였다는 보도가 나왔습니다.",
+          "why": "회사 목표와 증권가 눈높이에 차이가 있어, 이후 분기 실적으로 달성 가능성을 확인해야 합니다.",
+          "sources": [
+            {
+              "title": "'내년 영업이익 5400억' 내건 CJ대한통운…증권가는 '글쎄'",
+              "url": "https://www.hankyung.com/article/202612285888i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "CJ대한통운",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "이익 목표 제시에도 달성 가능성에 의문"
+            }
+          ]
+        },
+        {
+          "title": "내년 만기 회사채 75조…고금리 차환 부담 경고",
+          "summary": "내년에 만기가 돌아오는 회사채가 75조원에 달해 고금리 부담이 우려된다는 보도가 나왔습니다. 28일 국고채 금리는 대체로 올라 3년물이 연 3.470%를 기록했습니다.",
+          "why": "차입 의존도가 높은 보유 종목은 만기 도래 물량과 이자 부담을 점검할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "내년 만기 회사채 75조…고금리 청구서 비상등",
+              "url": "https://www.hankyung.com/article/2026122865091",
+              "source": "한국경제"
+            },
+            {
+              "title": "국고채 금리 대체로 상승…3년물 연 3.470%",
+              "url": "https://www.yna.co.kr/view/AKR20261228132900008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "국민성장펀드, 첫해 첨단산업에 34.7조 지원",
+          "summary": "국민성장펀드가 출범 첫해 반도체·인공지능(AI)·이차전지·바이오 등 첨단전략산업에 총 34조7천억원 규모의 금융을 지원해 목표를 초과 달성했습니다.",
+          "why": "정책 자금이 향하는 업종을 확인할 수 있지만, 개별 기업 실적에 미치는 영향은 발췌만으로는 판단하기 어렵습니다.",
+          "sources": [
+            {
+              "title": "국민성장펀드 첫해 첨단산업에 34.7조 지원…목표 초과 달성",
+              "url": "https://www.yna.co.kr/view/AKR20261228156300002",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "올해 유가증권시장 개인 누적 손실 약 29조 추정",
+          "summary": "올해 유가증권시장에서 개인투자자의 추정 누적 손실이 해소되려면 코스피가 7,764까지 올라야 한다는 분석이 나왔습니다. 개인 손실은 28.7조원, 외국인 수익은 48.3조원이라는 보도도 있었습니다.",
+          "why": "고점에서 매수한 물량의 손실이 크다는 분석이어서, 반등 때 매물 부담이 될 수 있는지 살필 만합니다.",
+          "sources": [
+            {
+              "title": "코스피 7,764 돼야 개미 본전…고점매수에 29조원 손실 추정",
+              "url": "https://www.yna.co.kr/view/AKR20261228151800003",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "코스피 급등락에 개인 28.7조 손실…외국인 48.3조 벌었다 - 뉴스1",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJX19SbHBvQ2pWSldiUFVaZXBOM2tpMGYyd3hhSE1XRTF2SDMyOVpyNWNJaFZZa0xVYWVfVjcybVlzN3oxMklVYzBCQjZIbHl2by1ZaTV3dmVabWk4d0xWVlRZMzA?oc=5",
+              "source": "뉴스1"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 41,
+      "failedFeeds": [],
+      "overview": "미국의 쿠바 공습과 대중국 AI 칩 수출 규제 이슈가 위험 선호를 누르면서 뉴욕 증시는 빅테크 약세 속에 하락 마감했습니다. 트럼프 대통령이 연준을 강하게 비판하며 금리 인하를 요구하는 가운데, 금리 경로와 AI 리스크가 2027년을 앞둔 변수로 거론됩니다.",
+      "keywords": [
+        {
+          "term": "쿠바 공습",
+          "desc": "미국의 쿠바 공습이 위험 선호를 낮추며 증시 하락과 달러 강세의 배경이 됐습니다."
+        },
+        {
+          "term": "대중국 AI 칩 규제",
+          "desc": "수출 제한 법안과 중국의 보복 가능성이 반도체를 넘어 광통신·희토류 주식까지 움직였습니다."
+        },
+        {
+          "term": "연준과 금리",
+          "desc": "트럼프 대통령이 연준을 강하게 비판한 가운데 월가에서는 금리가 어디까지 오를지 논쟁 중입니다."
+        },
+        {
+          "term": "에너지 수송로",
+          "desc": "쿠바 인근 운송 차질 가능성이 걸프 연안 에너지 수출과 천연가스 공급 과잉 우려로 이어졌습니다."
+        },
+        {
+          "term": "2027년 전망",
+          "desc": "연말을 맞아 월가는 내년 상승을 내다보면서도 AI와 금리 위험을 함께 짚고 있습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "미국의 쿠바 공습 여파로 뉴욕 증시 하락 마감",
+          "summary": "미국이 쿠바를 공습한 가운데 나스닥과 S&P 500 등 뉴욕 증시가 하락 마감했고, 빅테크 주식이 뒷걸음쳤습니다. 로이터는 이번 공격이 세계 증시에 부담을 주고 달러를 끌어올렸다고 전했습니다.",
+          "why": "지정학 리스크가 새로 부각된 만큼 보유 기술주의 변동성과 달러 강세에 따른 원화 환산 평가액 변화를 함께 점검할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "Stock market sinks after U.S. airstrikes against Cuba - CBS News",
+              "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
+              "source": "CBS News"
+            },
+            {
+              "title": "US stocks slip following US strikes on Cuba, pullback in big tech stocks - hngnews.com",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYUV2MVZBMHktcUlUNzlMM3pKbFV0ZzQ0Yjk5dGpLbDVHU2VpamhaTjN0VkxPTGlNOWJPbXhHUnZfenNYS2JVN3RuVDd0bzBmMVNORWM5TzVXVWFmSmVNeXVTcEJnMld6VkFpeGNvY2dybmdHVjZkOEluSGZPNFAyaDV2dDY0TUF4anl5cUY5X0xNTG5SQUZ5Q3FCdTNSUFFYSHNOdTV4QVREWkhjYzcwVGtKR2tWQTA1WExlUlppdnFlRDVKWHhibDJwQ3h5TEg1Z1RYZjZqMHBodlpVQVVhbXlKdy1FdFAyZlBmNlJ3?oc=5",
+              "source": "hngnews.com"
+            },
+            {
+              "title": "Wall Street ends modestly lower as the U.S. strikes Cuba - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWThoLVlqVFJqUExyV1lzZzlvbUtVRkl6VEt5LURlTFpidXg2TDhrVHZTSjgtbGJ6VHZlaVozc3EyR0FELXhlZTk4ZUxlaXF4YTd2ZFJqQkhhT1R3QnA3NmQ2WlNQZlYyOFFvTHBwZnE0eElCREh2Q2QwazZrN19pclpnLXI2eEx1UGl3T05HbC11bkRLU0xZ?oc=5",
+              "source": "Seeking Alpha"
+            },
+            {
+              "title": "Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite By Reuters - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLVl0VDRSNkwwUjlOaERxaG1TUkR1OEZTb0ZyS0FiYkZidlViMEtZMm9BS242SkFNOFhSUmZtLVBUY19mZmhQekUtVDl5SUo3VkpTQUx3TWZBNWZZcl9nUlpjN3c4bHF5S1BfWVM0djJKanVWalFaZ1FsVDVUWjF1TTBnWDBicHUxQzNHb08zOWpKaG9TYzAtT3cwaHE4a2M4bGlLYWlSQUtzT2RDZ0VPTE5nbUQ3b0drUkphWkFZWjEtR0pJ?oc=5",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - AP News",
+              "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
+              "source": "AP News"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "대중국 AI 칩 수출 제한 법안에 광통신주 하락·희토류주 상승",
+          "summary": "AI 칩의 중국 수출을 제한하는 법안에 관한 트럼프 대통령의 발언 이후, 중국의 보복 가능성이 거론됐습니다. 이에 광통신 관련주는 하락하고 희토류 관련주는 상승했으며, 중국 칩 규제는 이날 증시 하락 요인으로도 꼽혔습니다.",
+          "why": "규제의 영향이 반도체를 넘어 AI 공급망 전반으로 번질 수 있어, AI 관련 보유 종목의 중국 노출도를 살펴볼 만합니다.",
+          "sources": [
+            {
+              "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+              "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite By Reuters - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLVl0VDRSNkwwUjlOaERxaG1TUkR1OEZTb0ZyS0FiYkZidlViMEtZMm9BS242SkFNOFhSUmZtLVBUY19mZmhQekUtVDl5SUo3VkpTQUx3TWZBNWZZcl9nUlpjN3c4bHF5S1BfWVM0djJKanVWalFaZ1FsVDVUWjF1TTBnWDBicHUxQzNHb08zOWpKaG9TYzAtT3cwaHE4a2M4bGlLYWlSQUtzT2RDZ0VPTE5nbUQ3b0drUkphWkFZWjEtR0pJ?oc=5",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
+              "source": "WSJ"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "반도체",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "AI 칩 수출 제한 법안이 중국향 매출을 제약할 수 있음"
+            },
+            {
+              "name": "광통신",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "중국 보복 가능성이 AI 공급망 거래에 부담"
+            },
+            {
+              "name": "희토류",
+              "kind": "sector",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "중국 보복 우려로 대체 공급 기대와 불확실성 공존"
+            }
+          ]
+        },
+        {
+          "title": "트럼프, 연준을 \"가장 크고 위험한 적\"이라 부르며 금리 인하 요구",
+          "summary": "트럼프 대통령은 중국이나 러시아가 아닌 연준이 미국의 가장 크고 위험한 적이라며 금리 인하를 요구했습니다. 마켓워치는 월가가 대통령의 공격에 더는 귀 기울이지 않고 있으며, 민주당은 영향력을 행사하려는 시도를 막겠다고 밝혔다고 전했습니다.",
+          "why": "마켓워치는 대통령이 금리 인상을 막을 수 없다고 분석해, 정치적 발언만으로 금리 인하를 기대하기는 어려워 보입니다.",
+          "sources": [
+            {
+              "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+              "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+              "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go. - Barron's",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
+              "source": "Barron's"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "온화한 날씨 전망과 쿠바 해상 운송 우려에 천연가스 가격 급락",
+          "summary": "온화한 날씨 전망에 천연가스 가격이 급락했습니다. 걸프 연안의 에너지 수출 물량은 거의 모두 쿠바 인근을 지나야 해, 운송에 차질이 생기면 공급 과잉이 발생할 수 있다는 우려도 나왔습니다.",
+          "why": "쿠바 사태가 증시 심리뿐 아니라 미국 에너지 수출 경로에도 영향을 줄 수 있다는 점이 관전 요소입니다.",
+          "sources": [
+            {
+              "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+              "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "천연가스",
+              "kind": "sector",
+              "effect": "bad",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "난방 수요 둔화 전망과 수출 차질 시 공급 과잉 우려"
+            }
+          ]
+        },
+        {
+          "title": "월가, 2027년 주가 상승 전망하면서도 AI·금리 리스크 경고",
+          "summary": "월가는 2027년 주식시장의 상승을 예상하면서도 AI와 금리 관련 위험을 경고했습니다.",
+          "why": "상승 전망에도 AI와 금리가 조건으로 붙어 있어, 두 변수에 민감한 종목의 비중을 점검할 만합니다.",
+          "sources": [
+            {
+              "title": "Wall Street sees 2027 stock gains but warns of AI, rate risks - The Journal Record",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjdpak5oNEgtVml3N25CRmljMEY0VjRMcGJOYXBzei0zYWdweV9JclIzSmlscU55Q2xiZXdtQS0ySWJDX3R6ZFd0VWZpUl95YWcybjRTWlVLd1VZa2NUUU8tb0E5VmJpcm1DOG4tS3Zick5BLTZ0b0FVM1VRZk5QODJLWVZJdE1MZHRUZWxUc19wTTNJ?oc=5",
+              "source": "The Journal Record"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "스트래티지, 지난주 비트코인 매수 대신 우선주 2억4300만 달러 재매입",
+          "summary": "마이클 세일러의 스트래티지는 지난주 비트코인을 사지 않고 2억4300만 달러 규모의 우선주를 재매입했습니다. 비트코인 약세 속에 주가는 4% 하락세를 보였다고 전해졌습니다.",
+          "why": "자금이 비트코인 매수가 아닌 우선주 재매입에 쓰였다는 점은 이 종목을 비트코인 투자 수단으로 보는 투자자가 확인할 변화입니다.",
+          "sources": [
+            {
+              "title": "Michael Saylor's Strategy Skipped Bitcoin Buying Last Week to Repurchase $243 Million of Preferred Stock. Today It's Sliding 4% as Bitcoin Weakens - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPN2V4T3JhWlNVZFY1R3ZGTktQSDZIbEZHS2gwaFc0bThpWUdjU3BaLWFtQ3UtVmlsM0hWWlJlZXN2R1dGRWszdWFnLXo0QjhiVjlLa0ZGbk5PQi1fSjBQNXNaR215am82dEN6RWlMb3hUcE54YU5DcGphV2Y1TkRzZEdKVkN1VW5LUmtoZ3kxamRjdXJWY0VkQnhMdFVtRFNKYUhtRGNCSDlOaVpOa2ZucFMwcWN5UlJqM1NwQmJCTFg4YWlQREtnZVRORDYtMXlVYUZXcWJfczJNa09nMHE5bkRKanRiYVZDLVI5SFFCdXk0Q3ltb0w2VTBhUkswcGk5R05ueWpRWDlXdEk4S1VnbTRDVQ?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": [
+            {
+              "name": "스트래티지",
+              "kind": "stock",
+              "effect": "mixed",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "우선주 재매입과 비트코인 약세에 따른 자산가치 부담이 혼재"
+            }
+          ]
+        },
+        {
+          "title": "온다스, 드론 대응 계약 수주",
+          "summary": "온다스(ONDS)가 드론 대응(카운터 드론) 계약을 따냈습니다. 보도에 따르면 주가는 일주일 새 18% 올랐지만 올해 기준으로는 49% 하락한 상태입니다.",
+          "why": "수주는 새 사업 재료지만 발췌에는 계약 규모가 없어 실적 영향은 가늠하기 어렵습니다.",
+          "sources": [
+            {
+              "title": "Ondas Is Up 18% in a Week but Still Down 49% This Year After Winning a Counter-Drone Contract. Can ONDS Hit $6 by 2027? - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZDJ0dkstZnJBdFVncl9hTTliSFYxQ3FsT0F1YWFXOWJTVXYxWl9CNkZhWVpmOHhESGFZUjNWaDdKSVVVd0ttQ2VsY05aSEdaWS1RQkZWOW9aSFVFaVFfNjczbXMzRVYycEJGVWhrM0FjNzZXMzQ5RnR0N1BXdy1pdkQ0ODZYRVJGY2hleWx3ZnBLZ2cyWVJKZHNGMEtSUzJ5Nk1nekRPN29HaHJqSmt3M0I1YlQzcmNkTUlEdkZqQ296V19oSFJFZ1lKeXBBdC1ldjRkVEphNGE1bll1RWFLLW5ERVJFci1CQWt4LVcxSQ?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": [
+            {
+              "name": "온다스",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "드론 대응 계약 수주로 매출 확대 기대"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
