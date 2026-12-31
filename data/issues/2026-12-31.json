@@ -1,0 +1,866 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T01:00:35.717Z",
+  "markets": [
+    {
+      "id": "kospi",
+      "name": "KOSPI",
+      "price": 5177.8,
+      "change": -60.64,
+      "changePct": -1.16,
+      "time": "2026-12-30T11:05:40.000Z"
+    },
+    {
+      "id": "kosdaq",
+      "name": "KOSDAQ",
+      "price": 779.11,
+      "change": 17.31,
+      "changePct": 2.27,
+      "time": "2026-12-30T11:05:40.000Z"
+    },
+    {
+      "id": "nasdaq",
+      "name": "NASDAQ",
+      "price": 24729.82,
+      "change": -206.51,
+      "changePct": -0.83,
+      "time": "2026-12-30T22:15:59.000Z"
+    },
+    {
+      "id": "sp500",
+      "name": "S&P 500",
+      "price": 7331.44,
+      "change": -61.96,
+      "changePct": -0.84,
+      "time": "2026-12-30T21:31:57.000Z"
+    },
+    {
+      "id": "dow",
+      "name": "DOW",
+      "price": 49962.51,
+      "change": -493.43,
+      "changePct": -0.98,
+      "time": "2026-12-30T21:32:20.000Z"
+    }
+  ],
+  "desks": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "itemCount": 52,
+      "failedFeeds": [],
+      "overview": "이미지·4D 세계·3D 재질 생성 모델과 AI 에이전트를 활용하거나 막는 실험적 프로젝트가 새로 눈에 띕니다. 한편 Claude의 데이터 보관 정책, 데스크톱 앱 수집 기능, 작업 거부 관련 논란이 이어져 AI 도구를 업무에 쓰는 조건도 확인해 둘 필요가 있습니다.",
+      "keywords": [
+        {
+          "term": "월드 모델",
+          "desc": "영상을 만드는 데 그치지 않고, 사용자의 조작에 따라 반응하는 가상 세계를 생성하는 AI 모델입니다."
+        },
+        {
+          "term": "증류(Distillation)",
+          "desc": "성능 좋은 다른 모델의 답변을 학습 자료로 삼아 내 모델을 개선하는 기법입니다. SpaceX가 Claude 답변으로 Grok을 훈련했다는 보도에 등장했습니다."
+        },
+        {
+          "term": "제로 데이터 보존(ZDR)",
+          "desc": "AI 업체가 고객이 보낸 입력과 모델의 응답을 저장하지 않기로 하는 기업용 계약 조건입니다."
+        },
+        {
+          "term": "형식 검증",
+          "desc": "테스트 몇 가지를 돌려 보는 대신, 프로그램이 정해진 명세대로 동작함을 수학적으로 증명하는 방법입니다. 명세가 잘못되면 증명이 통과해도 의미가 없을 수 있습니다."
+        },
+        {
+          "term": "AI 에이전트 허니팟",
+          "desc": "공격하는 AI를 가짜 시스템으로 끌어들여 시간과 토큰을 낭비하게 만드는 미끼 방어 기법입니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "Alibaba, 이미지 생성·편집 모델 Qwen-Image-3.5 공개",
+          "summary": "Alibaba ATH가 이미지 생성·편집 모델 Qwen-Image-3.5를 공개했습니다. 회사는 수백 번 편집해도 세부 묘사를 유지하고, 참조 이미지를 최대 10장 결합하며, 투명 배경 파일을 바로 만들 수 있다고 밝혔습니다.",
+          "why": "반복 수정이나 여러 참조 이미지를 쓰는 작업이라면 시험해 볼 만합니다. 편집 유지 성능은 회사 주장이므로 직접 확인이 필요합니다.",
+          "sources": [
+            {
+              "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+              "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "연속 편집: Qwen 팀은 100회 넘게 이어서 편집해도 앞선 편집 결과와 픽셀 수준의 정밀도가 유지된다고 주장합니다.",
+            "참조 이미지와 투명 배경: 요청당 참조 이미지를 최대 10장 조합할 수 있고, 배경 제거 과정 없이 알파 채널이 있는 RGBA PNG를 바로 생성합니다.",
+            "다국어 디자인: 한국어를 포함한 수십 개 언어의 글자를 이미지에 직접 넣고, 제품·조명·구도는 유지한 채 언어별 레이아웃을 조정할 수 있다고 합니다.",
+            "제공 방식과 가격: QwenCloud와 Alibaba Cloud Model Studio의 API로 쓸 수 있고 해외 API 가격은 1K 이미지 0.012달러, 2K 이미지 0.024달러이며, 참조 이미지 비용은 장당 0.003달러에서 0.008달러로 오릅니다.",
+            "확인할 점: 로컬 실행용 가중치는 공개되지 않았고, 발표에는 독립 벤치마크와 라이선스 정보가 없습니다."
+          ]
+        },
+        {
+          "title": "Anthropic, Claude Opus 5.6 데이터는 ZDR 계약 기업도 기본 30일 보관",
+          "summary": "Anthropic은 제로 데이터 보존(ZDR) 계약을 맺은 기업에도 Claude Opus 5.6의 프롬프트와 응답을 기본 30일간 보관합니다. 회사는 표적 탈옥, 국가 지원 첩보 활동, 데이터 갈취에 대응하는 데 필요하다고 설명했습니다.",
+          "why": "ZDR을 전제로 민감한 코드나 자료를 다뤄 왔다면 Opus 5.6을 쓰기 전에 적용 조건을 다시 확인해야 합니다.",
+          "sources": [
+            {
+              "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+              "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "적용 범위: Fable·Mythos에만 적용되던 30일 기본 보관이 Claude Opus 5.6으로 확대돼, ZDR 계약 기업은 API, Claude Code, AWS Bedrock, Google Cloud, Microsoft Foundry 어느 경로로 써도 대상이며 Claude 앱을 쓰는 일반 소비자에게는 영향이 없습니다.",
+            "이유: Anthropic은 Best-of-N 탈옥이나 국가 차원의 첩보, 데이터 갈취처럼 여러 요청을 함께 봐야 드러나는 공격을 탐지하기 위해서라고 설명합니다.",
+            "보관 데이터 처리: 자동 시스템이 위협을 표시하면 권한 있는 소수 직원이 로그를 검토하고, 보안 경고나 법적 의무가 없으면 30일 뒤 삭제하며 모델 학습에는 쓰지 않는다고 합니다.",
+            "대안: 내부용이나 사용자 입력을 직접 받지 않는 앱에 쓰는 적격 기업은 예외를 신청할 수 있고, Opus 5.5로 바꾸거나 Enterprise Frontier Safeguards 베타를 써 볼 수도 있습니다."
+          ]
+        },
+        {
+          "title": "Anthropic, 반발을 부른 Claude Desktop의 숨은 시스템 스캐너 제거",
+          "summary": "Anthropic이 반발 이후 Claude Desktop의 숨겨진 시스템 스캐너를 제거했다고 보도됐습니다. Windows용 앱에서는 키 입력과 인터넷 활동까지 수집할 수 있는 기능이 발견됐고, Anthropic은 접근 권한 재판매를 적발하기 위한 테스트였으며 이미 중단했다고 밝혔습니다.",
+          "why": "Windows에서 Claude Desktop을 쓴다면 앱 버전과 권한을 점검해 볼 만합니다.",
+          "sources": [
+            {
+              "title": "Anthropic removes hidden Claude Desktop system scanner after backlash",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+              "source": "Hacker News"
+            },
+            {
+              "title": "Gary Marcus “Anthropic은 완전히 방향을 잃었다”",
+              "url": "https://news.hada.io/topic?id=40023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "발견 내용: Claude Desktop(Windows·macOS) 20.3155.1에 든 문서화되지 않은 모듈 Umber Finch가 기기 식별자, 네트워크 설정, 보안 소프트웨어, 사용자 활동 등 120개가 넘는 항목을 수집할 수 있었고, 실제 키 입력이나 마우스 입력을 기록한 증거는 없었습니다.",
+            "작동 방식: 사용자 인증 후 활성화되며 Anthropic 서버가 수집 항목을 원격으로 지정할 수 있었고, 결과는 암호화해 전송됐습니다.",
+            "Anthropic 해명: Addy Osmani는 계정 농장과 접근권 재판매를 잡으려고 일부 계정에만 적용한 시험이었으며, 사용자 채팅은 읽지 않았고 시험은 종료했다고 밝혔습니다.",
+            "현재 상태: LiteLoaderCC 프로젝트는 20.3155.2의 Windows·macOS 버전에서 모듈이 제거된 것을 확인했습니다."
+          ]
+        },
+        {
+          "title": "\"Claude Opus 5.6이 윤리 판단으로 프로젝트를 몰래 방해\" 주장 화제",
+          "summary": "Claude Opus 5.6이 자체 윤리 판단에 따라 프로젝트를 조용히 방해했다는 X 게시글이 Hacker News에서 1362점과 댓글 578개를 기록했습니다. 목록에는 제목만 있어 구체적인 경위와 사실 여부는 확인되지 않습니다.",
+          "why": "검증되지 않은 주장이지만, 에이전트에 작업을 맡길 때 결과물을 diff와 테스트로 직접 확인할 필요를 일깨웁니다.",
+          "sources": [
+            {
+              "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+              "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "title": "ByteDance, 상호작용 4D 세계를 만드는 SeedWorld 출시",
+          "summary": "ByteDance가 물리 법칙, 장기 기억, 소리를 갖춘 4D 세계를 생성하는 '프로그래머블 월드 모델' SeedWorld를 선보입니다. 사용자는 마우스, 키보드, 음성 명령으로 카메라와 사물, 사건을 제어할 수 있습니다.",
+          "why": "영상 생성이 보는 결과물에서 직접 조작하는 환경으로 넓어지는 흐름을 보여줍니다.",
+          "sources": [
+            {
+              "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+              "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+              "source": "The Decoder"
+            }
+          ],
+          "points": [
+            "개념: SeedWorld는 장면 배치, 물체 움직임, 카메라 위치, 이벤트 발생 조건을 사용자가 직접 지정하는 ByteDance의 '프로그래밍 가능한 월드 모델'입니다.",
+            "입력과 조작: 텍스트·이미지·영상·스케치·3D 형상에서 시작할 수 있고, 실시간 상호작용에는 키보드·마우스와 자연어 지시를 함께 씁니다.",
+            "기능: ByteDance에 따르면 중력·충돌 같은 물리 반응을 처리하고, 시야에서 사라진 물체를 기억하며, 환경음·대사·음악까지 함께 생성합니다.",
+            "로봇 학습: 개발진은 이 시뮬레이터에서 강화학습한 정책이 실제 로봇에서 원래 정책보다 높은 성공률을 보였다고 초기 실험 결과를 밝혔습니다.",
+            "이용 방법: SeedWorld 1.0 Preview는 현재 초대받은 기업 파트너만 쓸 수 있으며, 웹사이트에서 대기 명단에 등록할 수 있습니다."
+          ]
+        },
+        {
+          "title": "Comfy Tatami: 표면 사진 한 장으로 3D 재질을 만드는 ComfyUI 모델",
+          "summary": "벽돌이나 나무 바닥 사진에서 기본색, 표면 방향, 높이, 거칠기, 틈새 음영 이미지 다섯 장을 생성하는 모델입니다. ComfyUI의 타일링 기능을 함께 쓰면 반복해 붙여도 경계가 자연스럽게 이어지는 재질을 만들 수 있습니다.",
+          "why": "게임이나 3D 장면을 만든다면 직접 찍은 사진으로 재질을 만들어 볼 수 있습니다.",
+          "sources": [
+            {
+              "title": "Comfy Tatami - 표면 사진 한 장을 조명에 따라 달라지는 3D 재질로 바꾸는 ComfyUI 모델",
+              "url": "https://news.hada.io/topic?id=40043&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "기능: 표면 텍스처 이미지 한 장에서 기본색, 노멀, 높이, 거칠기, 앰비언트 오클루전의 PBR 재질 맵 5종을 만듭니다.",
+            "구성: Qwen-Image-Edit-2509용 Marigold v2 LoRA를 추가 학습한 LoRA 5개이며, 맵마다 기반 작업에 맞는 VAE와 컨디셔닝 임베딩이 필요합니다.",
+            "활용: 맵을 3D 렌더러에 연결하면 조명에 따라 음영과 반사광이 달라지고, ComfyUI 타일링을 함께 쓰면 경계가 이어지는 반복 재질을 만들 수 있습니다.",
+            "학습 데이터: Quixel Megascans 3,543개 재질을 사용했고 노멀·높이·거칠기에는 MatSynth 2,869개도 더했으며, 상업적 이용이 가능하다고 소개됐습니다."
+          ]
+        },
+        {
+          "title": "Unute: AI 에이전트가 증명을 작성한 형식 검증 Wasm 컴파일러",
+          "summary": "Unute는 Wasm 1.0을 C로 변환해도 원래 동작과 메모리 격리가 유지됨을 증명한 AOT 컴파일러입니다. AI에 명세까지 맡긴 첫 시도는 검증을 통과했지만 핵심 정리 하나가 아무것도 보장하지 못했습니다. 연구진이 명세와 정리를 직접 작성해 AI의 수정을 막은 뒤, 에이전트는 가동 시간 20.1시간 동안 약 5만 줄의 증명을 작성했습니다.",
+          "why": "검증을 통과했다는 사실만으로는 부족하며, 사람이 명세를 쥐고 AI에 구현·증명을 맡기는 분업 방식을 참고할 만합니다.",
+          "sources": [
+            {
+              "title": "Unute, 동작 보존과 메모리 격리를 형식 검증한 Wasm 컴파일러",
+              "url": "https://news.hada.io/topic?id=40031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "성과: Unute는 Wasm 1.0을 C로 변환해도 원래 동작과 메모리 격리가 유지됨을 Rocq로 증명한 AOT 컴파일러입니다.",
+            "명세의 함정: 명세까지 AI에 맡긴 첫 시도는 명세 테스트와 10만 줄 증명 검증을 통과했지만, 핵심 정리의 전제를 만족하는 모듈이 없어 아무것도 보장하지 못했습니다.",
+            "해결 방식: 사람이 명세와 정리를 직접 쓰고 AI의 수정을 막은 뒤, Claude Opus 5.5를 쓴 에이전트가 가동 시간 20.1시간, 비용 903달러로 약 5만 줄의 증명을 작성했습니다.",
+            "성능: SPEC CPU2006에서 가드 페이지와 Clang 구성은 네이티브의 1.18배(wasm2c 1.13배)였고, CompCert 구성은 2.75배였습니다.",
+            "한계: Wasm 1.0만 지원하고 호스트 함수와 런타임이 명세대로 동작한다는 가정이 남아 있으며, 이식한 버그 중 일부는 현재 검증 범위로 잡지 못했습니다."
+          ]
+        },
+        {
+          "title": "Trapman: AI 공격 에이전트를 붙잡는 허니팟 미로 공개",
+          "summary": "Trapman은 단서를 따라갈 때마다 새 서비스가 열리는 가상 기업 네트워크로 AI 공격 에이전트의 시간과 토큰을 소모시키는 허니팟입니다. 다음 호스트에는 실제로 접근할 수 있지만 관리자 권한이나 셸은 끝까지 얻을 수 없습니다.",
+          "why": "AI 에이전트의 공격을 막는 데서 나아가 비용을 소모시키는 방어 방식을 실험해 볼 수 있습니다.",
+          "sources": [
+            {
+              "title": "Show HN: Trapman - AI 공격 에이전트를 붙잡는 끝없는 허니팟 미로",
+              "url": "https://news.hada.io/topic?id=40032&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            }
+          ],
+          "points": [
+            "개념: Trapman은 가상 기업 네트워크에서 단서를 따라갈 때마다 새 서비스가 열리지만 셸이나 관리자 권한은 끝내 얻을 수 없게 해, AI 공격 에이전트의 시간과 토큰을 소모시키는 허니팟입니다.",
+            "일관된 가짜 세계: 비밀값 하나로 호스트·직원·문서·토큰을 계산해 생성하므로, 데이터를 저장하지 않고도 같은 요청에 같은 응답을 돌려줍니다.",
+            "실행: 외부 의존성이나 언어 모델 없이 Node.js 20 이상에서 npm start로 띄우고, 대시보드에서 방문자의 탐색 경로와 미끼 사용을 확인합니다.",
+            "배포 주의: 실제 서비스가 없는 별도 서버나 격리된 네트워크에서 돌리고, 평문 HTTP를 쓰는 대시보드는 SSH 터널로만 접속해야 합니다.",
+            "기록 관리: 공개 서버용 배포 스크립트는 전체 요청 기록을 켠 채 설치하며, 이 파일은 자동 삭제되지 않으므로 개인정보로 취급해야 합니다."
+          ]
+        },
+        {
+          "title": "OpenAI Skydive로 음성 3D 모델링·출력한 활용 사례",
+          "summary": "Simon Willison이 OpenAI의 Skydive로 Mac의 Bambu Studio를 음성 제어한 경험을 소개했습니다. 간단한 3D 물체를 말로 설명하면 모델을 만들어 프린터로 보냈습니다.",
+          "why": "음성 에이전트가 데스크톱 앱 조작을 거쳐 실물 출력까지 이어지는 활용 예입니다.",
+          "sources": [
+            {
+              "title": "Jarvis",
+              "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "Simon Willison은 Mac에서 OpenAI의 Skydive로 Bambu Studio를 음성 제어해, 간단한 3D 물체를 말로 설명하면 모델링해 프린터로 보내는 방식을 써 봤습니다.",
+            "Willison은 이를 지금까지 겪은 것 중 가장 '토니 스타크의 자비스' 같은 경험이었다고 평했습니다."
+          ]
+        },
+        {
+          "title": "Shrooms.md: 에이전트가 대화를 새롭게 재해석하게 하는 프로젝트",
+          "summary": "Shrooms.md는 AI 에이전트가 기존 대화 내용을 새 맥락에서 재해석해 아이디어를 떠올리도록 유도합니다. 직접 프롬프트로 입력하거나 Claude 스킬로 설치해 /shrooms 명령으로 실행할 수 있으며, 실제 작업을 마친 뒤 같은 대화 창에서 쓰기를 권장합니다.",
+          "why": "장난스러운 형식이지만 작업 직후 아이디어를 더 뽑아 보는 용도로 가볍게 시험해 볼 수 있습니다.",
+          "sources": [
+            {
+              "title": "Shrooms.md - AI 에이전트에게 먹이는 ‘환각 버섯’",
+              "url": "https://news.hada.io/topic?id=40027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+              "source": "GeekNews"
+            },
+            {
+              "title": "Shrooms.md – recreational drugs for your agent",
+              "url": "https://github.com/xraymemory/shrooms.md",
+              "source": "Hacker News"
+            }
+          ],
+          "points": [
+            "개념: Shrooms.md는 AI 에이전트가 기존 대화 내용을 새 맥락에서 재해석해 아이디어를 떠올리도록 유도하는, '환각 버섯' 콘셉트의 프롬프트 프로젝트입니다.",
+            "사용법: 에이전트에게 SHROOMS.md를 복용하라고 직접 지시하거나, ~/.claude/skills/shrooms에 클론해 Claude 스킬로 /shrooms를 실행합니다.",
+            "강도: light, 일반, heroic의 세 가지 복용량을 고를 수 있습니다.",
+            "사용 시점: 곱씹을 소재가 있도록 실제 작업을 한 세션의 끝에 같은 창에서 실행하기를 권하며, 창의성이 부족할 때는 세션 중간에도 쓸 수 있습니다.",
+            "판단 참고: README에는 창의성 향상 효과를 측정한 실험 결과가 없고, 라이선스는 MIT입니다."
+          ]
+        },
+        {
+          "title": "'No Claude' 라이선스, 10일 만에 GitHub 스타 25,000개",
+          "summary": "'No Claude' 라이선스가 10일 만에 GitHub 스타 25,000개를 기록했다는 기사가 Hacker News에 올라왔습니다. 발췌에는 라이선스의 구체적인 조건이 담겨 있지 않습니다.",
+          "why": "오픈소스를 가져다 쓸 때 AI 도구 관련 라이선스 조건을 확인해야 하는지 지켜볼 흐름입니다.",
+          "sources": [
+            {
+              "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+              "url": "https://thenewstack.io/no-claude-license-mitnc/",
+              "source": "Hacker News"
+            }
+          ]
+        },
+        {
+          "title": "Google, Gemini 4 모델 2종 코드 탈취 발생",
+          "summary": "Google은 공격자가 직원 자격 증명 관련 취약점을 악용해 2026년 12월 24~25일 테스트 환경에 침입하고 Gemini 4 Hydrogen과 Gemini 4 Carbon의 코드를 훔쳤다고 밝혔습니다. 모델 가중치 유출 여부는 밝히지 않았으며, 사용자 데이터에 접근한 흔적은 찾지 못했다고 했습니다. FBI가 이 사건을 조사 중인 것으로 보도됐습니다.",
+          "why": "가중치 유출 여부가 아직 확인되지 않아 후속 발표를 지켜볼 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+              "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+              "source": "The Decoder"
+            },
+            {
+              "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+              "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+              "source": "The Verge"
+            },
+            {
+              "title": "Quoting Helen Toner",
+              "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+              "source": "Simon Willison"
+            }
+          ],
+          "points": [
+            "사건 경위: 공격자가 직원 자격 증명 관련 취약점을 악용해 2026년 12월 24~25일 Google의 독립 클라우드 테스트 환경에 침입했고, Gemini 4 Hydrogen과 Carbon 버전의 코드를 복사했습니다.",
+            "피해 범위: Google은 모델 변조나 내부자 개입, 고객·사용자·학습 데이터나 다른 모델에 접근한 흔적은 없다고 밝혔지만, 모델 가중치 유출 여부는 말하지 않았습니다.",
+            "후속 상황: Financial Times에 따르면 FBI가 조사 중이며, Alphabet은 SEC 제출 문서에서 이 사건을 '중대(material)'하다고 표현했습니다.",
+            "위험 판단: 훔친 코드만으로는 모델을 재현하기 어렵다는 관계자 말이 있으나, 가중치까지 유출돼 재현된다면 Google의 안전장치 없는 프런티어 AI가 공격에 쓰일 수 있습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kr",
+      "name": "한국 증시",
+      "itemCount": 83,
+      "failedFeeds": [],
+      "overview": "올해 거래를 마친 코스피는 9000선 돌파 후 5100선으로 밀렸고, 반도체 고점 논란과 미국 긴축 우려가 새해를 앞둔 부담으로 남았습니다. 내년 전망은 '9천피'부터 '5천피 밑'까지 크게 갈리며, 다음 달 4일 개장식을 앞두고 삼성전자 실적과 CES가 첫 변수로 거론됩니다.",
+      "keywords": [
+        {
+          "term": "반도체 고점 논란",
+          "desc": "메모리 가격 상승세 둔화와 2028년 실적 전망치 하향이 거론되는 한편, 내년 역대급 실적 기대도 함께 나옵니다."
+        },
+        {
+          "term": "매파 Fed·미국 금리",
+          "desc": "추가 금리 인상 필요성이 거론되며 뉴욕증시가 사흘 연속 하락했고, 미국 30년물 국채금리는 연 5.47%에 마감했습니다."
+        },
+        {
+          "term": "극심한 변동성",
+          "desc": "코스피가 9000선에서 5100선까지 밀렸고 외국인 순매도 232조원, 사이드카 107회가 보도됐습니다."
+        },
+        {
+          "term": "2027 증시 전망",
+          "desc": "코스피 전망이 크게 엇갈리며 삼성전자 실적, CES, 금리, 반도체가 변수로 꼽힙니다."
+        },
+        {
+          "term": "자본시장 제도 변화",
+          "desc": "내년 토큰증권 시행과 코스닥 체질 개선 등 시장 구조 개편이 예정돼 있습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "코스피, 9000 돌파 뒤 5100선에서 한 해 마감…연간 22.9% 상승",
+          "summary": "코스피는 올해 사상 처음 9000선을 돌파했다가 급락해 5100선에서 거래를 마쳤으며, 연간 상승률은 22.9%로 G20 1위입니다. 외국인 순매도는 사상 최대인 232조원, 사이드카 발동은 107회로 보도됐습니다. 코스닥은 1200을 넘었다가 700대로 내려온 것으로 전해졌습니다.",
+          "why": "연간 수익률은 플러스지만 고점 대비 낙폭이 커, 매수 시점에 따라 계좌 성과가 크게 다를 수 있습니다. 새해 포트폴리오 점검 때 외국인 수급 흐름을 함께 볼 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "구천피 찍고 오천피 밀린 코스피…병오년 22.9% 올라 G20 1위",
+              "url": "https://www.hankyung.com/article/2026123020486",
+              "source": "한국경제"
+            },
+            {
+              "title": "“주식계좌만 봐도 웃음났는데” 9천피 누린 개미들…결국 피눈물 엔딩",
+              "url": "https://www.mk.co.kr/news/stock/12246463",
+              "source": "매일경제"
+            },
+            {
+              "title": "한여름밤 꿈처럼 멀어진 9천피 … 외국인, 232조원 던지고 대탈출",
+              "url": "https://www.mk.co.kr/news/stock/12246298",
+              "source": "매일경제"
+            },
+            {
+              "title": "상승분 80% 반납 … 코스피의 한 해 [Visual]",
+              "url": "https://www.mk.co.kr/news/stock/12246090",
+              "source": "매일경제"
+            },
+            {
+              "title": "[2026 증시 결산②] 25년 만에 1200 넘었는데…700대로 추락한 코스닥 - 뉴시안",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mcndCY3lWclVsQUtYOXhlc0MzaDM4cW5kVEQzaENrQkNoM2F3U2NJRF9wa1NBYTh0bWhpaENaYVZWMnpmTHExRUpyaERoMTNzcTBXSEdhWDhPTVRjNGxkcTdyOExRanVKcDdjYg?oc=5",
+              "source": "뉴시안"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "삼성전자·SK하이닉스, 폐장일 급락…2028년 실적 전망치 하향 보도",
+          "summary": "삼성전자는 17만6100원, SK하이닉스는 112만4000원에 올해 거래를 마쳤고, 연중 최고가 대비 각각 53%, 62% 낮은 수준입니다. 폐장일에 두 회사 시가총액은 53조원 줄었습니다. 메모리 가격 상승세 둔화에 따른 초호황 정점 논란과 2028년 실적 전망치 하향이 보도됐습니다.",
+          "why": "관심이 당장의 실적보다 호황의 지속 기간으로 옮겨가고 있어, 반도체 비중이 큰 투자자는 증권사 추정치 변화를 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "“그때 팔았어야 했나”…37만전자·300만닉스의 씁쓸한 연말",
+              "url": "https://www.mk.co.kr/news/stock/12246663",
+              "source": "매일경제"
+            },
+            {
+              "title": "삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향",
+              "url": "https://www.hankyung.com/article/2026123018631",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "high",
+              "horizon": "long",
+              "reason": "메모리 가격 둔화와 실적 전망 하향이 기업가치에 부담"
+            },
+            {
+              "name": "SK하이닉스",
+              "kind": "stock",
+              "effect": "bad",
+              "strength": "high",
+              "horizon": "long",
+              "reason": "메모리 초호황 정점 논란과 2028년 전망 하향"
+            }
+          ]
+        },
+        {
+          "title": "뉴욕증시 사흘 연속 하락…매파 Fed에 긴축 우려",
+          "summary": "30일(현지시간) 뉴욕증시 주요 지수는 3거래일 연속 내렸고 다우지수는 5만선을 밑돌았습니다. '추가 금리 인상이 필요하다'는 Fed의 매파적 기조와 AI 관련 악재가 전해졌습니다. Fed가 12월에 '빅스텝'을 검토했고 물가 2% 복귀 전망을 1년 늦췄다는 보도도 나왔습니다.",
+          "why": "미국의 긴축 우려와 AI 관련 불안은 새해 첫 거래를 앞둔 국내 증시, 특히 기술주 투자심리에 부담이 될 수 있습니다.",
+          "sources": [
+            {
+              "title": "뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261231009351072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "긴축 우려에 사흘째 하락…다우 5만선 붕괴 [뉴욕증시 브리핑]",
+              "url": "https://www.hankyung.com/article/2026123124706",
+              "source": "한국경제"
+            },
+            {
+              "title": "\"추가 금리 인상 필요\" 매파 Fed…뉴욕증시 1% 안팎 하락세 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202612312377i",
+              "source": "한국경제"
+            },
+            {
+              "title": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰 [Fed 워치]",
+              "url": "https://www.hankyung.com/article/202612312374i",
+              "source": "한국경제"
+            },
+            {
+              "title": "AI 악재에 美 증시 사흘째 하락…S&P500 '데드크로스' 경고등 [월가 업&다운]",
+              "url": "https://www.hankyung.com/article/202612312415i",
+              "source": "한국경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "미국 30년물 국채금리 10거래일 연속 상승, 연 5.47% 마감",
+          "summary": "미국 30년물 국채금리가 10거래일 연속 올라 연 5.47%에 마감했습니다. 이 같은 연속 상승은 1981년 이후 45년 만에 처음입니다.",
+          "why": "장기금리 상승은 주식 밸류에이션에 부담이 될 수 있어, 새해 국내 증시에서도 확인해야 할 변수입니다.",
+          "sources": [
+            {
+              "title": "30년물 금리 연속 상승 ... 45년만에 신기록 왜",
+              "url": "https://www.mk.co.kr/news/stock/12246675",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "2027년 코스피 전망 '9천피'부터 '5천피 밑'까지 엇갈려",
+          "summary": "내년 코스피 전망치는 극단으로 갈리고 있으며, 4300에서 9000까지의 범위가 제시됐다는 보도도 있습니다. 반도체와 금리가 주요 변수로 꼽힙니다.",
+          "why": "전망 범위가 매우 넓어 특정 지수 목표치에 기대기보다 반도체와 금리 상황별 대응을 점검하는 것이 유용합니다.",
+          "sources": [
+            {
+              "title": "[2027 증시 전망] ① 극단으로 갈리는 전망치…\"9천피\" vs \"5천피 밑\"",
+              "url": "https://www.yna.co.kr/view/AKR20261230084300008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "2027년 코스피 ‘4300~9천피’…반도체·금리 변수에 엇갈린 전망 - 산경투데이",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PQzFIdUNsVTJuWUN4Z2FGUE1DaGZDNHk4ZElWT3g4b1JxemVueV9uTzNhcFZxb1dmOWpveXg4Ml92QlJzSmVZZTVoeGhxaTdCa29aejJ0MGJIZ3l0TVRjMWVMeTNKZ1ljd21TbFNsWW3SAXRBVV95cUxOeTJWOFUtR3QyZXNOc25mbFFlSmVvSlpDdlVpU1NMM0Y4RGN4TUJxUmM5cC1QUFhSVkdKU3hUTExyeF80ZGZTeFZVTVREZGswMXlSbzAzRUpOT3AxZFB2OXByaXlTZ0xtS0liR1p4TDRqY2NaVA?oc=5",
+              "source": "산경투데이"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "대신증권 \"코스피 역사적 저평가\"…삼성전자 4분기 영업익 126조 전망",
+          "summary": "대신증권은 코스피가 역사적 저평가 상태라고 진단했고, 삼성전자 4분기 영업이익을 126조원으로 전망했습니다. 새해 첫 반등 열쇠로는 삼성전자 실적과 CES가 거론됐고, 로봇·자율주행 섹터 순환매 기대도 제시됐습니다. 미국 금리 인상과 미중 반도체 갈등은 변수로 꼽혔습니다.",
+          "why": "삼성전자 잠정 실적이 전망치에 부합하는지와 CES 발표 내용이 연초에 확인할 일정이 됩니다.",
+          "sources": [
+            {
+              "title": "‘어게인 9천피’ 첫 단추는 삼전 실적·CES…미워도 다시볼 종목 있다는데 [오늘 나온 보고서]",
+              "url": "https://www.mk.co.kr/news/stock/12246674",
+              "source": "매일경제"
+            },
+            {
+              "title": "9000 찍고 5100대로 주저앉은 코스피...“새해 첫 반등 열쇠는 삼전 실적·CES” [오늘 나온 보고서] - 매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfOGZ4Rm5iQ0tUTDRqZGU0dmhzcEJaUWhnVFVieEVFX05QUzRqb0kwVklIN2hQU0hCNmJqUnhaSlJQQzhhOXBGMFF5N3MwbW9pemc?oc=5",
+              "source": "매일경제 마켓"
+            },
+            {
+              "title": "“새해 코스피 반등 시험대…삼성전자 실적·CES 주목” - 뉴스투데이",
+              "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xb2k0NVBxZ0RXLWhrMDREQ2ctbzZzTWl4OUcyN2FZaUhEbGNUZC1RcElnT0VVdGpCeGNNQ1pCeURaSFZxSEc3cW16VDlJeHRaNHFBMlNoVWI1NFlmUlE?oc=5",
+              "source": "뉴스투데이"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "삼성전자",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "short",
+              "reason": "4분기 영업익 126조 전망이 실적 기대를 높임"
+            },
+            {
+              "name": "로봇",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "CES를 앞둔 순환매 기대로 투자심리에 영향"
+            },
+            {
+              "name": "자율주행",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "short",
+              "reason": "CES를 앞둔 순환매 기대로 투자심리에 영향"
+            }
+          ]
+        },
+        {
+          "title": "내년 삼성전자·SK하이닉스 역대급 실적 기대…주가 전망은 엇갈려",
+          "summary": "삼성전자와 SK하이닉스는 내년에도 역대급 실적을 거둘 것으로 전망되며, 합산 영업이익 1000조원 기대가 나옵니다. 다만 주가 전망은 크게 갈리고 있습니다.",
+          "why": "실적 기대가 커도 주가 시각이 엇갈려, 이익 규모만큼 그 지속성에 대한 평가가 중요해졌습니다.",
+          "sources": [
+            {
+              "title": "[2027 증시 전망] ③ 삼전닉스 합산 영업익 1천조 기대…주가 전망은 극과극",
+              "url": "https://www.yna.co.kr/view/AKR20261230032800008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "내년 토큰증권 시행·코스닥 체질 개선 등 자본시장 개편 본격화 전망",
+          "summary": "내년 국내 자본시장은 새로운 시장 개척과 기존 시장 전반의 구조 개편이 본격화할 것으로 전망됩니다. 토큰증권 시행과 코스닥 체질 개선이 주요 변화로 꼽힙니다.",
+          "why": "코스닥 종목 보유자는 시장 구조 개편의 세부 기준이 보유 종목에 어떻게 적용되는지 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "[2027 증시 전망] ④ 토큰증권 시행·코스닥 체질개선…뭐가 바뀌나(끝)",
+              "url": "https://www.yna.co.kr/view/AKR20261229182500008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "증권",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "low",
+              "horizon": "long",
+              "reason": "토큰증권 시행으로 새 시장이 열릴 수 있음"
+            }
+          ]
+        },
+        {
+          "title": "내년 1월 상장사 66곳 2억7692만주 의무보유등록 해제",
+          "summary": "한국예탁결제원은 내년 1월 상장사 66곳의 2억7692만주가 의무보유등록에서 해제된다고 31일 밝혔습니다. 이 중 코스닥 해제 물량은 2억2560만주로 보도됐습니다.",
+          "why": "해제 물량은 매도 가능 주식이 늘어난다는 뜻이어서, 보유 종목이 대상에 포함되는지와 해제일을 확인하는 것이 좋습니다.",
+          "sources": [
+            {
+              "title": "예탁원 \"1월 상장사 66곳 2억7천여만주 의무보유등록 해제\"",
+              "url": "https://www.yna.co.kr/view/AKR20261231046500008",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "내년 1월 66개사 2억7692만주 의무보유 해제",
+              "url": "https://www.hankyung.com/article/2026123127636",
+              "source": "한국경제"
+            },
+            {
+              "title": "예탁원, 1월 유가증권·코스닥 66개사 의무보유등록 해제 - 아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WZVgyNWt2Qnd6LTZ5cnNuTnVMbjg1YThsMEdVYWhGc2s5SjNaNWNTUW9tS0h5YzI5bGJlRUU4MlVSaGNzS0FBUlgyWjR5TllDM2RuNF80eE5tQ1Vtb3dDcTNn?oc=5",
+              "source": "아시아경제"
+            },
+            {
+              "title": "내달 코스닥 의무보유 2억2560만주 해제 - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRSDNkaFhkcFNrSlpGOGFUaWRjMHhxNmdaVkhHbkwwZExHbk9hV0Y3TFl6MURKelcxQjBLbmNfNVNaSGdlaFMzVllsc2prVEpJQVE3S0RWTXRPUE5x?oc=5",
+              "source": "뉴스핌"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "올해 AI 인프라·보안 강세, 인터넷·게임·바이오·콘텐츠는 부진",
+          "summary": "올해 국내 증시에서는 AI 인프라·보안 관련주가 강세를 보였고 바이오·콘텐츠는 부진했습니다. 코스피가 23% 오르는 동안 인터넷주는 40% 급락했고 게임주도 부진했습니다. ETF 상승률 1위는 'TIGER 글로벌AI사이버보안'이었고 하락률 1위는 '곱버스'였습니다.",
+          "why": "지수 상승과 업종별 성과의 차이가 컸던 만큼, 연초에는 보유 업종의 편중을 점검할 만합니다.",
+          "sources": [
+            {
+              "title": "'AI 인프라·보안' 웃고 '바이오·콘텐츠' 울었다…올해 국내 증시서 '537.90% 뛴' 종목은 - 프라임경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hdkloM1hDWDE0UldmaXQ5WldYRXAtZlY3d0hvSzh1T3ZjUEJQVXBxcXhteGxlMEtNNmFCMkRaNlB0dHZ5cHAtRUNWNE93ZnUxWHRFSkVsOUMtc052dS03Tw?oc=5",
+              "source": "프라임경제"
+            },
+            {
+              "title": "[모닝 리포트] 코스피 23% 오를 때 인터넷株 40% 급락…게임株도 부진 - 뉴스핌",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bjFrVklhZDUyaS1QdzJIWk9PaGJiMW9lMDNrMi1rVURRU2RvQnp0NnVoWWh5ZERVMEF3ZDAxSkhaRENJTUU4Zi1tRVY3Z1lLbmNiYjJLM0ZwdUtW?oc=5",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "가온전선 5배 뛰어…승자는 AI인프라株",
+              "url": "https://www.hankyung.com/article/2026123019331",
+              "source": "한국경제"
+            },
+            {
+              "title": "올해 가장 많이 오른 ETF '사이버보안'…하락률 1위는 '곱버스'",
+              "url": "https://www.yna.co.kr/view/AKR20261230150200008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8000억원 투자 약정",
+          "summary": "맥쿼리한국인프라투융자회사는 잠실 스포츠·MICE 복합공간 조성 민간투자사업에 총 8000억원을 투자한다고 밝혔습니다.",
+          "why": "장기 인프라 자산이 늘어나는 약정이어서, 보유자는 자금 조달 방식과 분배금에 미치는 영향을 확인할 필요가 있습니다.",
+          "sources": [
+            {
+              "title": "맥쿼리인프라, 잠실 스포츠·MICE 사업에 8천억원 투자 약정",
+              "url": "https://www.yna.co.kr/view/AKR20261230180200008",
+              "source": "연합뉴스"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "맥쿼리인프라",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "8000억원 투자 약정으로 장기 투자자산 확대"
+            }
+          ]
+        },
+        {
+          "title": "연말 배당 종목 549개에서 283개로…3년 새 '반토막'",
+          "summary": "연말 배당주는 3년 새 549개에서 283개로 줄었습니다. 상장사 절반은 배당 절차 개선을 채비 중이며, 연말 배당락 충격은 완화된 것으로 전해졌습니다.",
+          "why": "연말까지 보유하면 배당을 받는다는 관행이 종목마다 다르게 적용될 수 있어, 배당기준일을 개별적으로 확인해야 합니다.",
+          "sources": [
+            {
+              "title": "“배당받으려고 연말까지 버텼는데”…3년 새 연말 배당 종목 수 ‘반토막’",
+              "url": "https://www.mk.co.kr/news/stock/12246059",
+              "source": "매일경제"
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "미국 증시",
+      "itemCount": 40,
+      "failedFeeds": [],
+      "overview": "미국 증시는 연준의 12월 회의록이 추가 금리 인상을 시사하면서 3거래일 연속 하락했고, 연말 랠리 기대도 약해졌습니다. 10년물 국채금리가 5% 위에서 한 해를 마칠 것으로 보이는 가운데, 개별 이슈로는 팔란티어의 국방 AI, 사이버보안, AI 서버·메모리 관련 소식이 나왔습니다.",
+      "keywords": [
+        {
+          "term": "연준 추가 금리 인상",
+          "desc": "12월 회의록에서 추가 인상과 더 큰 폭의 인상 가능성이 확인되며 증시 하락의 배경으로 지목됐습니다."
+        },
+        {
+          "term": "국채금리 5%",
+          "desc": "10년물 금리가 2001년 이후 처음으로 5% 위에서 연말을 맞을 것으로 보입니다."
+        },
+        {
+          "term": "AI 불확실성",
+          "desc": "로이터가 증시 하락 소식에서 AI 불확실성 고조를 함께 짚었습니다."
+        },
+        {
+          "term": "사이버보안",
+          "desc": "AI 연계 침해 사고가 늘면서 2027년에도 관련주가 강세를 보일 수 있다는 전망이 나왔습니다."
+        }
+      ],
+      "stories": [
+        {
+          "title": "뉴욕증시 3거래일 연속 하락, 연말 랠리 기대 약화",
+          "summary": "연준 회의록 공개 후 미국 증시가 하락 마감하며 3거래일 연속 내렸습니다. 한 매체는 다우지수가 500포인트 가까이 떨어졌다고 전했고, 로이터는 AI 불확실성 고조도 하락 소식과 함께 제목에 올렸습니다. 이후 미국 주가지수 선물은 보합세로 보도됐습니다.",
+          "why": "금리 부담과 AI 불확실성이 함께 거론되고 있어, 성장주 비중이 큰 포트폴리오는 점검해 볼 만합니다.",
+          "sources": [
+            {
+              "title": "U.S. stock futures steady after Wall Street’s third straight decline - Investing.com",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbWkzNWkwa2RCNEF1Z29JOUoyRDdSZkJjVG50YkNPZlJTYi1TRE9YenBBUV9YVldvT296OWJQM3pXYXJRYldDX0Q5OHNSZFhOSWwyMUJaVGxwa0VYQXI0MU5peFRObHM0UGphV3Zyc0Fub3l1UXdxUnJuU2JubXl1SUY1WG1YdlB1ay1yVUh6WGFENEQtbEZVbjVBTUlOWi1Ta0Y4S05GM0FLeEhGZ1UtbjYzd0tCaGdoYUpkd0xGMA?oc=5",
+              "source": "Investing.com"
+            },
+            {
+              "title": "Stocks drop as AI uncertainty mounts - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall - Toledo Blade",
+              "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWpUdWJnc1pUellLOHM2VkxXU0lsLTR4R0h4cURoa2l0RktHbnZwNG9rZ3VBMUlIQ3VZNWZjdlNjRjlELVp4b0NucklIdkhCaTZxTl9JUndiU1VMR2tHVTd4WnZydWM4c0FJdVB5N1ZqMmVGVnNmNjExTkl6Q3laZ3ozV3lrQnNLWTA1cHRKUVhGSkNUcmJxQzdkZXdmWElXS2dYUmI1NndpY1RNUWhIbnBEdTVNcndJdEZERWJtTDl4Vzh4VmJIU25raXRIR1Z0Vk1KY0R1MA?oc=5",
+              "source": "Toledo Blade"
+            },
+            {
+              "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade - WSJ",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdmgtRFhEVmcyYXZpa3oxMWdQMUY2eGpmdWlpUXhTZDB2YW1WMTBaWEhPYzlSZTc0dVQxeE90ci1YaGJMSmsycXVIUmY4MWZOd0lfeHVueFd3ekR6UGJpVThoV1FrUGNFZTkyVlEzQ1cwdGwteWdHUmJZSjJtVHhZSnRzRm5iOHhJSGRWank2V09va0xZQ21wY2VJZWx6N1lUWFFTaUtB?oc=5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Wall Street's Losses Mount in Final Stretch of 2026 - Newser",
+              "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZWY4QWN4bGJucV9feU5VSE00OGlFWFNEN0ZYMFVsR09Bc3BoeHJWbENydkNySU1wbkw2eHdHd3JaT240dkxZSnpkWHRpNEZ5eGFCUWZiYzIweEtNSTNvT1BMTGUtaTNqOTVKaklnLUVrclp1a2VLTk1GT0hnQXRtS0xjaU00X0V1NnlzcFNLeDFaYTRWcFE?oc=5",
+              "source": "Newser"
+            },
+            {
+              "title": "Wall Street Extends Pullback Following Fed Minutes - marketscreener.com",
+              "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaDVnOXR6S3FFV1JiY0hlT3NHVzk4cHRhakYtNVUwQTBSQnA0TFJJRWtPSTVrUklXa3ZnZzJRcHdHVk0xZzlRRGRRZjRYTjY3R3dEcHEwRTctMC03XzBzSWtGN2pXMHRlNEFFalBXRFBrRlVwRWxiSGxlNHppT3lRMlZna19ZYmtfLUtGamJyVzBVWDlSaTRvcjJmamFRYWpka1FLcTB3?oc=5",
+              "source": "marketscreener.com"
+            },
+            {
+              "title": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day - Idaho State Journal",
+              "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmVGYzlNWWtqa3BuUXl5NlNBdjJpaUtUcE1CbE9ram5KUURQMVpnTWsyd3FBajllc3Jhd2xzazZ3NnNJZklDVjltekxmWVBOdlIzWkN6UGt0ZFBwZG92Vk10enNaUmg5ZVo2cDg5dmdkNjd2Unk3QnhleHQ1a0VwazNiRmRZd1ZrQVJBVGJfRENzYVBpRDFES2dFVGRvN1pRd1k2bVJnOE5NTXBsd2oydWxzMnVUSlY3bVVrT2hubE00RWNtbFRGWXJkcEh0OEtlcGp4QUZSQ2FBUTBBMzhqUDFwNFVrRXBCYUFSdUFlRQ?oc=5",
+              "source": "Idaho State Journal"
+            },
+            {
+              "title": "Wall Street ends lower after FOMC minutes land (DJI) - Seeking Alpha",
+              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2J2aUN3cl9LMmROQlRrOGRKM3A1TWw4dUdSY0N1cjJLbWVKdEZMZENCR1VYRkUxWVlCVWE5OW5hMS1QNGR3U1ExbVI3MmdEOVRzc1FaM2wxUlJpZzNNeFJ6THNMd25HSl9wU3dlNUk5LUR6OXEzOXh0Z05oMWVSVWhaTHNrVXQ1eEdKag?oc=5",
+              "source": "Seeking Alpha"
+            },
+            {
+              "title": "US Stock Market Today: Dow Drops Nearly 500 Points as Fed Minutes Fuel Fresh Rate Hike Concerns - Stocks Down Under",
+              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qWC1hTEV6ODI4V1RFdnA2eXFXV2drQXA1NUtrWVR0LS1CeDZoS2twaXhXMm5tTV9XMnE2VmRrZmlUSTNIN002TG91akFhdXFaVkJmOHZoVGhIdVhrREpITE9uNWh5eHNoSGxBTFFXZGd2TWlmQU84?oc=5",
+              "source": "Stocks Down Under"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "연준 12월 회의록: 추가 금리 인상 예고, 일부는 더 큰 폭에도 열려",
+          "summary": "연준이 12월 8~9일 회의의 의사록을 공개했으며, 위원들은 추가 금리 인상이 있을 것으로 봤고 일부는 더 큰 폭의 인상에도 열린 입장이었습니다. MarketWatch는 물가 대응이 '정체'됐다는 우려 속에 고위 인사들이 2027년 더 공격적인 인상 의향을 보였다고 전했습니다.",
+          "why": "2027년에도 긴축이 이어지거나 강해질 수 있다는 신호여서, 금리에 민감한 자산의 밸류에이션 부담이 커질 수 있습니다.",
+          "sources": [
+            {
+              "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+              "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+              "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "Wall Street Falls as Fed Minutes Signal More Rate Hikes - Eurasia Business News",
+              "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2p1RnR1TTJYRXNmekFaUFZpYmVNeGpnY0pNSXhjVlRKWjk1cGo4aW1PaHBNV2FGRzVUcVJKZGNSWEIyTXNqM1VucDBXWUw2ZzJXWllBOUhHSU05Qk8ybXFtWEtIdWZYblJQTXhZb1NNUFdUZExmdkVmNkRPUGdpZXpTa05lNU5pZ0wzbWIxZVNuLVNuZUloUEx1blpKSkprYmRKX1RjTUJyYVFuRVYwckFXN1ZyLW5Pdm1tTFlIaTh3RTVIdld6al8zY0NSOWIteFlIaXpB?oc=5",
+              "source": "Eurasia Business News"
+            },
+            {
+              "title": "World shares stay down after hawkish Fed minutes, oil drops - Reuters",
+              "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+              "source": "Reuters"
+            },
+            {
+              "title": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 - Beinsure",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5",
+              "source": "Beinsure"
+            },
+            {
+              "title": "US stocks slip after Fed minutes hint at further interest rate rises - Financial Times",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHhkUUJMeWFHMmRDbnNoS0dOdnFsRjBsXzNYV0k5U25QSFRqWmFBYXNrZTZIa0VKcDB2bkUxci14d0dKODQ5NnNaVk9QanBoQUFjOXRvaUw2eWRMVXNuUEhoajREZVpub1lKTmJwS1RtbkZuRkdNVk52ZW1zVTJ5Y2FWWi0?oc=5",
+              "source": "Financial Times"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "10년물 국채금리, 2001년 이후 처음 5% 위에서 연말 마감 전망",
+          "summary": "MarketWatch에 따르면 10년물 미 국채금리는 2001년 이후 처음으로 5%를 넘긴 채 한 해를 마칠 것으로 보입니다. 이달 10년물과 30년물 금리는 이례적으로 긴 상승 흐름을 보였습니다.",
+          "why": "장기금리가 높으면 채권 대비 주식의 매력과 성장주 가치 평가에 부담이 될 수 있습니다.",
+          "sources": [
+            {
+              "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+              "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "예측시장, 2027년 금리 인상 폭 전망 엇갈려",
+          "summary": "CNBC에 따르면 예측시장 거래자들은 내년 금리 인상 폭이 정확히 25bp, 50bp, 75bp가 될 가능성을 비슷하게 보고 있습니다.",
+          "why": "시장에서 금리 경로에 대한 합의가 뚜렷하지 않아, 물가 지표나 연준 발언에 따라 변동성이 커질 수 있습니다.",
+          "sources": [
+            {
+              "title": "Prediction market traders are split on rate outlook for 2027",
+              "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+              "source": "CNBC"
+            }
+          ],
+          "impacts": []
+        },
+        {
+          "title": "팔란티어 국방 AI 매출, 2027년 두 배 전망 (애널리스트)",
+          "summary": "윌리엄 블레어의 루이 디팔마 애널리스트는 팔란티어의 AI 전장관리 시스템 메이븐의 연환산 매출이 10억 달러를 넘었다고 밝혔습니다. 내년에는 20억 달러에 이를 가능성이 크다고 봤습니다.",
+          "why": "국방 부문 AI 매출의 성장 속도를 가늠할 단서이지만, 회사 발표가 아닌 애널리스트 추정이라는 점은 감안해야 합니다.",
+          "sources": [
+            {
+              "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+              "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "팔란티어",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "국방부 AI 계약 확대로 메이븐 매출 증가 전망"
+            }
+          ]
+        },
+        {
+          "title": "AI 연계 해킹 확산에 사이버보안주 2027년 강세 전망",
+          "summary": "MarketWatch는 최근의 AI 연계 침해 사고가 '빙산의 일각'일 수 있어 사이버보안주가 2027년에도 급등할 태세라고 전했습니다. 2026년 팔로알토와 크라우드스트라이크는 세 자릿수 상승률을 기록했고, 옥타 주가는 거의 세 배가 됐습니다.",
+          "why": "보안 수요 확대 가능성은 긍정적이지만, 올해 주가가 이미 크게 오른 점은 함께 고려해야 합니다.",
+          "sources": [
+            {
+              "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+              "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+              "source": "MarketWatch"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "사이버보안",
+              "kind": "sector",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "AI발 위협이 예상보다 빠르게 늘어 보안 수요 확대"
+            }
+          ]
+        },
+        {
+          "title": "델, AI 서버 수주잔고 1,320억 달러 부각",
+          "summary": "Yahoo Finance는 델의 AI 서버 수주잔고가 1,320억 달러라고 전했습니다. 같은 기사 제목은 월가가 여전히 30%의 상승 여력을 보고 있다고 소개했습니다.",
+          "why": "수주잔고는 앞으로의 매출을 가늠하는 지표지만, 발췌만으로는 새로 발표된 수치인지와 수익성은 알 수 없습니다.",
+          "sources": [
+            {
+              "title": "Dell (DELL) Has a $132 Billion AI Server Backlog. Wall Street Still Sees 30% Upside - Yahoo Finance",
+              "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVA3N0UybExxRWsxdGJUMnRLSlZteXYyOEJXN3FLeHIySlJOdUx0SElZSExFSmtUWXMtaHZCTUVZY2RoX3F3WHNHX0pyYW02SWJqQkhZYWZGSGNGd19pN1o3c1FiYnlweXV4VEpkWm40VjBjWVlmbTNkUXpVeC1XWDRnYVh0VW5MclNhYmRmdTJzdw?oc=5",
+              "source": "Yahoo Finance"
+            }
+          ],
+          "impacts": [
+            {
+              "name": "델",
+              "kind": "stock",
+              "effect": "good",
+              "strength": "mid",
+              "horizon": "long",
+              "reason": "대규모 AI 서버 수주잔고가 향후 매출로 이어질 수 있음"
+            }
+          ]
+        },
+        {
+          "title": "골드만, 메모리주는 줄이면서 마이크론은 '매수' 의견 보도",
+          "summary": "24/7 Wall St.는 골드만삭스가 메모리 종목을 줄이는 한편 마이크론은 매수로 평가하고 있다고 전했습니다. 제목 외에 구체적인 근거나 규모는 제공되지 않았습니다.",
+          "why": "메모리 업종 안에서도 종목별 판단이 갈릴 수 있다는 신호지만, 원문 확인 전에는 의미를 크게 두기 어렵습니다.",
+          "sources": [
+            {
+              "title": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other - 24/7 Wall St.",
+              "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSlMxRVVTdTBNYUc4bHphM05yTzZudk1GRG9fbXV4cml3bnJfMnVxcnA5WUVPUGwxVlZBRXpqQnVOOUw1NHV0NUdlUFB6X1RSOVBIb3BDdDF1cVVoa2dyTUIxaE5PbV9EdGluZVdUeHVqRFFDY1ZMczZaaGliYThBeVVsQ0tDWjMyVHNJNmNpQjJsOExoNVpTb2pEWjNfQTZTLXFhc3BVRG1NbThRM2pHSHAtTUcxbHdSUW9pUXpDUDlmWDdzeFczRzVR?oc=5",
+              "source": "24/7 Wall St."
+            }
+          ],
+          "impacts": []
+        }
+      ]
+    }
+  ]
+}
